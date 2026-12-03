@@ -2,9 +2,9 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "tertullian-apology"
+    "athanasius-gentes"
   ],
-  "release_id": "alpha-0.39",
+  "release_id": "alpha-0.40",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -4511,14 +4511,14 @@
       ],
       "chapters": 47,
       "citation_scheme": "chapters",
-      "data_release_id": "alpha-0.38",
+      "data_release_id": "alpha-0.40",
       "edition_short_label": "PTA Savvidis (예비 교감판)",
-      "fixed_html_path": "releases/alpha-0.38/athanasius-gentes/index.html",
+      "fixed_html_path": "releases/alpha-0.40/athanasius-gentes/index.html",
       "html_path": "works/athanasius-gentes/index.html",
       "id": "athanasius-gentes",
-      "json_path": "releases/alpha-0.38/athanasius-gentes/passages.json",
-      "json_sha256": "94332104a5a38dc46ea617633f2e7a9576cb685443b0cddb80cefeaed08cb787",
-      "jsonl_path": "releases/alpha-0.38/athanasius-gentes/passages.jsonl",
+      "json_path": "releases/alpha-0.40/athanasius-gentes/passages.json",
+      "json_sha256": "8cef301e9ac26d34c659adfc4f16a81e4331881edc04824876124facad60b6c8",
+      "jsonl_path": "releases/alpha-0.40/athanasius-gentes/passages.jsonl",
       "passages": 47,
       "scope": "PTA Savvidis 예비 교감 전자판의 1-47장 전체. 기록한 전자 중복·삽입 오류를 PG 25의 해당 인쇄면으로 확인하여 교정.",
       "source_languages": [
