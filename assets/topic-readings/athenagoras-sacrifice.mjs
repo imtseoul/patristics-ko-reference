@@ -915,7 +915,7 @@ export default {
       "author": "익명",
       "groups": [
         {
-          "id": "a-80e307245052b1545745",
+          "id": "a-e8ecde4b13ace8df3a2e",
           "ko_token_indexes": [
             0,
             1
@@ -928,7 +928,7 @@ export default {
           ]
         },
         {
-          "id": "a-58ea37886e3975999486",
+          "id": "a-02901360c6ac4070ae06",
           "ko_token_indexes": [
             2
           ],
@@ -937,7 +937,7 @@ export default {
           ]
         },
         {
-          "id": "a-b9446d85173423fbdb10",
+          "id": "a-b0396329072c8f7f6fde",
           "ko_token_indexes": [
             3,
             4
@@ -948,7 +948,7 @@ export default {
           ]
         },
         {
-          "id": "a-52acfebe9f366e4e39c9",
+          "id": "a-cce7ba3bc2c37b976212",
           "ko_token_indexes": [
             5
           ],
@@ -958,7 +958,7 @@ export default {
           ]
         },
         {
-          "id": "a-bae5ecb50149c7d8558e",
+          "id": "a-738f6946b42842329ad2",
           "ko_token_indexes": [
             6,
             7,
@@ -973,7 +973,7 @@ export default {
           ]
         },
         {
-          "id": "a-ce2da58801f503e083f0",
+          "id": "a-1b1a5e8d78d8d76b9cc1",
           "ko_token_indexes": [
             10,
             11,
@@ -1004,8 +1004,8 @@ export default {
         "notes": [
           "‘주님의 날’에 모여 빵을 떼고 감사하기 전에 먼저 잘못을 고백하도록 지시한다. 제물을 가리키는 채택 본문의 인칭은 ‘너희’이다."
         ],
-        "revision_id": "sha256:488957c0bf816e2469232777ca841abaaf8be607630af4daaf6aa7f148a697a8",
-        "text": "주님의 날에 모여 빵을 떼고 감사하라. 먼저 너희의 잘못을 고백하여 너희의 제물이 깨끗하게 하라."
+        "revision_id": "sha256:eb5db02b867bc435fe758873aecbd2cae6f483557e89e7015f502a48d779edb3",
+        "text": "주님의 날에 모여 빵을 떼고 감사하라. 먼저 너희의 잘못을 고백하여 너희의 제물이 깨끗하도록 하라."
       },
       "work_id": "didache",
       "work_passage_id": "didache:lake-1914:14.1"

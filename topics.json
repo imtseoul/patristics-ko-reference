@@ -45,7 +45,7 @@
       "title": "초기 그리스도교와 로마 사회"
     }
   ],
-  "release_id": "alpha-0.40",
+  "release_id": "alpha-0.41",
   "schema_version": "patristics-topics-1",
   "topics": [
     {
@@ -15410,8 +15410,8 @@
         },
         {
           "author": "익명",
-          "citation": "익명, 『디다케』 1.3, 그리스어 편집 본문, Lake 1914, 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.35, https://patristics.missionalbible.org/releases/alpha-0.35/didache/index.html#p-1-3",
-          "fixed_url": "https://patristics.missionalbible.org/releases/alpha-0.35/didache/index.html#p-1-3",
+          "citation": "익명, 『디다케』 1.3, 그리스어 편집 본문, Lake 1914, 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.41, https://patristics.missionalbible.org/releases/alpha-0.41/didache/index.html#p-1-3",
+          "fixed_url": "https://patristics.missionalbible.org/releases/alpha-0.41/didache/index.html#p-1-3",
           "html_path": "works/didache/index.html#p-1-3",
           "label": "디다케 1.3",
           "location": "1.3",
@@ -16177,8 +16177,8 @@
         },
         {
           "author": "익명",
-          "citation": "익명, 『디다케』 14.1, 그리스어 편집 본문, Lake 1914, 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.35, https://patristics.missionalbible.org/releases/alpha-0.35/didache/index.html#p-14-1",
-          "fixed_url": "https://patristics.missionalbible.org/releases/alpha-0.35/didache/index.html#p-14-1",
+          "citation": "익명, 『디다케』 14.1, 그리스어 편집 본문, Lake 1914, 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.41, https://patristics.missionalbible.org/releases/alpha-0.41/didache/index.html#p-14-1",
+          "fixed_url": "https://patristics.missionalbible.org/releases/alpha-0.41/didache/index.html#p-14-1",
           "html_path": "works/didache/index.html#p-14-1",
           "label": "디다케 14.1",
           "location": "14.1",
@@ -16188,13 +16188,15 @@
             "human_review_status": "not_reviewed",
             "stale_review_ids": [
               "sha256:305b813f41e257cbdede231e233e8002e362bdfc28855fa230b4ef5f2347e70d",
-              "sha256:71b35cf42939a513fbf643297b8eb48151d6f33abb18e9689a3137ba886067b4"
+              "sha256:71b35cf42939a513fbf643297b8eb48151d6f33abb18e9689a3137ba886067b4",
+              "sha256:0636b5083a53b4f72390fea40050b12190df8ccc81e741bde8e65ff929fa68ba"
             ],
             "translation_review_status": "ai_self_checked_with_open_questions",
             "valid_review_ids": [
               "sha256:831f94217e00c989ace677f7c77bf6f85d7f2cf661a3b417b6b6458cc15ac1de",
               "sha256:b5f34169914020e611b3bc2802d27d6ad00e70e7eaf8448179c13c42e4594b3a",
-              "sha256:0636b5083a53b4f72390fea40050b12190df8ccc81e741bde8e65ff929fa68ba"
+              "sha256:0556527a214c384081a7e1fd15a9d70d5035120fbc1c1b8e80cd737c07edab33",
+              "sha256:c59768548a681aacd2c4316d60532e2ec7df7cc98354212aff7a4177f4340ba3"
             ]
           },
           "rights": {
@@ -16244,9 +16246,9 @@
               "‘주님의 날’에 모여 빵을 떼고 감사하기 전에 먼저 잘못을 고백하도록 지시한다. 제물을 가리키는 채택 본문의 인칭은 ‘너희’이다."
             ],
             "rights_id": "corpus-ko-cc-by-sa-4.0",
-            "text": "주님의 날에 모여 빵을 떼고 감사하라. 먼저 너희의 잘못을 고백하여 너희의 제물이 깨끗하게 하라."
+            "text": "주님의 날에 모여 빵을 떼고 감사하라. 먼저 너희의 잘못을 고백하여 너희의 제물이 깨끗하도록 하라."
           },
-          "translation_revision_id": "sha256:488957c0bf816e2469232777ca841abaaf8be607630af4daaf6aa7f148a697a8",
+          "translation_revision_id": "sha256:eb5db02b867bc435fe758873aecbd2cae6f483557e89e7015f502a48d779edb3",
           "work_id": "didache",
           "work_passage_id": "didache:lake-1914:14.1"
         }
@@ -19297,8 +19299,8 @@
         },
         {
           "author": "익명",
-          "citation": "익명, 『디다케』 7.1, 그리스어 편집 본문, Lake 1914, 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.35, https://patristics.missionalbible.org/releases/alpha-0.35/didache/index.html#p-7-1",
-          "fixed_url": "https://patristics.missionalbible.org/releases/alpha-0.35/didache/index.html#p-7-1",
+          "citation": "익명, 『디다케』 7.1, 그리스어 편집 본문, Lake 1914, 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.41, https://patristics.missionalbible.org/releases/alpha-0.41/didache/index.html#p-7-1",
+          "fixed_url": "https://patristics.missionalbible.org/releases/alpha-0.41/didache/index.html#p-7-1",
           "html_path": "works/didache/index.html#p-7-1",
           "label": "디다케 7.1",
           "location": "7.1",

@@ -1,5 +1,5 @@
 {
-  "alignment_revision_id": "sha256:bf2de6f27b1555bbb0dab7f73a92911885d92e5b386684dafbf608a163b2dcce",
+  "alignment_revision_id": "sha256:ec09331d48397f711e0c34203a6f5e2c5f579f4a603fc3e70e3fc40ff1f59cc9",
   "description": "현재 번역을 읽기 위한 의미 대응 구간. 사전 뜻풀이 또는 문법 분석이 아니며 사람 검수 미실시.",
   "group_count": 76848,
   "passage_count": 5952,
@@ -13074,7 +13074,7 @@
       "granularity": "word_or_phrase",
       "groups": [
         {
-          "id": "a-80e307245052b1545745",
+          "id": "a-e8ecde4b13ace8df3a2e",
           "ko_token_indexes": [
             0,
             1
@@ -13087,7 +13087,7 @@
           ]
         },
         {
-          "id": "a-58ea37886e3975999486",
+          "id": "a-02901360c6ac4070ae06",
           "ko_token_indexes": [
             2
           ],
@@ -13096,7 +13096,7 @@
           ]
         },
         {
-          "id": "a-b9446d85173423fbdb10",
+          "id": "a-b0396329072c8f7f6fde",
           "ko_token_indexes": [
             3,
             4
@@ -13107,7 +13107,7 @@
           ]
         },
         {
-          "id": "a-52acfebe9f366e4e39c9",
+          "id": "a-cce7ba3bc2c37b976212",
           "ko_token_indexes": [
             5
           ],
@@ -13117,7 +13117,7 @@
           ]
         },
         {
-          "id": "a-bae5ecb50149c7d8558e",
+          "id": "a-738f6946b42842329ad2",
           "ko_token_indexes": [
             6,
             7,
@@ -13132,7 +13132,7 @@
           ]
         },
         {
-          "id": "a-ce2da58801f503e083f0",
+          "id": "a-1b1a5e8d78d8d76b9cc1",
           "ko_token_indexes": [
             10,
             11,
@@ -13149,11 +13149,11 @@
           ]
         }
       ],
-      "ko_text": "주님의 날에 모여 빵을 떼고 감사하라. 먼저 너희의 잘못을 고백하여 너희의 제물이 깨끗하게 하라.",
+      "ko_text": "주님의 날에 모여 빵을 떼고 감사하라. 먼저 너희의 잘못을 고백하여 너희의 제물이 깨끗하도록 하라.",
       "review_status": "ai_generated_not_human_reviewed",
       "source_revision_id": "sha256:8b83937ee475038a12b19042fc79345523b6f645067be6e07188a82eb78a9e56",
       "source_text": "Κατὰ κυριακὴν δὲ κυρίου συναχθέντες κλάσατε ἄρτον καὶ εὐχαριστήσατε, προεξομολογησάμενοι τὰ παραπτώματα ὑμῶν, ὅπως καθαρὰ ἡ θυσία ὑμῶν ᾖ.",
-      "translation_revision_id": "sha256:488957c0bf816e2469232777ca841abaaf8be607630af4daaf6aa7f148a697a8",
+      "translation_revision_id": "sha256:eb5db02b867bc435fe758873aecbd2cae6f483557e89e7015f502a48d779edb3",
       "work_location": "14.1",
       "work_passage_id": "didache:lake-1914:14.1"
     },
@@ -1696521,7 +1696521,7 @@
       "attribution_url": "https://patristics.missionalbible.org/rights.html",
       "author": "익명",
       "id": "didache",
-      "release_id": "alpha-0.35",
+      "release_id": "alpha-0.41",
       "rights": {
         "corpus-ko-cc-by-sa-4.0": {
           "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",

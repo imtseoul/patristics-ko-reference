@@ -2,9 +2,9 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "athanasius-gentes"
+    "didache"
   ],
-  "release_id": "alpha-0.40",
+  "release_id": "alpha-0.41",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -56,13 +56,13 @@
         "Anonymus"
       ],
       "chapters": 16,
-      "data_release_id": "alpha-0.35",
-      "fixed_html_path": "releases/alpha-0.35/didache/index.html",
+      "data_release_id": "alpha-0.41",
+      "fixed_html_path": "releases/alpha-0.41/didache/index.html",
       "html_path": "works/didache/index.html",
       "id": "didache",
-      "json_path": "releases/alpha-0.35/didache/passages.json",
-      "json_sha256": "6b3995bac4919f2d041b7bbc503301e3b8e2a73a83c8baacc93526ed23b95a99",
-      "jsonl_path": "releases/alpha-0.35/didache/passages.jsonl",
+      "json_path": "releases/alpha-0.41/didache/passages.json",
+      "json_sha256": "1e81d9239ebb7e2ceefa6a676a4fa4a3fbd8ec167e3a5e0a0fb0c875f0f3da40",
+      "jsonl_path": "releases/alpha-0.41/didache/passages.jsonl",
       "passages": 100,
       "scope": "Lake가 채택한 그리스어 본문의 1-16장 전체. 현존 판본의 끝을 넘어 결말을 복원하지 않음",
       "source_languages": [
