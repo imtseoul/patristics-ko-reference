@@ -2,9 +2,14 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "tertullian-resurrection"
+    "alexander-clergy-letter",
+    "constantine-alexandria-letter",
+    "constantine-arius-edict",
+    "constantine-nicomedia-letter",
+    "constantine-theodotus-letter",
+    "nicaea-egypt-letter"
   ],
-  "release_id": "alpha-0.44",
+  "release_id": "alpha-0.45",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -4956,6 +4961,233 @@
       "title": "육신의 부활에 관하여",
       "title_is_unambiguous": true,
       "translation_method": "고정 라틴어 전자본문에서 직접 한국어로 AI 번역. 인쇄면의 표제와 본문 및 편집자 주석을 구별하고 의미 구간을 연결했다."
+    },
+    {
+      "aliases": [
+        "알렉산드리아와 마레오티스의 성직자들에게 보낸 편지",
+        "아리우스 면직 서신",
+        "알렉산드로스 성직자 서신",
+        "Letter to the clergy of Alexandria and Mareotis"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "alexander-clergy-letter-notes-cc-by-sa-4.0",
+      "author": "알렉산드리아의 알렉산드로스",
+      "author_aliases": [
+        "알렉산드로스",
+        "알렉산더",
+        "Alexander of Alexandria"
+      ],
+      "chapters": 1,
+      "citation_scheme": "local_sections",
+      "data_release_id": "alpha-0.45",
+      "edition_short_label": "Opitz 1935 (PTA 2022)",
+      "fixed_html_path": "releases/alpha-0.45/alexander-clergy-letter/index.html",
+      "html_path": "works/alexander-clergy-letter/index.html",
+      "id": "alexander-clergy-letter",
+      "json_path": "releases/alpha-0.45/alexander-clergy-letter/passages.json",
+      "json_sha256": "836b8d429572dc511ea98d2d6d56b9cd98233ee76271520b19b12d5c67a0f439",
+      "jsonl_path": "releases/alpha-0.45/alexander-clergy-letter/passages.jsonl",
+      "passages": 4,
+      "scope": "PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 34, 1-4절 전문.",
+      "source_languages": [
+        "grc"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "알렉산드리아와 마레오티스의 성직자들에게 보낸 편지",
+      "title_is_unambiguous": true,
+      "translation_method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다."
+    },
+    {
+      "aliases": [
+        "니케아 공의회가 이집트 교회에 보낸 편지",
+        "이집트 교회에 보낸 편지",
+        "니케아 공의회 서한",
+        "니케아 공의회 서신",
+        "알렉산드리아 교회에 보낸 공의회 서신",
+        "Synodal Letter to the Egyptians",
+        "CPG 8515"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "nicaea-egypt-letter-notes-cc-by-sa-4.0",
+      "author": "제1차 니케아 공의회",
+      "author_aliases": [
+        "니케아 공의회",
+        "니케아 공의회 감독들",
+        "First Council of Nicaea",
+        "Council of Nicaea"
+      ],
+      "chapters": 1,
+      "citation_scheme": "local_sections",
+      "data_release_id": "alpha-0.45",
+      "edition_short_label": "Opitz 1935 (PTA 2022)",
+      "fixed_html_path": "releases/alpha-0.45/nicaea-egypt-letter/index.html",
+      "html_path": "works/nicaea-egypt-letter/index.html",
+      "id": "nicaea-egypt-letter",
+      "json_path": "releases/alpha-0.45/nicaea-egypt-letter/passages.json",
+      "json_sha256": "f157901bafd7c8d0261acea67aeb4e57f4bc9671c5be870ed0678534b1919990",
+      "jsonl_path": "releases/alpha-0.45/nicaea-egypt-letter/passages.jsonl",
+      "passages": 13,
+      "scope": "PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 36, 1-13절 전문.",
+      "source_languages": [
+        "grc"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "니케아 공의회가 이집트 교회에 보낸 편지",
+      "title_is_unambiguous": true,
+      "translation_method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다."
+    },
+    {
+      "aliases": [
+        "알렉산드리아 교회에 보낸 편지",
+        "콘스탄티누스의 알렉산드리아 서신",
+        "니케아 공의회에 관한 황제의 편지",
+        "Letter to the Church of Alexandria"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "constantine-alexandria-letter-notes-cc-by-sa-4.0",
+      "author": "콘스탄티누스 1세",
+      "author_aliases": [
+        "콘스탄티누스",
+        "콘스탄티누스 대제",
+        "콘스탄틴",
+        "Constantine",
+        "Constantine I",
+        "Constantine the Great"
+      ],
+      "chapters": 1,
+      "citation_scheme": "local_sections",
+      "data_release_id": "alpha-0.45",
+      "edition_short_label": "Opitz 1935 (PTA 2022)",
+      "fixed_html_path": "releases/alpha-0.45/constantine-alexandria-letter/index.html",
+      "html_path": "works/constantine-alexandria-letter/index.html",
+      "id": "constantine-alexandria-letter",
+      "json_path": "releases/alpha-0.45/constantine-alexandria-letter/passages.json",
+      "json_sha256": "1574762cf1e9fdaf31bc2494347e5c3b63d0b21143de66fe1b94d328f96ce637",
+      "jsonl_path": "releases/alpha-0.45/constantine-alexandria-letter/passages.jsonl",
+      "passages": 9,
+      "scope": "PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 38, 1-9절 전문.",
+      "source_languages": [
+        "grc"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "알렉산드리아 교회에 보낸 편지",
+      "title_is_unambiguous": true,
+      "translation_method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다."
+    },
+    {
+      "aliases": [
+        "아리우스와 그 추종자들에 대한 칙령",
+        "아리우스 금서령",
+        "아리우스 저술 소각령",
+        "아리우스 반대 칙령",
+        "Edict against Arius and his followers"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "constantine-arius-edict-notes-cc-by-sa-4.0",
+      "author": "콘스탄티누스 1세",
+      "author_aliases": [
+        "콘스탄티누스",
+        "콘스탄티누스 대제",
+        "콘스탄틴",
+        "Constantine",
+        "Constantine I",
+        "Constantine the Great"
+      ],
+      "chapters": 1,
+      "citation_scheme": "local_sections",
+      "data_release_id": "alpha-0.45",
+      "edition_short_label": "Opitz 1935 (PTA 2022)",
+      "fixed_html_path": "releases/alpha-0.45/constantine-arius-edict/index.html",
+      "html_path": "works/constantine-arius-edict/index.html",
+      "id": "constantine-arius-edict",
+      "json_path": "releases/alpha-0.45/constantine-arius-edict/passages.json",
+      "json_sha256": "22045e8a9d55fa062133ba0c36fdd50284f06ab7cc2ff274bb3eec3cd110e1be",
+      "jsonl_path": "releases/alpha-0.45/constantine-arius-edict/passages.jsonl",
+      "passages": 2,
+      "scope": "PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 39, 1-2절 전문.",
+      "source_languages": [
+        "grc"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "아리우스와 그 추종자들에 대한 칙령",
+      "title_is_unambiguous": true,
+      "translation_method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다."
+    },
+    {
+      "aliases": [
+        "니코메디아 교회에 보낸 편지",
+        "유세비우스와 테오그니스에 대하여",
+        "니코메디아 서신",
+        "Letter to the Church of Nicomedia"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "author": "콘스탄티누스 1세",
+      "author_aliases": [
+        "콘스탄티누스",
+        "콘스탄티누스 대제",
+        "콘스탄틴",
+        "Constantine",
+        "Constantine I",
+        "Constantine the Great"
+      ],
+      "chapters": 1,
+      "citation_scheme": "local_sections",
+      "data_release_id": "alpha-0.45",
+      "edition_short_label": "Opitz 1935 (PTA 2022)",
+      "fixed_html_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html",
+      "html_path": "works/constantine-nicomedia-letter/index.html",
+      "id": "constantine-nicomedia-letter",
+      "json_path": "releases/alpha-0.45/constantine-nicomedia-letter/passages.json",
+      "json_sha256": "537a452795d1004b893632c0a5c690388e902a4555fad1c6717deb18e6d3bffb",
+      "jsonl_path": "releases/alpha-0.45/constantine-nicomedia-letter/passages.jsonl",
+      "passages": 17,
+      "scope": "PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 41, 1-17절 전문.",
+      "source_languages": [
+        "grc"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "니코메디아 교회에 보낸 편지",
+      "title_is_unambiguous": true,
+      "translation_method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다."
+    },
+    {
+      "aliases": [
+        "라오디게아의 테오도토스에게 보낸 편지",
+        "테오도토스에게 보낸 편지",
+        "테오도투스에게 보낸 서신",
+        "Letter to Theodotus of Laodicea"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "constantine-theodotus-letter-notes-cc-by-sa-4.0",
+      "author": "콘스탄티누스 1세",
+      "author_aliases": [
+        "콘스탄티누스",
+        "콘스탄티누스 대제",
+        "콘스탄틴",
+        "Constantine",
+        "Constantine I",
+        "Constantine the Great"
+      ],
+      "chapters": 1,
+      "citation_scheme": "local_sections",
+      "data_release_id": "alpha-0.45",
+      "edition_short_label": "Opitz 1935 (PTA 2022)",
+      "fixed_html_path": "releases/alpha-0.45/constantine-theodotus-letter/index.html",
+      "html_path": "works/constantine-theodotus-letter/index.html",
+      "id": "constantine-theodotus-letter",
+      "json_path": "releases/alpha-0.45/constantine-theodotus-letter/passages.json",
+      "json_sha256": "105c0cb1bc3d6468f91de26d986134701a3c0cb6154a5f90226c8dc7d1015820",
+      "jsonl_path": "releases/alpha-0.45/constantine-theodotus-letter/passages.jsonl",
+      "passages": 3,
+      "scope": "PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 42, 1-3절 전문.",
+      "source_languages": [
+        "grc"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "라오디게아의 테오도토스에게 보낸 편지",
+      "title_is_unambiguous": true,
+      "translation_method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다."
     }
   ]
 }

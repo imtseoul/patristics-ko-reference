@@ -1,0 +1,2835 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:8ebe4c385805df58513a2260584be215f8ebcf255d25a6ab4b72e5698c462d32",
+        "part_links": [
+          [
+            "sha256:ba86a6ccb841500b5e2d735fb213177d8cfa04dee12fb0a6454c8b74d25eec15"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ee8b98d72e83f0919708b499001f1aaad42fe1a117e3640dc3555291d3c013b4"
+        ],
+        "translation_revision_ids": [
+          "sha256:dc609a0259164e254fe5fa248a33fa82d0de811a541977c6f0d3b0e4e67cf005"
+        ],
+        "work_passage_id": "ConstNicom.1"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 1, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:8cd37a73e7f9a60b19139b43523fb4c2afb857c6ccc462991b80fa13bfb8abda",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:8ebe4c385805df58513a2260584be215f8ebcf255d25a6ab4b72e5698c462d32",
+            "source_revision_id": "sha256:ee8b98d72e83f0919708b499001f1aaad42fe1a117e3640dc3555291d3c013b4",
+            "translation_revision_id": "sha256:dc609a0259164e254fe5fa248a33fa82d0de811a541977c6f0d3b0e4e67cf005"
+          },
+          "work_passage_id": "ConstNicom.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 4개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:65c1a900338103929da01d7bc0776860f6f4d8f0b8bfb8762927bcb17df7d1f3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:8ebe4c385805df58513a2260584be215f8ebcf255d25a6ab4b72e5698c462d32",
+            "source_revision_id": "sha256:ee8b98d72e83f0919708b499001f1aaad42fe1a117e3640dc3555291d3c013b4",
+            "translation_revision_id": "sha256:dc609a0259164e254fe5fa248a33fa82d0de811a541977c6f0d3b0e4e67cf005"
+          },
+          "work_passage_id": "ConstNicom.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:8cd37a73e7f9a60b19139b43523fb4c2afb857c6ccc462991b80fa13bfb8abda",
+          "sha256:65c1a900338103929da01d7bc0776860f6f4d8f0b8bfb8762927bcb17df7d1f3"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 1,
+          "tei_page_markers": [
+            43
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.1",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "1",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 1절",
+            "segment_id": "sha256:ba86a6ccb841500b5e2d735fb213177d8cfa04dee12fb0a6454c8b74d25eec15",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.1",
+            "text": "Κωνσταντῖνος Σεβαστὸς τῇ καθολικῇ ἐκκλησίᾳ Νικομηδέων. Τὸν δεσπότην θεὸν δηλαδὴ καὶ σωτῆρα Χριστὸν ἀκριβῶς ἅπαντες ἴστε, ἀγαπητοὶ ἀδελφοί, πατέρα τε καὶ υἱὸν εἶναι, πατέρα φημὶ ἄναρχον ἄνευ τέλους γονέα τοῦ αἰῶνος αὐτοῦ, υἱὸν δέ, τοῦτ’ ἔστι τὴν τοῦ πατρὸς βούλησιν, ἥτις οὔτε δι’ ἐνθυμήσεώς τινος ἀνείληπται οὔτε πρὸς τὴν τῶν ἔργων αὐτοῦ τελεσιουργίαν διά τινος ἐξεζητημένης οὐσίας κατελήφθη. ὃς γὰρ τοῦτο καὶ νοεῖ καὶ νοήσει, οὗτος ἕξει πρὸς ἅπαν τιμωρίας γένος ἀκάματον ὑπομονήν.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:ee8b98d72e83f0919708b499001f1aaad42fe1a117e3640dc3555291d3c013b4",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "056539226d02abbca8b06ea9022dd0e6d084329d02aec72ab6b6464d6e6d00b1",
+        "text": "Κωνσταντῖνος Σεβαστὸς τῇ καθολικῇ ἐκκλησίᾳ Νικομηδέων. Τὸν δεσπότην θεὸν δηλαδὴ καὶ σωτῆρα Χριστὸν ἀκριβῶς ἅπαντες ἴστε, ἀγαπητοὶ ἀδελφοί, πατέρα τε καὶ υἱὸν εἶναι, πατέρα φημὶ ἄναρχον ἄνευ τέλους γονέα τοῦ αἰῶνος αὐτοῦ, υἱὸν δέ, τοῦτ’ ἔστι τὴν τοῦ πατρὸς βούλησιν, ἥτις οὔτε δι’ ἐνθυμήσεώς τινος ἀνείληπται οὔτε πρὸς τὴν τῶν ἔργων αὐτοῦ τελεσιουργίαν διά τινος ἐξεζητημένης οὐσίας κατελήφθη. ὃς γὰρ τοῦτο καὶ νοεῖ καὶ νοήσει, οὗτος ἕξει πρὸς ἅπαν τιμωρίας γένος ἀκάματον ὑπομονήν.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "28c2574fa4fd67bb06d8ac6e4b0c49797f2545d7b860976f56655de174c72749",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.1",
+        "work_passage_id": "ConstNicom.1",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"1\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:ba86a6ccb841500b5e2d735fb213177d8cfa04dee12fb0a6454c8b74d25eec15"
+            ],
+            "text": "콘스탄티누스 아우구스투스가 니코메디아의 보편 교회에 보냅니다. 사랑하는 형제들이여, 만유의 주인이신 하나님과 구원자 그리스도께서 아버지와 아들이시라는 것을 여러분은 모두 잘 압니다. 내가 말하는 아버지는 시작도 끝도 없으시며 시간 자체를 낳으신 분입니다. 아들은 곧 아버지의 뜻입니다. 그 뜻은 무언가를 곰곰이 생각한 끝에 생겨난 것도, 아버지의 일을 완수하기 위해 따로 찾아낸 어떤 실체를 통해 얻은 것도 아닙니다. 지금이나 앞으로나 그렇게 생각하는 사람은 온갖 형벌을 지칠 줄 모르고 견뎌야 할 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ee8b98d72e83f0919708b499001f1aaad42fe1a117e3640dc3555291d3c013b4"
+        ],
+        "text": "콘스탄티누스 아우구스투스가 니코메디아의 보편 교회에 보냅니다. 사랑하는 형제들이여, 만유의 주인이신 하나님과 구원자 그리스도께서 아버지와 아들이시라는 것을 여러분은 모두 잘 압니다. 내가 말하는 아버지는 시작도 끝도 없으시며 시간 자체를 낳으신 분입니다. 아들은 곧 아버지의 뜻입니다. 그 뜻은 무언가를 곰곰이 생각한 끝에 생겨난 것도, 아버지의 일을 완수하기 위해 따로 찾아낸 어떤 실체를 통해 얻은 것도 아닙니다. 지금이나 앞으로나 그렇게 생각하는 사람은 온갖 형벌을 지칠 줄 모르고 견뎌야 할 것입니다.",
+        "translation_revision_id": "sha256:dc609a0259164e254fe5fa248a33fa82d0de811a541977c6f0d3b0e4e67cf005",
+        "work_passage_id": "ConstNicom.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "ConstNicom.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:381db99565552d49b5725906aefff8dc183b2274d636d4e63262b5e05eb44a9d",
+        "part_links": [
+          [
+            "sha256:fd8e63a7b510c3218524df43d0cd09293bfb560057db3a8fd95a7f166887eab2"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:11b2f9d309941115952dec4be78902373c728fee611bfd1d776cd6b799b73cfc"
+        ],
+        "translation_revision_ids": [
+          "sha256:855897bf2cbd7d48926b051865ac341a0fe2fef602ff81c0781fe2d8487c6208"
+        ],
+        "work_passage_id": "ConstNicom.2"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 2, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:d0f9df68b074a0af619108672635b0de0606c58af7f848e86d3840f7504f443a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:381db99565552d49b5725906aefff8dc183b2274d636d4e63262b5e05eb44a9d",
+            "source_revision_id": "sha256:11b2f9d309941115952dec4be78902373c728fee611bfd1d776cd6b799b73cfc",
+            "translation_revision_id": "sha256:855897bf2cbd7d48926b051865ac341a0fe2fef602ff81c0781fe2d8487c6208"
+          },
+          "work_passage_id": "ConstNicom.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 3개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:a8258045f0eb57f1b802f7981542e73c8e303a45bcab0d4979bdd4752d6746ef",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:381db99565552d49b5725906aefff8dc183b2274d636d4e63262b5e05eb44a9d",
+            "source_revision_id": "sha256:11b2f9d309941115952dec4be78902373c728fee611bfd1d776cd6b799b73cfc",
+            "translation_revision_id": "sha256:855897bf2cbd7d48926b051865ac341a0fe2fef602ff81c0781fe2d8487c6208"
+          },
+          "work_passage_id": "ConstNicom.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d0f9df68b074a0af619108672635b0de0606c58af7f848e86d3840f7504f443a",
+          "sha256:a8258045f0eb57f1b802f7981542e73c8e303a45bcab0d4979bdd4752d6746ef"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 2,
+          "tei_page_markers": [
+            43
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.2",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "2",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 2절",
+            "segment_id": "sha256:fd8e63a7b510c3218524df43d0cd09293bfb560057db3a8fd95a7f166887eab2",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.2",
+            "text": "ἀλλὰ γὰρ ὁ τοῦ θεοῦ υἱὸς Χριστὸς ὁ τῶν ἁπάντων δημιουργὸς καὶ τῆς ἀθανασίας αὐτῆς χορηγὸς ἐγεννήθη, ὅσον πρὸς τὴν πίστιν ἀνῆκεν ᾗ πεπιστεύκαμεν, ἐγεννήθη - μᾶλλον δὲ προῆλθεν αὐτὸς ὁ καὶ πάντοτε ἐν τῷ πατρὶ ὢν ἐπὶ τὴν τῶν ὑπ’ αὐτοῦ γεγενημένων διακόσμησιν - ἐγεννήθη τοίνυν ἀμερίστῳ προελεύσει· ἡ γὰρ βούλησις ὁμοῦ καὶ τῷ οἰκητηρίῳ ἑαυτῆς ἐμπέπηγε καὶ ταῦθ’, ἅπερ διαφόρου δέεται τημελείας, κατὰ τὴν ἑκάστου ποιότητα πράττει τε καὶ διοικεῖ.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:11b2f9d309941115952dec4be78902373c728fee611bfd1d776cd6b799b73cfc",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "3f8c09b89345ec0d9a357e72bafc1397ea981f98ce6e170629831014c5b17c57",
+        "text": "ἀλλὰ γὰρ ὁ τοῦ θεοῦ υἱὸς Χριστὸς ὁ τῶν ἁπάντων δημιουργὸς καὶ τῆς ἀθανασίας αὐτῆς χορηγὸς ἐγεννήθη, ὅσον πρὸς τὴν πίστιν ἀνῆκεν ᾗ πεπιστεύκαμεν, ἐγεννήθη - μᾶλλον δὲ προῆλθεν αὐτὸς ὁ καὶ πάντοτε ἐν τῷ πατρὶ ὢν ἐπὶ τὴν τῶν ὑπ’ αὐτοῦ γεγενημένων διακόσμησιν - ἐγεννήθη τοίνυν ἀμερίστῳ προελεύσει· ἡ γὰρ βούλησις ὁμοῦ καὶ τῷ οἰκητηρίῳ ἑαυτῆς ἐμπέπηγε καὶ ταῦθ’, ἅπερ διαφόρου δέεται τημελείας, κατὰ τὴν ἑκάστου ποιότητα πράττει τε καὶ διοικεῖ.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "29679b792769019090864f96261b354eaa8c8c329903d718b8d5e41a52ec4dff",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.2",
+        "work_passage_id": "ConstNicom.2",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"2\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "황제는 아들의 나심을 설명하면서 ‘나뉨 없이 나오심’(ἀμερίστῳ προελεύσει)이라는 표현을 쓴다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:fd8e63a7b510c3218524df43d0cd09293bfb560057db3a8fd95a7f166887eab2"
+            ],
+            "text": "그러나 우리가 받아들인 신앙에 따라 말하자면 하나님의 아들 그리스도, 곧 만물을 지으시고 불멸 자체를 베푸시는 분은 태어나셨습니다. 태어나셨습니다. 더 정확히 말하면 늘 아버지 안에 계신 그분이 몸소 지으신 것들에 질서를 부여하시려고 나오셨습니다. 그러므로 그분은 나뉨 없이 나오심으로써 태어나셨습니다. 뜻은 자기 거처에 굳게 뿌리내리고 있으면서도 서로 다른 돌봄이 필요한 일들을 각각의 성질에 맞게 처리하고 다스립니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:11b2f9d309941115952dec4be78902373c728fee611bfd1d776cd6b799b73cfc"
+        ],
+        "text": "그러나 우리가 받아들인 신앙에 따라 말하자면 하나님의 아들 그리스도, 곧 만물을 지으시고 불멸 자체를 베푸시는 분은 태어나셨습니다. 태어나셨습니다. 더 정확히 말하면 늘 아버지 안에 계신 그분이 몸소 지으신 것들에 질서를 부여하시려고 나오셨습니다. 그러므로 그분은 나뉨 없이 나오심으로써 태어나셨습니다. 뜻은 자기 거처에 굳게 뿌리내리고 있으면서도 서로 다른 돌봄이 필요한 일들을 각각의 성질에 맞게 처리하고 다스립니다.",
+        "translation_revision_id": "sha256:855897bf2cbd7d48926b051865ac341a0fe2fef602ff81c0781fe2d8487c6208",
+        "work_passage_id": "ConstNicom.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "ConstNicom.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:3383042c8844d6df595dd97f178625f49a004243b9c3757cbd553282b73d55fd",
+        "part_links": [
+          [
+            "sha256:4dd7c2c18e8d95119f8a5b6017fe25815c0ca9b8eefcc1674593192b4ed87baf"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9a58d4a57c7257b9264fbdfe8c70e963ad0fafed5c20f8e81f5e9c08431fcaab"
+        ],
+        "translation_revision_ids": [
+          "sha256:0d56ece8f2fecffc0394b2b89795701bb6518ddfec506751eb1043de05c313ca"
+        ],
+        "work_passage_id": "ConstNicom.3"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 3, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:956945435b67b4e18e026bfb50fa6b919106d54fd0d450af3cd40cb9dc7ad8d2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:3383042c8844d6df595dd97f178625f49a004243b9c3757cbd553282b73d55fd",
+            "source_revision_id": "sha256:9a58d4a57c7257b9264fbdfe8c70e963ad0fafed5c20f8e81f5e9c08431fcaab",
+            "translation_revision_id": "sha256:0d56ece8f2fecffc0394b2b89795701bb6518ddfec506751eb1043de05c313ca"
+          },
+          "work_passage_id": "ConstNicom.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 3개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:ba199d9495291a175c72ddc7c327f09dd35d48ab7a378053680959f18870a340",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:3383042c8844d6df595dd97f178625f49a004243b9c3757cbd553282b73d55fd",
+            "source_revision_id": "sha256:9a58d4a57c7257b9264fbdfe8c70e963ad0fafed5c20f8e81f5e9c08431fcaab",
+            "translation_revision_id": "sha256:0d56ece8f2fecffc0394b2b89795701bb6518ddfec506751eb1043de05c313ca"
+          },
+          "work_passage_id": "ConstNicom.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:956945435b67b4e18e026bfb50fa6b919106d54fd0d450af3cd40cb9dc7ad8d2",
+          "sha256:ba199d9495291a175c72ddc7c327f09dd35d48ab7a378053680959f18870a340"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 3,
+          "tei_page_markers": [
+            43
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.3",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "3",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 3절",
+            "segment_id": "sha256:4dd7c2c18e8d95119f8a5b6017fe25815c0ca9b8eefcc1674593192b4ed87baf",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.3",
+            "text": "τί οὖν ἐστι μεταξὺ τοῦ θεοῦ καὶ πατρὸς καὶ υἱοῦ; οὐδὲν δηλαδή. αὕτη γὰρ ἡ τῶν πραγμάτων συμπλήρωσις αἰσθήσει παρείληφε τὸ τῆς βουλήσεως πρόσταγμα, οὐχὶ δὲ μερισθεῖσαν ἐκ τῆς τοῦ πατρὸς οὐσίας τὴν βούλησιν διέστησεν.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:9a58d4a57c7257b9264fbdfe8c70e963ad0fafed5c20f8e81f5e9c08431fcaab",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "ac54fd1fa3a9a02ea2c6670ea0f53b4abbd13d729a15e4d96e9196e693739ab4",
+        "text": "τί οὖν ἐστι μεταξὺ τοῦ θεοῦ καὶ πατρὸς καὶ υἱοῦ; οὐδὲν δηλαδή. αὕτη γὰρ ἡ τῶν πραγμάτων συμπλήρωσις αἰσθήσει παρείληφε τὸ τῆς βουλήσεως πρόσταγμα, οὐχὶ δὲ μερισθεῖσαν ἐκ τῆς τοῦ πατρὸς οὐσίας τὴν βούλησιν διέστησεν.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b31ff6be3d2f23d7445239b83204428f837faf56b3b6ab7b86cc1ad917e7e41c",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.3",
+        "work_passage_id": "ConstNicom.3",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"3\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:4dd7c2c18e8d95119f8a5b6017fe25815c0ca9b8eefcc1674593192b4ed87baf"
+            ],
+            "text": "그렇다면 아버지이신 하나님과 아들 사이에 무엇이 있습니까? 물론 아무것도 없습니다. 이 모든 피조물은 그 뜻이 내린 명령을 감각으로 받아들였습니다. 그렇다고 그 뜻을 아버지의 본질에서 떼어 내어 갈라놓은 것은 아닙니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9a58d4a57c7257b9264fbdfe8c70e963ad0fafed5c20f8e81f5e9c08431fcaab"
+        ],
+        "text": "그렇다면 아버지이신 하나님과 아들 사이에 무엇이 있습니까? 물론 아무것도 없습니다. 이 모든 피조물은 그 뜻이 내린 명령을 감각으로 받아들였습니다. 그렇다고 그 뜻을 아버지의 본질에서 떼어 내어 갈라놓은 것은 아닙니다.",
+        "translation_revision_id": "sha256:0d56ece8f2fecffc0394b2b89795701bb6518ddfec506751eb1043de05c313ca",
+        "work_passage_id": "ConstNicom.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "ConstNicom.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:aae02b92e19c75861ce66a75c46db88d40085605cbac995f6e886ca6a62f0464",
+        "part_links": [
+          [
+            "sha256:2fd59182ac951168bdfd30ae35e520a7b4be3f39de1bc971cb95dfc55c517782"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:3308dd7c52e448abd1e44b0166992b15b8bc934567dacc2da15922be9f667a5a"
+        ],
+        "translation_revision_ids": [
+          "sha256:1fcaddf99c5674738f51792ebae30f9d2221a49f839607ed0acc7b82ac17d335"
+        ],
+        "work_passage_id": "ConstNicom.4"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 4, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:567e760743318343846bbe165ab3fc9cb74a1d3da4af587dfc80e611c4893ebd",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:aae02b92e19c75861ce66a75c46db88d40085605cbac995f6e886ca6a62f0464",
+            "source_revision_id": "sha256:3308dd7c52e448abd1e44b0166992b15b8bc934567dacc2da15922be9f667a5a",
+            "translation_revision_id": "sha256:1fcaddf99c5674738f51792ebae30f9d2221a49f839607ed0acc7b82ac17d335"
+          },
+          "work_passage_id": "ConstNicom.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 4개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:0804c30a2a514eeda71f042e18a7e042c83a47dc601ea86fe648b40f7ae1dad8",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:aae02b92e19c75861ce66a75c46db88d40085605cbac995f6e886ca6a62f0464",
+            "source_revision_id": "sha256:3308dd7c52e448abd1e44b0166992b15b8bc934567dacc2da15922be9f667a5a",
+            "translation_revision_id": "sha256:1fcaddf99c5674738f51792ebae30f9d2221a49f839607ed0acc7b82ac17d335"
+          },
+          "work_passage_id": "ConstNicom.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:567e760743318343846bbe165ab3fc9cb74a1d3da4af587dfc80e611c4893ebd",
+          "sha256:0804c30a2a514eeda71f042e18a7e042c83a47dc601ea86fe648b40f7ae1dad8"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 4,
+          "tei_page_markers": [
+            43
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.4",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "4",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 4절",
+            "segment_id": "sha256:2fd59182ac951168bdfd30ae35e520a7b4be3f39de1bc971cb95dfc55c517782",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.4",
+            "text": "ὃ δὲ τούτοις ἕπεται· τίς ἐστιν, ὃς τοῦ Χριστοῦ τοῦ ἐμοῦ δεσπότου πάθος δι’ αἰδῶ μᾶλλον ἢ μωρίαν δέδιεν; ἆρ’ οὖν πάσχει τὸ θεῖον, ἐπειδὰν ἡ τοῦ σεμνοῦ σώματος οἴκησις πρὸς ἐπίγνωσιν τῆς ἰδίας ἁγιότητος ὁρμᾷ, ἢ ὑποπίπτει θίξει τὸ τοῦ σώματος ἐκκεχωρισμένον; ἆρ’ οὐχὶ διέστηκε τοῦθ’ ὅπερ ἐκ τῆς τοῦ σώματος ἀφῄρηται ταπεινότητος; οὐχὶ δὲ ζῶμεν, κἂν πρὸς θάνατον ἡ τῆς ψυχῆς εὔκλεια τὸ σῶμα προσκαλέσηται;",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:3308dd7c52e448abd1e44b0166992b15b8bc934567dacc2da15922be9f667a5a",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "4f303b084cd1a74cfb6bb18700dada332df239385b9e9bb7791738f5291352eb",
+        "text": "ὃ δὲ τούτοις ἕπεται· τίς ἐστιν, ὃς τοῦ Χριστοῦ τοῦ ἐμοῦ δεσπότου πάθος δι’ αἰδῶ μᾶλλον ἢ μωρίαν δέδιεν; ἆρ’ οὖν πάσχει τὸ θεῖον, ἐπειδὰν ἡ τοῦ σεμνοῦ σώματος οἴκησις πρὸς ἐπίγνωσιν τῆς ἰδίας ἁγιότητος ὁρμᾷ, ἢ ὑποπίπτει θίξει τὸ τοῦ σώματος ἐκκεχωρισμένον; ἆρ’ οὐχὶ διέστηκε τοῦθ’ ὅπερ ἐκ τῆς τοῦ σώματος ἀφῄρηται ταπεινότητος; οὐχὶ δὲ ζῶμεν, κἂν πρὸς θάνατον ἡ τῆς ψυχῆς εὔκλεια τὸ σῶμα προσκαλέσηται;",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "45473a8a0172566b52a99529f6b0482e6de771082368f136cf9103a19321acab",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.4",
+        "work_passage_id": "ConstNicom.4",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"4\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2fd59182ac951168bdfd30ae35e520a7b4be3f39de1bc971cb95dfc55c517782"
+            ],
+            "text": "여기서 다음 물음이 나옵니다. 어리석어서가 아니라 경외하는 마음에서 나의 주 그리스도의 수난을 두려워하는 사람이 누구입니까? 존귀한 몸에 깃든 분이 자신의 거룩함을 알리려고 나아가실 때 신성이 고난을 겪습니까? 몸에서 분리된 것이 손에 닿을 수 있습니까? 몸의 낮은 처지에서 벗어난 것은 그 처지와 구별되지 않습니까? 영혼의 영예가 몸을 죽음으로 불러도 우리는 살아 있지 않습니까?"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:3308dd7c52e448abd1e44b0166992b15b8bc934567dacc2da15922be9f667a5a"
+        ],
+        "text": "여기서 다음 물음이 나옵니다. 어리석어서가 아니라 경외하는 마음에서 나의 주 그리스도의 수난을 두려워하는 사람이 누구입니까? 존귀한 몸에 깃든 분이 자신의 거룩함을 알리려고 나아가실 때 신성이 고난을 겪습니까? 몸에서 분리된 것이 손에 닿을 수 있습니까? 몸의 낮은 처지에서 벗어난 것은 그 처지와 구별되지 않습니까? 영혼의 영예가 몸을 죽음으로 불러도 우리는 살아 있지 않습니까?",
+        "translation_revision_id": "sha256:1fcaddf99c5674738f51792ebae30f9d2221a49f839607ed0acc7b82ac17d335",
+        "work_passage_id": "ConstNicom.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "ConstNicom.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1248ed85ff89f574bf1b0b4bcf3b488249e6e1734fdba167ee91bf58b510a955",
+        "part_links": [
+          [
+            "sha256:73cbd997f8a6ab841f5ebb309365c1bb3ff84cc7d8171405e875540d145b3246"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:84b5d7dc6c93793200e418533fa619471b478538980fd211ab7ddb601a7ce524"
+        ],
+        "translation_revision_ids": [
+          "sha256:07adb6d712df3cdf419e21733642e7ea423a6c002ca1c4320459643856ab98a4"
+        ],
+        "work_passage_id": "ConstNicom.5"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 5, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:73c3a5fbb7b2f493ea899805c21dd86caa8154922f8f48bc75a96bd696643341",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1248ed85ff89f574bf1b0b4bcf3b488249e6e1734fdba167ee91bf58b510a955",
+            "source_revision_id": "sha256:84b5d7dc6c93793200e418533fa619471b478538980fd211ab7ddb601a7ce524",
+            "translation_revision_id": "sha256:07adb6d712df3cdf419e21733642e7ea423a6c002ca1c4320459643856ab98a4"
+          },
+          "work_passage_id": "ConstNicom.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 3개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:aee3e93a4ae4b2460df2fc2a553d44de26aa948da186ecc5e0fcf28f0d6dcb4b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1248ed85ff89f574bf1b0b4bcf3b488249e6e1734fdba167ee91bf58b510a955",
+            "source_revision_id": "sha256:84b5d7dc6c93793200e418533fa619471b478538980fd211ab7ddb601a7ce524",
+            "translation_revision_id": "sha256:07adb6d712df3cdf419e21733642e7ea423a6c002ca1c4320459643856ab98a4"
+          },
+          "work_passage_id": "ConstNicom.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:73c3a5fbb7b2f493ea899805c21dd86caa8154922f8f48bc75a96bd696643341",
+          "sha256:aee3e93a4ae4b2460df2fc2a553d44de26aa948da186ecc5e0fcf28f0d6dcb4b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 5,
+          "tei_page_markers": [
+            43
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.5",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "5",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 5절",
+            "segment_id": "sha256:73cbd997f8a6ab841f5ebb309365c1bb3ff84cc7d8171405e875540d145b3246",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.5",
+            "text": "τί τοίνυν ἐνταῦθα ἡ ἀβλαβής τε καὶ εἰλικρινὴς πίστις ἄξιον ἀμφιβολίας κατείληφεν; ἢ οὐχ ὁρᾷς ὅτι σεμνότατον σῶμα ὁ θεὸς ἐπελέξατο, δι’ οὗ τὰ τῆς πίστεως τεκμήρια καὶ τὰ τῆς οἰκείας ἀρετῆς ὑποδείγματα ἔμελλεν ἐμφανίζειν καὶ τὴν ἤδη συγκεχυμένην ὀλεθρίῳ πλάνῃ τοῦ ἀνθρωπίνου γένους ἀπώλειαν ἀποσείσασθαι καινήν τε θρησκείας διδόναι διδασκαλίαν καὶ τῷ τῆς ἁγνείας ὑποδείγματι τὰς ἀναξίας τοῦ νοῦ πράξεις καθαίρειν, ἔπειτα δὲ τὴν μὲν τοῦ θανάτου βάσανον ἐκλύειν, τὰ δὲ τῆς ἀθανασίας ἔπαθλα προαναφωνεῖν;",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:84b5d7dc6c93793200e418533fa619471b478538980fd211ab7ddb601a7ce524",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "12b2dff651d507dd3ba54c707e1fc805fd264f181045cca81d7488fd1dbfa5ec",
+        "text": "τί τοίνυν ἐνταῦθα ἡ ἀβλαβής τε καὶ εἰλικρινὴς πίστις ἄξιον ἀμφιβολίας κατείληφεν; ἢ οὐχ ὁρᾷς ὅτι σεμνότατον σῶμα ὁ θεὸς ἐπελέξατο, δι’ οὗ τὰ τῆς πίστεως τεκμήρια καὶ τὰ τῆς οἰκείας ἀρετῆς ὑποδείγματα ἔμελλεν ἐμφανίζειν καὶ τὴν ἤδη συγκεχυμένην ὀλεθρίῳ πλάνῃ τοῦ ἀνθρωπίνου γένους ἀπώλειαν ἀποσείσασθαι καινήν τε θρησκείας διδόναι διδασκαλίαν καὶ τῷ τῆς ἁγνείας ὑποδείγματι τὰς ἀναξίας τοῦ νοῦ πράξεις καθαίρειν, ἔπειτα δὲ τὴν μὲν τοῦ θανάτου βάσανον ἐκλύειν, τὰ δὲ τῆς ἀθανασίας ἔπαθλα προαναφωνεῖν;",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "1ad841f702ad00c2230bb2ac5db4b60a0d992ca0ab735443dd368f36f367e4cb",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.5",
+        "work_passage_id": "ConstNicom.5",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"5\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:73cbd997f8a6ab841f5ebb309365c1bb3ff84cc7d8171405e875540d145b3246"
+            ],
+            "text": "그러면 온전하고 순수한 믿음이 여기서 의심할 만한 무엇을 발견했습니까? 하나님께서 지극히 존귀한 몸을 택하신 까닭을 그대는 보지 못합니까? 그 몸을 통해 믿음의 증거와 당신의 탁월하심을 드러내는 본보기를 보이시고, 치명적인 오류에 휘말린 인류에게서 멸망을 떨쳐 내시며, 하나님을 섬기는 새로운 가르침을 베푸시고, 순결의 본보기로 사람의 정신에 어울리지 않는 행실을 깨끗하게 하시려는 것이었습니다. 그런 다음 죽음의 고통을 풀어 주고 불멸의 상을 미리 선포하시려는 것이 아니었습니까?"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:84b5d7dc6c93793200e418533fa619471b478538980fd211ab7ddb601a7ce524"
+        ],
+        "text": "그러면 온전하고 순수한 믿음이 여기서 의심할 만한 무엇을 발견했습니까? 하나님께서 지극히 존귀한 몸을 택하신 까닭을 그대는 보지 못합니까? 그 몸을 통해 믿음의 증거와 당신의 탁월하심을 드러내는 본보기를 보이시고, 치명적인 오류에 휘말린 인류에게서 멸망을 떨쳐 내시며, 하나님을 섬기는 새로운 가르침을 베푸시고, 순결의 본보기로 사람의 정신에 어울리지 않는 행실을 깨끗하게 하시려는 것이었습니다. 그런 다음 죽음의 고통을 풀어 주고 불멸의 상을 미리 선포하시려는 것이 아니었습니까?",
+        "translation_revision_id": "sha256:07adb6d712df3cdf419e21733642e7ea423a6c002ca1c4320459643856ab98a4",
+        "work_passage_id": "ConstNicom.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "ConstNicom.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:8ff42c4f507ef12d46060ca1dcf86f8f14ff8a6665ce2f1bd25e36f7a9c5c466",
+        "part_links": [
+          [
+            "sha256:7a16e59be3e4a53d49dd7f7ce688ecbba27cfb6efa8761381c5d8cb9ac4c24a2"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:5efbab6a3939107257eadc286e57de3ccd9fcb2c84c759fd2cfaa36ec940e947"
+        ],
+        "translation_revision_ids": [
+          "sha256:2e3f03357fa3989d016baf2b343cdd1a30ed76e86b161ff96cd4f1adf2ac2f85"
+        ],
+        "work_passage_id": "ConstNicom.6"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 6, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:1a1d9ece8de94eb4cb49ce5e9fc455263f5e7eb6478938a425ba41a55fb9ba8e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:8ff42c4f507ef12d46060ca1dcf86f8f14ff8a6665ce2f1bd25e36f7a9c5c466",
+            "source_revision_id": "sha256:5efbab6a3939107257eadc286e57de3ccd9fcb2c84c759fd2cfaa36ec940e947",
+            "translation_revision_id": "sha256:2e3f03357fa3989d016baf2b343cdd1a30ed76e86b161ff96cd4f1adf2ac2f85"
+          },
+          "work_passage_id": "ConstNicom.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 2개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:dd6b57802aa60250dc6f2e9a1386550b0b0b7ece27a8449b90ab0c907bb232e2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:8ff42c4f507ef12d46060ca1dcf86f8f14ff8a6665ce2f1bd25e36f7a9c5c466",
+            "source_revision_id": "sha256:5efbab6a3939107257eadc286e57de3ccd9fcb2c84c759fd2cfaa36ec940e947",
+            "translation_revision_id": "sha256:2e3f03357fa3989d016baf2b343cdd1a30ed76e86b161ff96cd4f1adf2ac2f85"
+          },
+          "work_passage_id": "ConstNicom.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:1a1d9ece8de94eb4cb49ce5e9fc455263f5e7eb6478938a425ba41a55fb9ba8e",
+          "sha256:dd6b57802aa60250dc6f2e9a1386550b0b0b7ece27a8449b90ab0c907bb232e2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 6,
+          "tei_page_markers": [
+            43,
+            44
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.6",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "6",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 6절",
+            "segment_id": "sha256:7a16e59be3e4a53d49dd7f7ce688ecbba27cfb6efa8761381c5d8cb9ac4c24a2",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.6",
+            "text": "Ἀλλ’ ὑμεῖς, οὓς λοιπὸν ἀδελφοὺς ἡ τῆς ἀγάπης κοινωνία εἰκότως ὑπ’ ἐμοῦ προσαγορεύεσθαι ποιεῖ, οὐκ ἀγνοεῖτέ με τὸν ὑμέτερον συνθεράποντα, οὐκ ἀγνοεῖτε τὸ τῆς ὑμετέρας σωτηρίας ὀχύρωμα, οὗ τὴν φροντίδα γνησίως ἐπανῄρημαι, καὶ δι’ οὗ τῶν ἡμετέρων ἐχθρῶν οὐ μόνον τὰ ὅπλα κατεμαχεσάμεθα, ἀλλὰ καὶ ζῶντας ἔτι τὴν ψυχὴν συνκαθείρξαμεν πρὸς τὸ τὴν τῆς φιλανθρωπίας ἀληθῆ πίστιν ἐκφάναι.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:5efbab6a3939107257eadc286e57de3ccd9fcb2c84c759fd2cfaa36ec940e947",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "a04f149eec56496077b58e3bbdcc11dae211fe001d0dfab4587198d93f7b8c48",
+        "text": "Ἀλλ’ ὑμεῖς, οὓς λοιπὸν ἀδελφοὺς ἡ τῆς ἀγάπης κοινωνία εἰκότως ὑπ’ ἐμοῦ προσαγορεύεσθαι ποιεῖ, οὐκ ἀγνοεῖτέ με τὸν ὑμέτερον συνθεράποντα, οὐκ ἀγνοεῖτε τὸ τῆς ὑμετέρας σωτηρίας ὀχύρωμα, οὗ τὴν φροντίδα γνησίως ἐπανῄρημαι, καὶ δι’ οὗ τῶν ἡμετέρων ἐχθρῶν οὐ μόνον τὰ ὅπλα κατεμαχεσάμεθα, ἀλλὰ καὶ ζῶντας ἔτι τὴν ψυχὴν συνκαθείρξαμεν πρὸς τὸ τὴν τῆς φιλανθρωπίας ἀληθῆ πίστιν ἐκφάναι.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "00cfa6b8868b33a87cac24ecaa8b7480a82dd503df499faccdd87820643a48b9",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.6",
+        "work_passage_id": "ConstNicom.6",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"6\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:7a16e59be3e4a53d49dd7f7ce688ecbba27cfb6efa8761381c5d8cb9ac4c24a2"
+            ],
+            "text": "사랑으로 교제하는 까닭에 이제 내가 마땅히 형제라 부를 여러분은, 여러분과 함께 주님을 섬기는 나를 잘 압니다. 여러분의 구원을 지켜 주는 요새도 잘 압니다. 나는 그 요새를 보살피는 일을 진심으로 떠맡았습니다. 그 힘으로 우리는 원수들의 무기를 꺾었을 뿐 아니라 그들이 아직 살아 있는데도 그들의 기세까지 꺾었습니다. 사람을 사랑하는 마음이 참되다는 증거를 보이려는 것이었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:5efbab6a3939107257eadc286e57de3ccd9fcb2c84c759fd2cfaa36ec940e947"
+        ],
+        "text": "사랑으로 교제하는 까닭에 이제 내가 마땅히 형제라 부를 여러분은, 여러분과 함께 주님을 섬기는 나를 잘 압니다. 여러분의 구원을 지켜 주는 요새도 잘 압니다. 나는 그 요새를 보살피는 일을 진심으로 떠맡았습니다. 그 힘으로 우리는 원수들의 무기를 꺾었을 뿐 아니라 그들이 아직 살아 있는데도 그들의 기세까지 꺾었습니다. 사람을 사랑하는 마음이 참되다는 증거를 보이려는 것이었습니다.",
+        "translation_revision_id": "sha256:2e3f03357fa3989d016baf2b343cdd1a30ed76e86b161ff96cd4f1adf2ac2f85",
+        "work_passage_id": "ConstNicom.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "ConstNicom.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:d7f0996e66375e66f0f48bc55a267b1b857bd7e5bedf5c5199e3f2ceb8ed6f85",
+        "part_links": [
+          [
+            "sha256:e87e8591e0e10c723e2cac626fe69844c7f7a826c7847045369aa1c419c62be4"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:c047f44b8b28c002ad4c75ba1460488c337cf558cd285d7c1883ce43855c6c9e"
+        ],
+        "translation_revision_ids": [
+          "sha256:9bf6414e96e5d6dc426bd2eddcd22088695afc2fbce64cc0d84e771f23ae2dab"
+        ],
+        "work_passage_id": "ConstNicom.7"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 7, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:ba66afad62786eee7ac217b87ce162dd995e24d7942102c6029d4b2f66c1d868",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:d7f0996e66375e66f0f48bc55a267b1b857bd7e5bedf5c5199e3f2ceb8ed6f85",
+            "source_revision_id": "sha256:c047f44b8b28c002ad4c75ba1460488c337cf558cd285d7c1883ce43855c6c9e",
+            "translation_revision_id": "sha256:9bf6414e96e5d6dc426bd2eddcd22088695afc2fbce64cc0d84e771f23ae2dab"
+          },
+          "work_passage_id": "ConstNicom.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 5개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:dadc1ab68b4e0c428bf423751fd05805011ea3e83ba100814ed4b29051d6e146",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:d7f0996e66375e66f0f48bc55a267b1b857bd7e5bedf5c5199e3f2ceb8ed6f85",
+            "source_revision_id": "sha256:c047f44b8b28c002ad4c75ba1460488c337cf558cd285d7c1883ce43855c6c9e",
+            "translation_revision_id": "sha256:9bf6414e96e5d6dc426bd2eddcd22088695afc2fbce64cc0d84e771f23ae2dab"
+          },
+          "work_passage_id": "ConstNicom.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:ba66afad62786eee7ac217b87ce162dd995e24d7942102c6029d4b2f66c1d868",
+          "sha256:dadc1ab68b4e0c428bf423751fd05805011ea3e83ba100814ed4b29051d6e146"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 7,
+          "tei_page_markers": [
+            44
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.7",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "7",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 7절",
+            "segment_id": "sha256:e87e8591e0e10c723e2cac626fe69844c7f7a826c7847045369aa1c419c62be4",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.7",
+            "text": "ἀλλ’ ἐγὼ ἐπὶ τοῖς ἀγαθοῖς τούτοις διὰ τὴν τῆς οἰκουμένης μάλιστα ἀνανέωσιν ἔχαιρον. καὶ γὰρ θαύματος ἦν ἄξιον ἀληθῶς ἔθνη τοσαῦτα εἰς ὁμόνοιαν ἐπαγαγεῖν, ἃ πρὸ βραχέος ἐλέγετο τὸν θεὸν ἀγνοεῖν. πλὴν τί ἔμελλε γινώσκειν τὰ ἔθνη ταῦτα, ἃ οὐδεμίαν φιλονεικίας ἐπανῄρηνται φροντίδα; τί οὖν νοεῖτε, ἀδελφοὶ ἀγαπητοί, ὡς ὑμᾶς αὐτοὺς αἰτιῶμαι; Χριστιανοί ἐσμεν καὶ οἰκτρᾷ διαθέσει διχονοοῦμεν.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:c047f44b8b28c002ad4c75ba1460488c337cf558cd285d7c1883ce43855c6c9e",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "97aa26009b096b71c1f516f62ac37bc997c4bab984296adf897cbb59b7649c3c",
+        "text": "ἀλλ’ ἐγὼ ἐπὶ τοῖς ἀγαθοῖς τούτοις διὰ τὴν τῆς οἰκουμένης μάλιστα ἀνανέωσιν ἔχαιρον. καὶ γὰρ θαύματος ἦν ἄξιον ἀληθῶς ἔθνη τοσαῦτα εἰς ὁμόνοιαν ἐπαγαγεῖν, ἃ πρὸ βραχέος ἐλέγετο τὸν θεὸν ἀγνοεῖν. πλὴν τί ἔμελλε γινώσκειν τὰ ἔθνη ταῦτα, ἃ οὐδεμίαν φιλονεικίας ἐπανῄρηνται φροντίδα; τί οὖν νοεῖτε, ἀδελφοὶ ἀγαπητοί, ὡς ὑμᾶς αὐτοὺς αἰτιῶμαι; Χριστιανοί ἐσμεν καὶ οἰκτρᾷ διαθέσει διχονοοῦμεν.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "01f289b7d8cfec9b2c9626f0edd550fd4ff986011c6bf7bf896367a79f5c61ae",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.7",
+        "work_passage_id": "ConstNicom.7",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"7\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:e87e8591e0e10c723e2cac626fe69844c7f7a826c7847045369aa1c419c62be4"
+            ],
+            "text": "나는 이 좋은 일들을 기뻐했습니다. 특히 온 세상이 새로워졌기에 기뻤습니다. 얼마 전까지만 해도 하나님을 모른다고 하던 그 많은 민족을 한마음이 되게 한 것은 참으로 놀라운 일이었습니다. 그런데 다투는 일에는 조금도 마음을 쓰지 않던 이 민족들이 무엇을 알게 되겠습니까? 사랑하는 형제들이여, 어찌하여 내가 여러분 자신을 탓한다고 생각합니까? 우리는 그리스도인인데도 참으로 딱하게 서로 다투고 있습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:c047f44b8b28c002ad4c75ba1460488c337cf558cd285d7c1883ce43855c6c9e"
+        ],
+        "text": "나는 이 좋은 일들을 기뻐했습니다. 특히 온 세상이 새로워졌기에 기뻤습니다. 얼마 전까지만 해도 하나님을 모른다고 하던 그 많은 민족을 한마음이 되게 한 것은 참으로 놀라운 일이었습니다. 그런데 다투는 일에는 조금도 마음을 쓰지 않던 이 민족들이 무엇을 알게 되겠습니까? 사랑하는 형제들이여, 어찌하여 내가 여러분 자신을 탓한다고 생각합니까? 우리는 그리스도인인데도 참으로 딱하게 서로 다투고 있습니다.",
+        "translation_revision_id": "sha256:9bf6414e96e5d6dc426bd2eddcd22088695afc2fbce64cc0d84e771f23ae2dab",
+        "work_passage_id": "ConstNicom.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "ConstNicom.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:6d9f61c169b7caec3cb5939295f9fc682226f3d30b53599b240be365252448e2",
+        "part_links": [
+          [
+            "sha256:2552f4fc04a5b8f15221189b1a793317a8830da48f123842dcb43a888096a17d"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:3b9de67ec4979f343bfffe58e8b5353c1e8d0f43cc85700d22c27c61ed9592d6"
+        ],
+        "translation_revision_ids": [
+          "sha256:58487f56284e5b1222d02e0c09564124ed0bae78f41505b0a0405e7b09e48899"
+        ],
+        "work_passage_id": "ConstNicom.8"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 8, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:3cc3c954feff676998b1176265fe1dd1299da66aa4ed34db245d8acd7967da85",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:6d9f61c169b7caec3cb5939295f9fc682226f3d30b53599b240be365252448e2",
+            "source_revision_id": "sha256:3b9de67ec4979f343bfffe58e8b5353c1e8d0f43cc85700d22c27c61ed9592d6",
+            "translation_revision_id": "sha256:58487f56284e5b1222d02e0c09564124ed0bae78f41505b0a0405e7b09e48899"
+          },
+          "work_passage_id": "ConstNicom.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 6개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:029756d1aad1ee72d4008defd97b2620afed1ee28129675540bc9a1175bcb9f6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:6d9f61c169b7caec3cb5939295f9fc682226f3d30b53599b240be365252448e2",
+            "source_revision_id": "sha256:3b9de67ec4979f343bfffe58e8b5353c1e8d0f43cc85700d22c27c61ed9592d6",
+            "translation_revision_id": "sha256:58487f56284e5b1222d02e0c09564124ed0bae78f41505b0a0405e7b09e48899"
+          },
+          "work_passage_id": "ConstNicom.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3cc3c954feff676998b1176265fe1dd1299da66aa4ed34db245d8acd7967da85",
+          "sha256:029756d1aad1ee72d4008defd97b2620afed1ee28129675540bc9a1175bcb9f6"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 8,
+          "tei_page_markers": [
+            44
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.8",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "8",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 8절",
+            "segment_id": "sha256:2552f4fc04a5b8f15221189b1a793317a8830da48f123842dcb43a888096a17d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.8",
+            "text": "αὕτη ἄρα ἐστὶν ἡ ἡμετέρα πίστις, αὕτη ἡ τοῦ ἁγιωτάτου νόμου διδασκαλία; ἀλλὰ τίς ἐστιν αἰτία δι’ ἣν ὁ τοῦ παρόντος κακοῦ ὄλεθρος ἐξεγήγερται; ὢ τῆς ἀτοπίας, ὢ μίσους ὑπερβολὴ πάσης ἀγανακτήσεως μέγεθος ὑπερβαίνουσα. τίς ἡ τοῦ λῃστηρίου τούτου ἀναπέφανται δεινότης, ἣ τὸν τοῦ θεοῦ υἱὸν ἀρνεῖται ἐξ ἀμερίστου τοῦ πατρὸς οὐσίας προεληλυθέναι; ἆρ’ οὐχὶ πανταχοῦ ἐστιν ὁ θεός, καίτοι γε τοῦτον πάντοτε παρεῖναι ἡμῖν αἰσθανόμεθα; ἆρ’ οὐχὶ διὰ τῆς τούτου δυνάμεως ἡ τῶν ὅλων συνέστηκεν εὐκοσμία, καίτοι γε τῆς τοῦ χωρισμοῦ διαστάσεως ἐστέρηται;",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:3b9de67ec4979f343bfffe58e8b5353c1e8d0f43cc85700d22c27c61ed9592d6",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "c4cb5dc711a0397dcb54a5bae79f52bb2b9fa7322ff8050c2c2b37667248fcae",
+        "text": "αὕτη ἄρα ἐστὶν ἡ ἡμετέρα πίστις, αὕτη ἡ τοῦ ἁγιωτάτου νόμου διδασκαλία; ἀλλὰ τίς ἐστιν αἰτία δι’ ἣν ὁ τοῦ παρόντος κακοῦ ὄλεθρος ἐξεγήγερται; ὢ τῆς ἀτοπίας, ὢ μίσους ὑπερβολὴ πάσης ἀγανακτήσεως μέγεθος ὑπερβαίνουσα. τίς ἡ τοῦ λῃστηρίου τούτου ἀναπέφανται δεινότης, ἣ τὸν τοῦ θεοῦ υἱὸν ἀρνεῖται ἐξ ἀμερίστου τοῦ πατρὸς οὐσίας προεληλυθέναι; ἆρ’ οὐχὶ πανταχοῦ ἐστιν ὁ θεός, καίτοι γε τοῦτον πάντοτε παρεῖναι ἡμῖν αἰσθανόμεθα; ἆρ’ οὐχὶ διὰ τῆς τούτου δυνάμεως ἡ τῶν ὅλων συνέστηκεν εὐκοσμία, καίτοι γε τῆς τοῦ χωρισμοῦ διαστάσεως ἐστέρηται;",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "7afec1ad9b1deda0393d41ecffcb2a2e55ebbb69a50886048e2c8ed5a1d51dec",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.8",
+        "work_passage_id": "ConstNicom.8",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"8\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2552f4fc04a5b8f15221189b1a793317a8830da48f123842dcb43a888096a17d"
+            ],
+            "text": "이것이 과연 우리의 믿음입니까? 이것이 지극히 거룩한 법의 가르침입니까? 지금 이 악이 몰고 온 파멸은 무슨 까닭으로 일어났습니까? 아, 이 터무니없는 일이여! 아무리 분노해도 다 담을 수 없이 크나큰 증오여! 하나님의 아들이 아버지의 나뉠 수 없는 본질에서 나오셨음을 부인하다니, 이 도적 떼가 드러낸 간교함이 대체 얼마나 큽니까? 우리가 언제나 우리 곁에 계신다고 느끼는 하나님은 어디에나 계시지 않습니까? 그분의 능력은 나뉘어 떨어져 나가는 일이 없으면서도 온 우주의 질서를 이루어 놓지 않았습니까?"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:3b9de67ec4979f343bfffe58e8b5353c1e8d0f43cc85700d22c27c61ed9592d6"
+        ],
+        "text": "이것이 과연 우리의 믿음입니까? 이것이 지극히 거룩한 법의 가르침입니까? 지금 이 악이 몰고 온 파멸은 무슨 까닭으로 일어났습니까? 아, 이 터무니없는 일이여! 아무리 분노해도 다 담을 수 없이 크나큰 증오여! 하나님의 아들이 아버지의 나뉠 수 없는 본질에서 나오셨음을 부인하다니, 이 도적 떼가 드러낸 간교함이 대체 얼마나 큽니까? 우리가 언제나 우리 곁에 계신다고 느끼는 하나님은 어디에나 계시지 않습니까? 그분의 능력은 나뉘어 떨어져 나가는 일이 없으면서도 온 우주의 질서를 이루어 놓지 않았습니까?",
+        "translation_revision_id": "sha256:58487f56284e5b1222d02e0c09564124ed0bae78f41505b0a0405e7b09e48899",
+        "work_passage_id": "ConstNicom.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "ConstNicom.8"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:8d98055ada00c6f5b2aeb2efe778dca8742abb1bf2f9c38b157e3481b52a07cf",
+        "part_links": [
+          [
+            "sha256:14888beb29555b39efb62cff6bb6915dffaf2a5684d963f386a740ae27d76d5f"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:18b88760761785080889ff686ea0f61a149c4b0a827f294cd0a3cb7aa93c86b6"
+        ],
+        "translation_revision_ids": [
+          "sha256:ffb160e428f1c02aa82f58d39eeefbeb44e2e6a84dbf1916bf45016485fb4d89"
+        ],
+        "work_passage_id": "ConstNicom.9"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 9, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-9",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-9",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:2134225d1ceec3ae97cc0b792604a852a8946804f789ee19cf605426d4b084ce",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:8d98055ada00c6f5b2aeb2efe778dca8742abb1bf2f9c38b157e3481b52a07cf",
+            "source_revision_id": "sha256:18b88760761785080889ff686ea0f61a149c4b0a827f294cd0a3cb7aa93c86b6",
+            "translation_revision_id": "sha256:ffb160e428f1c02aa82f58d39eeefbeb44e2e6a84dbf1916bf45016485fb4d89"
+          },
+          "work_passage_id": "ConstNicom.9"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 7개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:6d0ff3af1285456f172e709132bbd6b463440ad103eedfebe2d6b3481c1cdd90",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:8d98055ada00c6f5b2aeb2efe778dca8742abb1bf2f9c38b157e3481b52a07cf",
+            "source_revision_id": "sha256:18b88760761785080889ff686ea0f61a149c4b0a827f294cd0a3cb7aa93c86b6",
+            "translation_revision_id": "sha256:ffb160e428f1c02aa82f58d39eeefbeb44e2e6a84dbf1916bf45016485fb4d89"
+          },
+          "work_passage_id": "ConstNicom.9"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:2134225d1ceec3ae97cc0b792604a852a8946804f789ee19cf605426d4b084ce",
+          "sha256:6d0ff3af1285456f172e709132bbd6b463440ad103eedfebe2d6b3481c1cdd90"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-9",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 9,
+          "tei_page_markers": [
+            44
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [
+          "supplied"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "quotation_markup": [
+          {
+            "kind": "supplied",
+            "refs": [],
+            "text": "θεὸν"
+          }
+        ],
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.9",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "9",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 9절",
+            "segment_id": "sha256:14888beb29555b39efb62cff6bb6915dffaf2a5684d963f386a740ae27d76d5f",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.9",
+            "text": "Μὴ οὖν ὑμῖν τι πέπρακται; ἀγαπητοὶ ἀδελφοί, καταμάθετε νῦν, ἀξιῶ, τὰς βασάνους τῆς παρούσης ἀλγηδόνος· ὁμολογητὰς ὑμᾶς εἶναι τούτου ἐπηγγέλλεσθε ὃν ⟨θεὸν⟩ εἶναι ἀρνεῖσθε, τοῦθ’ ὑμᾶς τοῦ πανώλου διδασκάλου πείθοντος. ἱκετεύω, τίς ἐστιν ὁ διδάξας ταῦτα οὕτως ἄκακον πλῆθος; Εὐσέβιος δηλαδὴ ὁ τῆς τυραννικῆς ὠμότητος συμμύστης. ὅτι γὰρ πανταχοῦ τοῦ τυράννου γεγένηται πρόσφυξ, πολλαχόθεν ἔστι συνορᾶν. τοῦτο μὲν γὰρ αἱ τῶν ἐπισκόπων σφαγαὶ διαμαρτύρονται, ἀλλὰ τῶν ἀληθῶς ἐπισκόπων, τοῦτο δὲ ἡ χαλεπωτάτη τῶν Χριστιανῶν ἐκδίωξις διαρρήδην βοᾷ.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:18b88760761785080889ff686ea0f61a149c4b0a827f294cd0a3cb7aa93c86b6",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "54abc3a60729ca4b0718d0a5613e09e101a6cbf342565e86a991afdde87b3f8f",
+        "text": "Μὴ οὖν ὑμῖν τι πέπρακται; ἀγαπητοὶ ἀδελφοί, καταμάθετε νῦν, ἀξιῶ, τὰς βασάνους τῆς παρούσης ἀλγηδόνος· ὁμολογητὰς ὑμᾶς εἶναι τούτου ἐπηγγέλλεσθε ὃν ⟨θεὸν⟩ εἶναι ἀρνεῖσθε, τοῦθ’ ὑμᾶς τοῦ πανώλου διδασκάλου πείθοντος. ἱκετεύω, τίς ἐστιν ὁ διδάξας ταῦτα οὕτως ἄκακον πλῆθος; Εὐσέβιος δηλαδὴ ὁ τῆς τυραννικῆς ὠμότητος συμμύστης. ὅτι γὰρ πανταχοῦ τοῦ τυράννου γεγένηται πρόσφυξ, πολλαχόθεν ἔστι συνορᾶν. τοῦτο μὲν γὰρ αἱ τῶν ἐπισκόπων σφαγαὶ διαμαρτύρονται, ἀλλὰ τῶν ἀληθῶς ἐπισκόπων, τοῦτο δὲ ἡ χαλεπωτάτη τῶν Χριστιανῶν ἐκδίωξις διαρρήδην βοᾷ.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "480d6caf0048e8ce864c9c593062de77468ba630eb67ffc9b1ee18aac5129982",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.9",
+        "work_passage_id": "ConstNicom.9",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"9\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "이 편지에서 비난하는 이는 니코메디아의 감독 유세비우스다. 공의회 뒤 자기 교회에 서신을 보낸 카이사레아의 유세비우스와 동명이인이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:14888beb29555b39efb62cff6bb6915dffaf2a5684d963f386a740ae27d76d5f"
+            ],
+            "text": "그러면 여러분도 무슨 일을 저질렀습니까? 사랑하는 형제들이여, 부디 지금 나를 이처럼 괴롭히는 고통이 무엇인지 헤아려 주십시오. 여러분은 그분을 고백하는 사람들이라고 자처했습니다. 그런데 이제는 그 사악한 교사에게 설득되어 그분이 ⟨하나님⟩이심을 부인합니다. 제발 말해 주십시오. 이렇게 순진한 무리에게 이런 것을 가르친 자가 누구입니까? 폭군의 잔혹한 일에 한패로 가담한 유세비우스가 분명합니다. 그가 어디서나 폭군에게 붙어 다녔다는 사실은 여러모로 확인할 수 있습니다. 감독들, 참으로 감독다운 감독들이 살해된 일이 그 증거이며, 그리스도인들이 겪은 극심한 박해가 그 사실을 똑똑히 외칩니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:18b88760761785080889ff686ea0f61a149c4b0a827f294cd0a3cb7aa93c86b6"
+        ],
+        "text": "그러면 여러분도 무슨 일을 저질렀습니까? 사랑하는 형제들이여, 부디 지금 나를 이처럼 괴롭히는 고통이 무엇인지 헤아려 주십시오. 여러분은 그분을 고백하는 사람들이라고 자처했습니다. 그런데 이제는 그 사악한 교사에게 설득되어 그분이 ⟨하나님⟩이심을 부인합니다. 제발 말해 주십시오. 이렇게 순진한 무리에게 이런 것을 가르친 자가 누구입니까? 폭군의 잔혹한 일에 한패로 가담한 유세비우스가 분명합니다. 그가 어디서나 폭군에게 붙어 다녔다는 사실은 여러모로 확인할 수 있습니다. 감독들, 참으로 감독다운 감독들이 살해된 일이 그 증거이며, 그리스도인들이 겪은 극심한 박해가 그 사실을 똑똑히 외칩니다.",
+        "translation_revision_id": "sha256:ffb160e428f1c02aa82f58d39eeefbeb44e2e6a84dbf1916bf45016485fb4d89",
+        "work_passage_id": "ConstNicom.9"
+      },
+      "work_location": "9",
+      "work_passage_id": "ConstNicom.9"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:e75ce525f9582293c4e53b7666de4fc31d58d48a4ca37ad1dcb4ab73b9088705",
+        "part_links": [
+          [
+            "sha256:d36604054b9c017d02d62400bbec34c443f0794b3a47107f6c903ba36ab953ac"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:892c1c72d7b38779fb7d9c42c057ee9c6d402f3d237f94fe0782105f30bb6e46"
+        ],
+        "translation_revision_ids": [
+          "sha256:1d00c900d28960e6ef50cc50c77bcad54256bbfcb1a874bec36f3ca8f339003c"
+        ],
+        "work_passage_id": "ConstNicom.10"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 10, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-10",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-10",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:3b220a075d07f38378822f6499cae23e06eb9b1363259d9b9b308ade4d45c058",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:e75ce525f9582293c4e53b7666de4fc31d58d48a4ca37ad1dcb4ab73b9088705",
+            "source_revision_id": "sha256:892c1c72d7b38779fb7d9c42c057ee9c6d402f3d237f94fe0782105f30bb6e46",
+            "translation_revision_id": "sha256:1d00c900d28960e6ef50cc50c77bcad54256bbfcb1a874bec36f3ca8f339003c"
+          },
+          "work_passage_id": "ConstNicom.10"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:d6e5dc9c6309dfac907a55da90417613e10d2f9461a829dd96bd7e3e902c9253",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:e75ce525f9582293c4e53b7666de4fc31d58d48a4ca37ad1dcb4ab73b9088705",
+            "source_revision_id": "sha256:892c1c72d7b38779fb7d9c42c057ee9c6d402f3d237f94fe0782105f30bb6e46",
+            "translation_revision_id": "sha256:1d00c900d28960e6ef50cc50c77bcad54256bbfcb1a874bec36f3ca8f339003c"
+          },
+          "work_passage_id": "ConstNicom.10"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3b220a075d07f38378822f6499cae23e06eb9b1363259d9b9b308ade4d45c058",
+          "sha256:d6e5dc9c6309dfac907a55da90417613e10d2f9461a829dd96bd7e3e902c9253"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-10",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 10,
+          "tei_page_markers": [
+            44
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.10",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "10",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 10절",
+            "segment_id": "sha256:d36604054b9c017d02d62400bbec34c443f0794b3a47107f6c903ba36ab953ac",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.10",
+            "text": "οὐδὲν γὰρ περὶ τῶν εἰς ἐμὲ γεγενημένων ὕβρεων νῦν ἐρῶ, δι’ ὧν, ὅτε μάλιστα αἱ τῶν ἐναντίων μερῶν ἐπραγματεύσαντο συνδρομαί, οὗτος καὶ ὀφθαλμοὺς κατασκόπους ὑπέπεμπε κατ’ ἐμοῦ καὶ μόνον οὐκ ἐνόπλους τῷ τυράννῳ συνεισέφερεν ὑπουργίας.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:892c1c72d7b38779fb7d9c42c057ee9c6d402f3d237f94fe0782105f30bb6e46",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "00e8d6b2a4903b3d2f5678a39cea118466f71e5f9c061a826488471af23b4a2f",
+        "text": "οὐδὲν γὰρ περὶ τῶν εἰς ἐμὲ γεγενημένων ὕβρεων νῦν ἐρῶ, δι’ ὧν, ὅτε μάλιστα αἱ τῶν ἐναντίων μερῶν ἐπραγματεύσαντο συνδρομαί, οὗτος καὶ ὀφθαλμοὺς κατασκόπους ὑπέπεμπε κατ’ ἐμοῦ καὶ μόνον οὐκ ἐνόπλους τῷ τυράννῳ συνεισέφερεν ὑπουργίας.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "d4960fcb7755a46362bffe20589f80687089fd46b137848cd14334a7c26dfc72",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.10",
+        "work_passage_id": "ConstNicom.10",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"10\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:d36604054b9c017d02d62400bbec34c443f0794b3a47107f6c903ba36ab953ac"
+            ],
+            "text": "그가 나에게 저지른 모욕은 지금 말하지 않겠습니다. 양쪽 진영이 한창 격돌할 때 그는 나를 염탐할 자들을 몰래 보냈고, 무기를 들고 나서지만 않았을 뿐 폭군에게 온갖 도움을 주었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:892c1c72d7b38779fb7d9c42c057ee9c6d402f3d237f94fe0782105f30bb6e46"
+        ],
+        "text": "그가 나에게 저지른 모욕은 지금 말하지 않겠습니다. 양쪽 진영이 한창 격돌할 때 그는 나를 염탐할 자들을 몰래 보냈고, 무기를 들고 나서지만 않았을 뿐 폭군에게 온갖 도움을 주었습니다.",
+        "translation_revision_id": "sha256:1d00c900d28960e6ef50cc50c77bcad54256bbfcb1a874bec36f3ca8f339003c",
+        "work_passage_id": "ConstNicom.10"
+      },
+      "work_location": "10",
+      "work_passage_id": "ConstNicom.10"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:70e0f6e4170f5d4543c57650b557f8bf62f5e150ea073de664beb2f79aef6f4e",
+        "part_links": [
+          [
+            "sha256:d240c9f1023e35032dff10469a9d6f2504e0da8cd652a6a0fe4e5d4caa6231dc"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:7de3de0c77686aa21200fab6f0019cd8d3140b54ea960ecb9853f5818b9db861"
+        ],
+        "translation_revision_ids": [
+          "sha256:ea3405c012ac5f169e610d0bc5b132a6d91f1fb3a79e36b858535b30ba22634d"
+        ],
+        "work_passage_id": "ConstNicom.11"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 11, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-11",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-11",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:a63c7cfccabaa02866f784db108f1dd7121ea8f5e576800d1fe5680fef6df208",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:70e0f6e4170f5d4543c57650b557f8bf62f5e150ea073de664beb2f79aef6f4e",
+            "source_revision_id": "sha256:7de3de0c77686aa21200fab6f0019cd8d3140b54ea960ecb9853f5818b9db861",
+            "translation_revision_id": "sha256:ea3405c012ac5f169e610d0bc5b132a6d91f1fb3a79e36b858535b30ba22634d"
+          },
+          "work_passage_id": "ConstNicom.11"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 5개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:34c4c929a97fbdb89d34ec8ca43b73a84b8aa84ba1cc02e50825a18f55a1c812",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:70e0f6e4170f5d4543c57650b557f8bf62f5e150ea073de664beb2f79aef6f4e",
+            "source_revision_id": "sha256:7de3de0c77686aa21200fab6f0019cd8d3140b54ea960ecb9853f5818b9db861",
+            "translation_revision_id": "sha256:ea3405c012ac5f169e610d0bc5b132a6d91f1fb3a79e36b858535b30ba22634d"
+          },
+          "work_passage_id": "ConstNicom.11"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:a63c7cfccabaa02866f784db108f1dd7121ea8f5e576800d1fe5680fef6df208",
+          "sha256:34c4c929a97fbdb89d34ec8ca43b73a84b8aa84ba1cc02e50825a18f55a1c812"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-11",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 11,
+          "tei_page_markers": [
+            44
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.11",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "11",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 11절",
+            "segment_id": "sha256:d240c9f1023e35032dff10469a9d6f2504e0da8cd652a6a0fe4e5d4caa6231dc",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.11",
+            "text": "μηδ’ ἐμέ τις οἰέσθω εἶναι πρὸς τὴν τούτων ἀπόδειξιν ἀπαράσκευον. ἔλεγχος γάρ ἐστιν ἀκριβής, ὅτι τοὺς πρεσβυτέρους καὶ τοὺς διακόνους τοὺς Εὐσεβίῳ παρεπομένους φανερῶς ὑπ’ ἐμοῦ συνειλῆφθαι συνέστηκεν. ἀλλὰ ταῦτα μὲν παρίημι, ἃ νῦν οὐκ ἀγανακτήσεως ἕνεκεν, ἀλλ’ εἰς ἐκείνων αἰσχύνην ὑπ’ ἐμοῦ προενήνεκται. ἐκεῖνο μόνον δέδια, ἐκεῖνο διαλογίζομαι, ὅτι ὑμᾶς ὁρῶ πρὸς τὴν τοῦ ἐγκλήματος καλεῖσθαι κοινωνίαν. διὰ γὰρ τῆς Εὐσεβίου ἀγωγῆς τε καὶ διαστροφῆς συνείδησιν τῆς ἀληθείας κεχωρισμένην ἀνειλήφατε.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:7de3de0c77686aa21200fab6f0019cd8d3140b54ea960ecb9853f5818b9db861",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "79fcffe4adcaa86cfbc755905e59a9474b1217598c6ea84930ea44e5cfcdc603",
+        "text": "μηδ’ ἐμέ τις οἰέσθω εἶναι πρὸς τὴν τούτων ἀπόδειξιν ἀπαράσκευον. ἔλεγχος γάρ ἐστιν ἀκριβής, ὅτι τοὺς πρεσβυτέρους καὶ τοὺς διακόνους τοὺς Εὐσεβίῳ παρεπομένους φανερῶς ὑπ’ ἐμοῦ συνειλῆφθαι συνέστηκεν. ἀλλὰ ταῦτα μὲν παρίημι, ἃ νῦν οὐκ ἀγανακτήσεως ἕνεκεν, ἀλλ’ εἰς ἐκείνων αἰσχύνην ὑπ’ ἐμοῦ προενήνεκται. ἐκεῖνο μόνον δέδια, ἐκεῖνο διαλογίζομαι, ὅτι ὑμᾶς ὁρῶ πρὸς τὴν τοῦ ἐγκλήματος καλεῖσθαι κοινωνίαν. διὰ γὰρ τῆς Εὐσεβίου ἀγωγῆς τε καὶ διαστροφῆς συνείδησιν τῆς ἀληθείας κεχωρισμένην ἀνειλήφατε.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "83bbb33021b240491aee97c33301a754c2dc33f64c49f9478065dd93b2d0010d",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.11",
+        "work_passage_id": "ConstNicom.11",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"11\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:d240c9f1023e35032dff10469a9d6f2504e0da8cd652a6a0fe4e5d4caa6231dc"
+            ],
+            "text": "내가 이런 일을 입증할 준비도 없이 말한다고 아무도 생각하지 마십시오. 유세비우스를 수행하던 장로들과 집사들을 내가 붙잡았다는 사실이 명백하니 확실한 증거가 있습니다. 이 일들은 이쯤에서 접겠습니다. 지금 이 일을 꺼낸 것은 분을 풀려는 것이 아니라 그들에게 수치를 안기려는 것이었습니다. 내가 두려워하고 마음에 두는 것은 오직 한 가지입니다. 여러분마저 그 죄에 가담하라는 부름을 받고 있는 것이 내 눈에 보입니다. 유세비우스가 여러분을 이끌며 그릇된 길로 꾄 탓에 여러분의 양심은 진리에서 멀어졌습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:7de3de0c77686aa21200fab6f0019cd8d3140b54ea960ecb9853f5818b9db861"
+        ],
+        "text": "내가 이런 일을 입증할 준비도 없이 말한다고 아무도 생각하지 마십시오. 유세비우스를 수행하던 장로들과 집사들을 내가 붙잡았다는 사실이 명백하니 확실한 증거가 있습니다. 이 일들은 이쯤에서 접겠습니다. 지금 이 일을 꺼낸 것은 분을 풀려는 것이 아니라 그들에게 수치를 안기려는 것이었습니다. 내가 두려워하고 마음에 두는 것은 오직 한 가지입니다. 여러분마저 그 죄에 가담하라는 부름을 받고 있는 것이 내 눈에 보입니다. 유세비우스가 여러분을 이끌며 그릇된 길로 꾄 탓에 여러분의 양심은 진리에서 멀어졌습니다.",
+        "translation_revision_id": "sha256:ea3405c012ac5f169e610d0bc5b132a6d91f1fb3a79e36b858535b30ba22634d",
+        "work_passage_id": "ConstNicom.11"
+      },
+      "work_location": "11",
+      "work_passage_id": "ConstNicom.11"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:89d225d7396ee1913b1e4306df169c27dfd145eb2a6d15a0ed76e7abb58ca0b9",
+        "part_links": [
+          [
+            "sha256:051de0d8d90ded205a73e2eb33c078a568d455134f36aebdb2966c22577ca48c"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:5eb8f9fa946f5f2230b35ce46bdb2553ccbfcfd1158815bb87c25c2d8d9d3feb"
+        ],
+        "translation_revision_ids": [
+          "sha256:caa8c5a0d79deea81b76b4a63dc7d048775b2dc815231a47eabde5b955933235"
+        ],
+        "work_passage_id": "ConstNicom.12"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 12, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-12",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-12",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:076a06cc5a8643c694ed3da9694b43d6cc25b8e49939f3436b8ac66f7d051fb3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:89d225d7396ee1913b1e4306df169c27dfd145eb2a6d15a0ed76e7abb58ca0b9",
+            "source_revision_id": "sha256:5eb8f9fa946f5f2230b35ce46bdb2553ccbfcfd1158815bb87c25c2d8d9d3feb",
+            "translation_revision_id": "sha256:caa8c5a0d79deea81b76b4a63dc7d048775b2dc815231a47eabde5b955933235"
+          },
+          "work_passage_id": "ConstNicom.12"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 2개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:013ad28f50802cc08bffcd92ad0b5e26407927c5068de835e6e9b5da8f7f23e7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:89d225d7396ee1913b1e4306df169c27dfd145eb2a6d15a0ed76e7abb58ca0b9",
+            "source_revision_id": "sha256:5eb8f9fa946f5f2230b35ce46bdb2553ccbfcfd1158815bb87c25c2d8d9d3feb",
+            "translation_revision_id": "sha256:caa8c5a0d79deea81b76b4a63dc7d048775b2dc815231a47eabde5b955933235"
+          },
+          "work_passage_id": "ConstNicom.12"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:076a06cc5a8643c694ed3da9694b43d6cc25b8e49939f3436b8ac66f7d051fb3",
+          "sha256:013ad28f50802cc08bffcd92ad0b5e26407927c5068de835e6e9b5da8f7f23e7"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-12",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 12,
+          "tei_page_markers": [
+            44
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [
+          "supplied"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "quotation_markup": [
+          {
+            "kind": "supplied",
+            "refs": [],
+            "text": "σὺν"
+          }
+        ],
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.12",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "12",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 12절",
+            "segment_id": "sha256:051de0d8d90ded205a73e2eb33c078a568d455134f36aebdb2966c22577ca48c",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.12",
+            "text": "ἀλλ’ ἔστιν οὐ βραδεῖα θεραπεία, εἴ γε ἐπίσκοπον πιστόν τε καὶ ἀκέραιον νῦν γοῦν λαβόντες πρὸς τὸν θεὸν ἀπίδητε, ὅπερ ἐπὶ τοῦ παρόντος ἐν ὑμῖν ἐστι καὶ πάλαι ἐχρῆν τῆς ὑμετέρας κρίσεως ἠρτῆσθαι, εἰ μὴ ὁ προειρημένος Εὐσέβιος ⟨σὺν⟩ δίνῃ τῶν συναγομένων αὐτῷ ἐνταῦθα ἐληλύθει καὶ τὴν τῆς τάξεως ὀρθότητα ἀναισχύντως συνετεταράχει.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:5eb8f9fa946f5f2230b35ce46bdb2553ccbfcfd1158815bb87c25c2d8d9d3feb",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "b3cfd6db4e150927fdfdb07e274e962c955f378fa1327e7020f9c56697093583",
+        "text": "ἀλλ’ ἔστιν οὐ βραδεῖα θεραπεία, εἴ γε ἐπίσκοπον πιστόν τε καὶ ἀκέραιον νῦν γοῦν λαβόντες πρὸς τὸν θεὸν ἀπίδητε, ὅπερ ἐπὶ τοῦ παρόντος ἐν ὑμῖν ἐστι καὶ πάλαι ἐχρῆν τῆς ὑμετέρας κρίσεως ἠρτῆσθαι, εἰ μὴ ὁ προειρημένος Εὐσέβιος ⟨σὺν⟩ δίνῃ τῶν συναγομένων αὐτῷ ἐνταῦθα ἐληλύθει καὶ τὴν τῆς τάξεως ὀρθότητα ἀναισχύντως συνετεταράχει.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b1cefb97f5a9ac0f5b5d9f3b9ff3121cdfdadba8b1db7b08ea26bd4c70dd63af",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.12",
+        "work_passage_id": "ConstNicom.12",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"12\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:051de0d8d90ded205a73e2eb33c078a568d455134f36aebdb2966c22577ca48c"
+            ],
+            "text": "그러나 이제라도 신실하고 흠 없는 감독을 맞아들여 하나님을 바라본다면 금세 치유될 수 있습니다. 지금 이 일은 여러분 손에 달려 있습니다. 사실 오래전부터 여러분의 판단에 맡겨야 했을 일입니다. 앞서 말한 유세비우스가 자기를 따르는 무리⟨와 함께⟩ 이곳에 몰려와서 뻔뻔스럽게도 마땅히 지켜야 할 질서를 뒤흔들어 놓지만 않았더라면 말입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:5eb8f9fa946f5f2230b35ce46bdb2553ccbfcfd1158815bb87c25c2d8d9d3feb"
+        ],
+        "text": "그러나 이제라도 신실하고 흠 없는 감독을 맞아들여 하나님을 바라본다면 금세 치유될 수 있습니다. 지금 이 일은 여러분 손에 달려 있습니다. 사실 오래전부터 여러분의 판단에 맡겨야 했을 일입니다. 앞서 말한 유세비우스가 자기를 따르는 무리⟨와 함께⟩ 이곳에 몰려와서 뻔뻔스럽게도 마땅히 지켜야 할 질서를 뒤흔들어 놓지만 않았더라면 말입니다.",
+        "translation_revision_id": "sha256:caa8c5a0d79deea81b76b4a63dc7d048775b2dc815231a47eabde5b955933235",
+        "work_passage_id": "ConstNicom.12"
+      },
+      "work_location": "12",
+      "work_passage_id": "ConstNicom.12"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:a3703c776dad9c0b35993d817fb3c6fe61fc32e626563d3e49af7554705c0a03",
+        "part_links": [
+          [
+            "sha256:661e4c60aea2bc1412846c2689826e7ecf8dddfb730d16c7d5c321be6e3ad4b9"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:c6ee669572a72a388e08572e5749bcb47e6d4accaa6e13c704bad326406b895c"
+        ],
+        "translation_revision_ids": [
+          "sha256:90643b5cf78ea6787c460e8683485394076bf9fa934cbb6a022bc31cfd4d3893"
+        ],
+        "work_passage_id": "ConstNicom.13"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 13, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-13",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-13",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:daa5ed57f8aceca273331a6916fd97139084014b4c528b47564f418e4a94b0c9",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:a3703c776dad9c0b35993d817fb3c6fe61fc32e626563d3e49af7554705c0a03",
+            "source_revision_id": "sha256:c6ee669572a72a388e08572e5749bcb47e6d4accaa6e13c704bad326406b895c",
+            "translation_revision_id": "sha256:90643b5cf78ea6787c460e8683485394076bf9fa934cbb6a022bc31cfd4d3893"
+          },
+          "work_passage_id": "ConstNicom.13"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 3개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:57e2dfc2a91556e0b87f977e970ab6a4ec94d4159c90e0b15073c1afa312e3c5",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:a3703c776dad9c0b35993d817fb3c6fe61fc32e626563d3e49af7554705c0a03",
+            "source_revision_id": "sha256:c6ee669572a72a388e08572e5749bcb47e6d4accaa6e13c704bad326406b895c",
+            "translation_revision_id": "sha256:90643b5cf78ea6787c460e8683485394076bf9fa934cbb6a022bc31cfd4d3893"
+          },
+          "work_passage_id": "ConstNicom.13"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:daa5ed57f8aceca273331a6916fd97139084014b4c528b47564f418e4a94b0c9",
+          "sha256:57e2dfc2a91556e0b87f977e970ab6a4ec94d4159c90e0b15073c1afa312e3c5"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-13",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 13,
+          "tei_page_markers": [
+            44,
+            45
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.13",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "13",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 13절",
+            "segment_id": "sha256:661e4c60aea2bc1412846c2689826e7ecf8dddfb730d16c7d5c321be6e3ad4b9",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.13",
+            "text": "Ἀλλ’ ἐπειδὴ περὶ αὐτοῦ τοῦ Εὐσεβίου πρὸς τὴν ὑμετέραν ἀγάπην ὀλίγα προσῆκε φράσαι, μέμνηται ἡ ὑμετέρα ἀνεξικακία ἐπὶ τῆς Νικαέων πόλεως γεγενῆσθαι σύνοδον, ᾗ καὶ αὐτὸς ἐγὼ πρεπόντως τῇ τῆς ἐμῆς συνειδήσεως λατρείᾳ παρήμην, οὐδὲν ἕτερον βουλόμενος ἢ ὁμόνοιαν ἅπασιν ἐργάσασθαι καὶ πρὸ πάντων ἐλέγξαι τε καὶ ἀποσείσασθαι τὸ πρᾶγμα τοῦτο, ὃ τὴν μὲν ἀρχὴν εἰλήφει διὰ τῆς Ἀρείου τοῦ Ἀλεξανδρέως ἀπονοίας, ἰσχυροποιεῖτο δὲ παραχρῆμα διὰ τῆς Εὐσεβίου ἀτόπου τε καὶ ὀλεθρίας σπουδῆς.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:c6ee669572a72a388e08572e5749bcb47e6d4accaa6e13c704bad326406b895c",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "2f8d02bfd53c4ff8e291f53edd41c23c27b6f8d65884ecfae69ee7ffd4b676a0",
+        "text": "Ἀλλ’ ἐπειδὴ περὶ αὐτοῦ τοῦ Εὐσεβίου πρὸς τὴν ὑμετέραν ἀγάπην ὀλίγα προσῆκε φράσαι, μέμνηται ἡ ὑμετέρα ἀνεξικακία ἐπὶ τῆς Νικαέων πόλεως γεγενῆσθαι σύνοδον, ᾗ καὶ αὐτὸς ἐγὼ πρεπόντως τῇ τῆς ἐμῆς συνειδήσεως λατρείᾳ παρήμην, οὐδὲν ἕτερον βουλόμενος ἢ ὁμόνοιαν ἅπασιν ἐργάσασθαι καὶ πρὸ πάντων ἐλέγξαι τε καὶ ἀποσείσασθαι τὸ πρᾶγμα τοῦτο, ὃ τὴν μὲν ἀρχὴν εἰλήφει διὰ τῆς Ἀρείου τοῦ Ἀλεξανδρέως ἀπονοίας, ἰσχυροποιεῖτο δὲ παραχρῆμα διὰ τῆς Εὐσεβίου ἀτόπου τε καὶ ὀλεθρίας σπουδῆς.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "43161e2e260e3bb5605c179fe7d6d6a5ee36373612cc4500df3fc2931126d67e",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.13",
+        "work_passage_id": "ConstNicom.13",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"13\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:661e4c60aea2bc1412846c2689826e7ecf8dddfb730d16c7d5c321be6e3ad4b9"
+            ],
+            "text": "사랑하는 여러분에게 유세비우스 본인에 관해서도 몇 마디 해야겠습니다. 오래 참는 여러분은 니케아에서 공의회가 열렸던 일을 기억하실 것입니다. 나도 양심에 따라 하나님을 섬기는 사람으로서 마땅히 그 자리에 참석했습니다. 오직 모두가 한마음이 되게 하고 무엇보다도 이 문제를 밝혀 없애려는 뜻뿐이었습니다. 이 문제는 알렉산드리아 사람 아리우스의 광기에서 시작되어 곧 유세비우스의 터무니없고 해로운 열성으로 힘을 얻었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:c6ee669572a72a388e08572e5749bcb47e6d4accaa6e13c704bad326406b895c"
+        ],
+        "text": "사랑하는 여러분에게 유세비우스 본인에 관해서도 몇 마디 해야겠습니다. 오래 참는 여러분은 니케아에서 공의회가 열렸던 일을 기억하실 것입니다. 나도 양심에 따라 하나님을 섬기는 사람으로서 마땅히 그 자리에 참석했습니다. 오직 모두가 한마음이 되게 하고 무엇보다도 이 문제를 밝혀 없애려는 뜻뿐이었습니다. 이 문제는 알렉산드리아 사람 아리우스의 광기에서 시작되어 곧 유세비우스의 터무니없고 해로운 열성으로 힘을 얻었습니다.",
+        "translation_revision_id": "sha256:90643b5cf78ea6787c460e8683485394076bf9fa934cbb6a022bc31cfd4d3893",
+        "work_passage_id": "ConstNicom.13"
+      },
+      "work_location": "13",
+      "work_passage_id": "ConstNicom.13"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:fdcfd37b009a2f435c3511bf6c28898eea3864e7ac8497e7c2cbc5a20fc734b8",
+        "part_links": [
+          [
+            "sha256:1610505ba413b3b8b94018392a594d28b651fae5decfb678109b2467254d7587"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ec265f479453b696c0b16a571a88204561363725f2ac71f832646bcbe507be46"
+        ],
+        "translation_revision_ids": [
+          "sha256:9433121bdff107af0cbb6eb708e473f53929aeb74e40f592a11098d19c0eecc1"
+        ],
+        "work_passage_id": "ConstNicom.14"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 14, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-14",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-14",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:ffbf077bda054dc65b7762b8291e016973b39d7bf0a480568e5dc573f501966a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:fdcfd37b009a2f435c3511bf6c28898eea3864e7ac8497e7c2cbc5a20fc734b8",
+            "source_revision_id": "sha256:ec265f479453b696c0b16a571a88204561363725f2ac71f832646bcbe507be46",
+            "translation_revision_id": "sha256:9433121bdff107af0cbb6eb708e473f53929aeb74e40f592a11098d19c0eecc1"
+          },
+          "work_passage_id": "ConstNicom.14"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 5개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:7a1aa17df2af407ecca29e373e0b314e53fef92dc07473d325547d671406e3b0",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:fdcfd37b009a2f435c3511bf6c28898eea3864e7ac8497e7c2cbc5a20fc734b8",
+            "source_revision_id": "sha256:ec265f479453b696c0b16a571a88204561363725f2ac71f832646bcbe507be46",
+            "translation_revision_id": "sha256:9433121bdff107af0cbb6eb708e473f53929aeb74e40f592a11098d19c0eecc1"
+          },
+          "work_passage_id": "ConstNicom.14"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:ffbf077bda054dc65b7762b8291e016973b39d7bf0a480568e5dc573f501966a",
+          "sha256:7a1aa17df2af407ecca29e373e0b314e53fef92dc07473d325547d671406e3b0"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-14",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 14,
+          "tei_page_markers": [
+            45
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.14",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "14",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 14절",
+            "segment_id": "sha256:1610505ba413b3b8b94018392a594d28b651fae5decfb678109b2467254d7587",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.14",
+            "text": "ἀλλ’ αὐτὸς οὗτος Εὐσέβιος, προσφιλέστατοι καὶ τιμιώτατοι, μεθ’ ὅσης νομίζετε συνδρομῆς ἅτε δὴ ὑπὸ τῆς συνειδήσεως αὐτῆς ἡττώμενος, μεθ’ ὅσης δὲ αἰσχύνης τῇ πανταχόθεν ἐληλεγμένῃ ψευδολογίᾳ συνίστατο, ὑποπέμπων μέν μοι διαφόρους τοὺς ἀξιοῦντας ὑπὲρ αὐτοῦ, ἐξαιτούμενος δὲ παρ’ ἐμοῦ συμμαχίαν τινά, ὅπως μὴ ἐπὶ τοσούτῳ ἐλεγχθεὶς πλημμελήματι τῆς ὑπαρχούσης αὐτῷ τιμῆς ἐκβάλλοιτο; μάρτυς ἐστί μοι τούτου ὁ θεὸς αὐτός, ὃς ἐμοί τε καὶ ὑμῖν φιλαγάθως ἐπιμένοι, ἐπεὶ καὶ ἐμὲ ἐκεῖνος περιέτρεψε καὶ ἀπρεπῶς ὑφήρπασεν, ὃ καὶ ὑμεῖς ἐπιγνώσεσθε. πάντα μὲν γὰρ ἐπράχθη τότε, καθὼς αὐτὸς ἐπόθει πᾶν ὁτιοῦν κακὸν ἐπὶ τῆς ἑαυτοῦ διανοίας ἀποκρυπτόμενος.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:ec265f479453b696c0b16a571a88204561363725f2ac71f832646bcbe507be46",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "045044e83b7f8cedcbd92689e6291618639d5a2c0f96ab1abac573c5a152b34f",
+        "text": "ἀλλ’ αὐτὸς οὗτος Εὐσέβιος, προσφιλέστατοι καὶ τιμιώτατοι, μεθ’ ὅσης νομίζετε συνδρομῆς ἅτε δὴ ὑπὸ τῆς συνειδήσεως αὐτῆς ἡττώμενος, μεθ’ ὅσης δὲ αἰσχύνης τῇ πανταχόθεν ἐληλεγμένῃ ψευδολογίᾳ συνίστατο, ὑποπέμπων μέν μοι διαφόρους τοὺς ἀξιοῦντας ὑπὲρ αὐτοῦ, ἐξαιτούμενος δὲ παρ’ ἐμοῦ συμμαχίαν τινά, ὅπως μὴ ἐπὶ τοσούτῳ ἐλεγχθεὶς πλημμελήματι τῆς ὑπαρχούσης αὐτῷ τιμῆς ἐκβάλλοιτο; μάρτυς ἐστί μοι τούτου ὁ θεὸς αὐτός, ὃς ἐμοί τε καὶ ὑμῖν φιλαγάθως ἐπιμένοι, ἐπεὶ καὶ ἐμὲ ἐκεῖνος περιέτρεψε καὶ ἀπρεπῶς ὑφήρπασεν, ὃ καὶ ὑμεῖς ἐπιγνώσεσθε. πάντα μὲν γὰρ ἐπράχθη τότε, καθὼς αὐτὸς ἐπόθει πᾶν ὁτιοῦν κακὸν ἐπὶ τῆς ἑαυτοῦ διανοίας ἀποκρυπτόμενος.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "6b92bc75a828371648e630c8670df756bde87ad41cffb651fc44f0cc3b84eb7c",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.14",
+        "work_passage_id": "ConstNicom.14",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"14\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:1610505ba413b3b8b94018392a594d28b651fae5decfb678109b2467254d7587"
+            ],
+            "text": "지극히 사랑하고 존경하는 여러분, 이 유세비우스 자신이 제 양심에 굴복하여 얼마나 다급하게, 얼마나 부끄러워하며 사방에서 거짓으로 드러난 주장을 붙들고 있었을지 생각해 보십시오. 그는 자기를 대신해 호소할 사람들을 여럿 내게 몰래 보냈고, 그토록 큰 잘못이 드러났어도 그가 누리던 지위를 잃지 않도록 내게 힘을 보태 달라고 간청하지 않았습니까? 하나님께서 친히 내 증인이십니다. 그분이 나와 여러분에게 한결같이 선을 베풀어 주시기를 바랍니다. 그는 나까지도 설득하여 부당하게 속여 넘겼습니다. 여러분도 이 사실을 알게 될 것입니다. 그때 모든 일이 그가 바라던 대로 이루어졌습니다. 그는 온갖 악을 제 마음속에 숨기고 있었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ec265f479453b696c0b16a571a88204561363725f2ac71f832646bcbe507be46"
+        ],
+        "text": "지극히 사랑하고 존경하는 여러분, 이 유세비우스 자신이 제 양심에 굴복하여 얼마나 다급하게, 얼마나 부끄러워하며 사방에서 거짓으로 드러난 주장을 붙들고 있었을지 생각해 보십시오. 그는 자기를 대신해 호소할 사람들을 여럿 내게 몰래 보냈고, 그토록 큰 잘못이 드러났어도 그가 누리던 지위를 잃지 않도록 내게 힘을 보태 달라고 간청하지 않았습니까? 하나님께서 친히 내 증인이십니다. 그분이 나와 여러분에게 한결같이 선을 베풀어 주시기를 바랍니다. 그는 나까지도 설득하여 부당하게 속여 넘겼습니다. 여러분도 이 사실을 알게 될 것입니다. 그때 모든 일이 그가 바라던 대로 이루어졌습니다. 그는 온갖 악을 제 마음속에 숨기고 있었습니다.",
+        "translation_revision_id": "sha256:9433121bdff107af0cbb6eb708e473f53929aeb74e40f592a11098d19c0eecc1",
+        "work_passage_id": "ConstNicom.14"
+      },
+      "work_location": "14",
+      "work_passage_id": "ConstNicom.14"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:b61133b118cd5ce7fd2d1b20b9900d90edce56fc5ee68e1364811d1ffa8e00e7",
+        "part_links": [
+          [
+            "sha256:024500720114eecbc6aebfc2c07cfc2fad663697e2ffbf9f7aa20df414427200"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:15bb708ea2193dc258f5bda8812ee0528013b2078306600caeadf04d262cde26"
+        ],
+        "translation_revision_ids": [
+          "sha256:28ab125b8b48991f183bd2351e1413d9b2769147476a69a20c382a6aa0105842"
+        ],
+        "work_passage_id": "ConstNicom.15"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 15, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-15",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-15",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:f42470d73e451189185386aa273f070a24f446eedbfdafff644a6dd87b915faa",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:b61133b118cd5ce7fd2d1b20b9900d90edce56fc5ee68e1364811d1ffa8e00e7",
+            "source_revision_id": "sha256:15bb708ea2193dc258f5bda8812ee0528013b2078306600caeadf04d262cde26",
+            "translation_revision_id": "sha256:28ab125b8b48991f183bd2351e1413d9b2769147476a69a20c382a6aa0105842"
+          },
+          "work_passage_id": "ConstNicom.15"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 2개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:f46419e87c04c6b04aa0a3ee1ee1637639c1898449337d1db8edfbc333539b96",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:b61133b118cd5ce7fd2d1b20b9900d90edce56fc5ee68e1364811d1ffa8e00e7",
+            "source_revision_id": "sha256:15bb708ea2193dc258f5bda8812ee0528013b2078306600caeadf04d262cde26",
+            "translation_revision_id": "sha256:28ab125b8b48991f183bd2351e1413d9b2769147476a69a20c382a6aa0105842"
+          },
+          "work_passage_id": "ConstNicom.15"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:f42470d73e451189185386aa273f070a24f446eedbfdafff644a6dd87b915faa",
+          "sha256:f46419e87c04c6b04aa0a3ee1ee1637639c1898449337d1db8edfbc333539b96"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-15",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 15,
+          "tei_page_markers": [
+            45
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.15",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "15",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 15절",
+            "segment_id": "sha256:024500720114eecbc6aebfc2c07cfc2fad663697e2ffbf9f7aa20df414427200",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.15",
+            "text": "Ἀλλὰ πρώην, ἵνα τὰ λοιπὰ τῆς τούτου σκαιότητος παρῶ, τί μάλιστα μετὰ Θεογνίου, ὃν τῆς ἀνοίας ἔχει κοινωνόν, διεπράξατο, ἀκούσατε, παρακαλῶ. Ἀλεξανδρέας τινὰς τῆς ἡμετέρας πίστεως ἀναχωρήσαντας ἐνταῦθα κεκελεύκειν ἀποσταλῆναι, ἐπειδὴ διὰ τῆς τούτων ὑπηρεσίας ὁ τῆς διχονοίας ἠγείρετο πυρσός.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:15bb708ea2193dc258f5bda8812ee0528013b2078306600caeadf04d262cde26",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "f2d82e5eb8380e4b2294b39743f94c148cc391dd9b0caf5bf0c7110a24a1a29c",
+        "text": "Ἀλλὰ πρώην, ἵνα τὰ λοιπὰ τῆς τούτου σκαιότητος παρῶ, τί μάλιστα μετὰ Θεογνίου, ὃν τῆς ἀνοίας ἔχει κοινωνόν, διεπράξατο, ἀκούσατε, παρακαλῶ. Ἀλεξανδρέας τινὰς τῆς ἡμετέρας πίστεως ἀναχωρήσαντας ἐνταῦθα κεκελεύκειν ἀποσταλῆναι, ἐπειδὴ διὰ τῆς τούτων ὑπηρεσίας ὁ τῆς διχονοίας ἠγείρετο πυρσός.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "2d1516119473a3cc372b4db84344d079c3aa3de30a703d06cdf69f0b9ce284de",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.15",
+        "work_passage_id": "ConstNicom.15",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"15\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "황제는 테오그니스를 유세비우스의 동조자로 지목하고 17절에서 두 사람을 함께 유배했다고 밝힌다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:024500720114eecbc6aebfc2c07cfc2fad663697e2ffbf9f7aa20df414427200"
+            ],
+            "text": "이 사람이 저지른 다른 어리석은 일들은 접어 두겠습니다. 얼마 전 자기의 어리석음에 동참한 테오그니스와 더불어 그가 무슨 일을 벌였는지 부디 들어 보십시오. 나는 우리의 신앙을 떠난 알렉산드리아 사람 몇 명을 이곳으로 보내라고 명령했습니다. 그들이 앞장서서 불화의 횃불을 치켜들었기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:15bb708ea2193dc258f5bda8812ee0528013b2078306600caeadf04d262cde26"
+        ],
+        "text": "이 사람이 저지른 다른 어리석은 일들은 접어 두겠습니다. 얼마 전 자기의 어리석음에 동참한 테오그니스와 더불어 그가 무슨 일을 벌였는지 부디 들어 보십시오. 나는 우리의 신앙을 떠난 알렉산드리아 사람 몇 명을 이곳으로 보내라고 명령했습니다. 그들이 앞장서서 불화의 횃불을 치켜들었기 때문입니다.",
+        "translation_revision_id": "sha256:28ab125b8b48991f183bd2351e1413d9b2769147476a69a20c382a6aa0105842",
+        "work_passage_id": "ConstNicom.15"
+      },
+      "work_location": "15",
+      "work_passage_id": "ConstNicom.15"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:208c939028c59fe2d57c3ba35aadaae4e1b268e1447e5f5e05cfd5484741c472",
+        "part_links": [
+          [
+            "sha256:93115e8a8f537e7751c76f6aa1c39dc9a05174850e854517321482900f46b9ec"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:4baa47a8814706acc282f275afb3e6cbab5f5bb29c69cd4579b27f71900b3e89"
+        ],
+        "translation_revision_ids": [
+          "sha256:7cd0f7b10b00958716648dc7e21c2c265386e08b74c1d39f5ff23f426ed8de76"
+        ],
+        "work_passage_id": "ConstNicom.16"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 16, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-16",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-16",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:372f39a57d2f29cdaf087c1c51ab47449c48d550decd0239945ff3e51fa6fd2f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:208c939028c59fe2d57c3ba35aadaae4e1b268e1447e5f5e05cfd5484741c472",
+            "source_revision_id": "sha256:4baa47a8814706acc282f275afb3e6cbab5f5bb29c69cd4579b27f71900b3e89",
+            "translation_revision_id": "sha256:7cd0f7b10b00958716648dc7e21c2c265386e08b74c1d39f5ff23f426ed8de76"
+          },
+          "work_passage_id": "ConstNicom.16"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 3개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:00f51afdbceb4fd478eb4525c7e618133784751ce98d25164e8049f926448a71",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:208c939028c59fe2d57c3ba35aadaae4e1b268e1447e5f5e05cfd5484741c472",
+            "source_revision_id": "sha256:4baa47a8814706acc282f275afb3e6cbab5f5bb29c69cd4579b27f71900b3e89",
+            "translation_revision_id": "sha256:7cd0f7b10b00958716648dc7e21c2c265386e08b74c1d39f5ff23f426ed8de76"
+          },
+          "work_passage_id": "ConstNicom.16"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:372f39a57d2f29cdaf087c1c51ab47449c48d550decd0239945ff3e51fa6fd2f",
+          "sha256:00f51afdbceb4fd478eb4525c7e618133784751ce98d25164e8049f926448a71"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-16",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 16,
+          "tei_page_markers": [
+            45
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.16",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "16",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 16절",
+            "segment_id": "sha256:93115e8a8f537e7751c76f6aa1c39dc9a05174850e854517321482900f46b9ec",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.16",
+            "text": "ἀλλ’ οὗτοι οἱ καλοί τε καὶ ἀγαθοὶ ἐπίσκοποι, οὓς ἅπαξ ἡ τῆς συνόδου ἀλήθεια πρὸς μετάνοιαν τετηρήκει, οὐ μόνον ἐκείνους ὑπεδέξαντο καὶ παρ’ ἑαυτοῖς ἠσφαλίσαντο, ἀλλὰ καὶ ἐκοινώνησαν αὐτοῖς τῆς τῶν τρόπων κακοηθείας. διὸ τοῦτο περὶ τοὺς ἀχαρίστους τούτους ἔκρινα πρᾶξαι·",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:4baa47a8814706acc282f275afb3e6cbab5f5bb29c69cd4579b27f71900b3e89",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "0849e1070225322ab753b8a80103f5bf1ef61b526c0f6e3dfde42aa3ce18f9cc",
+        "text": "ἀλλ’ οὗτοι οἱ καλοί τε καὶ ἀγαθοὶ ἐπίσκοποι, οὓς ἅπαξ ἡ τῆς συνόδου ἀλήθεια πρὸς μετάνοιαν τετηρήκει, οὐ μόνον ἐκείνους ὑπεδέξαντο καὶ παρ’ ἑαυτοῖς ἠσφαλίσαντο, ἀλλὰ καὶ ἐκοινώνησαν αὐτοῖς τῆς τῶν τρόπων κακοηθείας. διὸ τοῦτο περὶ τοὺς ἀχαρίστους τούτους ἔκρινα πρᾶξαι·",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "d7d89b7cd2ad2d5ad5fd883dfa993d0335207844972753d04247581dae5ddc6d",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.16",
+        "work_passage_id": "ConstNicom.16",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"16\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:93115e8a8f537e7751c76f6aa1c39dc9a05174850e854517321482900f46b9ec"
+            ],
+            "text": "그런데 이 훌륭하고 선량하다는 감독들은 공의회가 밝힌 진리 덕분에 한 차례 회개할 기회를 얻고도 그 사람들을 받아들여 자기들 곁에서 보호했을 뿐 아니라 그들의 악한 행실에도 가담했습니다. 그래서 나는 이 은혜를 모르는 자들을 다음과 같이 처분하기로 했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:4baa47a8814706acc282f275afb3e6cbab5f5bb29c69cd4579b27f71900b3e89"
+        ],
+        "text": "그런데 이 훌륭하고 선량하다는 감독들은 공의회가 밝힌 진리 덕분에 한 차례 회개할 기회를 얻고도 그 사람들을 받아들여 자기들 곁에서 보호했을 뿐 아니라 그들의 악한 행실에도 가담했습니다. 그래서 나는 이 은혜를 모르는 자들을 다음과 같이 처분하기로 했습니다.",
+        "translation_revision_id": "sha256:7cd0f7b10b00958716648dc7e21c2c265386e08b74c1d39f5ff23f426ed8de76",
+        "work_passage_id": "ConstNicom.16"
+      },
+      "work_location": "16",
+      "work_passage_id": "ConstNicom.16"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:fb6657afaaa4f82b74c872457f4d7474747da40e4ce11350a5666af0b7b3f5ec",
+        "part_links": [
+          [
+            "sha256:d8fffd9cf14e82359b679bf2065d41cef6d32e209fac3465765ca22cfb3b6dbe"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:e82e9e958858abb1ebfbe66a32fdb7424686edbc632db09a56b8a97c97123793"
+        ],
+        "translation_revision_ids": [
+          "sha256:7cb4a2ff13eec4ba6920f0b9654c751c1e3ed62e438f76eef332fec92dab8ad9"
+        ],
+        "work_passage_id": "ConstNicom.17"
+      },
+      "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "콘스탄티누스 1세, 『니코메디아 교회에 보낸 편지』 자체 단락 17, 그리스어 편집 본문, Opitz 1935 (PTA 2022), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.45, https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-17",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-17",
+      "review_records": [
+        {
+          "observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:3d7618bad7c9de20f7b009a1d8055f5157a6446544d2de655e49b92691371bfc",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:fb6657afaaa4f82b74c872457f4d7474747da40e4ce11350a5666af0b7b3f5ec",
+            "source_revision_id": "sha256:e82e9e958858abb1ebfbe66a32fdb7424686edbc632db09a56b8a97c97123793",
+            "translation_revision_id": "sha256:7cb4a2ff13eec4ba6920f0b9654c751c1e3ed62e438f76eef332fec92dab8ad9"
+          },
+          "work_passage_id": "ConstNicom.17"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 4개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-12",
+          "review_id": "sha256:6e95aaa6fa1ed13f2e892c1d0afc2dc175f63669c57b43c00424fb258cfcc328",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:fb6657afaaa4f82b74c872457f4d7474747da40e4ce11350a5666af0b7b3f5ec",
+            "source_revision_id": "sha256:e82e9e958858abb1ebfbe66a32fdb7424686edbc632db09a56b8a97c97123793",
+            "translation_revision_id": "sha256:7cb4a2ff13eec4ba6920f0b9654c751c1e3ed62e438f76eef332fec92dab8ad9"
+          },
+          "work_passage_id": "ConstNicom.17"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3d7618bad7c9de20f7b009a1d8055f5157a6446544d2de655e49b92691371bfc",
+          "sha256:6e95aaa6fa1ed13f2e892c1d0afc2dc175f63669c57b43c00424fb258cfcc328"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.45/constantine-nicomedia-letter/index.html#p-17",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "절 번호는 PTA 부속 문서 41의 1-17절에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "pta-ef861ab3-opitz-de-decretis-doc-41",
+        "edition_label": "Hans-Georg Opitz 편집, Athanasius Werke II (1935), De decretis 부속 문서 41. Patristic Text Archive 2022, ef861ab3",
+        "edition_reference": {
+          "chapter": 41,
+          "edition": "PTA 2022, Opitz 1935",
+          "section": 17,
+          "tei_page_markers": [
+            45
+          ]
+        },
+        "edition_short_label": "Opitz 1935 (PTA 2022)",
+        "editorial_features": [
+          "supplied",
+          "surplus"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "grc",
+        "quotation_markup": [
+          {
+            "kind": "surplus",
+            "refs": [],
+            "text": "καὶ"
+          },
+          {
+            "kind": "supplied",
+            "refs": [],
+            "text": "ἵνα"
+          }
+        ],
+        "rights_id": "constantine-nicomedia-letter-pta-cc-by-sa-4.0",
+        "segments": [
+          {
+            "image_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.17",
+            "legacy_image_url_field": "reading_link_to_digital_text_not_a_print_image",
+            "page_key": "17",
+            "reference_kind": "versioned_digital_edition_chapter",
+            "reference_label": "PTA, 41장 17절",
+            "segment_id": "sha256:d8fffd9cf14e82359b679bf2065d41cef6d32e209fac3465765ca22cfb3b6dbe",
+            "source_kind": "edited_original_language_text",
+            "source_language": "grc",
+            "source_page_url": "https://pta.bbaw.de/text/ef861ab3/urn:cts:pta:pta0022.pta003.pta-grc1:41.17",
+            "text": "ἁρπαγέντας γὰρ αὐτοὺς ἐκέλευσα ὡς πορρωτάτω ἐξορισθῆναι. νῦν ὑμέτερόν ἐστι πρὸς τὸν θεὸν ἐκείνῃ τῇ πίστει βλέπειν, ἣ πάντοτε καὶ γεγενῆσθαι [καὶ] συνέστηκε καὶ εἶναι πρέπει, καὶ διαπράξασθαι οὕτως, ⟨ἵνα⟩ ἐπισκόπους ἁγνούς τε καὶ ὀρθοδόξους καὶ φιλανθρώπους ἔχοντες χαίρωμεν· εἴ τις δὲ ἢ πρὸς μνήμην τῶν λυμεώνων ἐκείνων ἢ πρὸς ἔπαινον ἀπρονοήτως ἐξαφθῆναι τολμήσει, παραχρῆμα τῆς ἰδίας τόλμης διὰ τῆς τοῦ θεράποντος τοῦ θεοῦ τοῦτ’ ἔστιν ἐμοῦ ἐνεργείας ἀνασταλήσεται.",
+            "transmission": "PTA_Greek_edition_without_critical_apparatus"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "grc",
+        "source_language_label": "그리스어 편집 본문",
+        "source_reference_label": "PTA 그리스어 전자판",
+        "source_review_observation": "고정 PTA 전자본문 41장 17개 절의 본문과 구획을 대조했다. 이 전자판은 인쇄판의 이문 장치를 포함하지 않는다.",
+        "source_revision_id": "sha256:e82e9e958858abb1ebfbe66a32fdb7424686edbc632db09a56b8a97c97123793",
+        "source_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "source_xml_fragment_sha256": "9ada5a57524b58d790b12760d455296bed6c75193cfac82d8c5d70926397af1a",
+        "text": "ἁρπαγέντας γὰρ αὐτοὺς ἐκέλευσα ὡς πορρωτάτω ἐξορισθῆναι. νῦν ὑμέτερόν ἐστι πρὸς τὸν θεὸν ἐκείνῃ τῇ πίστει βλέπειν, ἣ πάντοτε καὶ γεγενῆσθαι [καὶ] συνέστηκε καὶ εἶναι πρέπει, καὶ διαπράξασθαι οὕτως, ⟨ἵνα⟩ ἐπισκόπους ἁγνούς τε καὶ ὀρθοδόξους καὶ φιλανθρώπους ἔχοντες χαίρωμεν· εἴ τις δὲ ἢ πρὸς μνήμην τῶν λυμεώνων ἐκείνων ἢ πρὸς ἔπαινον ἀπρονοήτως ἐξαφθῆναι τολμήσει, παραχρῆμα τῆς ἰδίας τόλμης διὰ τῆς τοῦ θεράποντος τοῦ θεοῦ τοῦτ’ ἔστιν ἐμοῦ ἐνεργείας ἀνασταλήσεται.",
+        "transcription_input_path": "data/constantine-nicomedia-letter/source-transcription.json",
+        "transcription_method": "PTA 그리스어 전자판의 41장 본문을 절별로 구분했다. 발신자와 수신자, 끝인사를 본문에 포함했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "60ebc7e70eb247c4cbc96b35c0d04de79149243125b2b32c3438a12ae19d163d",
+        "typographic_policy": "공백과 유니코드를 정규화했다. ⟨ ⟩는 편집자가 보충한 부분이고 [ ]는 편집자가 불필요한 첨가로 본 부분이다.",
+        "upstream_cts_urn": "urn:cts:pta:pta0022.pta003.pta-grc1",
+        "upstream_file_sha256": "5133a0b5069448ed18ec96216884115a723439c3e0150b1cccfb5c46e32e4cb8",
+        "upstream_file_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+        "upstream_work_location": "41.17",
+        "work_passage_id": "ConstNicom.17",
+        "xml_xpath": "/TEI/text/body/div[@type=\"edition\"]/div[@n=\"41\"]/div[@n=\"17\"]"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-12",
+          "method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "황제는 자신을 하나님의 종이라 부르며 두 감독을 기리거나 찬양하는 이들을 직접 제지하겠다고 경고한다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:d8fffd9cf14e82359b679bf2065d41cef6d32e209fac3465765ca22cfb3b6dbe"
+            ],
+            "text": "그들을 붙잡아 되도록 멀리 유배하라고 명령했습니다. 이제 여러분은 예부터 이어져 [또] 지금도 굳게 서 있으며 앞으로도 그래야 할 그 믿음으로 하나님을 바라보아야 합니다. 여러분이 힘써야 할 일은 우리가 순결하고 바른 신앙을 지니고 사람을 사랑하는 감독들을 모시고 기뻐할 수 ⟨있도록⟩ 하는 것입니다. 누구든 경솔하게 주제넘은 열심을 내어 저 파괴자들을 기리거나 찬양하려 들면, 하나님의 종인 나 자신이 즉시 나서서 그 무모한 행동을 제지하겠습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:e82e9e958858abb1ebfbe66a32fdb7424686edbc632db09a56b8a97c97123793"
+        ],
+        "text": "그들을 붙잡아 되도록 멀리 유배하라고 명령했습니다. 이제 여러분은 예부터 이어져 [또] 지금도 굳게 서 있으며 앞으로도 그래야 할 그 믿음으로 하나님을 바라보아야 합니다. 여러분이 힘써야 할 일은 우리가 순결하고 바른 신앙을 지니고 사람을 사랑하는 감독들을 모시고 기뻐할 수 ⟨있도록⟩ 하는 것입니다. 누구든 경솔하게 주제넘은 열심을 내어 저 파괴자들을 기리거나 찬양하려 들면, 하나님의 종인 나 자신이 즉시 나서서 그 무모한 행동을 제지하겠습니다.",
+        "translation_revision_id": "sha256:7cb4a2ff13eec4ba6920f0b9654c751c1e3ed62e438f76eef332fec92dab8ad9",
+        "work_passage_id": "ConstNicom.17"
+      },
+      "work_location": "17",
+      "work_passage_id": "ConstNicom.17"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/constantine-nicomedia-letter/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.45",
+  "rights": {
+    "constantine-nicomedia-letter-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "한국어 번역·메모에 보유 가능한 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "constantine-nicomedia-letter-pta-cc-by-sa-4.0": {
+      "attribution": "Athanasius Alexandrinus, De decretis Nicaenae synodi. Hans-Georg Opitz (ed.), Athanasius Werke II (1935). Annette von Stockhausen, TEI encoding, Patristic Text Archive (2022).",
+      "evidence_url": "https://raw.githubusercontent.com/PatristicTextArchive/pta_data/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0022/pta003/pta0022.pta003.pta-grc1.xml",
+      "license": "CC-BY-SA-4.0",
+      "scope": "PTA 그리스어 전자본문 41.1-41.17. 절 구분과 편집 표지를 보존하고 표제와 본문을 구별했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 41, 1-17절 전문.",
+  "work": {
+    "aliases": [
+      "니코메디아 교회에 보낸 편지",
+      "유세비우스와 테오그니스에 대하여",
+      "니코메디아 서신",
+      "Letter to the Church of Nicomedia"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "constantine-nicomedia-letter-notes-cc-by-sa-4.0",
+    "author": "콘스탄티누스 1세",
+    "author_aliases": [
+      "콘스탄티누스",
+      "콘스탄티누스 대제",
+      "콘스탄틴",
+      "Constantine",
+      "Constantine I",
+      "Constantine the Great"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Opitz 1935 (PTA 2022)",
+    "id": "constantine-nicomedia-letter",
+    "passages": 17,
+    "scope": "PTA 그리스어판 『니케아 공의회의 결정에 관하여』 부속 문서 41, 1-17절 전문.",
+    "source_profile": "prepared_tei",
+    "title": "니코메디아 교회에 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다."
+  }
+}
