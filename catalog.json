@@ -2,9 +2,9 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "didache"
+    "tertullian-marcion-3"
   ],
-  "release_id": "alpha-0.41",
+  "release_id": "alpha-0.42",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -4620,14 +4620,14 @@
       ],
       "chapters": 24,
       "citation_scheme": "chapters",
-      "data_release_id": "alpha-0.38",
+      "data_release_id": "alpha-0.42",
       "edition_short_label": "Kroymann 1906 (CSEL 47)",
-      "fixed_html_path": "releases/alpha-0.38/tertullian-marcion-3/index.html",
+      "fixed_html_path": "releases/alpha-0.42/tertullian-marcion-3/index.html",
       "html_path": "works/tertullian-marcion-3/index.html",
       "id": "tertullian-marcion-3",
-      "json_path": "releases/alpha-0.38/tertullian-marcion-3/passages.json",
-      "json_sha256": "ce55b273d5273d4e82ab1fb0f12eb4034599445ed9a2c02f590df8a3e47b6852",
-      "jsonl_path": "releases/alpha-0.38/tertullian-marcion-3/passages.jsonl",
+      "json_path": "releases/alpha-0.42/tertullian-marcion-3/passages.json",
+      "json_sha256": "8a4fc5a7458da8d24539b46613a7146c74fbf3cd74be007ac95cf279f81b1030",
+      "jsonl_path": "releases/alpha-0.42/tertullian-marcion-3/passages.jsonl",
       "passages": 24,
       "scope": "Kroymann 1906, CSEL 47의 마르키온 반박 3권 1-24장. 전체 5권 가운데 3권이다. 고정 전자 원문을 377-422쪽 인쇄면과 대조해 교정.",
       "source_languages": [

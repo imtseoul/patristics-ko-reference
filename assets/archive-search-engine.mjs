@@ -1,6 +1,6 @@
 import index from './archive-search-index.mjs?v=1fbcbe54d13f';
 import {parseScriptureQuery,scriptureIntersects} from './scripture-search.mjs?v=c9426c091243';
-import {passageSearchText,textMatches,workReference,referenceMatches} from './archive-search-core.mjs?v=d02e3b53d14b';
+import {passageSearchText,textMatches,workReference,referenceMatches} from './archive-search-core.mjs?v=dc79bd103d00';
 const works=new Map(index.works.map(work=>[work.id,work]));
 const loaded=new Map(),attempts=new Map();
 let scripture,scriptureAttempts=0;
