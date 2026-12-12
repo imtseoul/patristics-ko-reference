@@ -2,9 +2,12 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "tertullian-marcion-3"
+    "athanasius-de-decretis",
+    "tertullian-baptism",
+    "tertullian-praxeas",
+    "tertullian-prayer"
   ],
-  "release_id": "alpha-0.42",
+  "release_id": "alpha-0.43",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -4754,6 +4757,167 @@
       "title": "변증",
       "title_is_unambiguous": true,
       "translation_method": "Glover 1931의 라틴어 본문에서 직접 한국어로 AI 번역. 고정 전자 원문을 2-226쪽 인쇄면과 두 AI가 따로 대조하고 세 번째 AI가 판정해 교정. 1030개 의미 구간의 전체 대응을 자체 점검."
+    },
+    {
+      "aliases": [
+        "프락세아스 반박",
+        "프락세아스 논박",
+        "프락세아스에 대한 반박",
+        "프락세아스에 대하여",
+        "Adversus Praxean",
+        "Aduersus Praxean",
+        "Against Praxeas"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "tertullian-praxeas-notes-cc-by-sa-4.0",
+      "author": "테르툴리아누스",
+      "author_aliases": [
+        "테르툴리아누스",
+        "터툴리안",
+        "테르툴리안",
+        "Tertullian",
+        "Tertullianus",
+        "Quintus Septimius Florens Tertullianus"
+      ],
+      "chapters": 31,
+      "citation_scheme": "chapters",
+      "data_release_id": "alpha-0.43",
+      "edition_short_label": "Kroymann 1906, CSEL 47",
+      "fixed_html_path": "releases/alpha-0.43/tertullian-praxeas/index.html",
+      "html_path": "works/tertullian-praxeas/index.html",
+      "id": "tertullian-praxeas",
+      "json_path": "releases/alpha-0.43/tertullian-praxeas/passages.json",
+      "json_sha256": "1fc22305874abcf68a4954517c2969a653c9c6084f04aea2c52c88b44040c8c1",
+      "jsonl_path": "releases/alpha-0.43/tertullian-praxeas/passages.jsonl",
+      "passages": 31,
+      "scope": "Kroymann 1906, CSEL 47, 227-289쪽. 1-31장 전문.",
+      "source_languages": [
+        "lat"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "프락세아스 반박",
+      "title_is_unambiguous": true,
+      "translation_method": "고정 라틴어 전자본문에서 직접 한국어로 AI 번역. 인쇄면의 표제와 본문 및 편집자 주석을 구별하고 의미 구간을 연결했다."
+    },
+    {
+      "aliases": [
+        "니케아 공의회의 결정에 관하여",
+        "니케아 공의회 결정에 관하여",
+        "니케아 공의회의 결정에 대하여",
+        "니케아 공의회 결정론",
+        "De decretis",
+        "De decretis Nicaenae synodi",
+        "On the Decrees of the Council of Nicaea",
+        "Defence of the Nicene Definition"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "athanasius-de-decretis-notes-cc-by-sa-4.0",
+      "author": "아타나시우스",
+      "author_aliases": [
+        "아타나시우스",
+        "아타나시오스",
+        "알렉산드리아의 아타나시우스",
+        "Athanasius",
+        "Athanasius of Alexandria",
+        "Athanasius Alexandrinus"
+      ],
+      "chapters": 32,
+      "citation_scheme": "chapters_sections",
+      "data_release_id": "alpha-0.43",
+      "edition_short_label": "Opitz 1935 (PTA 2022)",
+      "fixed_html_path": "releases/alpha-0.43/athanasius-de-decretis/index.html",
+      "html_path": "works/athanasius-de-decretis/index.html",
+      "id": "athanasius-de-decretis",
+      "json_path": "releases/alpha-0.43/athanasius-de-decretis/passages.json",
+      "json_sha256": "0adb68c6d55d4a2ebd2c04c5b4452f582209c3d2c4cd655dd995ade411f1aeb7",
+      "jsonl_path": "releases/alpha-0.43/athanasius-de-decretis/passages.jsonl",
+      "passages": 166,
+      "scope": "PTA 그리스어 전자판의 논고 1-32장 166절 전문. 33-42장의 부속 문서는 제외한다. 유세비우스가 자기 교회에 보낸 서신은 별도 문헌으로 읽을 수 있다.",
+      "source_languages": [
+        "grc"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "니케아 공의회의 결정에 관하여",
+      "title_is_unambiguous": true,
+      "translation_method": "Opitz판에 따른 PTA 그리스어 전자본문에서 직접 한국어로 AI 번역. 장절 안의 의미 구간을 대응시키고 인용과 편집자 보충을 구별했다."
+    },
+    {
+      "aliases": [
+        "세례에 관하여",
+        "세례론",
+        "세례에 대하여",
+        "De baptismo",
+        "On Baptism"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "tertullian-baptism-notes-cc-by-sa-4.0",
+      "author": "테르툴리아누스",
+      "author_aliases": [
+        "테르툴리아누스",
+        "터툴리안",
+        "테르툴리안",
+        "Tertullian",
+        "Tertullianus",
+        "Quintus Septimius Florens Tertullianus"
+      ],
+      "chapters": 20,
+      "citation_scheme": "chapters",
+      "data_release_id": "alpha-0.43",
+      "edition_short_label": "Reifferscheid·Wissowa 1890 (CSEL 20)",
+      "fixed_html_path": "releases/alpha-0.43/tertullian-baptism/index.html",
+      "html_path": "works/tertullian-baptism/index.html",
+      "id": "tertullian-baptism",
+      "json_path": "releases/alpha-0.43/tertullian-baptism/passages.json",
+      "json_sha256": "a49c1b8933d0ae10de03ee026ce25268c6552d08a43ca0f8687efc9fd913a35b",
+      "jsonl_path": "releases/alpha-0.43/tertullian-baptism/passages.jsonl",
+      "passages": 20,
+      "scope": "Reifferscheid·Wissowa 1890 (CSEL 20), 201-218쪽. 1-20장 전문.",
+      "source_languages": [
+        "lat"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "세례에 관하여",
+      "title_is_unambiguous": true,
+      "translation_method": "고정 라틴어 전자본문에서 직접 한국어로 AI 번역. 인쇄면의 표제와 본문 및 편집자 주석을 구별하고 의미 구간을 연결했다."
+    },
+    {
+      "aliases": [
+        "기도에 관하여",
+        "기도론",
+        "기도에 대하여",
+        "De oratione",
+        "On Prayer"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "tertullian-prayer-notes-cc-by-sa-4.0",
+      "author": "테르툴리아누스",
+      "author_aliases": [
+        "테르툴리아누스",
+        "터툴리안",
+        "테르툴리안",
+        "Tertullian",
+        "Tertullianus",
+        "Quintus Septimius Florens Tertullianus"
+      ],
+      "chapters": 29,
+      "citation_scheme": "chapters",
+      "data_release_id": "alpha-0.43",
+      "edition_short_label": "Reifferscheid and Wissowa 1890, CSEL 20",
+      "fixed_html_path": "releases/alpha-0.43/tertullian-prayer/index.html",
+      "html_path": "works/tertullian-prayer/index.html",
+      "id": "tertullian-prayer",
+      "json_path": "releases/alpha-0.43/tertullian-prayer/passages.json",
+      "json_sha256": "c5124f3cac67a1d2fe197957c0a3ead936945b1bf8a35270682af0f709f83ff4",
+      "jsonl_path": "releases/alpha-0.43/tertullian-prayer/passages.jsonl",
+      "passages": 29,
+      "scope": "Reifferscheid and Wissowa 1890, CSEL 20, 180-200쪽. 1-29장 전문.",
+      "source_languages": [
+        "lat"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "기도에 관하여",
+      "title_is_unambiguous": true,
+      "translation_method": "고정 라틴어 전자본문에서 직접 한국어로 AI 번역. 인쇄면의 표제와 본문 및 편집자 주석을 구별하고 의미 구간을 연결했다."
     }
   ]
 }

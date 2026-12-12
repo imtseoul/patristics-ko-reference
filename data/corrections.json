@@ -109352,5 +109352,2009 @@
     ],
     "location": "50.10",
     "work_id": "tertullian-apology"
+  },
+  {
+    "corrections": [
+      {
+        "after": "natum, ipsum passum; denique ipsum esse Iesum Christum.",
+        "before": "natum, ipsum passum; denique ipsum esse legum Christum.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n269/mode/1up",
+        "image_sha256": "39ac7583cc01c6d2e542672581dd51093f00850b59ab7ca0445ccab57ff49178",
+        "patch_id": "tertullian-praxeas-1-001",
+        "printed_page": 227,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "1"
+      },
+      {
+        "after": "excidit sibi coluber, quia Iesum Christum post baptisma",
+        "before": "excidit sibi coluber, quia legum Christum post baptisma",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n269/mode/1up",
+        "image_sha256": "39ac7583cc01c6d2e542672581dd51093f00850b59ab7ca0445ccab57ff49178",
+        "patch_id": "tertullian-praxeas-1-002",
+        "printed_page": 227,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "1"
+      },
+      {
+        "after": "super te, - utique pater - ut",
+        "before": "super te,- utique pater-ut",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n269/mode/1up",
+        "image_sha256": "39ac7583cc01c6d2e542672581dd51093f00850b59ab7ca0445ccab57ff49178",
+        "patch_id": "tertullian-praxeas-1-010",
+        "printed_page": 227,
+        "reason": "14행의 삽입구 utique pater 양쪽 줄표와 본문을 분리한다.",
+        "work_location": "1"
+      },
+      {
+        "after": "‘uiderit Matheus",
+        "before": "(uiderit Matheus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n269/mode/1up",
+        "image_sha256": "39ac7583cc01c6d2e542672581dd51093f00850b59ab7ca0445ccab57ff49178",
+        "patch_id": "tertullian-praxeas-1-011",
+        "printed_page": 227,
+        "reason": "16행의 기호는 문장 끝 dignarer와 짝을 이루는 여는 인용부호다.",
+        "work_location": "1"
+      },
+      {
+        "after": "<homo>",
+        "before": "(homo)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n270/mode/1up",
+        "image_sha256": "3ac542d115dcc82f9d402d603935af440adf6f3eca088454e2f6302fa2857595",
+        "patch_id": "tertullian-praxeas-1-012",
+        "printed_page": 228,
+        "reason": "1행의 homo는 꺾쇠 안에 있으며 교감주도 Eng의 보충으로 표시한다.",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "cognominatum Iesum Christum; hunc passum, hunc mortuum",
+        "before": "cognominatum legum Christum; hunc passum, hunc mortuum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n271/mode/1up",
+        "image_sha256": "6507b94bb1a8326b154eeeb0033ec3288464fbdc5d4859c6fb0278845deb78db",
+        "patch_id": "tertullian-praxeas-2-003",
+        "printed_page": 229,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "2"
+      },
+      {
+        "after": "<qui>",
+        "before": "(qui)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n272/mode/1up",
+        "image_sha256": "3678196341142081560dc3ceecfe67745240c62804120a71252914a0e7cd3534",
+        "patch_id": "tertullian-praxeas-2-013",
+        "printed_page": 230,
+        "reason": "5행에서 qui는 꺾쇠 안에 있고 교감주에 qui addidi가 있다.",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘monarchiam’, inquiunt, ‘tenemus,’",
+        "before": "’monarchiam’, inquiunt, ’tenemus,’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n272/mode/1up",
+        "image_sha256": "3678196341142081560dc3ceecfe67745240c62804120a71252914a0e7cd3534",
+        "patch_id": "tertullian-praxeas-3-014",
+        "printed_page": 230,
+        "reason": "19행 두 발화에서 인용을 여는 부호와 닫는 부호를 구분한다.",
+        "work_location": "3"
+      },
+      {
+        "after": "<alienorum> a substantia patris?",
+        "before": "(alienorum) a substantia.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n273/mode/1up",
+        "image_sha256": "b390d9fe1401820b951b734ce3b01887167e9abcd5945f2ab7ec0277a9b0de87",
+        "patch_id": "tertullian-praxeas-3-015",
+        "printed_page": 231,
+        "reason": "19-20행에서 alienorum은 꺾쇠 보충이고, 행 끝 substan-과 다음 행 tia는 한 단어다. 의문문은 patris?에서 끝난다.",
+        "work_location": "3"
+      },
+      {
+        "after": "membra",
+        "before": "tia patris? membra",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n273/mode/1up",
+        "image_sha256": "b390d9fe1401820b951b734ce3b01887167e9abcd5945f2ab7ec0277a9b0de87",
+        "patch_id": "tertullian-praxeas-3-016",
+        "printed_page": 231,
+        "reason": "20행의 tia는 앞 행 substan-에 이어지며 patris?까지가 앞 의문문이다. 다음 의문문은 membra로 시작한다.",
+        "work_location": "3"
+      },
+      {
+        "after": "† tunc male",
+        "before": "t tunc male",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n273/mode/1up",
+        "image_sha256": "b390d9fe1401820b951b734ce3b01887167e9abcd5945f2ab7ec0277a9b0de87",
+        "patch_id": "tertullian-praxeas-3-017",
+        "printed_page": 231,
+        "reason": "26행의 tunc 직전 기호는 본문 판독에 문제가 있음을 나타내는 십자표다.",
+        "work_location": "3"
+      }
+    ],
+    "location": "3",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<de>puto",
+        "before": "(de)puto",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n274/mode/1up",
+        "image_sha256": "9ce099eae15b528c14d4cd3a18403b4a6ed421216362f067f325f9d0f458e31e",
+        "patch_id": "tertullian-praxeas-4-018",
+        "printed_page": 232,
+        "reason": "6행의 de는 꺾쇠 보충이다. 교감주에는 deputo scripsi와 puto PMF가 있다.",
+        "work_location": "4"
+      },
+      {
+        "after": "deus uoluit. adeo",
+        "before": "deus uoluit adeo",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n274/mode/1up",
+        "image_sha256": "9ce099eae15b528c14d4cd3a18403b4a6ed421216362f067f325f9d0f458e31e",
+        "patch_id": "tertullian-praxeas-4-019",
+        "printed_page": 232,
+        "reason": "9행에서 uoluit 뒤에 마침표가 있다.",
+        "work_location": "4"
+      },
+      {
+        "after": "<si> filium",
+        "before": "(si) filium",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n274/mode/1up",
+        "image_sha256": "9ce099eae15b528c14d4cd3a18403b4a6ed421216362f067f325f9d0f458e31e",
+        "patch_id": "tertullian-praxeas-4-020",
+        "printed_page": 232,
+        "reason": "22행은 꺾쇠 안에 si를 보충한다.",
+        "work_location": "4"
+      },
+      {
+        "after": "patri constat. hoc",
+        "before": "patri constat hoc",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n274/mode/1up",
+        "image_sha256": "9ce099eae15b528c14d4cd3a18403b4a6ed421216362f067f325f9d0f458e31e",
+        "patch_id": "tertullian-praxeas-4-021",
+        "printed_page": 232,
+        "reason": "23행에서 constat 뒤에 마침표가 있다.",
+        "work_location": "4"
+      },
+      {
+        "after": "<et cui subiecit>",
+        "before": "(et cui subiecit)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n274/mode/1up",
+        "image_sha256": "9ce099eae15b528c14d4cd3a18403b4a6ed421216362f067f325f9d0f458e31e",
+        "patch_id": "tertullian-praxeas-4-022",
+        "printed_page": 232,
+        "reason": "27행에서 세 단어가 하나의 꺾쇠 보충으로 표시된다.",
+        "work_location": "4"
+      }
+    ],
+    "location": "4",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "et † ratio",
+        "before": "et t ratio",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n275/mode/1up",
+        "image_sha256": "e4548d80fd452d0bc41677fe7859f2cd7b37aa72541fb0568747ceaa2fa07d67",
+        "patch_id": "tertullian-praxeas-5-023",
+        "printed_page": 233,
+        "reason": "11행에서 ratio 앞의 기호는 십자표다.",
+        "work_location": "5"
+      },
+      {
+        "after": "<sermone,>",
+        "before": "(sermone,)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n275/mode/1up",
+        "image_sha256": "e4548d80fd452d0bc41677fe7859f2cd7b37aa72541fb0568747ceaa2fa07d67",
+        "patch_id": "tertullian-praxeas-5-024",
+        "printed_page": 233,
+        "reason": "23행에 쉼표까지 꺾쇠로 묶였으며 교감주에 sermone addidi가 있다.",
+        "work_location": "5"
+      },
+      {
+        "after": "<o>ratio",
+        "before": "(o)ratio",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n276/mode/1up",
+        "image_sha256": "5eb4de5b2cf7a2fbad925cb1667c5ad14d827db4e9a160919583ac8bf1681676",
+        "patch_id": "tertullian-praxeas-5-025",
+        "printed_page": 234,
+        "reason": "7행의 o는 꺾쇠 안에 있고 교감주는 oratio와 사본의 ratio를 구분한다.",
+        "work_location": "5"
+      },
+      {
+        "after": "qua cum",
+        "before": "qua cum.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n276/mode/1up",
+        "image_sha256": "5eb4de5b2cf7a2fbad925cb1667c5ad14d827db4e9a160919583ac8bf1681676",
+        "patch_id": "tertullian-praxeas-5-026",
+        "printed_page": 234,
+        "reason": "9행에서는 qua cum eo cogitans가 마침표 없이 이어진다.",
+        "work_location": "5"
+      }
+    ],
+    "location": "5",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<in> ipsa operatione",
+        "before": "(in) ipsa operatione",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n276/mode/1up",
+        "image_sha256": "5eb4de5b2cf7a2fbad925cb1667c5ad14d827db4e9a160919583ac8bf1681676",
+        "patch_id": "tertullian-praxeas-6-027",
+        "printed_page": 234,
+        "reason": "26행에서 전치사 in은 꺾쇠 보충이다.",
+        "work_location": "6"
+      },
+      {
+        "after": "<socias,>",
+        "before": "(socias,)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n277/mode/1up",
+        "image_sha256": "996b335d894dfea3d48b936bc33702bf6efcf1c03d54b9edef67d595af9f100d",
+        "patch_id": "tertullian-praxeas-6-028",
+        "printed_page": 235,
+        "reason": "9행의 socias와 쉼표가 꺾쇠 안에 있다. 교감주에서도 보충을 명시한다.",
+        "work_location": "6"
+      }
+    ],
+    "location": "6",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<inquit,>",
+        "before": "(inquit,)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n277/mode/1up",
+        "image_sha256": "996b335d894dfea3d48b936bc33702bf6efcf1c03d54b9edef67d595af9f100d",
+        "patch_id": "tertullian-praxeas-7-029",
+        "printed_page": 235,
+        "reason": "25행의 inquit와 쉼표가 꺾쇠 안에 있고 교감주에 inquit addidi가 있다.",
+        "work_location": "7"
+      },
+      {
+        "after": "<ne> ut res",
+        "before": "(ne) ut res",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n278/mode/1up",
+        "image_sha256": "77656bf6e79fda9687a41aeced707bd5585c9b72db736c99843faf6b4ee6e6a0",
+        "patch_id": "tertullian-praxeas-7-030",
+        "printed_page": 236,
+        "reason": "18행에서 ne는 꺾쇠로 표시되며 교감주에 ne addidi가 있다.",
+        "work_location": "7"
+      },
+      {
+        "after": "<aut> quale",
+        "before": "(aut). quale",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n279/mode/1up",
+        "image_sha256": "c29019f4ffd92454f20f0e5b62f8b70ef32ad711ee5c507a6cca3d3a313be584",
+        "patch_id": "tertullian-praxeas-7-031",
+        "printed_page": 237,
+        "reason": "1행의 aut는 꺾쇠 보충이다. 닫는 꺾쇠 옆 작은 흔적은 마침표 기준선 위에 있고 quale과 한 문장으로 이어진다.",
+        "work_location": "7"
+      },
+      {
+        "after": "inane est. <si> uacua",
+        "before": "inane est (si) uacua",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n279/mode/1up",
+        "image_sha256": "c29019f4ffd92454f20f0e5b62f8b70ef32ad711ee5c507a6cca3d3a313be584",
+        "patch_id": "tertullian-praxeas-7-032",
+        "printed_page": 237,
+        "reason": "5행에서 est 뒤에 마침표가 있고, 뒤의 si는 꺾쇠 보충이다. 교감주에도 si addidi가 있다.",
+        "work_location": "7"
+      },
+      {
+        "after": "defendo.",
+        "before": "defendo. -",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n279/mode/1up",
+        "image_sha256": "c29019f4ffd92454f20f0e5b62f8b70ef32ad711ee5c507a6cca3d3a313be584",
+        "patch_id": "tertullian-praxeas-7-033",
+        "printed_page": 237,
+        "reason": "18행 마지막 단어인 defendo 뒤에는 마침표만 있으며 그 뒤의 작은 점은 가로 줄표가 아니다.",
+        "work_location": "7"
+      }
+    ],
+    "location": "7",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "longe ab",
+        "before": "longe ab .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n280/mode/1up",
+        "image_sha256": "853a559f312a375aa707ba7edc59802e5fda29dfad005466ef7d7c34136f5812",
+        "patch_id": "tertullian-praxeas-8-034",
+        "printed_page": 238,
+        "reason": "3-4행의 ab eo가 이어진다. 4행 왼쪽 바깥의 점은 본문에 속하지 않는다.",
+        "work_location": "8"
+      }
+    ],
+    "location": "8",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<alii.>",
+        "before": "(alii.)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n281/mode/1up",
+        "image_sha256": "71d74a9da8efa0c503858d2142822a60e1c2ddacd04bfed39c35fbf25eb4dcd0",
+        "patch_id": "tertullian-praxeas-9-035",
+        "printed_page": 239,
+        "reason": "24행에서 alii.를 꺾쇠로 묶었다. 교감주에서 편집자가 보충했다고 밝힌다.",
+        "work_location": "9"
+      },
+      {
+        "after": "<alius>",
+        "before": "(alius)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n282/mode/1up",
+        "image_sha256": "f99411b382ce4931439f1e9ea4ee59b197167035a03f54a420c6cff1e9894eea",
+        "patch_id": "tertullian-praxeas-9-036",
+        "printed_page": 240,
+        "reason": "11행의 두 번째 alius가 편집자 보충임을 꺾쇠와 교감주가 표시한다.",
+        "work_location": "9"
+      }
+    ],
+    "location": "9",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<ut>",
+        "before": "(ut)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n282/mode/1up",
+        "image_sha256": "f99411b382ce4931439f1e9ea4ee59b197167035a03f54a420c6cff1e9894eea",
+        "patch_id": "tertullian-praxeas-10-037",
+        "printed_page": 240,
+        "reason": "16행 꺾쇠와 교감주에 Eng의 보충으로 표시되어 있다.",
+        "work_location": "10"
+      },
+      {
+        "after": "‘ipse se’, inquiunt, ‘filium sibi fecit’.",
+        "before": "(ipse se\\\\ inquiunt, filium sibi fecit’.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n282/mode/1up",
+        "image_sha256": "f99411b382ce4931439f1e9ea4ee59b197167035a03f54a420c6cff1e9894eea",
+        "patch_id": "tertullian-praxeas-10-038",
+        "printed_page": 240,
+        "reason": "18-19행에서 문장 중간의 발화 동사를 사이에 두고 두 인용부를 나눈다.",
+        "work_location": "10"
+      },
+      {
+        "after": "et pater non sit,",
+        "before": "et pater non sit.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n283/mode/1up",
+        "image_sha256": "1ad08f6bdf8520963c9f79e4badd61cdb128331bfbd05a9cbef4a9251ea56281",
+        "patch_id": "tertullian-praxeas-10-039",
+        "printed_page": 241,
+        "reason": "18행 sit 뒤에는 쉼표의 아래 획이 남아 있다.",
+        "work_location": "10"
+      },
+      {
+        "after": "non erit, ***. sic",
+        "before": "non erit,*** sic",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n283/mode/1up",
+        "image_sha256": "1ad08f6bdf8520963c9f79e4badd61cdb128331bfbd05a9cbef4a9251ea56281",
+        "patch_id": "tertullian-praxeas-10-040",
+        "printed_page": 241,
+        "reason": "20행에 별표 세 개를 두고 마침표를 찍었다. 교감주에는 결락 표시가 있다.",
+        "work_location": "10"
+      },
+      {
+        "after": "‘ergo’, inquiunt, ‘difficile",
+        "before": "(ergo>, inquiunt, (difficile",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n283/mode/1up",
+        "image_sha256": "1ad08f6bdf8520963c9f79e4badd61cdb128331bfbd05a9cbef4a9251ea56281",
+        "patch_id": "tertullian-praxeas-10-041",
+        "printed_page": 241,
+        "reason": "24-25행에는 꺾쇠나 괄호가 아닌 두 발화 인용부의 따옴표가 있다.",
+        "work_location": "10"
+      },
+      {
+        "after": "sententia utamur,",
+        "before": "sententia utamur.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n283/mode/1up",
+        "image_sha256": "1ad08f6bdf8520963c9f79e4badd61cdb128331bfbd05a9cbef4a9251ea56281",
+        "patch_id": "tertullian-praxeas-10-042",
+        "printed_page": 241,
+        "reason": "29행의 utamur 뒤는 쉼표다.",
+        "work_location": "10"
+      },
+      {
+        "after": "<quo>que",
+        "before": "(quo)que",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n284/mode/1up",
+        "image_sha256": "80f47727bf98ef703a5e019addd562b0aa2b1559f78ac1cfb3bc53c1e167c20f",
+        "patch_id": "tertullian-praxeas-10-043",
+        "printed_page": 242,
+        "reason": "2행의 quo는 편집자가 꺾쇠로 표시한 보충이다.",
+        "work_location": "10"
+      }
+    ],
+    "location": "10",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "porro qui eundem patrem dicis et filium, eundem et protulisse ex semetipso",
+        "before": "porro » semetipso",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n284/mode/1up",
+        "image_sha256": "80f47727bf98ef703a5e019addd562b0aa2b1559f78ac1cfb3bc53c1e167c20f",
+        "patch_id": "tertullian-praxeas-11-044",
+        "printed_page": 242,
+        "reason": "19행 끝 porro와 21행 첫 단어 semetipso 사이에서 전자본문이 누락한 20행 전체를 복원한다.",
+        "work_location": "11"
+      },
+      {
+        "after": "‘eructuauit me cor meum sermonem optimum’,",
+        "before": "’eructuauit me cor meum sermonem optimum\\\\",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n285/mode/1up",
+        "image_sha256": "95cfeee220bd66f9495e3428781808ec85540c4b3d2d9e1f33530e499d23fd34",
+        "patch_id": "tertullian-praxeas-11-045",
+        "printed_page": 243,
+        "reason": "3행의 인용부 양끝과 쉼표가 인쇄면에 있다.",
+        "work_location": "11"
+      },
+      {
+        "after": "‘dominus dixit ad se",
+        "before": "’dominus dixit ad se",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n285/mode/1up",
+        "image_sha256": "95cfeee220bd66f9495e3428781808ec85540c4b3d2d9e1f33530e499d23fd34",
+        "patch_id": "tertullian-praxeas-11-046",
+        "printed_page": 243,
+        "reason": "8행의 인용 시작 기호를 여는따옴표로 돌린다.",
+        "work_location": "11"
+      },
+      {
+        "after": "‘ante luciferum generaui me’; et: ‘dominus condidi me initium uiarum in opera mea, ante omnes autem colles generaui me’,",
+        "before": "’ante luciferum generaui me’; et: ’dominus condidi me initium uiarum in opera mea, ante omnes autem colles generaui me),",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n285/mode/1up",
+        "image_sha256": "95cfeee220bd66f9495e3428781808ec85540c4b3d2d9e1f33530e499d23fd34",
+        "patch_id": "tertullian-praxeas-11-047",
+        "printed_page": 243,
+        "reason": "10-11행의 두 인용을 구분하고 me 뒤의 닫는따옴표를 복원한다.",
+        "work_location": "11"
+      },
+      {
+        "after": "dilectus meus,",
+        "before": "dilectus me us.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n286/mode/1up",
+        "image_sha256": "26c0b351dc6f2efaba2fa9b92c327559c0104685fb70d947e238f1a4bab53742",
+        "patch_id": "tertullian-praxeas-11-048",
+        "printed_page": 244,
+        "reason": "1행의 자간을 띄운 meus를 한 단어로 연결한다. 뒤에는 쉼표의 아래 획이 보인다.",
+        "work_location": "11"
+      },
+      {
+        "after": "<qui>",
+        "before": "(qui)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n286/mode/1up",
+        "image_sha256": "26c0b351dc6f2efaba2fa9b92c327559c0104685fb70d947e238f1a4bab53742",
+        "patch_id": "tertullian-praxeas-11-049",
+        "printed_page": 244,
+        "reason": "13행의 꺾쇠와 교감주는 Oehler의 보충을 표시한다.",
+        "work_location": "11"
+      },
+      {
+        "after": "adnuntiauimus de illo: sicut puerulus, sicut",
+        "before": "ad nuntiauimus de illo: sicut puerulus. sicut",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n286/mode/1up",
+        "image_sha256": "26c0b351dc6f2efaba2fa9b92c327559c0104685fb70d947e238f1a4bab53742",
+        "patch_id": "tertullian-praxeas-11-050",
+        "printed_page": 244,
+        "reason": "22행 첫 단어 adnuntiauimus를 붙이고 puerulus 뒤의 쉼표를 복원한다.",
+        "work_location": "11"
+      },
+      {
+        "after": "capitulis <sunt> plenam",
+        "before": "capitulis(sunt)plenam",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n286/mode/1up",
+        "image_sha256": "26c0b351dc6f2efaba2fa9b92c327559c0104685fb70d947e238f1a4bab53742",
+        "patch_id": "tertullian-praxeas-11-051",
+        "printed_page": 244,
+        "reason": "25행의 꺾쇠와 교감주는 sunt가 편집자의 보충임을 나타낸다.",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘faciam hominem",
+        "before": "’faciam hominem",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n287/mode/1up",
+        "image_sha256": "e26fbe6ad3cd660f5bb1104ed8d8f9c7359e14e6d037b44b98cf90e4451be961",
+        "patch_id": "tertullian-praxeas-12-052",
+        "printed_page": 245,
+        "reason": "12행에서 여는따옴표로 발화를 시작한다.",
+        "work_location": "12"
+      },
+      {
+        "after": "‘faciamus’ et ‘nostram’ et ‘nobis.’",
+        "before": "’faciamus’ et ’nostram’ et ’nobis.1",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n287/mode/1up",
+        "image_sha256": "e26fbe6ad3cd660f5bb1104ed8d8f9c7359e14e6d037b44b98cf90e4451be961",
+        "patch_id": "tertullian-praxeas-12-053",
+        "printed_page": 245,
+        "reason": "21행에 인용어 세 개가 있고 nobis. 뒤에는 숫자가 아닌 닫는따옴표가 있다.",
+        "work_location": "12"
+      },
+      {
+        "after": "<et fecit>",
+        "before": "(et fecit)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n287/mode/1up",
+        "image_sha256": "e26fbe6ad3cd660f5bb1104ed8d8f9c7359e14e6d037b44b98cf90e4451be961",
+        "patch_id": "tertullian-praxeas-12-054",
+        "printed_page": 245,
+        "reason": "26행 꺾쇠와 교감주가 Pamelius의 보충을 표시한다.",
+        "work_location": "12"
+      },
+      {
+        "after": "‘suam,’",
+        "before": "(suam,)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n288/mode/1up",
+        "image_sha256": "d76367122e11b90c7757403a27fecbb0e7440dba798c6d67945ac06420caf53f",
+        "patch_id": "tertullian-praxeas-12-055",
+        "printed_page": 246,
+        "reason": "1행의 suam,은 편집자 보충이 아닌 인용어다.",
+        "work_location": "12"
+      },
+      {
+        "after": "<et>",
+        "before": "(et)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n288/mode/1up",
+        "image_sha256": "d76367122e11b90c7757403a27fecbb0e7440dba798c6d67945ac06420caf53f",
+        "patch_id": "tertullian-praxeas-12-056",
+        "printed_page": 246,
+        "reason": "16행의 꺾쇠와 교감주에 편집자 보충이 표시되어 있다.",
+        "work_location": "12"
+      },
+      {
+        "after": "<etsi>",
+        "before": "(etsi)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n288/mode/1up",
+        "image_sha256": "d76367122e11b90c7757403a27fecbb0e7440dba798c6d67945ac06420caf53f",
+        "patch_id": "tertullian-praxeas-12-057",
+        "printed_page": 246,
+        "reason": "20행의 꺾쇠와 교감주에 Rig의 보충이 표시되어 있다.",
+        "work_location": "12"
+      },
+      {
+        "after": "<cui>",
+        "before": "(cui)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n288/mode/1up",
+        "image_sha256": "d76367122e11b90c7757403a27fecbb0e7440dba798c6d67945ac06420caf53f",
+        "patch_id": "tertullian-praxeas-12-058",
+        "printed_page": 246,
+        "reason": "24행의 꺾쇠와 교감주에 편집자 보충이 표시되어 있다.",
+        "work_location": "12"
+      }
+    ],
+    "location": "12",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Seboin",
+        "before": "Se bo in",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n289/mode/1up",
+        "image_sha256": "49c880d35e64823998cd0a619d8ea26ce9535b2094ba0368b895d03c4be1699f",
+        "patch_id": "tertullian-praxeas-13-059",
+        "printed_page": 247,
+        "reason": "7행에 흩어져 인식된 Seboin을 한 단어로 붙였다.",
+        "work_location": "13"
+      },
+      {
+        "after": "‘deus in te’ et ‘tu deus’",
+        "before": "’deus in te’ et (tu deus’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n289/mode/1up",
+        "image_sha256": "49c880d35e64823998cd0a619d8ea26ce9535b2094ba0368b895d03c4be1699f",
+        "patch_id": "tertullian-praxeas-13-060",
+        "printed_page": 247,
+        "reason": "11행의 두 인용구를 여는 따옴표를 복원했다.",
+        "work_location": "13"
+      },
+      {
+        "after": "<et>",
+        "before": "(et)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n289/mode/1up",
+        "image_sha256": "49c880d35e64823998cd0a619d8ea26ce9535b2094ba0368b895d03c4be1699f",
+        "patch_id": "tertullian-praxeas-13-061",
+        "printed_page": 247,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "13"
+      },
+      {
+        "after": "‘brachium’ enim ‘tuum’, non <‘domini’>",
+        "before": "’brachium’ enim ’tuum’, non ’domini’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n289/mode/1up",
+        "image_sha256": "49c880d35e64823998cd0a619d8ea26ce9535b2094ba0368b895d03c4be1699f",
+        "patch_id": "tertullian-praxeas-13-062",
+        "printed_page": 247,
+        "reason": "19행에서 세 인용구의 따옴표와 편집자가 보충한 domini의 꺾쇠를 복원했다.",
+        "work_location": "13"
+      },
+      {
+        "after": "ex illis es,",
+        "before": "ex illis ea,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n290/mode/1up",
+        "image_sha256": "ecadeb5428ac4cce957780c96f66186f9458582b9a50d8c5c40fc6d80a39c8a8",
+        "patch_id": "tertullian-praxeas-13-063",
+        "printed_page": 248,
+        "reason": "3행은 2인칭 동사 es로 읽힌다.",
+        "work_location": "13"
+      },
+      {
+        "after": "contulisse. ‘ergo’, inquis, ‘prouocabo",
+        "before": "contulisse, ’ergo’, inquis, ’prouocabo",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n290/mode/1up",
+        "image_sha256": "ecadeb5428ac4cce957780c96f66186f9458582b9a50d8c5c40fc6d80a39c8a8",
+        "patch_id": "tertullian-praxeas-13-064",
+        "printed_page": 248,
+        "reason": "9-10행의 마침표와 인용구 시작을 복원했다.",
+        "work_location": "13"
+      },
+      {
+        "after": "praedices’. absit.",
+        "before": "praedices\\\\ absit.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n290/mode/1up",
+        "image_sha256": "ecadeb5428ac4cce957780c96f66186f9458582b9a50d8c5c40fc6d80a39c8a8",
+        "patch_id": "tertullian-praxeas-13-065",
+        "printed_page": 248,
+        "reason": "11행 끝에 남은 역슬래시 두 개를 인쇄면의 닫는 따옴표와 마침표로 바꾸었다.",
+        "work_location": "13"
+      },
+      {
+        "after": "<ideo>",
+        "before": "(ideo)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n290/mode/1up",
+        "image_sha256": "ecadeb5428ac4cce957780c96f66186f9458582b9a50d8c5c40fc6d80a39c8a8",
+        "patch_id": "tertullian-praxeas-13-066",
+        "printed_page": 248,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "13"
+      },
+      {
+        "after": "filios lucis. lumen",
+        "before": "filios lucis, lumen",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n291/mode/1up",
+        "image_sha256": "4f343a631941f4f95a7cce6e3867f6049e3482f8fe84fe78dc10d16a9460c74f",
+        "patch_id": "tertullian-praxeas-13-067",
+        "printed_page": 249,
+        "reason": "12행에서 lucis 다음에 마침표가 있다.",
+        "work_location": "13"
+      }
+    ],
+    "location": "13",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "te: non",
+        "before": "te:non",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n292/mode/1up",
+        "image_sha256": "7aa76c5b2e60d82358d570246b32a1cd9a85029c15f94c538c20c6ca78fe953a",
+        "patch_id": "tertullian-praxeas-14-068",
+        "printed_page": 250,
+        "reason": "7행의 콜론 다음에서 두 단어를 구별했다.",
+        "work_location": "14"
+      },
+      {
+        "after": "<et>",
+        "before": "(et)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n292/mode/1up",
+        "image_sha256": "7aa76c5b2e60d82358d570246b32a1cd9a85029c15f94c538c20c6ca78fe953a",
+        "patch_id": "tertullian-praxeas-14-069",
+        "printed_page": 250,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "14"
+      },
+      {
+        "after": "<si> scriptura <non>",
+        "before": "(si) scriptura (non)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n292/mode/1up",
+        "image_sha256": "7aa76c5b2e60d82358d570246b32a1cd9a85029c15f94c538c20c6ca78fe953a",
+        "patch_id": "tertullian-praxeas-14-070",
+        "printed_page": 250,
+        "reason": "19행에서 두 보충어를 둘러싼 꺾쇠를 복원했다.",
+        "work_location": "14"
+      },
+      {
+        "after": "qui uidebatur,",
+        "before": "qui uide.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n292/mode/1up",
+        "image_sha256": "7aa76c5b2e60d82358d570246b32a1cd9a85029c15f94c538c20c6ca78fe953a",
+        "patch_id": "tertullian-praxeas-14-071",
+        "printed_page": 250,
+        "reason": "21-22행에서 갈라진 uidebatur를 이 구간 끝에서 합쳤다.",
+        "work_location": "14"
+      },
+      {
+        "after": "et consequens",
+        "before": "batur, et consequens",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n292/mode/1up",
+        "image_sha256": "7aa76c5b2e60d82358d570246b32a1cd9a85029c15f94c538c20c6ca78fe953a",
+        "patch_id": "tertullian-praxeas-14-072",
+        "printed_page": 250,
+        "reason": "22행 첫머리의 뒷음절과 쉼표를 앞 구간의 uidebatur에 붙였다.",
+        "work_location": "14"
+      },
+      {
+        "after": "<et>",
+        "before": "(et)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n293/mode/1up",
+        "image_sha256": "b36a0ffc2fc156b953c482521ae2a86b0645eee6c3eebe104d02845b0886c1c3",
+        "patch_id": "tertullian-praxeas-14-073",
+        "printed_page": 251,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "14"
+      },
+      {
+        "after": "<a>",
+        "before": "(a)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n293/mode/1up",
+        "image_sha256": "b36a0ffc2fc156b953c482521ae2a86b0645eee6c3eebe104d02845b0886c1c3",
+        "patch_id": "tertullian-praxeas-14-074",
+        "printed_page": 251,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "14"
+      },
+      {
+        "after": "quis enim pater?",
+        "before": "quia enim pater?",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n294/mode/1up",
+        "image_sha256": "ee7bb6f263de450d2614da9a1e2eaea598b1e056e8d1f8eb7a7646aad81f7d0c",
+        "patch_id": "tertullian-praxeas-14-075",
+        "printed_page": 252,
+        "reason": "22행의 의문대명사 quis를 복원했다.",
+        "work_location": "14"
+      },
+      {
+        "after": "‘facies mea est ille homo’",
+        "before": "(facies mea est ille homo’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n294/mode/1up",
+        "image_sha256": "ee7bb6f263de450d2614da9a1e2eaea598b1e056e8d1f8eb7a7646aad81f7d0c",
+        "patch_id": "tertullian-praxeas-14-076",
+        "printed_page": 252,
+        "reason": "25행의 인용구를 여는 따옴표를 복원했다.",
+        "work_location": "14"
+      },
+      {
+        "after": "‘faciem mihi praestat’",
+        "before": "’faciem mihi praestat’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n294/mode/1up",
+        "image_sha256": "ee7bb6f263de450d2614da9a1e2eaea598b1e056e8d1f8eb7a7646aad81f7d0c",
+        "patch_id": "tertullian-praxeas-14-077",
+        "printed_page": 252,
+        "reason": "25행 둘째 인용구를 여는 따옴표를 복원했다.",
+        "work_location": "14"
+      }
+    ],
+    "location": "14",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<deus>",
+        "before": "(deus)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n296/mode/1up",
+        "image_sha256": "c10ffc91fcce1d5e54aa95b04c30f6f8f1c055c81e77a1c3f3ab8cb2eb8134e3",
+        "patch_id": "tertullian-praxeas-15-078",
+        "printed_page": 254,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "15"
+      },
+      {
+        "after": "quia ex deo deus",
+        "before": "quia es deo deus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n296/mode/1up",
+        "image_sha256": "c10ffc91fcce1d5e54aa95b04c30f6f8f1c055c81e77a1c3f3ab8cb2eb8134e3",
+        "patch_id": "tertullian-praxeas-15-079",
+        "printed_page": 254,
+        "reason": "13행의 전치사 ex를 복원했다.",
+        "work_location": "15"
+      },
+      {
+        "after": "<si>",
+        "before": "(si)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n297/mode/1up",
+        "image_sha256": "f55face42f0b48f4cdbc693293b205e5ffb001e9b74d8a90d73a84437e568682",
+        "patch_id": "tertullian-praxeas-15-080",
+        "printed_page": 255,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "15"
+      },
+      {
+        "after": "quem nemo",
+        "before": "que m nemo",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n297/mode/1up",
+        "image_sha256": "f55face42f0b48f4cdbc693293b205e5ffb001e9b74d8a90d73a84437e568682",
+        "patch_id": "tertullian-praxeas-15-081",
+        "printed_page": 255,
+        "reason": "8행의 관계대명사 quem을 한 단어로 붙였다.",
+        "work_location": "15"
+      },
+      {
+        "after": "perficit",
+        "before": "pei-ficit",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n298/mode/1up",
+        "image_sha256": "f6cab7d11c5aa41e14dc67a25ef721787a0cba81d72d0cc2d16502f6dcd5c522",
+        "patch_id": "tertullian-praxeas-15-082",
+        "printed_page": 256,
+        "reason": "6행의 동사는 한 단어 perficit이다.",
+        "work_location": "15"
+      }
+    ],
+    "location": "15",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "quemquam,",
+        "before": "quemquam),",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n298/mode/1up",
+        "image_sha256": "f6cab7d11c5aa41e14dc67a25ef721787a0cba81d72d0cc2d16502f6dcd5c522",
+        "patch_id": "tertullian-praxeas-16-083",
+        "printed_page": 256,
+        "reason": "14행의 quemquam 다음에는 쉼표만 있다.",
+        "work_location": "16"
+      },
+      {
+        "after": "non omnis temporis",
+        "before": "non omnia temporis",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n298/mode/1up",
+        "image_sha256": "f6cab7d11c5aa41e14dc67a25ef721787a0cba81d72d0cc2d16502f6dcd5c522",
+        "patch_id": "tertullian-praxeas-16-084",
+        "printed_page": 256,
+        "reason": "18행은 temporis와 호응하는 omnis로 읽힌다.",
+        "work_location": "16"
+      },
+      {
+        "after": "in uisione",
+        "before": "in , uisione",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n298/mode/1up",
+        "image_sha256": "f6cab7d11c5aa41e14dc67a25ef721787a0cba81d72d0cc2d16502f6dcd5c522",
+        "patch_id": "tertullian-praxeas-16-085",
+        "printed_page": 256,
+        "reason": "23-24행에 없는 쉼표를 삭제했다.",
+        "work_location": "16"
+      },
+      {
+        "after": "<cum>",
+        "before": "(cum)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n299/mode/1up",
+        "image_sha256": "ab954a5739a2c25f26c03e63fe05c8ee482f505f160dd548bea1f1555b4c283f",
+        "patch_id": "tertullian-praxeas-16-086",
+        "printed_page": 257,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "16"
+      },
+      {
+        "after": "interrogans",
+        "before": "inten-ogans",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n299/mode/1up",
+        "image_sha256": "ab954a5739a2c25f26c03e63fe05c8ee482f505f160dd548bea1f1555b4c283f",
+        "patch_id": "tertullian-praxeas-16-087",
+        "printed_page": 257,
+        "reason": "8-9행의 interro-와 gans를 붙여 interrogans를 복원했다.",
+        "work_location": "16"
+      },
+      {
+        "after": "<coronabat>",
+        "before": "(coronabat)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n299/mode/1up",
+        "image_sha256": "ab954a5739a2c25f26c03e63fe05c8ee482f505f160dd548bea1f1555b4c283f",
+        "patch_id": "tertullian-praxeas-16-088",
+        "printed_page": 257,
+        "reason": "인쇄면의 편집자 보충 꺾쇠를 복원했다.",
+        "work_location": "16"
+      }
+    ],
+    "location": "16",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "mea sunt.",
+        "before": "measunt.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n301/mode/1up",
+        "image_sha256": "9b4f94d1b4eabae6a5da61e80faa75f424919f921b135a3c9be411a1409048db",
+        "patch_id": "tertullian-praxeas-17-089",
+        "printed_page": 259,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "17"
+      }
+    ],
+    "location": "17",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "duos et unum’,",
+        "before": "duos et unum),.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n301/mode/1up",
+        "image_sha256": "9b4f94d1b4eabae6a5da61e80faa75f424919f921b135a3c9be411a1409048db",
+        "patch_id": "tertullian-praxeas-18-090",
+        "printed_page": 259,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      },
+      {
+        "after": "‘ergo quia",
+        "before": "ergo quia",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n301/mode/1up",
+        "image_sha256": "9b4f94d1b4eabae6a5da61e80faa75f424919f921b135a3c9be411a1409048db",
+        "patch_id": "tertullian-praxeas-18-091",
+        "printed_page": 259,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      },
+      {
+        "after": "‘inuenimus,",
+        "before": "(inuenimus,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n301/mode/1up",
+        "image_sha256": "9b4f94d1b4eabae6a5da61e80faa75f424919f921b135a3c9be411a1409048db",
+        "patch_id": "tertullian-praxeas-18-092",
+        "printed_page": 259,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      }
+    ],
+    "location": "18",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "domini et quis illi",
+        "before": "dominietquisilli",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n303/mode/1up",
+        "image_sha256": "1f5b05941158c059288c8d85a3d9e990ee1e23bc46525548fa6889904a4cbacb",
+        "patch_id": "tertullian-praxeas-19-093",
+        "printed_page": 261,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "19"
+      },
+      {
+        "after": "[fuit]",
+        "before": "[fuitj",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n303/mode/1up",
+        "image_sha256": "1f5b05941158c059288c8d85a3d9e990ee1e23bc46525548fa6889904a4cbacb",
+        "patch_id": "tertullian-praxeas-19-094",
+        "printed_page": 261,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "19"
+      },
+      {
+        "after": "pronuntiamus",
+        "before": "pronun tiamus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n304/mode/1up",
+        "image_sha256": "eef4cad6ae253aa2051a4de64bc8b1de6748e91f6ff5c38d08c87246b591e8fe",
+        "patch_id": "tertullian-praxeas-19-095",
+        "printed_page": 262,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "19"
+      }
+    ],
+    "location": "19",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘ipse me misi’",
+        "before": "(ipse me misi’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n309/mode/1up",
+        "image_sha256": "50255f22d9ed1d94d14480bea232b6c739fefeae18b97a5760b600c95dda7508",
+        "patch_id": "tertullian-praxeas-22-096",
+        "printed_page": 267,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "duorum.",
+        "before": "duorum..",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n310/mode/1up",
+        "image_sha256": "3a786f5a54d9d235a8bf3cff5065fbfbcc8d082b4dd4fdfba5443d6f3d29ebb9",
+        "patch_id": "tertullian-praxeas-22-097",
+        "printed_page": 268,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "‘ego et pater’",
+        "before": "<ego et pater’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n312/mode/1up",
+        "image_sha256": "485bc152efc9a4a398addfd9ab40336b418bcf45ecbc4008eaf95fc97c5cf3f2",
+        "patch_id": "tertullian-praxeas-22-098",
+        "printed_page": 270,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "‘sumus’",
+        "before": "’sumus’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n312/mode/1up",
+        "image_sha256": "485bc152efc9a4a398addfd9ab40336b418bcf45ecbc4008eaf95fc97c5cf3f2",
+        "patch_id": "tertullian-praxeas-22-099",
+        "printed_page": 270,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "‘unum sumus’",
+        "before": "(unum sumus’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n312/mode/1up",
+        "image_sha256": "485bc152efc9a4a398addfd9ab40336b418bcf45ecbc4008eaf95fc97c5cf3f2",
+        "patch_id": "tertullian-praxeas-22-100",
+        "printed_page": 270,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "‘unus sumus’",
+        "before": "(unus sumus’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n312/mode/1up",
+        "image_sha256": "485bc152efc9a4a398addfd9ab40336b418bcf45ecbc4008eaf95fc97c5cf3f2",
+        "patch_id": "tertullian-praxeas-22-101",
+        "printed_page": 270,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "***",
+        "before": "**«",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n312/mode/1up",
+        "image_sha256": "485bc152efc9a4a398addfd9ab40336b418bcf45ecbc4008eaf95fc97c5cf3f2",
+        "patch_id": "tertullian-praxeas-22-102",
+        "printed_page": 270,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      }
+    ],
+    "location": "22",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Iesus",
+        "before": "lesus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n314/mode/1up",
+        "image_sha256": "7e232f29041d1f04516d34c1c6105a100dc8a202fcb751cdfba163c27b6edcd9",
+        "patch_id": "tertullian-praxeas-23-103",
+        "printed_page": 272,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "23"
+      }
+    ],
+    "location": "23",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "***",
+        "before": "**«",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n319/mode/1up",
+        "image_sha256": "c7551cda1fe1ae820af466a70c4279ae2244cb144e51d3ab29c63381d99fdf30",
+        "patch_id": "tertullian-praxeas-26-104",
+        "printed_page": 277,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "26"
+      },
+      {
+        "after": "‘filius dei deus est",
+        "before": "(filius dei deus est",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n319/mode/1up",
+        "image_sha256": "c7551cda1fe1ae820af466a70c4279ae2244cb144e51d3ab29c63381d99fdf30",
+        "patch_id": "tertullian-praxeas-26-105",
+        "printed_page": 277,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "26"
+      },
+      {
+        "after": "altissimus est’,",
+        "before": "altissimus est),",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n319/mode/1up",
+        "image_sha256": "c7551cda1fe1ae820af466a70c4279ae2244cb144e51d3ab29c63381d99fdf30",
+        "patch_id": "tertullian-praxeas-26-106",
+        "printed_page": 277,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "26"
+      },
+      {
+        "after": "‘deus superueniet’",
+        "before": "(deus superueniet’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n319/mode/1up",
+        "image_sha256": "c7551cda1fe1ae820af466a70c4279ae2244cb144e51d3ab29c63381d99fdf30",
+        "patch_id": "tertullian-praxeas-26-107",
+        "printed_page": 277,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "26"
+      },
+      {
+        "after": "‘spiritus dei’",
+        "before": "(spiritus dei’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n319/mode/1up",
+        "image_sha256": "c7551cda1fe1ae820af466a70c4279ae2244cb144e51d3ab29c63381d99fdf30",
+        "patch_id": "tertullian-praxeas-26-108",
+        "printed_page": 277,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "26"
+      },
+      {
+        "after": "**",
+        "before": "♦*",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n319/mode/1up",
+        "image_sha256": "c7551cda1fe1ae820af466a70c4279ae2244cb144e51d3ab29c63381d99fdf30",
+        "patch_id": "tertullian-praxeas-26-109",
+        "printed_page": 277,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "26"
+      }
+    ],
+    "location": "26",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "sed coniunctum",
+        "before": "?<sed coniunctum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n323/mode/1up",
+        "image_sha256": "ed99a07c291c86ca7512473e427aa37f489ad93c271ccde1f980976e953fb159",
+        "patch_id": "tertullian-praxeas-27-110",
+        "printed_page": 281,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "27"
+      }
+    ],
+    "location": "27",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Christus ab unctionis sacramento, aeque Iesum filium dei",
+        "before": "Christus ab unctionis sacramento, aeque legum filium dei",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n331/mode/1up",
+        "image_sha256": "fd229200ee2ddc696b9a75de1c95adf5dacc45f50738cbab168adfd548e9cdab",
+        "patch_id": "tertullian-praxeas-28-004",
+        "printed_page": 283,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "28"
+      },
+      {
+        "after": "filium dei Iesum contestati sunt et filium a patre unctum.",
+        "before": "filium dei legum contestati sunt et filium a patre unctum.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n331/mode/1up",
+        "image_sha256": "fd229200ee2ddc696b9a75de1c95adf5dacc45f50738cbab168adfd548e9cdab",
+        "patch_id": "tertullian-praxeas-28-005",
+        "printed_page": 283,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "28"
+      },
+      {
+        "after": "Christum, id est unctum, fecerit eum deus, hunc Iesum,",
+        "before": "Christum, id est unctum, fecerit eum deus, hunc legum,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n331/mode/1up",
+        "image_sha256": "fd229200ee2ddc696b9a75de1c95adf5dacc45f50738cbab168adfd548e9cdab",
+        "patch_id": "tertullian-praxeas-28-006",
+        "printed_page": 283,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "28"
+      },
+      {
+        "after": "nostrum Iesum Christum. cum ad Romanos scribit, gratias",
+        "before": "nostrum legum Christum. cum ad Romanos scribit, gratias",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n331/mode/1up",
+        "image_sha256": "fd229200ee2ddc696b9a75de1c95adf5dacc45f50738cbab168adfd548e9cdab",
+        "patch_id": "tertullian-praxeas-28-007",
+        "printed_page": 283,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "28"
+      },
+      {
+        "after": "hominem, sed per Iesum Christum et deum patrem. et habes",
+        "before": "hominem, sed per legum Christum et deum patrem. et habes",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n331/mode/1up",
+        "image_sha256": "fd229200ee2ddc696b9a75de1c95adf5dacc45f50738cbab168adfd548e9cdab",
+        "patch_id": "tertullian-praxeas-28-008",
+        "printed_page": 283,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "28"
+      },
+      {
+        "after": "Iesum Christum, filium patris, et Iesum ipsum esse Christum,",
+        "before": "Iesum Christum, filium patris, et legum ipsum esse Christum,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n334/mode/1up",
+        "image_sha256": "588c542a92009825b2dad32e1c1dd25d853cb82aea619fd1cc81c45c98789088",
+        "patch_id": "tertullian-praxeas-28-009",
+        "printed_page": 284,
+        "reason": "문맥상 예수의 이름으로 읽히는 인쇄본의 Iesum을 복원했다.",
+        "work_location": "28"
+      },
+      {
+        "after": "uestrum",
+        "before": "ues. trum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n334/mode/1up",
+        "image_sha256": "588c542a92009825b2dad32e1c1dd25d853cb82aea619fd1cc81c45c98789088",
+        "patch_id": "tertullian-praxeas-28-111",
+        "printed_page": 284,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "28"
+      }
+    ],
+    "location": "28",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Christus",
+        "before": "ch ris tus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n335/mode/1up",
+        "image_sha256": "b03e30bacc15aca36cef2a167e0bb6772b2047ec7c19cd63bb46acb629659b37",
+        "patch_id": "tertullian-praxeas-29-112",
+        "printed_page": 285,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "29"
+      },
+      {
+        "after": "ex diuina, sed",
+        "before": "ex diuina. sed",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n335/mode/1up",
+        "image_sha256": "b03e30bacc15aca36cef2a167e0bb6772b2047ec7c19cd63bb46acb629659b37",
+        "patch_id": "tertullian-praxeas-29-113",
+        "printed_page": 285,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "29"
+      },
+      {
+        "after": "<in>compassibilis",
+        "before": "(in)coDlpassibilis",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n336/mode/1up",
+        "image_sha256": "00250fea7de6c32282ce98441b578081f8d762b7c0856f73ad228017d9f3ce57",
+        "patch_id": "tertullian-praxeas-29-114",
+        "printed_page": 286,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "29"
+      }
+    ],
+    "location": "29",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘quid de isto",
+        "before": "(quid de isto",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n337/mode/1up",
+        "image_sha256": "3c20ef67751ed091e67fb9059b9f35ac31c0fbee8735c6da461a52707ded636c",
+        "patch_id": "tertullian-praxeas-30-115",
+        "printed_page": 287,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "30"
+      },
+      {
+        "after": "si quis",
+        "before": ", si quis",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n338/mode/1up",
+        "image_sha256": "9ce808fba8662289f7be2f7b70d9b2c6be6feb0ed9541f62ef9bd8dfa5e82ebf",
+        "patch_id": "tertullian-praxeas-30-116",
+        "printed_page": 288,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "30"
+      }
+    ],
+    "location": "30",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "quid",
+        "before": "qiud",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n338/mode/1up",
+        "image_sha256": "9ce808fba8662289f7be2f7b70d9b2c6be6feb0ed9541f62ef9bd8dfa5e82ebf",
+        "patch_id": "tertullian-praxeas-31-117",
+        "printed_page": 288,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "31"
+      },
+      {
+        "after": "Iohannem",
+        "before": "lohannem",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n338/mode/1up",
+        "image_sha256": "9ce808fba8662289f7be2f7b70d9b2c6be6feb0ed9541f62ef9bd8dfa5e82ebf",
+        "patch_id": "tertullian-praxeas-31-118",
+        "printed_page": 288,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "31"
+      },
+      {
+        "after": "sic deus",
+        "before": "sic deus?",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n338/mode/1up",
+        "image_sha256": "9ce808fba8662289f7be2f7b70d9b2c6be6feb0ed9541f62ef9bd8dfa5e82ebf",
+        "patch_id": "tertullian-praxeas-31-119",
+        "printed_page": 288,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "31"
+      },
+      {
+        "after": "nominibus",
+        "before": "Domi nibus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n338/mode/1up",
+        "image_sha256": "9ce808fba8662289f7be2f7b70d9b2c6be6feb0ed9541f62ef9bd8dfa5e82ebf",
+        "patch_id": "tertullian-praxeas-31-120",
+        "printed_page": 288,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "31"
+      },
+      {
+        "after": "antichristi",
+        "before": "acti christi",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n338/mode/1up",
+        "image_sha256": "9ce808fba8662289f7be2f7b70d9b2c6be6feb0ed9541f62ef9bd8dfa5e82ebf",
+        "patch_id": "tertullian-praxeas-31-121",
+        "printed_page": 288,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "31"
+      }
+    ],
+    "location": "31",
+    "work_id": "tertullian-praxeas"
+  },
+  {
+    "corrections": [
+      {
+        "after": "doctrina",
+        "before": "doctrina\\'",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n220/mode/1up",
+        "image_sha256": "a97df7b1771a7c6a0409ba891502d345ca2ab1531b65a270a0ddbe4a93755fc0",
+        "patch_id": "tert-bapt-1-01",
+        "printed_page": 201,
+        "reason": "인쇄면에서 본문에 속하지 않는 표시를 제외했다.",
+        "work_location": "1"
+      },
+      {
+        "after": "ἰχθύν",
+        "before": "iXeūv",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n220/mode/1up",
+        "image_sha256": "a97df7b1771a7c6a0409ba891502d345ca2ab1531b65a270a0ddbe4a93755fc0",
+        "patch_id": "tert-bapt-1-02",
+        "printed_page": 201,
+        "reason": "인쇄면 13행의 그리스어 대격 ἰχθύν은 ‘물고기’를 뜻한다.",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "stultitia",
+        "before": "stultitia- \\'titia",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n221/mode/1up",
+        "image_sha256": "afc908222843f3f6bd6637ef84055d01c910e44c1c077c5964a3e55d94fd37d6",
+        "patch_id": "tert-bapt-2-03",
+        "printed_page": 202,
+        "reason": "인쇄면의 행 끝에서 나뉜 단어를 이어 중복되거나 잘못 끼어든 글자를 바로잡았다.",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "gratior",
+        "before": "gratior .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n221/mode/1up",
+        "image_sha256": "afc908222843f3f6bd6637ef84055d01c910e44c1c077c5964a3e55d94fd37d6",
+        "patch_id": "tert-bapt-3-04",
+        "printed_page": 202,
+        "reason": "각주에서 본문으로 잘못 들어온 마침표를 제외했다.",
+        "work_location": "3"
+      },
+      {
+        "after": "sine",
+        "before": "-sine",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n222/mode/1up",
+        "image_sha256": "b34afacfd15fa04cf208777dbc1b7826ba5ab15536c1751c0fdf283b83f59ab3",
+        "patch_id": "tert-bapt-3-05",
+        "printed_page": 203,
+        "reason": "인쇄면에서 본문에 속하지 않는 표시를 제외했다.",
+        "work_location": "3"
+      }
+    ],
+    "location": "3",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "aquae de",
+        "before": "aquae i de",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n223/mode/1up",
+        "image_sha256": "99e9d3ac1053d0b407cd7b37a38485cddcc7c1417262ed6cf6ff7ab8bb92b9ad",
+        "patch_id": "tert-bapt-4-06",
+        "printed_page": 204,
+        "reason": "인쇄면에서 본문에 속하지 않는 표시를 제외했다.",
+        "work_location": "4"
+      },
+      {
+        "after": "reatum,",
+        "before": "reatum tum,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n223/mode/1up",
+        "image_sha256": "99e9d3ac1053d0b407cd7b37a38485cddcc7c1417262ed6cf6ff7ab8bb92b9ad",
+        "patch_id": "tert-bapt-4-07",
+        "printed_page": 204,
+        "reason": "인쇄면의 행 끝에서 나뉜 단어를 이어 중복되거나 잘못 끼어든 글자를 바로잡았다.",
+        "work_location": "4"
+      }
+    ],
+    "location": "4",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "† esietos",
+        "before": "t esietos",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n224/mode/1up",
+        "image_sha256": "ea2aac0fd63e097b2e36740526f17ea41d9b57ce516a4326574b114e6c488d6f",
+        "patch_id": "tert-bapt-5-08",
+        "printed_page": 205,
+        "reason": "인쇄면 22행의 †는 뒤따르는 esietos가 난독임을 나타낸다.",
+        "work_location": "5"
+      },
+      {
+        "after": "antecedunt.",
+        "before": "antecedant.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n225/mode/1up",
+        "image_sha256": "467ffcbde28c83bb6a8de3854582bc0e64c23b69e7f4f58ecff9e9b6235265ef",
+        "patch_id": "tert-bapt-5-09",
+        "printed_page": 206,
+        "reason": "인쇄면 5행은 직설법 antecedunt이다.",
+        "work_location": "5"
+      }
+    ],
+    "location": "5",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "et inuitans",
+        "before": "et \\\\ inuitans",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n226/mode/1up",
+        "image_sha256": "534eb18d351e9d0d619a02d553b3ad2fcb1c89290f0318407b03deb220b53bb3",
+        "patch_id": "tert-bapt-8-10",
+        "printed_page": 207,
+        "reason": "인쇄면에서 본문에 속하지 않는 표시를 제외했다.",
+        "work_location": "8"
+      },
+      {
+        "after": "adnuntiauit",
+        "before": "ad-. nuntiauit",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n226/mode/1up",
+        "image_sha256": "534eb18d351e9d0d619a02d553b3ad2fcb1c89290f0318407b03deb220b53bb3",
+        "patch_id": "tert-bapt-8-11",
+        "printed_page": 207,
+        "reason": "인쇄면의 행 끝에서 나뉜 단어를 이어 중복되거나 잘못 끼어든 글자를 바로잡았다.",
+        "work_location": "8"
+      }
+    ],
+    "location": "8",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "transfretat,",
+        "before": "transfretat, .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n227/mode/1up",
+        "image_sha256": "868ca87e1575535b73b231ef8bba3c047abe2e46e3a72a7a836df33cbf2a9f4e",
+        "patch_id": "tert-bapt-9-12",
+        "printed_page": 208,
+        "reason": "인쇄면의 본문에 없는 마침표를 제외했다.",
+        "work_location": "9"
+      }
+    ],
+    "location": "9",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "praescripta.",
+        "before": "praescripta. .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n231/mode/1up",
+        "image_sha256": "ba7394f41edea9653dc1a063e5c9144c4f9042b34bed219661e801b021cfef4a",
+        "patch_id": "tert-bapt-13-13",
+        "printed_page": 212,
+        "reason": "인쇄면의 본문에 없는 마침표를 제외했다.",
+        "work_location": "13"
+      },
+      {
+        "after": "demonstrabitur,",
+        "before": "demonstrabitur, .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n232/mode/1up",
+        "image_sha256": "4f3995a63489c04ed86cb43df5b1e21a9f4fd782383ad81a897cb928f6772bc8",
+        "patch_id": "tert-bapt-13-14",
+        "printed_page": 213,
+        "reason": "인쇄면의 본문에 없는 마침표를 제외했다.",
+        "work_location": "13"
+      }
+    ],
+    "location": "13",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "alioquin etiam",
+        "before": "alioquin \\'etiam",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n233/mode/1up",
+        "image_sha256": "f5d4f49b93acb056a84365f404685ef861160e1ecd6cdcd43fcabf52e94e9015",
+        "patch_id": "tert-bapt-17-15",
+        "printed_page": 214,
+        "reason": "인쇄면에서 본문에 속하지 않는 표시를 제외했다.",
+        "work_location": "17"
+      },
+      {
+        "after": "maioribus",
+        "before": "maioribus-",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n234/mode/1up",
+        "image_sha256": "772c4890f0a2c6c31a62b582a90e6daace48269c265f6592308d8d9da797331d",
+        "patch_id": "tert-bapt-17-16",
+        "printed_page": 215,
+        "reason": "인쇄면에서 본문에 속하지 않는 표시를 제외했다.",
+        "work_location": "17"
+      },
+      {
+        "after": "supersederit",
+        "before": "super- . sederit",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n234/mode/1up",
+        "image_sha256": "772c4890f0a2c6c31a62b582a90e6daace48269c265f6592308d8d9da797331d",
+        "patch_id": "tert-bapt-17-17",
+        "printed_page": 215,
+        "reason": "인쇄면의 행 끝에서 나뉜 단어를 이어 중복되거나 잘못 끼어든 글자를 바로잡았다.",
+        "work_location": "17"
+      }
+    ],
+    "location": "17",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘omni petenti te dato’",
+        "before": "\\'omni petenti te dato\\'",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n234/mode/1up",
+        "image_sha256": "772c4890f0a2c6c31a62b582a90e6daace48269c265f6592308d8d9da797331d",
+        "patch_id": "tert-bapt-18-18",
+        "printed_page": 215,
+        "reason": "인쇄면에 보이는 인용부호를 따랐다.",
+        "work_location": "18"
+      },
+      {
+        "after": "reuera cito",
+        "before": "reuera. cito",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n235/mode/1up",
+        "image_sha256": "8eb5ec04093f5a929307baf77c9b7542e284f2ff7e0d20aa0976f6dbc7c07310",
+        "patch_id": "tert-bapt-18-19",
+        "printed_page": 216,
+        "reason": "인쇄면의 본문에 없는 마침표를 제외했다.",
+        "work_location": "18"
+      }
+    ],
+    "location": "18",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "cum et passio",
+        "before": "cum et 1 passio",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n236/mode/1up",
+        "image_sha256": "1e287b24ea9e64e801bf1db032a7129803021a7946bb9177a6a0492fca40bd55",
+        "patch_id": "tert-bapt-19-20",
+        "printed_page": 217,
+        "reason": "인쇄면에서 본문에 속하지 않는 표시를 제외했다.",
+        "work_location": "19"
+      },
+      {
+        "after": "omnis dies",
+        "before": "omnis \\' dies",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n236/mode/1up",
+        "image_sha256": "1e287b24ea9e64e801bf1db032a7129803021a7946bb9177a6a0492fca40bd55",
+        "patch_id": "tert-bapt-19-21",
+        "printed_page": 217,
+        "reason": "인쇄면에서 본문에 속하지 않는 표시를 제외했다.",
+        "work_location": "19"
+      }
+    ],
+    "location": "19",
+    "work_id": "tertullian-baptism"
+  },
+  {
+    "corrections": [
+      {
+        "after": "sophia in sequenti",
+        "before": "sophia III sequenti",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n200/mode/1up",
+        "image_sha256": "7804d08484a04ead351def66887a5d03672551786ee8a9871b47343c4f18ed3a",
+        "patch_id": "tertullian-prayer-1-001",
+        "printed_page": 181,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "1"
+      },
+      {
+        "after": "sensibus. neque",
+        "before": "sensibus. ’ neque",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n200/mode/1up",
+        "image_sha256": "7804d08484a04ead351def66887a5d03672551786ee8a9871b47343c4f18ed3a",
+        "patch_id": "tertullian-prayer-1-002",
+        "printed_page": 181,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "PATER QUI IN",
+        "before": "PATER QVI IN",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n200/mode/1up",
+        "image_sha256": "7804d08484a04ead351def66887a5d03672551786ee8a9871b47343c4f18ed3a",
+        "patch_id": "tertullian-prayer-2-003",
+        "printed_page": 181,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "patris denotamus",
+        "before": "patris - denotamus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n201/mode/1up",
+        "image_sha256": "a0e13b6dc2cf4b96ca997ae5493eacc2a1946bcf5d2f0d2a7e521eff27a8ef56",
+        "patch_id": "tertullian-prayer-2-004",
+        "printed_page": 182,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "SANCTIFICETUR NOMEN",
+        "before": "BANCTIFICETUR ’NOMEN",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n201/mode/1up",
+        "image_sha256": "a0e13b6dc2cf4b96ca997ae5493eacc2a1946bcf5d2f0d2a7e521eff27a8ef56",
+        "patch_id": "tertullian-prayer-3-005",
+        "printed_page": 182,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "3"
+      }
+    ],
+    "location": "3",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "CAELIS",
+        "before": "CAEIIIS",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n202/mode/1up",
+        "image_sha256": "aedb24eca72218070473a530a763c7c1cf2ad8fe8c73949b5d3617f461561748",
+        "patch_id": "tertullian-prayer-4-006",
+        "printed_page": 183,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      }
+    ],
+    "location": "4",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "VENIAT",
+        "before": "VErrm-r",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n203/mode/1up",
+        "image_sha256": "f685cb97b1ad5f1688876891198caa1a116d80635c8ddc263f8c8bac7b6b317c",
+        "patch_id": "tertullian-prayer-5-007",
+        "printed_page": 184,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "saeculi tendat",
+        "before": "saeculi. tendat",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n203/mode/1up",
+        "image_sha256": "f685cb97b1ad5f1688876891198caa1a116d80635c8ddc263f8c8bac7b6b317c",
+        "patch_id": "tertullian-prayer-5-008",
+        "printed_page": 184,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      }
+    ],
+    "location": "5",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "QUOTIDIANUM",
+        "before": "QVOTIDIANUM",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n203/mode/1up",
+        "image_sha256": "f685cb97b1ad5f1688876891198caa1a116d80635c8ddc263f8c8bac7b6b317c",
+        "patch_id": "tertullian-prayer-6-009",
+        "printed_page": 184,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "6"
+      },
+      {
+        "after": "edixerat",
+        "before": "edixerat’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n203/mode/1up",
+        "image_sha256": "f685cb97b1ad5f1688876891198caa1a116d80635c8ddc263f8c8bac7b6b317c",
+        "patch_id": "tertullian-prayer-6-010",
+        "printed_page": 184,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "6"
+      }
+    ],
+    "location": "6",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "nec euadat",
+        "before": "nec’ euadat",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n204/mode/1up",
+        "image_sha256": "1b6402fcc38e20bf314862c2f33d37fd82174e2cd73d67cfeaca1a90bcae3cc3",
+        "patch_id": "tertullian-prayer-7-011",
+        "printed_page": 185,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "7"
+      },
+      {
+        "after": "quoque",
+        "before": "quo- ’ que",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n205/mode/1up",
+        "image_sha256": "f16d928758ab0e30e6d10899ab852da57058aeb83a8f38633cd718019f020b9e",
+        "patch_id": "tertullian-prayer-7-012",
+        "printed_page": 186,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "7"
+      }
+    ],
+    "location": "7",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "gestiens",
+        "before": "geStiens",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n205/mode/1up",
+        "image_sha256": "f16d928758ab0e30e6d10899ab852da57058aeb83a8f38633cd718019f020b9e",
+        "patch_id": "tertullian-prayer-8-013",
+        "printed_page": 186,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "8"
+      }
+    ],
+    "location": "8",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "necessitatum",
+        "before": "neces- 10 sitatum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n206/mode/1up",
+        "image_sha256": "8e047720598e584392cf07819bf5123420f1823ea1371368f0db10aa05596a86",
+        "patch_id": "tertullian-prayer-10-014",
+        "printed_page": 187,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "10"
+      }
+    ],
+    "location": "10",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "ad caelum",
+        "before": "ad , caelum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n206/mode/1up",
+        "image_sha256": "8e047720598e584392cf07819bf5123420f1823ea1371368f0db10aa05596a86",
+        "patch_id": "tertullian-prayer-11-015",
+        "printed_page": 187,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "11"
+      },
+      {
+        "after": "retentione?",
+        "before": "retentione? .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n206/mode/1up",
+        "image_sha256": "8e047720598e584392cf07819bf5123420f1823ea1371368f0db10aa05596a86",
+        "patch_id": "tertullian-prayer-11-016",
+        "printed_page": 187,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘pastor’",
+        "before": "’pastor’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n209/mode/1up",
+        "image_sha256": "6b46f6ebbb1bdb845e4f737d5ce5fe7a70c4f173e19f6628cbf998c807ac760b",
+        "patch_id": "tertullian-prayer-16-017",
+        "printed_page": 190,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "16"
+      }
+    ],
+    "location": "16",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "orent?",
+        "before": "orent? •",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n210/mode/1up",
+        "image_sha256": "95bd63056524e9ef029c7ff91b9f3e10ad816a750294eca11f2cf30209816e62",
+        "patch_id": "tertullian-prayer-17-018",
+        "printed_page": 191,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "17"
+      }
+    ],
+    "location": "17",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "iam",
+        "before": "iam’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n210/mode/1up",
+        "image_sha256": "95bd63056524e9ef029c7ff91b9f3e10ad816a750294eca11f2cf30209816e62",
+        "patch_id": "tertullian-prayer-18-019",
+        "printed_page": 191,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      },
+      {
+        "after": "signaculum",
+        "before": "signaculum ;",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n210/mode/1up",
+        "image_sha256": "95bd63056524e9ef029c7ff91b9f3e10ad816a750294eca11f2cf30209816e62",
+        "patch_id": "tertullian-prayer-18-020",
+        "printed_page": 191,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      },
+      {
+        "after": "quaecumque oratio",
+        "before": "quaecumque oratio.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n210/mode/1up",
+        "image_sha256": "95bd63056524e9ef029c7ff91b9f3e10ad816a750294eca11f2cf30209816e62",
+        "patch_id": "tertullian-prayer-18-021",
+        "printed_page": 191,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      },
+      {
+        "after": "paschae,",
+        "before": "paschae.,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n211/mode/1up",
+        "image_sha256": "668bb7496df3b1b40036da3750e5a0102e2015a9c3e68fd35babbda228abce34",
+        "patch_id": "tertullian-prayer-18-022",
+        "printed_page": 192,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      }
+    ],
+    "location": "18",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Genesis digesta est,",
+        "before": "Genesis digesta est, .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n212/mode/1up",
+        "image_sha256": "c57dff317117b1fe8357dbcee4fd8a983a2ae00d184ae94c1bb0251812fa3c05",
+        "patch_id": "tertullian-prayer-22-023",
+        "printed_page": 193,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "θηλείας",
+        "before": "θηλεiας",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n213/mode/1up",
+        "image_sha256": "109d76284a28feb1ebfbb10efeb313ecc2baebf5baba68d1e5340165d241ee61",
+        "patch_id": "tertullian-prayer-22-024",
+        "printed_page": 194,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      }
+    ],
+    "location": "22",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "uestris?",
+        "before": "uestris? .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n217/mode/1up",
+        "image_sha256": "82a25166f8eae4824df792757b6bc6265a26fa34a0bf07826094838a8f8332f3",
+        "patch_id": "tertullian-prayer-28-025",
+        "printed_page": 198,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "28"
+      }
+    ],
+    "location": "28",
+    "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "auertit, sed",
+        "before": "auertit, sed.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru24wissgoog/page/n218/mode/1up",
+        "image_sha256": "55354ead17d2d352ddeed2881fe658f2287e64e099a24ebc1526cbeed22ee607",
+        "patch_id": "tertullian-prayer-29-026",
+        "printed_page": 199,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "29"
+      }
+    ],
+    "location": "29",
+    "work_id": "tertullian-prayer"
   }
 ]
