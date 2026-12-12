@@ -111356,5 +111356,2017 @@
     ],
     "location": "29",
     "work_id": "tertullian-prayer"
+  },
+  {
+    "corrections": [
+      {
+        "after": "re<dire>",
+        "before": "re(dire)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n68/mode/1up",
+        "image_sha256": "72c2bac402f32d97fef6cd6f294999db715d872bfa51b678aa794e45de179796",
+        "patch_id": "tertullian-resurrection-1-001",
+        "printed_page": 26,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "1"
+      },
+      {
+        "after": "mutata",
+        "before": "mutata’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n68/mode/1up",
+        "image_sha256": "72c2bac402f32d97fef6cd6f294999db715d872bfa51b678aa794e45de179796",
+        "patch_id": "tertullian-resurrection-1-002",
+        "printed_page": 26,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "1"
+      },
+      {
+        "after": "ueritate.",
+        "before": "ueritate.Į",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n68/mode/1up",
+        "image_sha256": "72c2bac402f32d97fef6cd6f294999db715d872bfa51b678aa794e45de179796",
+        "patch_id": "tertullian-resurrection-1-003",
+        "printed_page": 26,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "animae. ita",
+        "before": "animae, ita",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n68/mode/1up",
+        "image_sha256": "72c2bac402f32d97fef6cd6f294999db715d872bfa51b678aa794e45de179796",
+        "patch_id": "tertullian-resurrection-2-004",
+        "printed_page": 26,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "carne",
+        "before": "carne’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n68/mode/1up",
+        "image_sha256": "72c2bac402f32d97fef6cd6f294999db715d872bfa51b678aa794e45de179796",
+        "patch_id": "tertullian-resurrection-2-005",
+        "printed_page": 26,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "instructam",
+        "before": "instruetam",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n68/mode/1up",
+        "image_sha256": "72c2bac402f32d97fef6cd6f294999db715d872bfa51b678aa794e45de179796",
+        "patch_id": "tertullian-resurrection-2-006",
+        "printed_page": 26,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "‘de carne Christi’",
+        "before": "’de carne Cristi’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n68/mode/1up",
+        "image_sha256": "72c2bac402f32d97fef6cd6f294999db715d872bfa51b678aa794e45de179796",
+        "patch_id": "tertullian-resurrection-2-007",
+        "printed_page": 26,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "in quo",
+        "before": "in quo dinosci.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n69/mode/1up",
+        "image_sha256": "590ae18d4081ee9b33861367bfdf533999457de997c05ef2e358edc6b19eab03",
+        "patch_id": "tertullian-resurrection-2-008",
+        "printed_page": 27,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "<et>",
+        "before": "(et)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n69/mode/1up",
+        "image_sha256": "590ae18d4081ee9b33861367bfdf533999457de997c05ef2e358edc6b19eab03",
+        "patch_id": "tertullian-resurrection-2-009",
+        "printed_page": 27,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "de resurrectione",
+        "before": "de - resurrectione",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n69/mode/1up",
+        "image_sha256": "590ae18d4081ee9b33861367bfdf533999457de997c05ef2e358edc6b19eab03",
+        "patch_id": "tertullian-resurrection-2-010",
+        "printed_page": 27,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "cum haereticis disceptationem",
+        "before": "cam haereticis disceptatio* nem",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n69/mode/1up",
+        "image_sha256": "590ae18d4081ee9b33861367bfdf533999457de997c05ef2e358edc6b19eab03",
+        "patch_id": "tertullian-resurrection-2-011",
+        "printed_page": 27,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "ordinarie",
+        "before": "ordinare",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n69/mode/1up",
+        "image_sha256": "590ae18d4081ee9b33861367bfdf533999457de997c05ef2e358edc6b19eab03",
+        "patch_id": "tertullian-resurrection-2-012",
+        "printed_page": 27,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "salutis",
+        "before": "salutis .",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n69/mode/1up",
+        "image_sha256": "590ae18d4081ee9b33861367bfdf533999457de997c05ef2e358edc6b19eab03",
+        "patch_id": "tertullian-resurrection-2-013",
+        "printed_page": 27,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "cuneo",
+        "before": "cunco",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n69/mode/1up",
+        "image_sha256": "590ae18d4081ee9b33861367bfdf533999457de997c05ef2e358edc6b19eab03",
+        "patch_id": "tertullian-resurrection-2-014",
+        "printed_page": 27,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "suo",
+        "before": "800",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n69/mode/1up",
+        "image_sha256": "590ae18d4081ee9b33861367bfdf533999457de997c05ef2e358edc6b19eab03",
+        "patch_id": "tertullian-resurrection-2-015",
+        "printed_page": 27,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "<ex>",
+        "before": "(ex)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n70/mode/1up",
+        "image_sha256": "f2b245994557fd3cd066515a4500c0164d1356721d74c7f9c328e4efdee6e3ee",
+        "patch_id": "tertullian-resurrection-2-016",
+        "printed_page": 28,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      },
+      {
+        "after": "‘de omni statu animae’",
+        "before": "(de omni statu animae’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n70/mode/1up",
+        "image_sha256": "f2b245994557fd3cd066515a4500c0164d1356721d74c7f9c328e4efdee6e3ee",
+        "patch_id": "tertullian-resurrection-2-017",
+        "printed_page": 28,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘deus uidet’ et ‘deo commendo’.",
+        "before": "(deus uidet* et (deo commendo..",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n71/mode/1up",
+        "image_sha256": "2004ecc48acf830f2011d1d6b593754c6a1be72a63bef47ca9157f14a3653dde",
+        "patch_id": "tertullian-resurrection-3-018",
+        "printed_page": 29,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "3"
+      },
+      {
+        "after": "‘mortuum quod mortuum’ et ‘uiue dum uiuis’ et ‘post",
+        "before": "’mortuum quod mortuum’ et (uiue dum uiuis* et (post",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n71/mode/1up",
+        "image_sha256": "2004ecc48acf830f2011d1d6b593754c6a1be72a63bef47ca9157f14a3653dde",
+        "patch_id": "tertullian-resurrection-3-019",
+        "printed_page": 29,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "3"
+      },
+      {
+        "after": "‘discede,’ dicam, ‘ab ethnico, haeretice;",
+        "before": "łdiscede,> dicam, ab ethnico, haerectice;",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n71/mode/1up",
+        "image_sha256": "2004ecc48acf830f2011d1d6b593754c6a1be72a63bef47ca9157f14a3653dde",
+        "patch_id": "tertullian-resurrection-3-020",
+        "printed_page": 29,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "3"
+      },
+      {
+        "after": "instrui’.",
+        "before": "instui.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n71/mode/1up",
+        "image_sha256": "2004ecc48acf830f2011d1d6b593754c6a1be72a63bef47ca9157f14a3653dde",
+        "patch_id": "tertullian-resurrection-3-021",
+        "printed_page": 29,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "3"
+      },
+      {
+        "after": "adeo",
+        "before": "ad eo",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n71/mode/1up",
+        "image_sha256": "2004ecc48acf830f2011d1d6b593754c6a1be72a63bef47ca9157f14a3653dde",
+        "patch_id": "tertullian-resurrection-3-022",
+        "printed_page": 29,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "3"
+      },
+      {
+        "after": "utitur non",
+        "before": "utitur, non",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n71/mode/1up",
+        "image_sha256": "2004ecc48acf830f2011d1d6b593754c6a1be72a63bef47ca9157f14a3653dde",
+        "patch_id": "tertullian-resurrection-3-023",
+        "printed_page": 29,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "3"
+      },
+      {
+        "after": "familiaritas opinionum, eoque",
+        "before": "familiaritas - opinionum. eoque",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n71/mode/1up",
+        "image_sha256": "2004ecc48acf830f2011d1d6b593754c6a1be72a63bef47ca9157f14a3653dde",
+        "patch_id": "tertullian-resurrection-3-024",
+        "printed_page": 29,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "3"
+      }
+    ],
+    "location": "3",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "unde sciant",
+        "before": "u:nd. sciunt",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n72/mode/1up",
+        "image_sha256": "3809e0f90f41b015e9907683a3c4549d686eb856fc334360d5678a4e11e49e54",
+        "patch_id": "tertullian-resurrection-4-025",
+        "printed_page": 30,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "‘hancne ergo,’ <ait> uir sapiens, ‘et",
+        "before": "’hancne ergo,1 (ait) uir sapiens, (et",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n72/mode/1up",
+        "image_sha256": "3809e0f90f41b015e9907683a3c4549d686eb856fc334360d5678a4e11e49e54",
+        "patch_id": "tertullian-resurrection-4-026",
+        "printed_page": 30,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "gula?",
+        "before": "gola?",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n72/mode/1up",
+        "image_sha256": "3809e0f90f41b015e9907683a3c4549d686eb856fc334360d5678a4e11e49e54",
+        "patch_id": "tertullian-resurrection-4-027",
+        "printed_page": 30,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "claudus et",
+        "before": "claudus . et",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n72/mode/1up",
+        "image_sha256": "3809e0f90f41b015e9907683a3c4549d686eb856fc334360d5678a4e11e49e54",
+        "patch_id": "tertullian-resurrection-4-028",
+        "printed_page": 30,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "pristinum?",
+        "before": "pristinum ?",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n72/mode/1up",
+        "image_sha256": "3809e0f90f41b015e9907683a3c4549d686eb856fc334360d5678a4e11e49e54",
+        "patch_id": "tertullian-resurrection-4-029",
+        "printed_page": 30,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "laborandum?",
+        "before": "laborandum P",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n72/mode/1up",
+        "image_sha256": "3809e0f90f41b015e9907683a3c4549d686eb856fc334360d5678a4e11e49e54",
+        "patch_id": "tertullian-resurrection-4-030",
+        "printed_page": 30,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "podagra?",
+        "before": "podagra ?",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n72/mode/1up",
+        "image_sha256": "3809e0f90f41b015e9907683a3c4549d686eb856fc334360d5678a4e11e49e54",
+        "patch_id": "tertullian-resurrection-4-031",
+        "printed_page": 30,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "uota carnis recuperandae,",
+        "before": "nota carnis recuperandae.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n72/mode/1up",
+        "image_sha256": "3809e0f90f41b015e9907683a3c4549d686eb856fc334360d5678a4e11e49e54",
+        "patch_id": "tertullian-resurrection-4-032",
+        "printed_page": 30,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "<est>",
+        "before": "(est)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n73/mode/1up",
+        "image_sha256": "7d69d1eb0dffe56aafcf75ab1883b3472ad9bc1726f71a99b4a79fc85ab7d0f5",
+        "patch_id": "tertullian-resurrection-4-033",
+        "printed_page": 31,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      },
+      {
+        "after": "haereticorum.",
+        "before": "haereticorum.’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n73/mode/1up",
+        "image_sha256": "7d69d1eb0dffe56aafcf75ab1883b3472ad9bc1726f71a99b4a79fc85ab7d0f5",
+        "patch_id": "tertullian-resurrection-4-034",
+        "printed_page": 31,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "4"
+      }
+    ],
+    "location": "4",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "uituperatione",
+        "before": "uitupera.tione",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n73/mode/1up",
+        "image_sha256": "7d69d1eb0dffe56aafcf75ab1883b3472ad9bc1726f71a99b4a79fc85ab7d0f5",
+        "patch_id": "tertullian-resurrection-5-035",
+        "printed_page": 31,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "friuolum",
+        "before": "frioulu",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n73/mode/1up",
+        "image_sha256": "7d69d1eb0dffe56aafcf75ab1883b3472ad9bc1726f71a99b4a79fc85ab7d0f5",
+        "patch_id": "tertullian-resurrection-5-036",
+        "printed_page": 31,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "adfuisset. utique",
+        "before": "adfuisset utique",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n73/mode/1up",
+        "image_sha256": "7d69d1eb0dffe56aafcf75ab1883b3472ad9bc1726f71a99b4a79fc85ab7d0f5",
+        "patch_id": "tertullian-resurrection-5-037",
+        "printed_page": 31,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "‘sed et mundus’, inquis, ‘dei",
+        "before": "(sed et mundus’, inquis, ’dei",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n73/mode/1up",
+        "image_sha256": "7d69d1eb0dffe56aafcf75ab1883b3472ad9bc1726f71a99b4a79fc85ab7d0f5",
+        "patch_id": "tertullian-resurrection-5-038",
+        "printed_page": 31,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "‘omnia’",
+        "before": "’omnia*",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n74/mode/1up",
+        "image_sha256": "681befbd379e50eef0999157e03bb2807321f7a67533aa633a61daa0714ca69a",
+        "patch_id": "tertullian-resurrection-5-039",
+        "printed_page": 32,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "[et sine illo nihil],",
+        "before": "[et sine illo nihil,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n74/mode/1up",
+        "image_sha256": "681befbd379e50eef0999157e03bb2807321f7a67533aa633a61daa0714ca69a",
+        "patch_id": "tertullian-resurrection-5-040",
+        "printed_page": 32,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "<fieret>",
+        "before": "(fieret)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n74/mode/1up",
+        "image_sha256": "681befbd379e50eef0999157e03bb2807321f7a67533aa633a61daa0714ca69a",
+        "patch_id": "tertullian-resurrection-5-041",
+        "printed_page": 32,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "a domino.]",
+        "before": "a domino.J",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n74/mode/1up",
+        "image_sha256": "681befbd379e50eef0999157e03bb2807321f7a67533aa633a61daa0714ca69a",
+        "patch_id": "tertullian-resurrection-5-042",
+        "printed_page": 32,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "insufflauit",
+        "before": "insufflauit lauit",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n74/mode/1up",
+        "image_sha256": "681befbd379e50eef0999157e03bb2807321f7a67533aa633a61daa0714ca69a",
+        "patch_id": "tertullian-resurrection-5-043",
+        "printed_page": 32,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      },
+      {
+        "after": "[ut] si",
+        "before": "ut] si",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n74/mode/1up",
+        "image_sha256": "681befbd379e50eef0999157e03bb2807321f7a67533aa633a61daa0714ca69a",
+        "patch_id": "tertullian-resurrection-5-044",
+        "printed_page": 32,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "5"
+      }
+    ],
+    "location": "5",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<non>",
+        "before": "(non)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n75/mode/1up",
+        "image_sha256": "e40d087099b86f353ff77f2d48cb556ed8248e9f8be13debfe2e98cdb1bff4f1",
+        "patch_id": "tertullian-resurrection-6-045",
+        "printed_page": 33,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "6"
+      },
+      {
+        "after": "dum deducitur",
+        "before": "dam deducitur",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n75/mode/1up",
+        "image_sha256": "e40d087099b86f353ff77f2d48cb556ed8248e9f8be13debfe2e98cdb1bff4f1",
+        "patch_id": "tertullian-resurrection-6-046",
+        "printed_page": 33,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "6"
+      },
+      {
+        "after": "finxit",
+        "before": "fiuit",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n75/mode/1up",
+        "image_sha256": "e40d087099b86f353ff77f2d48cb556ed8248e9f8be13debfe2e98cdb1bff4f1",
+        "patch_id": "tertullian-resurrection-6-047",
+        "printed_page": 33,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "6"
+      },
+      {
+        "after": "materiae",
+        "before": "materise",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n76/mode/1up",
+        "image_sha256": "c322b5b742c13fbf0423b86a9e8d6a885a991b9b352e235522d5e2a7e3d45fa5",
+        "patch_id": "tertullian-resurrection-6-048",
+        "printed_page": 34,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "6"
+      },
+      {
+        "after": "sordibus excusato",
+        "before": "sordibus . excusato",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n76/mode/1up",
+        "image_sha256": "c322b5b742c13fbf0423b86a9e8d6a885a991b9b352e235522d5e2a7e3d45fa5",
+        "patch_id": "tertullian-resurrection-6-049",
+        "printed_page": 34,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "6"
+      }
+    ],
+    "location": "6",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "limum. *",
+        "before": "limum..",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n76/mode/1up",
+        "image_sha256": "c322b5b742c13fbf0423b86a9e8d6a885a991b9b352e235522d5e2a7e3d45fa5",
+        "patch_id": "tertullian-resurrection-7-050",
+        "printed_page": 34,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "7"
+      },
+      {
+        "after": "<nil>",
+        "before": "(nil)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n78/mode/1up",
+        "image_sha256": "afb88f74b022227e4c976c91a380a9c51eac7921dab80eed1f9eba4ec6a1fbb1",
+        "patch_id": "tertullian-resurrection-7-051",
+        "printed_page": 36,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "7"
+      },
+      {
+        "after": "necesse est. ita",
+        "before": "necesse est ita",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n78/mode/1up",
+        "image_sha256": "afb88f74b022227e4c976c91a380a9c51eac7921dab80eed1f9eba4ec6a1fbb1",
+        "patch_id": "tertullian-resurrection-7-052",
+        "printed_page": 36,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "7"
+      }
+    ],
+    "location": "7",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "animae † solius",
+        "before": "animae t solius",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n87/mode/1up",
+        "image_sha256": "0d90e781d6962c7f73d8ed75b584c32202899b3126fdee24a8a50c152adea514",
+        "patch_id": "tertullian-resurrection-16-053",
+        "printed_page": 45,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "16"
+      }
+    ],
+    "location": "16",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "foueri siue cruciari",
+        "before": "foueri sine cruciari",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n90/mode/1up",
+        "image_sha256": "9467b143b0d681b470e091c1af1faf3a5c40b8d13eba39968253ce21bec7216c",
+        "patch_id": "tertullian-resurrection-17-054",
+        "printed_page": 48,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "17"
+      }
+    ],
+    "location": "17",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "impossibile",
+        "before": "impossibile>",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n91/mode/1up",
+        "image_sha256": "8383bfdf0e6ad1719fc0b88b543ff5eee4fc5fb7404bc76e9cb2b91d5875e675",
+        "patch_id": "tertullian-resurrection-18-055",
+        "printed_page": 49,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      },
+      {
+        "after": "mortuorum]",
+        "before": "mortuorm]",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n92/mode/1up",
+        "image_sha256": "79dedd471f91296d29362981de4ee4f3ed1fee2f6285cbde65d81bd1f97b2000",
+        "patch_id": "tertullian-resurrection-18-056",
+        "printed_page": 50,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "18"
+      }
+    ],
+    "location": "18",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘uae’,",
+        "before": "(uae»,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n93/mode/1up",
+        "image_sha256": "cc1ad1dfafc6e098055fa305a8a933f955b357be95db5347f33a3bf18e1c1f9d",
+        "patch_id": "tertullian-resurrection-19-057",
+        "printed_page": 51,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "19"
+      },
+      {
+        "after": "‘qui non",
+        "before": "’qui non",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n93/mode/1up",
+        "image_sha256": "cc1ad1dfafc6e098055fa305a8a933f955b357be95db5347f33a3bf18e1c1f9d",
+        "patch_id": "tertullian-resurrection-19-058",
+        "printed_page": 51,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "19"
+      }
+    ],
+    "location": "19",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘accepturum",
+        "before": "’accepturum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n94/mode/1up",
+        "image_sha256": "b6af8dc71de4135cc6991faa74ec0a112488fa562220d9fd68a7c534683739d8",
+        "patch_id": "tertullian-resurrection-20-059",
+        "printed_page": 52,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "20"
+      },
+      {
+        "after": "‘uenturum",
+        "before": "’uenturum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n94/mode/1up",
+        "image_sha256": "b6af8dc71de4135cc6991faa74ec0a112488fa562220d9fd68a7c534683739d8",
+        "patch_id": "tertullian-resurrection-20-060",
+        "printed_page": 52,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "20"
+      },
+      {
+        "after": "<et> Idumaeae",
+        "before": "(et) Idumaeae",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n95/mode/1up",
+        "image_sha256": "8f4452049a0b3086eea20cd1657701583d4419ca1c95ee2ca84af3e04b550f6e",
+        "patch_id": "tertullian-resurrection-20-061",
+        "printed_page": 53,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "20"
+      }
+    ],
+    "location": "20",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "quanto maiora,",
+        "before": "quanto maiora.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n96/mode/1up",
+        "image_sha256": "73bab1f858965a684f454e876ce7dbf2192bb1fcb60c016f3b6b704d5f5d6878",
+        "patch_id": "tertullian-resurrection-21-062",
+        "printed_page": 54,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "21"
+      }
+    ],
+    "location": "21",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "uestra, quod",
+        "before": "uestraquod",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n97/mode/1up",
+        "image_sha256": "bf3f48862ffe584bb89481f62bc39a01d9a44d759b062bca3183ee5087beb8cb",
+        "patch_id": "tertullian-resurrection-22-063",
+        "printed_page": 55,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "‘Christianos ad leonem’",
+        "before": "Christianos ad leonem’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n98/mode/1up",
+        "image_sha256": "2eb65520943ed1b645ef2eaa790bd4e9310a5db2904392068147be920ea2cca1",
+        "patch_id": "tertullian-resurrection-22-064",
+        "printed_page": 56,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "descendentem Iesum",
+        "before": "descendentem legum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n98/mode/1up",
+        "image_sha256": "2eb65520943ed1b645ef2eaa790bd4e9310a5db2904392068147be920ea2cca1",
+        "patch_id": "tertullian-resurrection-22-065",
+        "printed_page": 56,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      },
+      {
+        "after": "<quod> haereticus",
+        "before": "(quod) haereticus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n98/mode/1up",
+        "image_sha256": "2eb65520943ed1b645ef2eaa790bd4e9310a5db2904392068147be920ea2cca1",
+        "patch_id": "tertullian-resurrection-22-066",
+        "printed_page": 56,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "22"
+      }
+    ],
+    "location": "22",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "cum Christo, ea quae sursum sunt quaerite",
+        "before": "c u ill C h ri s to, e a qua e sursum sum sunt t qua erite",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n99/mode/1up",
+        "image_sha256": "37112d5111fa39c7042983364cd995864528890df9eff68cded7b05bd1dd88ae",
+        "patch_id": "tertullian-resurrection-23-067",
+        "printed_page": 57,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "23"
+      },
+      {
+        "after": "non uobis - et",
+        "before": "nonuobis-et",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n99/mode/1up",
+        "image_sha256": "37112d5111fa39c7042983364cd995864528890df9eff68cded7b05bd1dd88ae",
+        "patch_id": "tertullian-resurrection-23-068",
+        "printed_page": 57,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "23"
+      },
+      {
+        "after": "‘tenemus’",
+        "before": "’tenemus’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n99/mode/1up",
+        "image_sha256": "37112d5111fa39c7042983364cd995864528890df9eff68cded7b05bd1dd88ae",
+        "patch_id": "tertullian-resurrection-23-069",
+        "printed_page": 57,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "23"
+      },
+      {
+        "after": "‘iustitiae’",
+        "before": "’iustitiae’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n99/mode/1up",
+        "image_sha256": "37112d5111fa39c7042983364cd995864528890df9eff68cded7b05bd1dd88ae",
+        "patch_id": "tertullian-resurrection-23-070",
+        "printed_page": 57,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "23"
+      },
+      {
+        "after": "tempora uobis",
+        "before": "tempora nobis",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n100/mode/1up",
+        "image_sha256": "9ad5d2325971ad2922ef2b4f339c42aa179bd5624631ceff221d277f97c75352",
+        "patch_id": "tertullian-resurrection-23-071",
+        "printed_page": 58,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "23"
+      },
+      {
+        "after": "exhibitionis",
+        "before": "exhib.itionis",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n100/mode/1up",
+        "image_sha256": "9ad5d2325971ad2922ef2b4f339c42aa179bd5624631ceff221d277f97c75352",
+        "patch_id": "tertullian-resurrection-23-072",
+        "printed_page": 58,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "23"
+      }
+    ],
+    "location": "23",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "uel gaudium",
+        "before": "uelgaudium",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n101/mode/1up",
+        "image_sha256": "014f587c6fd92e5186a49a6a8524419356306729bfd0c7a30e21a3e099e909fa",
+        "patch_id": "tertullian-resurrection-24-073",
+        "printed_page": 59,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "24"
+      },
+      {
+        "after": "qui * simul",
+        "before": "qui. sumul",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n101/mode/1up",
+        "image_sha256": "014f587c6fd92e5186a49a6a8524419356306729bfd0c7a30e21a3e099e909fa",
+        "patch_id": "tertullian-resurrection-24-074",
+        "printed_page": 59,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "24"
+      },
+      {
+        "after": "temporibus",
+        "before": "temporibus ribus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n102/mode/1up",
+        "image_sha256": "903b0ed901797088ad7b774592b462416c2807e143740d57eb90666a58c94a47",
+        "patch_id": "tertullian-resurrection-24-075",
+        "printed_page": 60,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "24"
+      },
+      {
+        "after": "‘pax’ et ‘tuta sunt omnia’",
+        "before": "<pax) et ’tuta sunt omnia’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n102/mode/1up",
+        "image_sha256": "903b0ed901797088ad7b774592b462416c2807e143740d57eb90666a58c94a47",
+        "patch_id": "tertullian-resurrection-24-076",
+        "printed_page": 60,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "24"
+      },
+      {
+        "after": "iniquus. quem",
+        "before": "iniquus, quem",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n102/mode/1up",
+        "image_sha256": "903b0ed901797088ad7b774592b462416c2807e143740d57eb90666a58c94a47",
+        "patch_id": "tertullian-resurrection-24-077",
+        "printed_page": 60,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "24"
+      }
+    ],
+    "location": "24",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<in> primordio",
+        "before": "(in) primordio",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n104/mode/1up",
+        "image_sha256": "61e4391098d34490b8e3eddc5d3bc8cb561c81bdb664905044c93088b31b9968",
+        "patch_id": "tertullian-resurrection-26-078",
+        "printed_page": 62,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "26"
+      },
+      {
+        "after": "ex uite",
+        "before": "ei uite",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n105/mode/1up",
+        "image_sha256": "60ac780184934abdb6c5b4879d9c4fa3d0a8c0f3fa5914d0e28b0cca1148a7a1",
+        "patch_id": "tertullian-resurrection-26-079",
+        "printed_page": 63,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "26"
+      }
+    ],
+    "location": "26",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "uirgines scilicet",
+        "before": "uirgines es scilicet",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n106/mode/1up",
+        "image_sha256": "baa5ddf77c2d36d5ada7817e4df33a47f54d1295002a6a5bc44ec2094d848f58",
+        "patch_id": "tertullian-resurrection-27-080",
+        "printed_page": 64,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "27"
+      },
+      {
+        "after": "donec",
+        "before": "do nec",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n106/mode/1up",
+        "image_sha256": "baa5ddf77c2d36d5ada7817e4df33a47f54d1295002a6a5bc44ec2094d848f58",
+        "patch_id": "tertullian-resurrection-27-081",
+        "printed_page": 64,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "27"
+      },
+      {
+        "after": "infertur, et",
+        "before": "infertur. et",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n107/mode/1up",
+        "image_sha256": "7e3ac411ce3c2efba1ee4c3c31ebe1f23644b45cab223e928162f33342663ecb",
+        "patch_id": "tertullian-resurrection-27-082",
+        "printed_page": 65,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "27"
+      }
+    ],
+    "location": "27",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "bestiis,",
+        "before": "bestiis.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n107/mode/1up",
+        "image_sha256": "7e3ac411ce3c2efba1ee4c3c31ebe1f23644b45cab223e928162f33342663ecb",
+        "patch_id": "tertullian-resurrection-28-083",
+        "printed_page": 65,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "28"
+      },
+      {
+        "after": "uiuificationem.",
+        "before": "uiuificationem.’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n108/mode/1up",
+        "image_sha256": "05cf218b13b5b5c678a9f38f4ef4c0998f8e4a9b83676a4de0e9aedef16d6cb7",
+        "patch_id": "tertullian-resurrection-28-084",
+        "printed_page": 66,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "28"
+      }
+    ],
+    "location": "28",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "temere in statum",
+        "before": "temere M statum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n110/mode/1up",
+        "image_sha256": "7d30dd1e97a0f36a2b11115986337e7d3465a26c7d59cc5b8362c52b03ca723d",
+        "patch_id": "tertullian-resurrection-30-085",
+        "printed_page": 68,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "30"
+      },
+      {
+        "after": "suae † ueritate",
+        "before": "suae t ueritate",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n110/mode/1up",
+        "image_sha256": "7d30dd1e97a0f36a2b11115986337e7d3465a26c7d59cc5b8362c52b03ca723d",
+        "patch_id": "tertullian-resurrection-30-086",
+        "printed_page": 68,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "30"
+      },
+      {
+        "after": "obloquitur,",
+        "before": "obloquitur.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n110/mode/1up",
+        "image_sha256": "7d30dd1e97a0f36a2b11115986337e7d3465a26c7d59cc5b8362c52b03ca723d",
+        "patch_id": "tertullian-resurrection-30-087",
+        "printed_page": 68,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "30"
+      }
+    ],
+    "location": "30",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "querulus",
+        "before": "querulusIus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n111/mode/1up",
+        "image_sha256": "c6d7bb222931924d02d46de4d65e0c4b0523cb8dba300d33f8688d81b83cdabb",
+        "patch_id": "tertullian-resurrection-31-088",
+        "printed_page": 69,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "31"
+      },
+      {
+        "after": "de sepulcris -",
+        "before": "de sepulcris-",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n111/mode/1up",
+        "image_sha256": "c6d7bb222931924d02d46de4d65e0c4b0523cb8dba300d33f8688d81b83cdabb",
+        "patch_id": "tertullian-resurrection-31-089",
+        "printed_page": 69,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "31"
+      }
+    ],
+    "location": "31",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "et os ad os.",
+        "before": "et os ad o s.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n112/mode/1up",
+        "image_sha256": "5b8725c7d3fcf4ef3ceb7088529daf7bd86ed6926131ad83d9bb48b6fdcd2282",
+        "patch_id": "tertullian-resurrection-32-090",
+        "printed_page": 70,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "32"
+      },
+      {
+        "after": "bestiae et pisces",
+        "before": "bestiae et pisces,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n112/mode/1up",
+        "image_sha256": "5b8725c7d3fcf4ef3ceb7088529daf7bd86ed6926131ad83d9bb48b6fdcd2282",
+        "patch_id": "tertullian-resurrection-32-091",
+        "printed_page": 70,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "32"
+      },
+      {
+        "after": "<tam>",
+        "before": "(tam)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n113/mode/1up",
+        "image_sha256": "11cbd1c7cc78acecb9c498b13dd55f016f1e4728427011735056a8331cabc31c",
+        "patch_id": "tertullian-resurrection-32-092",
+        "printed_page": 71,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "32"
+      },
+      {
+        "after": "commentabitur",
+        "before": "comm.entabitur",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n113/mode/1up",
+        "image_sha256": "11cbd1c7cc78acecb9c498b13dd55f016f1e4728427011735056a8331cabc31c",
+        "patch_id": "tertullian-resurrection-32-093",
+        "printed_page": 71,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "32"
+      }
+    ],
+    "location": "32",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "audientes",
+        "before": "audien tes",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n114/mode/1up",
+        "image_sha256": "512f10ade94bff9ee21a7ba4c88b5a321a2f65b607274396fe9ff38da7f90c65",
+        "patch_id": "tertullian-resurrection-33-094",
+        "printed_page": 72,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "33"
+      },
+      {
+        "after": "<non>",
+        "before": "(non)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n114/mode/1up",
+        "image_sha256": "512f10ade94bff9ee21a7ba4c88b5a321a2f65b607274396fe9ff38da7f90c65",
+        "patch_id": "tertullian-resurrection-33-095",
+        "printed_page": 72,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "33"
+      },
+      {
+        "after": "ad Iudaeos",
+        "before": "ad ludaeos",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n114/mode/1up",
+        "image_sha256": "512f10ade94bff9ee21a7ba4c88b5a321a2f65b607274396fe9ff38da7f90c65",
+        "patch_id": "tertullian-resurrection-33-096",
+        "printed_page": 72,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "33"
+      },
+      {
+        "after": "siue resurrectionem",
+        "before": "sine resurrectionem",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n114/mode/1up",
+        "image_sha256": "512f10ade94bff9ee21a7ba4c88b5a321a2f65b607274396fe9ff38da7f90c65",
+        "patch_id": "tertullian-resurrection-33-097",
+        "printed_page": 72,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "33"
+      }
+    ],
+    "location": "33",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "perit. habes",
+        "before": "perit, habes",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n116/mode/1up",
+        "image_sha256": "579d49abf595c30dadac5583f1fa29bd951de8a2d3eba003b6a18e1b31537d53",
+        "patch_id": "tertullian-resurrection-34-098",
+        "printed_page": 74,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "34"
+      },
+      {
+        "after": "quis ultra",
+        "before": "quia ultra",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n116/mode/1up",
+        "image_sha256": "579d49abf595c30dadac5583f1fa29bd951de8a2d3eba003b6a18e1b31537d53",
+        "patch_id": "tertullian-resurrection-34-099",
+        "printed_page": 74,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "34"
+      },
+      {
+        "after": "patre Christus",
+        "before": "patre christus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n117/mode/1up",
+        "image_sha256": "3fc1ace425495f62fdf3b37fcbf0a240a4e0f425d35c9c78a6d859f44cf024d1",
+        "patch_id": "tertullian-resurrection-34-100",
+        "printed_page": 75,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "34"
+      }
+    ],
+    "location": "34",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "[quaestio]",
+        "before": "[questio",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n118/mode/1up",
+        "image_sha256": "5b94160a03c2323759aacc1aaf857fd8e548b5b38c2797d20b09f789bcc2e321",
+        "patch_id": "tertullian-resurrection-35-101",
+        "printed_page": 76,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "35"
+      },
+      {
+        "after": "<re>surrexerit. sic",
+        "before": "(re)surrexerit sic",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n119/mode/1up",
+        "image_sha256": "de8128627218506752306bed7ac2e324015db4d275181b763549098f2ae2bb08",
+        "patch_id": "tertullian-resurrection-35-102",
+        "printed_page": 77,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "35"
+      }
+    ],
+    "location": "35",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "resurrectionem",
+        "before": "resun-ectionem",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n120/mode/1up",
+        "image_sha256": "fabb8ea9928a58bc168b770c80eb9d4e950bc738dcdbf3a6f3c4c0bbd1cde161",
+        "patch_id": "tertullian-resurrection-36-103",
+        "printed_page": 78,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "36"
+      },
+      {
+        "after": "† sed resuscitati",
+        "before": "t sed resuscitati",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n120/mode/1up",
+        "image_sha256": "fabb8ea9928a58bc168b770c80eb9d4e950bc738dcdbf3a6f3c4c0bbd1cde161",
+        "patch_id": "tertullian-resurrection-36-104",
+        "printed_page": 78,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "36"
+      },
+      {
+        "after": "<et>",
+        "before": "(et)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n120/mode/1up",
+        "image_sha256": "fabb8ea9928a58bc168b770c80eb9d4e950bc738dcdbf3a6f3c4c0bbd1cde161",
+        "patch_id": "tertullian-resurrection-36-105",
+        "printed_page": 78,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "36"
+      }
+    ],
+    "location": "36",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "monumentis sunt,",
+        "before": "monumentis sunt.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n122/mode/1up",
+        "image_sha256": "4552efaf6095b1469bfbe4d0d3b35cb05c68f707928bee130b707e5c43a0d601",
+        "patch_id": "tertullian-resurrection-37-106",
+        "printed_page": 80,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "37"
+      },
+      {
+        "after": "peccatores,",
+        "before": "peccatores.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n122/mode/1up",
+        "image_sha256": "4552efaf6095b1469bfbe4d0d3b35cb05c68f707928bee130b707e5c43a0d601",
+        "patch_id": "tertullian-resurrection-37-107",
+        "printed_page": 80,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "37"
+      }
+    ],
+    "location": "37",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "praesentem",
+        "before": "prae-! sentem",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n122/mode/1up",
+        "image_sha256": "4552efaf6095b1469bfbe4d0d3b35cb05c68f707928bee130b707e5c43a0d601",
+        "patch_id": "tertullian-resurrection-38-108",
+        "printed_page": 80,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "38"
+      },
+      {
+        "after": "resurrectionem",
+        "before": "resurrectionm",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n123/mode/1up",
+        "image_sha256": "1b1fbd82f9b51914e3505c2e150177ab185ba6da577c1a72c1ccb726c7fda95f",
+        "patch_id": "tertullian-resurrection-38-109",
+        "printed_page": 81,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "38"
+      }
+    ],
+    "location": "38",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "articulo,",
+        "before": "articulo.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n124/mode/1up",
+        "image_sha256": "493987eaea0e4931da51202ae8bc35e6232f49fbc4011a9af0bbab6219016411",
+        "patch_id": "tertullian-resurrection-39-110",
+        "printed_page": 82,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "39"
+      },
+      {
+        "after": "inriserant",
+        "before": "inqiserant",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n124/mode/1up",
+        "image_sha256": "493987eaea0e4931da51202ae8bc35e6232f49fbc4011a9af0bbab6219016411",
+        "patch_id": "tertullian-resurrection-39-111",
+        "printed_page": 82,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "39"
+      }
+    ],
+    "location": "39",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "propter iustitiam",
+        "before": "propteriustitiam",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n127/mode/1up",
+        "image_sha256": "050c1f1bca747cda65fee78d5788c5d349cf8fe5c5d54ccad2740d09a0ce447c",
+        "patch_id": "tertullian-resurrection-41-112",
+        "printed_page": 85,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "41"
+      },
+      {
+        "after": "caelorum.",
+        "before": "caelorum m.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n127/mode/1up",
+        "image_sha256": "050c1f1bca747cda65fee78d5788c5d349cf8fe5c5d54ccad2740d09a0ce447c",
+        "patch_id": "tertullian-resurrection-41-113",
+        "printed_page": 85,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "41"
+      },
+      {
+        "after": "si **",
+        "before": "si..",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n127/mode/1up",
+        "image_sha256": "050c1f1bca747cda65fee78d5788c5d349cf8fe5c5d54ccad2740d09a0ce447c",
+        "patch_id": "tertullian-resurrection-41-114",
+        "printed_page": 85,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "41"
+      },
+      {
+        "after": "passionem",
+        "before": "passio-nem",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n127/mode/1up",
+        "image_sha256": "050c1f1bca747cda65fee78d5788c5d349cf8fe5c5d54ccad2740d09a0ce447c",
+        "patch_id": "tertullian-resurrection-41-115",
+        "printed_page": 85,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "41"
+      },
+      {
+        "after": "uobis in sermone",
+        "before": "uobis sermone",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n128/mode/1up",
+        "image_sha256": "fc7747d3b2ceb810c3f3bf1a9bf703ef65126b0011c4bc89d52876d3b87ff721",
+        "patch_id": "tertullian-resurrection-41-116",
+        "printed_page": 86,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "41"
+      }
+    ],
+    "location": "41",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<omnes in prima ad>",
+        "before": "(omnes in prima ad)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n128/mode/1up",
+        "image_sha256": "fc7747d3b2ceb810c3f3bf1a9bf703ef65126b0011c4bc89d52876d3b87ff721",
+        "patch_id": "tertullian-resurrection-42-117",
+        "printed_page": 86,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "42"
+      },
+      {
+        "after": "‘grauari nos’",
+        "before": "’grauari nos’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n128/mode/1up",
+        "image_sha256": "fc7747d3b2ceb810c3f3bf1a9bf703ef65126b0011c4bc89d52876d3b87ff721",
+        "patch_id": "tertullian-resurrection-42-118",
+        "printed_page": 86,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "42"
+      },
+      {
+        "after": "‘qui simus",
+        "before": "’qui simus",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n128/mode/1up",
+        "image_sha256": "fc7747d3b2ceb810c3f3bf1a9bf703ef65126b0011c4bc89d52876d3b87ff721",
+        "patch_id": "tertullian-resurrection-42-119",
+        "printed_page": 86,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "42"
+      },
+      {
+        "after": "a uita’,",
+        "before": "a uita\\",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n129/mode/1up",
+        "image_sha256": "ff89c053f82de752efe45b344173084241730617114aca6925d71132b2872a29",
+        "patch_id": "tertullian-resurrection-42-120",
+        "printed_page": 87,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "42"
+      },
+      {
+        "after": "uita’,",
+        "before": "uita’,\\",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n129/mode/1up",
+        "image_sha256": "ff89c053f82de752efe45b344173084241730617114aca6925d71132b2872a29",
+        "patch_id": "tertullian-resurrection-42-121",
+        "printed_page": 87,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "42"
+      }
+    ],
+    "location": "42",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "‘reportanda erunt’",
+        "before": "’reportanda erunt’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n131/mode/1up",
+        "image_sha256": "5ce16a631c4943da920de43a7708ce6a9ffd7719d0aa53350aa5cc31e5a798a1",
+        "patch_id": "tertullian-resurrection-43-122",
+        "printed_page": 89,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "43"
+      },
+      {
+        "after": "‘gesta sunt’",
+        "before": "’gesta sunt’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n131/mode/1up",
+        "image_sha256": "5ce16a631c4943da920de43a7708ce6a9ffd7719d0aa53350aa5cc31e5a798a1",
+        "patch_id": "tertullian-resurrection-43-123",
+        "printed_page": 89,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "43"
+      }
+    ],
+    "location": "43",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<est>",
+        "before": "(est>",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n132/mode/1up",
+        "image_sha256": "d7fedf92eae30d98c5602cb1ce369b0e08a7c149139346d7e17ca5904135c42f",
+        "patch_id": "tertullian-resurrection-44-124",
+        "printed_page": 90,
+        "reason": "12행의 꺾쇠와 11행 교감주에 따른 보충 표시.",
+        "work_location": "44"
+      },
+      {
+        "after": "thesaurus?",
+        "before": "thesaurus ?",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n132/mode/1up",
+        "image_sha256": "d7fedf92eae30d98c5602cb1ce369b0e08a7c149139346d7e17ca5904135c42f",
+        "patch_id": "tertullian-resurrection-44-125",
+        "printed_page": 90,
+        "reason": "12행 물음표 앞의 불필요한 공백.",
+        "work_location": "44"
+      },
+      {
+        "after": "resuscitato eo?",
+        "before": "resuscitato. eo?",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n133/mode/1up",
+        "image_sha256": "f023e9c167fd2581058ee406126c811fa5cdbd94490d647a0da97a2355dbe9df",
+        "patch_id": "tertullian-resurrection-44-126",
+        "printed_page": 91,
+        "reason": "10행 resuscitato와 eo 사이의 작은 얼룩. 두 단어는 한 탈격구다.",
+        "work_location": "44"
+      }
+    ],
+    "location": "44",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "apostolo ‘deponere",
+        "before": "apostolo deponere",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n133/mode/1up",
+        "image_sha256": "f023e9c167fd2581058ee406126c811fa5cdbd94490d647a0da97a2355dbe9df",
+        "patch_id": "tertullian-resurrection-45-127",
+        "printed_page": 91,
+        "reason": "16행 첫 인용부호가 전자본문에서 빠졌다. 20행에 닫는 따옴표가 있다.",
+        "work_location": "45"
+      },
+      {
+        "after": "<ideo>",
+        "before": "(ideo)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n133/mode/1up",
+        "image_sha256": "f023e9c167fd2581058ee406126c811fa5cdbd94490d647a0da97a2355dbe9df",
+        "patch_id": "tertullian-resurrection-45-128",
+        "printed_page": 91,
+        "reason": "23행과 교감주 ideo addidi의 보충 표시.",
+        "work_location": "45"
+      },
+      {
+        "after": "<unum et>",
+        "before": "(unum et)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n134/mode/1up",
+        "image_sha256": "dd9a3bf998396f631a243abe40cbaa9a6f3a8778e8f3d09f2d2c478a458f0cc0",
+        "patch_id": "tertullian-resurrection-45-129",
+        "printed_page": 92,
+        "reason": "9행과 교감주 unum et addidi의 보충 표시.",
+        "work_location": "45"
+      }
+    ],
+    "location": "45",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "suggestu",
+        "before": "-suggestu",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n135/mode/1up",
+        "image_sha256": "4a3447615d031e13b812d2f486c7520b24585ea5790a34e54703393007899f9a",
+        "patch_id": "tertullian-resurrection-46-130",
+        "printed_page": 93,
+        "reason": "19행 suggestu 앞에 붙은 인쇄 흔적을 하이픈으로 잘못 읽었다.",
+        "work_location": "46"
+      },
+      {
+        "after": "negando in",
+        "before": "negando - in",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n135/mode/1up",
+        "image_sha256": "4a3447615d031e13b812d2f486c7520b24585ea5790a34e54703393007899f9a",
+        "patch_id": "tertullian-resurrection-46-131",
+        "printed_page": 93,
+        "reason": "23행 negando 다음의 작은 인쇄 흔적을 하이픈으로 잘못 읽었다.",
+        "work_location": "46"
+      },
+      {
+        "after": "<si>",
+        "before": "(si)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n136/mode/1up",
+        "image_sha256": "c6add87bbea50c981efc4119d2e0e4a4821000d9b4d5f4cd05b76344e2f5c94b",
+        "patch_id": "tertullian-resurrection-46-132",
+        "printed_page": 94,
+        "reason": "1행과 교감주 si add. R에 따른 보충 표시.",
+        "work_location": "46"
+      },
+      {
+        "after": "Iesum a mortuis",
+        "before": "legum a mor.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n136/mode/1up",
+        "image_sha256": "c6add87bbea50c981efc4119d2e0e4a4821000d9b4d5f4cd05b76344e2f5c94b",
+        "patch_id": "tertullian-resurrection-46-133",
+        "printed_page": 94,
+        "reason": "6-7행 Iesum을 legum으로 잘못 읽었다. mor.와 다음 행의 tuis는 한 단어다.",
+        "work_location": "46"
+      },
+      {
+        "after": "suscitabit",
+        "before": "tuis suscitabit",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n136/mode/1up",
+        "image_sha256": "c6add87bbea50c981efc4119d2e0e4a4821000d9b4d5f4cd05b76344e2f5c94b",
+        "patch_id": "tertullian-resurrection-46-134",
+        "printed_page": 94,
+        "reason": "7행 tuis는 앞 구간의 mortuis로 합쳤다.",
+        "work_location": "46"
+      },
+      {
+        "after": "<secundum carnem>",
+        "before": "<secundum carnem)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n136/mode/1up",
+        "image_sha256": "c6add87bbea50c981efc4119d2e0e4a4821000d9b4d5f4cd05b76344e2f5c94b",
+        "patch_id": "tertullian-resurrection-46-135",
+        "printed_page": 94,
+        "reason": "13-14행과 교감주 secundum carnem addidi의 보충 표시.",
+        "work_location": "46"
+      },
+      {
+        "after": "appellauit",
+        "before": "appellauitlauit",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n137/mode/1up",
+        "image_sha256": "86028449453f78d7c87ab5785834805211896fef759db358289d693d993e130e",
+        "patch_id": "tertullian-resurrection-46-136",
+        "printed_page": 95,
+        "reason": "5-6행의 appel-과 lauit를 합치며 끝부분이 중복됐다.",
+        "work_location": "46"
+      }
+    ],
+    "location": "46",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "[sed moralitatem]",
+        "before": "sed moralitatem]",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n137/mode/1up",
+        "image_sha256": "86028449453f78d7c87ab5785834805211896fef759db358289d693d993e130e",
+        "patch_id": "tertullian-resurrection-47-137",
+        "printed_page": 95,
+        "reason": "19-20행 및 교감주 sed moralitatem seclusi에 따른 삭제 제안 표시.",
+        "work_location": "47"
+      },
+      {
+        "after": "‘commortui",
+        "before": "’commortui",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n137/mode/1up",
+        "image_sha256": "86028449453f78d7c87ab5785834805211896fef759db358289d693d993e130e",
+        "patch_id": "tertullian-resurrection-47-138",
+        "printed_page": 95,
+        "reason": "25행 인용 시작을 표시한다.",
+        "work_location": "47"
+      },
+      {
+        "after": "conuiuemus illi’.",
+        "before": "conuiuemus ill ?",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n138/mode/1up",
+        "image_sha256": "728db56d77ded265253513544d058a37409693857702e9287df699904553ee02",
+        "patch_id": "tertullian-resurrection-47-139",
+        "printed_page": 96,
+        "reason": "1행은 uiuemus illi 다음에 닫는 따옴표와 마침표다.",
+        "work_location": "47"
+      },
+      {
+        "after": "sic enim",
+        "before": ". sic enim",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n138/mode/1up",
+        "image_sha256": "728db56d77ded265253513544d058a37409693857702e9287df699904553ee02",
+        "patch_id": "tertullian-resurrection-47-140",
+        "printed_page": 96,
+        "reason": "1행 인용문 끝 마침표를 앞 구간의 illi 뒤에 붙였다.",
+        "work_location": "47"
+      },
+      {
+        "after": "‘ita’",
+        "before": "’ita’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n139/mode/1up",
+        "image_sha256": "f46d8f34d5fa97e2165184c3ef3df43f6c900eba97bf884ed39419ab88d36656",
+        "patch_id": "tertullian-resurrection-47-141",
+        "printed_page": 97,
+        "reason": "13행 인용하는 표현의 첫 부호는 여는 따옴표다.",
+        "work_location": "47"
+      },
+      {
+        "after": "Iesum Christum",
+        "before": "legum Christum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n140/mode/1up",
+        "image_sha256": "1127dff0513804673a74ee24ba6a3a66e6196953b840b1e7c4944a057571c50c",
+        "patch_id": "tertullian-resurrection-47-142",
+        "printed_page": 98,
+        "reason": "2행 Iesum을 legum으로 잘못 읽었다.",
+        "work_location": "47"
+      }
+    ],
+    "location": "47",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "merita autem cum corpori quoque adscribantur,",
+        "before": "menta autem cum corpori quoque quoque,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n142/mode/1up",
+        "image_sha256": "8fcaffa50847ef2d35b5cdf44ef8f467eaef9af6621d269f7270391153ccd819",
+        "patch_id": "tertullian-resurrection-48-143",
+        "printed_page": 100,
+        "reason": "3-4행 merita와 줄 끝에 나뉜 adscri-bantur를 복원했다.",
+        "work_location": "48"
+      },
+      {
+        "after": "Ephesi, illas",
+        "before": "Ephesi. illas",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n142/mode/1up",
+        "image_sha256": "8fcaffa50847ef2d35b5cdf44ef8f467eaef9af6621d269f7270391153ccd819",
+        "patch_id": "tertullian-resurrection-48-144",
+        "printed_page": 100,
+        "reason": "14행 Ephesi 뒤의 쉼표. 다음 말은 앞의 짐승을 설명한다.",
+        "work_location": "48"
+      },
+      {
+        "after": "habeatur, sufficiet interim ex hoc",
+        "before": "habeatur! sufficiet interim ei hoc",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n143/mode/1up",
+        "image_sha256": "f64fd0be6b793fc88d0e6a3c799bf60acd9c48d220561e757f78294be060f130",
+        "patch_id": "tertullian-resurrection-48-145",
+        "printed_page": 101,
+        "reason": "1-2행 habeatur 뒤의 쉼표와 ex hoc의 x를 바로잡았다.",
+        "work_location": "48"
+      }
+    ],
+    "location": "48",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "exheredauerit",
+        "before": "exhereda uerit",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n143/mode/1up",
+        "image_sha256": "f64fd0be6b793fc88d0e6a3c799bf60acd9c48d220561e757f78294be060f130",
+        "patch_id": "tertullian-resurrection-49-146",
+        "printed_page": 101,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "49"
+      },
+      {
+        "after": "sermo dei,",
+        "before": "sermo dei.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n143/mode/1up",
+        "image_sha256": "f64fd0be6b793fc88d0e6a3c799bf60acd9c48d220561e757f78294be060f130",
+        "patch_id": "tertullian-resurrection-49-147",
+        "printed_page": 101,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "49"
+      },
+      {
+        "after": "consequamur",
+        "before": "conse quamur",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n144/mode/1up",
+        "image_sha256": "e86d3ef3461faab36b5c097d0f0eaf1c59e3cf17c9cbff7e9fa654cf34d9643c",
+        "patch_id": "tertullian-resurrection-49-148",
+        "printed_page": 102,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "49"
+      },
+      {
+        "after": "‘portemus’",
+        "before": "’portemus’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n144/mode/1up",
+        "image_sha256": "e86d3ef3461faab36b5c097d0f0eaf1c59e3cf17c9cbff7e9fa654cf34d9643c",
+        "patch_id": "tertullian-resurrection-49-149",
+        "printed_page": 102,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "49"
+      },
+      {
+        "after": "ideoque ex uetere",
+        "before": "ideoque ei uetere",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n145/mode/1up",
+        "image_sha256": "3ba85baf9c86a2df947baf92a7a860aa4e88329d29b313611864958c409b8b8b",
+        "patch_id": "tertullian-resurrection-49-150",
+        "printed_page": 103,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "49"
+      }
+    ],
+    "location": "49",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "possunt. † merito",
+        "before": "possunt. t merito",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n146/mode/1up",
+        "image_sha256": "0990049fe6974bb4fbc1511b6b7f156c5a425927d1b505be05452eb4f8bf8660",
+        "patch_id": "tertullian-resurrection-50-151",
+        "printed_page": 104,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "50"
+      }
+    ],
+    "location": "50",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "quod <in> clausulam",
+        "before": "quod(in)clausulam",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n146/mode/1up",
+        "image_sha256": "0990049fe6974bb4fbc1511b6b7f156c5a425927d1b505be05452eb4f8bf8660",
+        "patch_id": "tertullian-resurrection-51-152",
+        "printed_page": 104,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "51"
+      },
+      {
+        "after": "[et]",
+        "before": "[etj",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n148/mode/1up",
+        "image_sha256": "ce6d36567fff982e5acc1ecf426ec1b901bd60b28497212e5f1c88a3c668251e",
+        "patch_id": "tertullian-resurrection-51-153",
+        "printed_page": 106,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "51"
+      }
+    ],
+    "location": "51",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "quasi quis eiusmodi",
+        "before": "quasi quia eiusmodi",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n149/mode/1up",
+        "image_sha256": "e10ce938d6f26aa29c97c8e11768cc57f1ad2c21f05a8d32ceae0858652911c4",
+        "patch_id": "tertullian-resurrection-52-154",
+        "printed_page": 107,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "52"
+      },
+      {
+        "after": "<aliud,>",
+        "before": "(aliud.)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n149/mode/1up",
+        "image_sha256": "e10ce938d6f26aa29c97c8e11768cc57f1ad2c21f05a8d32ceae0858652911c4",
+        "patch_id": "tertullian-resurrection-52-155",
+        "printed_page": 107,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "52"
+      },
+      {
+        "after": "‘non quod futurum est corpus’",
+        "before": "’non quod futurum est corpus’",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n149/mode/1up",
+        "image_sha256": "e10ce938d6f26aa29c97c8e11768cc57f1ad2c21f05a8d32ceae0858652911c4",
+        "patch_id": "tertullian-resurrection-52-156",
+        "printed_page": 107,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "52"
+      },
+      {
+        "after": "aristae, sine",
+        "before": "aristae. sine",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n150/mode/1up",
+        "image_sha256": "054bd7f5ecbc7fa8c2da99c59100fc0850b9552b46adc8e467878a7e90713ad6",
+        "patch_id": "tertullian-resurrection-52-157",
+        "printed_page": 108,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "52"
+      },
+      {
+        "after": "seminatur, inquit, <in> corruptela, resurgit <in> incorruptela;",
+        "before": "seminatur n at u r, inquit, (in) c corruptela a, res resurgit t (in)incorruptela;",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n151/mode/1up",
+        "image_sha256": "06d876efe6544157d41f653ebac82763b9e62682afd9f3e7edc7cdd266064e10",
+        "patch_id": "tertullian-resurrection-52-158",
+        "printed_page": 109,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "52"
+      }
+    ],
+    "location": "52",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<et>",
+        "before": "(et>",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n152/mode/1up",
+        "image_sha256": "735b16c6b3dc264765e7755b97e1505bf0a575941ab0ecd83ac9ba58996eb678",
+        "patch_id": "tertullian-resurrection-53-159",
+        "printed_page": 110,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "53"
+      },
+      {
+        "after": "<si>",
+        "before": "(si)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n153/mode/1up",
+        "image_sha256": "52705931945e73c5aec1ace7ee33e48ac415576ed29b417cae3ec86af02a49b0",
+        "patch_id": "tertullian-resurrection-53-160",
+        "printed_page": 111,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "53"
+      },
+      {
+        "after": "secundus de caelo",
+        "before": "secundas de caelo",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n153/mode/1up",
+        "image_sha256": "52705931945e73c5aec1ace7ee33e48ac415576ed29b417cae3ec86af02a49b0",
+        "patch_id": "tertullian-resurrection-53-161",
+        "printed_page": 111,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "53"
+      },
+      {
+        "after": "quando de homine. quid",
+        "before": "quando de homine quid",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n154/mode/1up",
+        "image_sha256": "22c5cceee19c274c78acdbd618ae3726999a59c5f2c893c3501f6fa8231d736f",
+        "patch_id": "tertullian-resurrection-53-162",
+        "printed_page": 112,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "53"
+      },
+      {
+        "after": "caro spiritum",
+        "before": "caro , spiritum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n154/mode/1up",
+        "image_sha256": "22c5cceee19c274c78acdbd618ae3726999a59c5f2c893c3501f6fa8231d736f",
+        "patch_id": "tertullian-resurrection-53-163",
+        "printed_page": 112,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "53"
+      }
+    ],
+    "location": "53",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "mortale a uita,",
+        "before": "mortale auita,",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n154/mode/1up",
+        "image_sha256": "22c5cceee19c274c78acdbd618ae3726999a59c5f2c893c3501f6fa8231d736f",
+        "patch_id": "tertullian-resurrection-54-164",
+        "printed_page": 112,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "54"
+      },
+      {
+        "after": "‘necesse",
+        "before": "’necesse",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n155/mode/1up",
+        "image_sha256": "d6a8bdcf2ddc8c74eea37909d0e68155397e524603098532aadf5d380147b9c0",
+        "patch_id": "tertullian-resurrection-54-165",
+        "printed_page": 113,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "54"
+      },
+      {
+        "after": "<in> interitum",
+        "before": "(in) interitum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n155/mode/1up",
+        "image_sha256": "d6a8bdcf2ddc8c74eea37909d0e68155397e524603098532aadf5d380147b9c0",
+        "patch_id": "tertullian-resurrection-54-166",
+        "printed_page": 113,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "54"
+      }
+    ],
+    "location": "54",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<ut> non esset",
+        "before": "(ut) non esset",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n156/mode/1up",
+        "image_sha256": "c56484a704452ae42adaf508b0347bf0c6f6c4ff3b8283a3d221ff6edecd27ca",
+        "patch_id": "tertullian-resurrection-55-167",
+        "printed_page": 114,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "55"
+      }
+    ],
+    "location": "55",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "incorruptelae",
+        "before": "incon-uptelae",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n157/mode/1up",
+        "image_sha256": "6b7a25c7de4bb35274ea384e1bbff22b6cfd29844e5ff9d0b43b8499327d447c",
+        "patch_id": "tertullian-resurrection-56-168",
+        "printed_page": 115,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "56"
+      },
+      {
+        "after": "canticum,",
+        "before": "canticum.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n157/mode/1up",
+        "image_sha256": "6b7a25c7de4bb35274ea384e1bbff22b6cfd29844e5ff9d0b43b8499327d447c",
+        "patch_id": "tertullian-resurrection-56-169",
+        "printed_page": 115,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "56"
+      }
+    ],
+    "location": "56",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "interemtum",
+        "before": "interenitum",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n158/mode/1up",
+        "image_sha256": "6aab778f84911455cccdfaef78cc52d2b7d9bbb4e938b53512c2cd64929c1aed",
+        "patch_id": "tertullian-resurrection-57-170",
+        "printed_page": 116,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "57"
+      }
+    ],
+    "location": "57",
+    "work_id": "tertullian-resurrection"
+  },
+  {
+    "corrections": [
+      {
+        "after": "<quia>",
+        "before": "(quia)",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n161/mode/1up",
+        "image_sha256": "5a50960c9c722d00045ae34e685dbf2f4e5d3a68a961aa1684af5fd8fefc287f",
+        "patch_id": "tertullian-resurrection-59-171",
+        "printed_page": 119,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "59"
+      },
+      {
+        "after": "in brachium domini,",
+        "before": "in brachium domini.",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n162/mode/1up",
+        "image_sha256": "d2fe3b27e29eb5561e098660799613d05a47296591ca405664710a6852ea4292",
+        "patch_id": "tertullian-resurrection-59-172",
+        "printed_page": 120,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "59"
+      },
+      {
+        "after": "mercede disiunxit.",
+        "before": "mer. cede disiunxit.-",
+        "evidence_url": "https://archive.org/details/corpusscriptoru17wiengoog/page/n162/mode/1up",
+        "image_sha256": "d2fe3b27e29eb5561e098660799613d05a47296591ca405664710a6852ea4292",
+        "patch_id": "tertullian-resurrection-59-173",
+        "printed_page": 120,
+        "reason": "인쇄면 대조에 따른 전자본문의 철자·띄어쓰기 또는 구두점 교정.",
+        "work_location": "59"
+      }
+    ],
+    "location": "59",
+    "work_id": "tertullian-resurrection"
   }
 ]

@@ -2,12 +2,9 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "athanasius-de-decretis",
-    "tertullian-baptism",
-    "tertullian-praxeas",
-    "tertullian-prayer"
+    "tertullian-resurrection"
   ],
-  "release_id": "alpha-0.43",
+  "release_id": "alpha-0.44",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -4916,6 +4913,47 @@
       ],
       "source_profile": "prepared_tei",
       "title": "기도에 관하여",
+      "title_is_unambiguous": true,
+      "translation_method": "고정 라틴어 전자본문에서 직접 한국어로 AI 번역. 인쇄면의 표제와 본문 및 편집자 주석을 구별하고 의미 구간을 연결했다."
+    },
+    {
+      "aliases": [
+        "육신의 부활에 관하여",
+        "육신의 부활에 대하여",
+        "육체의 부활에 관하여",
+        "육체의 부활론",
+        "De carnis resurrectione",
+        "De resurrectione carnis",
+        "On the Resurrection of the Flesh"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "tertullian-resurrection-notes-cc-by-sa-4.0",
+      "author": "테르툴리아누스",
+      "author_aliases": [
+        "테르툴리아누스",
+        "터툴리안",
+        "테르툴리안",
+        "Tertullian",
+        "Tertullianus",
+        "Quintus Septimius Florens Tertullianus"
+      ],
+      "chapters": 63,
+      "citation_scheme": "chapters",
+      "data_release_id": "alpha-0.44",
+      "edition_short_label": "Kroymann 1906, CSEL 47",
+      "fixed_html_path": "releases/alpha-0.44/tertullian-resurrection/index.html",
+      "html_path": "works/tertullian-resurrection/index.html",
+      "id": "tertullian-resurrection",
+      "json_path": "releases/alpha-0.44/tertullian-resurrection/passages.json",
+      "json_sha256": "2c7ac6c0036cfd4cdbe295273607b5c94390a44095c17b10d61be0e73f074b7e",
+      "jsonl_path": "releases/alpha-0.44/tertullian-resurrection/passages.jsonl",
+      "passages": 63,
+      "scope": "Kroymann 1906, CSEL 47, 25-125쪽. 1-63장 전문.",
+      "source_languages": [
+        "lat"
+      ],
+      "source_profile": "prepared_tei",
+      "title": "육신의 부활에 관하여",
       "title_is_unambiguous": true,
       "translation_method": "고정 라틴어 전자본문에서 직접 한국어로 AI 번역. 인쇄면의 표제와 본문 및 편집자 주석을 구별하고 의미 구간을 연결했다."
     }
