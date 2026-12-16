@@ -114903,5 +114903,77 @@
     ],
     "location": "12",
     "work_id": "ambrose-letter-43"
+  },
+  {
+    "corrections": [
+      {
+        "after": "ad eum lapidem",
+        "before": "ad cum lapidem",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+        "kind": "print_collation",
+        "work_location": "14"
+      }
+    ],
+    "location": "14",
+    "work_id": "ambrose-letter-45"
+  },
+  {
+    "corrections": [
+      {
+        "after": "sine ullo",
+        "before": "sine ulle",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n603/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      },
+      {
+        "after": "lingua",
+        "before": "linqua",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n603/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-47"
+  },
+  {
+    "corrections": [
+      {
+        "after": "caliginem",
+        "before": "calginem",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n604/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-48"
+  },
+  {
+    "corrections": [
+      {
+        "after": "loquatur",
+        "before": "loquutur",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n604/mode/1up",
+        "kind": "print_collation",
+        "work_location": "3"
+      }
+    ],
+    "location": "3",
+    "work_id": "ambrose-letter-48"
+  },
+  {
+    "corrections": [
+      {
+        "after": "consummaverat",
+        "before": "comsummaverat",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n604/mode/1up",
+        "kind": "print_collation",
+        "work_location": "5"
+      }
+    ],
+    "location": "5",
+    "work_id": "ambrose-letter-48"
   }
 ]

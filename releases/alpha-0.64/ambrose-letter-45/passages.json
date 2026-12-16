@@ -1,0 +1,2955 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:86a2da705da7157bd0cfe535eed8b1c6db98387712ac785afcbafb93b49f9cf6",
+        "part_links": [
+          [
+            "sha256:5d53430631548ff8e5fb8d29ebdb4da2893f1f8397692e538afd26cc6ac1564b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:7bce34855c64f31e40e7a074c035cf93b0323c1a0cd2e0c8fb0e0afb5215a907"
+        ],
+        "translation_revision_ids": [
+          "sha256:25d34c9aff45a70a4107138e77def0f103fe9f8231cb71e115c0327299caffe6"
+        ],
+        "work_passage_id": "AmbEp45.1"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:8d062d450caa350e505b960a790bb9cbf4c3acb487a359194911faf266a6cb39",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:86a2da705da7157bd0cfe535eed8b1c6db98387712ac785afcbafb93b49f9cf6",
+            "source_revision_id": "sha256:7bce34855c64f31e40e7a074c035cf93b0323c1a0cd2e0c8fb0e0afb5215a907",
+            "translation_revision_id": "sha256:25d34c9aff45a70a4107138e77def0f103fe9f8231cb71e115c0327299caffe6"
+          },
+          "work_passage_id": "AmbEp45.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e5270ffdc6aaa0618d836747657cadb28f3629376111bf0f86f7f3bf9334291e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:86a2da705da7157bd0cfe535eed8b1c6db98387712ac785afcbafb93b49f9cf6",
+            "source_revision_id": "sha256:7bce34855c64f31e40e7a074c035cf93b0323c1a0cd2e0c8fb0e0afb5215a907",
+            "translation_revision_id": "sha256:25d34c9aff45a70a4107138e77def0f103fe9f8231cb71e115c0327299caffe6"
+          },
+          "work_passage_id": "AmbEp45.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:8d062d450caa350e505b960a790bb9cbf4c3acb487a359194911faf266a6cb39",
+          "sha256:e5270ffdc6aaa0618d836747657cadb28f3629376111bf0f86f7f3bf9334291e"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:5d53430631548ff8e5fb8d29ebdb4da2893f1f8397692e538afd26cc6ac1564b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "AMBROSIUS SABINO. Lecto Hexaemero, utrum paradisum subtexuerim, requirendum putasti, et quam de eo haberem sententiam, significandum, idque velle te studiose cognoscere. Ego autem jam dudum de eo scripsi, nondum veteranus sacerdos.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:7bce34855c64f31e40e7a074c035cf93b0323c1a0cd2e0c8fb0e0afb5215a907",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "AMBROSIUS SABINO. Lecto Hexaemero, utrum paradisum subtexuerim, requirendum putasti, et quam de eo haberem sententiam, significandum, idque velle te studiose cognoscere. Ego autem jam dudum de eo scripsi, nondum veteranus sacerdos.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "ef42d2919a7da5b94ca4340954c3bb51bde2d8254741337d0d54173fec1ae29d",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 1",
+        "work_passage_id": "AmbEp45.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "암브로시우스는 사제 생활 초기에 쓴 『낙원론』을 가리킨다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:5d53430631548ff8e5fb8d29ebdb4da2893f1f8397692e538afd26cc6ac1564b"
+            ],
+            "text": "암브로시우스가 사비누스에게. 그대는 『창조의 엿새』를 읽고 나서 내가 낙원에 관한 글도 이어서 썼는지 물어보아야겠다고 생각하셨습니다. 또 낙원에 대한 내 견해를 알려 달라며 무척 알고 싶다고 하셨습니다. 나는 사제 생활에 아직 연륜이 쌓이지 않았을 때 이미 오래전에 그 문제를 두고 글을 썼습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:7bce34855c64f31e40e7a074c035cf93b0323c1a0cd2e0c8fb0e0afb5215a907"
+        ],
+        "text": "암브로시우스가 사비누스에게. 그대는 『창조의 엿새』를 읽고 나서 내가 낙원에 관한 글도 이어서 썼는지 물어보아야겠다고 생각하셨습니다. 또 낙원에 대한 내 견해를 알려 달라며 무척 알고 싶다고 하셨습니다. 나는 사제 생활에 아직 연륜이 쌓이지 않았을 때 이미 오래전에 그 문제를 두고 글을 썼습니다.",
+        "translation_revision_id": "sha256:25d34c9aff45a70a4107138e77def0f103fe9f8231cb71e115c0327299caffe6",
+        "work_passage_id": "AmbEp45.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp45.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:edd57774cf9e4ff4fe0053d6ff58f9d366658b547f033267eddb918483db713b",
+        "part_links": [
+          [
+            "sha256:e3e78441e578d76f3f9b7c573ab2cc292bc09fd86de11d241516e291f718113d"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:21d8011cc7c23d078fcdc0c488f62c851ccf90d7c2f4d71aa1e4d28d4a0c54a0"
+        ],
+        "translation_revision_ids": [
+          "sha256:613f983ddb0196b45191757e2710be8eabf33475fdcd25ee236eb2a02abc5134"
+        ],
+        "work_passage_id": "AmbEp45.2"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:659453267955798a78d61dfe36e7a72cf2392e63f2fc7bae62d1c03a0ac5de6c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:edd57774cf9e4ff4fe0053d6ff58f9d366658b547f033267eddb918483db713b",
+            "source_revision_id": "sha256:21d8011cc7c23d078fcdc0c488f62c851ccf90d7c2f4d71aa1e4d28d4a0c54a0",
+            "translation_revision_id": "sha256:613f983ddb0196b45191757e2710be8eabf33475fdcd25ee236eb2a02abc5134"
+          },
+          "work_passage_id": "AmbEp45.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:4f137a6496f5271e64c91dacff481bdb8eaad7d50ae1273efce5bcff9b677ef7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:edd57774cf9e4ff4fe0053d6ff58f9d366658b547f033267eddb918483db713b",
+            "source_revision_id": "sha256:21d8011cc7c23d078fcdc0c488f62c851ccf90d7c2f4d71aa1e4d28d4a0c54a0",
+            "translation_revision_id": "sha256:613f983ddb0196b45191757e2710be8eabf33475fdcd25ee236eb2a02abc5134"
+          },
+          "work_passage_id": "AmbEp45.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:659453267955798a78d61dfe36e7a72cf2392e63f2fc7bae62d1c03a0ac5de6c",
+          "sha256:4f137a6496f5271e64c91dacff481bdb8eaad7d50ae1273efce5bcff9b677ef7"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Lib. I Antiqq., cap. 2)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:e3e78441e578d76f3f9b7c573ab2cc292bc09fd86de11d241516e291f718113d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Sententias autem de eo diversas esse plurimorum comperi. Nam Josephus, ut pote historiographus, locum dicit refertum arboribus virgultisque plurimis, irrigari etiam flumine, quod dividatur in quatuor fluvios. Collecta etenim in unum congregatione aquarum, non se penitus exinanivit terra, et fraudavit irriguis suis: sed hodieque in fontes prorumpit, et deducit meatus fluminum, quibus pignora sua, quasi pia mater, plenis lactat uberibus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:21d8011cc7c23d078fcdc0c488f62c851ccf90d7c2f4d71aa1e4d28d4a0c54a0",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Sententias autem de eo diversas esse plurimorum comperi. Nam Josephus, ut pote historiographus, locum dicit refertum arboribus virgultisque plurimis, irrigari etiam flumine, quod dividatur in quatuor fluvios. Collecta etenim in unum congregatione aquarum, non se penitus exinanivit terra, et fraudavit irriguis suis: sed hodieque in fontes prorumpit, et deducit meatus fluminum, quibus pignora sua, quasi pia mater, plenis lactat uberibus.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "bd6c4343d4d75b8b7d5433286bfaf9362a6d9b0a1858811b4b7eae62001d58c1",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 2",
+        "work_passage_id": "AmbEp45.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "창 2:8-14 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:e3e78441e578d76f3f9b7c573ab2cc292bc09fd86de11d241516e291f718113d"
+            ],
+            "text": "나는 낙원에 관해서 많은 이가 서로 다른 견해를 가지고 있음을 알게 되었습니다. 요세푸스는 역사가답게 낙원을 온갖 나무와 관목이 가득한 곳으로 묘사합니다. 그곳을 적시는 강 하나가 네 줄기로 갈라진다고 합니다. 물이 한데 모였을 때 땅은 제 안의 물을 모조리 비워 버리거나 스스로 물기를 빼앗지 않았습니다. 오늘도 곳곳에서 샘을 터뜨리고 강물의 길을 내어 자애로운 어머니가 젖이 가득한 가슴으로 자식들을 먹이듯 제 자녀들을 먹입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:21d8011cc7c23d078fcdc0c488f62c851ccf90d7c2f4d71aa1e4d28d4a0c54a0"
+        ],
+        "text": "나는 낙원에 관해서 많은 이가 서로 다른 견해를 가지고 있음을 알게 되었습니다. 요세푸스는 역사가답게 낙원을 온갖 나무와 관목이 가득한 곳으로 묘사합니다. 그곳을 적시는 강 하나가 네 줄기로 갈라진다고 합니다. 물이 한데 모였을 때 땅은 제 안의 물을 모조리 비워 버리거나 스스로 물기를 빼앗지 않았습니다. 오늘도 곳곳에서 샘을 터뜨리고 강물의 길을 내어 자애로운 어머니가 젖이 가득한 가슴으로 자식들을 먹이듯 제 자녀들을 먹입니다.",
+        "translation_revision_id": "sha256:613f983ddb0196b45191757e2710be8eabf33475fdcd25ee236eb2a02abc5134",
+        "work_passage_id": "AmbEp45.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp45.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:8ff9d29862e1e46aeb45b1a47c14caebb97e5586234469dd5eac428b26b76f4c",
+        "part_links": [
+          [
+            "sha256:4520c0699ebf5e8a5655c49d9d76d4b7d7b4c359f37624bd546d4be1f5e05da9"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:3a95a7f7cef27b62e12de74cebc13c26c2867e8f51a3520658ca94b6bc54bfb5"
+        ],
+        "translation_revision_ids": [
+          "sha256:500ea30d7895cb02faf444723b5c4ff4f1d30297a2da80edc577f7345cecb31d"
+        ],
+        "work_passage_id": "AmbEp45.3"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:16b07062abf0b1c3d435fc1bda26622a811488a976d59035b8249143d7583f99",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:8ff9d29862e1e46aeb45b1a47c14caebb97e5586234469dd5eac428b26b76f4c",
+            "source_revision_id": "sha256:3a95a7f7cef27b62e12de74cebc13c26c2867e8f51a3520658ca94b6bc54bfb5",
+            "translation_revision_id": "sha256:500ea30d7895cb02faf444723b5c4ff4f1d30297a2da80edc577f7345cecb31d"
+          },
+          "work_passage_id": "AmbEp45.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:fd65f73b019c921b7cd02c889a5eade540d0b212c80a8bd6fead181083dda938",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:8ff9d29862e1e46aeb45b1a47c14caebb97e5586234469dd5eac428b26b76f4c",
+            "source_revision_id": "sha256:3a95a7f7cef27b62e12de74cebc13c26c2867e8f51a3520658ca94b6bc54bfb5",
+            "translation_revision_id": "sha256:500ea30d7895cb02faf444723b5c4ff4f1d30297a2da80edc577f7345cecb31d"
+          },
+          "work_passage_id": "AmbEp45.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:16b07062abf0b1c3d435fc1bda26622a811488a976d59035b8249143d7583f99",
+          "sha256:fd65f73b019c921b7cd02c889a5eade540d0b212c80a8bd6fead181083dda938"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Gen. II, 9)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:4520c0699ebf5e8a5655c49d9d76d4b7d7b4c359f37624bd546d4be1f5e05da9",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Alii alias, omnes tamen congruunt in paradiso, et lignum vitae radicatum, et lignum scientiae, quae discernat bonum et malum, caetera quoque ligna plena vigoris, plena vivificationis, spirantia, et rationabilia. Ex quibus colligitur paradisum ipsum non terrenum videri posse, non in solo aliquo, sed in nostro principali, quod animatur et vivificatur animae virtutibus, et infusione Spiritus Dei.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:3a95a7f7cef27b62e12de74cebc13c26c2867e8f51a3520658ca94b6bc54bfb5",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Alii alias, omnes tamen congruunt in paradiso, et lignum vitae radicatum, et lignum scientiae, quae discernat bonum et malum, caetera quoque ligna plena vigoris, plena vivificationis, spirantia, et rationabilia. Ex quibus colligitur paradisum ipsum non terrenum videri posse, non in solo aliquo, sed in nostro principali, quod animatur et vivificatur animae virtutibus, et infusione Spiritus Dei.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "4047cee7729c9a8fe158e9bee95959b31c2cede4dafe45c4768432f5abf72d57",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 3",
+        "work_passage_id": "AmbEp45.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:4520c0699ebf5e8a5655c49d9d76d4b7d7b4c359f37624bd546d4be1f5e05da9"
+            ],
+            "text": "사람마다 의견은 다르지만 낙원에 생명나무와 선악을 분별하는 지식의 나무가 뿌리내렸다는 점에는 모두 동의합니다. 그 밖의 나무들도 기운이 넘치고 생명을 주는 힘이 충만하며 숨 쉬고 이성을 지녔다고 합니다. 여기에서 우리는 낙원 자체를 땅에 속한 것으로 볼 수 없다는 결론을 얻습니다. 낙원은 어떤 땅 위가 아니라 우리 안에서 주도권을 쥔 부분에 있습니다. 영혼의 덕과 하나님께서 부어 주시는 영이 거기에 숨을 불어넣고 생명을 줍니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:3a95a7f7cef27b62e12de74cebc13c26c2867e8f51a3520658ca94b6bc54bfb5"
+        ],
+        "text": "사람마다 의견은 다르지만 낙원에 생명나무와 선악을 분별하는 지식의 나무가 뿌리내렸다는 점에는 모두 동의합니다. 그 밖의 나무들도 기운이 넘치고 생명을 주는 힘이 충만하며 숨 쉬고 이성을 지녔다고 합니다. 여기에서 우리는 낙원 자체를 땅에 속한 것으로 볼 수 없다는 결론을 얻습니다. 낙원은 어떤 땅 위가 아니라 우리 안에서 주도권을 쥔 부분에 있습니다. 영혼의 덕과 하나님께서 부어 주시는 영이 거기에 숨을 불어넣고 생명을 줍니다.",
+        "translation_revision_id": "sha256:500ea30d7895cb02faf444723b5c4ff4f1d30297a2da80edc577f7345cecb31d",
+        "work_passage_id": "AmbEp45.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp45.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:73261e0454a319d9b2cace6f799707d9892a214ad36a57fb653215f13980085b",
+        "part_links": [
+          [
+            "sha256:e65675870c76dce9675f38e4795b70261c81af560891cf901b7342106e59b0d6"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:8e65b9670c734247bb3db62123ba9016980cc05a61ca1a874c1588d6e63c050b"
+        ],
+        "translation_revision_ids": [
+          "sha256:4867ef2ac48dff87b36d3ecac2239449477a8fa73f4c60d9f09012df08599ff5"
+        ],
+        "work_passage_id": "AmbEp45.4"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5fa89436055e7ef6bc89d8f94b59a840a56d38942a733201da8b2eef4f1b9980",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:73261e0454a319d9b2cace6f799707d9892a214ad36a57fb653215f13980085b",
+            "source_revision_id": "sha256:8e65b9670c734247bb3db62123ba9016980cc05a61ca1a874c1588d6e63c050b",
+            "translation_revision_id": "sha256:4867ef2ac48dff87b36d3ecac2239449477a8fa73f4c60d9f09012df08599ff5"
+          },
+          "work_passage_id": "AmbEp45.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:1c240fed4a6243c2af15cf3645600c31cb423b79be9a5eba3573bc08d9231fb3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:73261e0454a319d9b2cace6f799707d9892a214ad36a57fb653215f13980085b",
+            "source_revision_id": "sha256:8e65b9670c734247bb3db62123ba9016980cc05a61ca1a874c1588d6e63c050b",
+            "translation_revision_id": "sha256:4867ef2ac48dff87b36d3ecac2239449477a8fa73f4c60d9f09012df08599ff5"
+          },
+          "work_passage_id": "AmbEp45.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:5fa89436055e7ef6bc89d8f94b59a840a56d38942a733201da8b2eef4f1b9980",
+          "sha256:1c240fed4a6243c2af15cf3645600c31cb423b79be9a5eba3573bc08d9231fb3"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(II Cor. XI, 2)",
+            "(Cant. IV, 12)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:e65675870c76dce9675f38e4795b70261c81af560891cf901b7342106e59b0d6",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Denique Salomon in spiritu paradisum in homine esse evidenter declaravit. Et quia mysteria exprimit vel animae et Verbi, vel Christi et Ecclesiae, ideo ait de virgine anima, vel Ecclesia quam volebat virginem castam assignare Christo: Paradisus clausus, soror mea sponsa, paradisus clausus, fons signatus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:8e65b9670c734247bb3db62123ba9016980cc05a61ca1a874c1588d6e63c050b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Denique Salomon in spiritu paradisum in homine esse evidenter declaravit. Et quia mysteria exprimit vel animae et Verbi, vel Christi et Ecclesiae, ideo ait de virgine anima, vel Ecclesia quam volebat virginem castam assignare Christo: Paradisus clausus, soror mea sponsa, paradisus clausus, fons signatus.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "d3f53e7bc2d092f448affa1fa8c8223ef1d994e3ec7ed020c05bd7f09ae00fc0",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 4",
+        "work_passage_id": "AmbEp45.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "아 4:12 및 고후 11:2 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:e65675870c76dce9675f38e4795b70261c81af560891cf901b7342106e59b0d6"
+            ],
+            "text": "실제로 솔로몬은 성령 안에서 낙원이 사람 안에 있음을 뚜렷이 밝혔습니다. 그는 영혼과 말씀의 신비 또는 그리스도와 교회의 신비를 표현합니다. 그래서 처녀인 영혼을 두고, 또는 그리스도께 순결한 처녀로 바치고자 했던 교회를 두고 이렇게 말합니다. “내 누이, 내 신부는 닫힌 낙원, 닫힌 낙원이요 봉인된 샘이라네.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:8e65b9670c734247bb3db62123ba9016980cc05a61ca1a874c1588d6e63c050b"
+        ],
+        "text": "실제로 솔로몬은 성령 안에서 낙원이 사람 안에 있음을 뚜렷이 밝혔습니다. 그는 영혼과 말씀의 신비 또는 그리스도와 교회의 신비를 표현합니다. 그래서 처녀인 영혼을 두고, 또는 그리스도께 순결한 처녀로 바치고자 했던 교회를 두고 이렇게 말합니다. “내 누이, 내 신부는 닫힌 낙원, 닫힌 낙원이요 봉인된 샘이라네.”",
+        "translation_revision_id": "sha256:4867ef2ac48dff87b36d3ecac2239449477a8fa73f4c60d9f09012df08599ff5",
+        "work_passage_id": "AmbEp45.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp45.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:e560dcb042619a2d95b3d94fb4d2d72b9b19b7a5ff040468c797ddad2ff8d91b",
+        "part_links": [
+          [
+            "sha256:f0d46462285bc4e8f5ba98cfcbaf929b64895c9e7831564c84b70d91a53c0877"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:c2605cba0a100953ae1650dbe5f1951a7626a3f4947cfb218557f9d07d870463"
+        ],
+        "translation_revision_ids": [
+          "sha256:9f5c3210567e08db300f5d6cb1821853d2d085eb9f0e5628343640a0542eab56"
+        ],
+        "work_passage_id": "AmbEp45.5"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0847562f69f932fb63349f8cfb989f2693d6fde071e5bc6f61d4a03f32aaf123",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:e560dcb042619a2d95b3d94fb4d2d72b9b19b7a5ff040468c797ddad2ff8d91b",
+            "source_revision_id": "sha256:c2605cba0a100953ae1650dbe5f1951a7626a3f4947cfb218557f9d07d870463",
+            "translation_revision_id": "sha256:9f5c3210567e08db300f5d6cb1821853d2d085eb9f0e5628343640a0542eab56"
+          },
+          "work_passage_id": "AmbEp45.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:9367c78d9f4eae764d9675c60569aa0fb5818f10101a71f636e59059fbe01aa6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:e560dcb042619a2d95b3d94fb4d2d72b9b19b7a5ff040468c797ddad2ff8d91b",
+            "source_revision_id": "sha256:c2605cba0a100953ae1650dbe5f1951a7626a3f4947cfb218557f9d07d870463",
+            "translation_revision_id": "sha256:9f5c3210567e08db300f5d6cb1821853d2d085eb9f0e5628343640a0542eab56"
+          },
+          "work_passage_id": "AmbEp45.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:0847562f69f932fb63349f8cfb989f2693d6fde071e5bc6f61d4a03f32aaf123",
+          "sha256:9367c78d9f4eae764d9675c60569aa0fb5818f10101a71f636e59059fbe01aa6"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Dan. XIII, 7)",
+            "(Gen. II, 8)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:f0d46462285bc4e8f5ba98cfcbaf929b64895c9e7831564c84b70d91a53c0877",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Paradisus Graece, Latine hortus dicitur. Denique Susanna in paradiso erat, et sic legitur Latine. Et Adam in paradiso erat, et sic legimus. Ergo non te moveat quod alii codices Latini hortum habent, alii paradisum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:c2605cba0a100953ae1650dbe5f1951a7626a3f4947cfb218557f9d07d870463",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Paradisus Graece, Latine hortus dicitur. Denique Susanna in paradiso erat, et sic legitur Latine. Et Adam in paradiso erat, et sic legimus. Ergo non te moveat quod alii codices Latini hortum habent, alii paradisum.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "07e92c917a4cc7417e9005841d494dcb92a883dd9bce062723151360116c729e",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 5",
+        "work_passage_id": "AmbEp45.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "라틴어 성경에는 정원을 가리키는 두 표현이 쓰인다. 그리스어에서 유래한 paradisus와 라틴어 hortus다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:f0d46462285bc4e8f5ba98cfcbaf929b64895c9e7831564c84b70d91a53c0877"
+            ],
+            "text": "그리스어로 파라데이소스 곧 낙원이라고 하는 것을 라틴어로는 호르투스 곧 정원이라고 합니다. 실제로 수산나는 낙원에 있었고 라틴어 본문에도 그렇게 적혀 있습니다. 아담도 낙원에 있었고 우리도 그렇게 읽습니다. 그러니 어떤 라틴어 사본에는 정원이라고 하고 다른 사본에는 낙원이라고 해도 그대가 의아하게 여길 필요가 없습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:c2605cba0a100953ae1650dbe5f1951a7626a3f4947cfb218557f9d07d870463"
+        ],
+        "text": "그리스어로 파라데이소스 곧 낙원이라고 하는 것을 라틴어로는 호르투스 곧 정원이라고 합니다. 실제로 수산나는 낙원에 있었고 라틴어 본문에도 그렇게 적혀 있습니다. 아담도 낙원에 있었고 우리도 그렇게 읽습니다. 그러니 어떤 라틴어 사본에는 정원이라고 하고 다른 사본에는 낙원이라고 해도 그대가 의아하게 여길 필요가 없습니다.",
+        "translation_revision_id": "sha256:9f5c3210567e08db300f5d6cb1821853d2d085eb9f0e5628343640a0542eab56",
+        "work_passage_id": "AmbEp45.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp45.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:013a916e262398c34cacbe31d0d92ccfa333049d678586313653ebb44818e14c",
+        "part_links": [
+          [
+            "sha256:971974c2ea8ef23be7e0f7948e4e70febe23fb76ecff071c9a4a9c95bc727415"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9e341defd2368abbc414106461fb4698e25b668bacdf292fd1e931e95bb1010f"
+        ],
+        "translation_revision_ids": [
+          "sha256:b88e987d5c38ed7c0f2dcb1eb6c12144928d1c3df271c9a736cb9f8815f2605d"
+        ],
+        "work_passage_id": "AmbEp45.6"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:a47f970f5704421d949afc83882be77bef69b657f49e07975a6cfbc365efe589",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:013a916e262398c34cacbe31d0d92ccfa333049d678586313653ebb44818e14c",
+            "source_revision_id": "sha256:9e341defd2368abbc414106461fb4698e25b668bacdf292fd1e931e95bb1010f",
+            "translation_revision_id": "sha256:b88e987d5c38ed7c0f2dcb1eb6c12144928d1c3df271c9a736cb9f8815f2605d"
+          },
+          "work_passage_id": "AmbEp45.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d35180f4f70f67ff2ad95bdeebc84d9c5dadf74738fd8cf94c5f1c2350f43594",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:013a916e262398c34cacbe31d0d92ccfa333049d678586313653ebb44818e14c",
+            "source_revision_id": "sha256:9e341defd2368abbc414106461fb4698e25b668bacdf292fd1e931e95bb1010f",
+            "translation_revision_id": "sha256:b88e987d5c38ed7c0f2dcb1eb6c12144928d1c3df271c9a736cb9f8815f2605d"
+          },
+          "work_passage_id": "AmbEp45.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:a47f970f5704421d949afc83882be77bef69b657f49e07975a6cfbc365efe589",
+          "sha256:d35180f4f70f67ff2ad95bdeebc84d9c5dadf74738fd8cf94c5f1c2350f43594"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:971974c2ea8ef23be7e0f7948e4e70febe23fb76ecff071c9a4a9c95bc727415",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Ibi ergo est casta uxor, ubi virgo. Licet virgo excepta habeat claustra et signacula sua, sed utraque in paradiso; ut adversum aestus corporis et carnis flagrantiam refrigeretur virtutum umbraculis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9e341defd2368abbc414106461fb4698e25b668bacdf292fd1e931e95bb1010f",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Ibi ergo est casta uxor, ubi virgo. Licet virgo excepta habeat claustra et signacula sua, sed utraque in paradiso; ut adversum aestus corporis et carnis flagrantiam refrigeretur virtutum umbraculis.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "57fceab4399f6550e8be1b31af621b21a758881b137b1ee5b0a5281aba8786c4",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 6",
+        "work_passage_id": "AmbEp45.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:971974c2ea8ef23be7e0f7948e4e70febe23fb76ecff071c9a4a9c95bc727415"
+            ],
+            "text": "그러므로 정결한 아내는 동정녀가 있는 바로 그곳에 있습니다. 동정녀에게는 따로 지킬 빗장과 봉인이 있지만 둘 다 낙원에 있습니다. 몸의 열기와 육신의 뜨거운 불길을 피해 덕이 드리운 그늘에서 더위를 식히기 위해서입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9e341defd2368abbc414106461fb4698e25b668bacdf292fd1e931e95bb1010f"
+        ],
+        "text": "그러므로 정결한 아내는 동정녀가 있는 바로 그곳에 있습니다. 동정녀에게는 따로 지킬 빗장과 봉인이 있지만 둘 다 낙원에 있습니다. 몸의 열기와 육신의 뜨거운 불길을 피해 덕이 드리운 그늘에서 더위를 식히기 위해서입니다.",
+        "translation_revision_id": "sha256:b88e987d5c38ed7c0f2dcb1eb6c12144928d1c3df271c9a736cb9f8815f2605d",
+        "work_passage_id": "AmbEp45.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp45.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:00d19dc20d3fdadcef07118749c8bd52b85f57968331fc42e94a7afc902cc471",
+        "part_links": [
+          [
+            "sha256:3b9ddb1203df1dab25c31d1472850329d51c9fc6aca3e1c9c68ca8a2be1bffa3"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:5406f323eaf8004d5e14f05848e6e645ce13dc89d8541d7d0bb45199b131bc2a"
+        ],
+        "translation_revision_ids": [
+          "sha256:93c0a0c33e5506b24c7f3b5d9e857323a3cfe2456d4b87c1fd5978f6c789eeff"
+        ],
+        "work_passage_id": "AmbEp45.7"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3b642ad26d2a135c6027178a95c0fcd8d2d7818315fd8d011193245c93d1ba44",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:00d19dc20d3fdadcef07118749c8bd52b85f57968331fc42e94a7afc902cc471",
+            "source_revision_id": "sha256:5406f323eaf8004d5e14f05848e6e645ce13dc89d8541d7d0bb45199b131bc2a",
+            "translation_revision_id": "sha256:93c0a0c33e5506b24c7f3b5d9e857323a3cfe2456d4b87c1fd5978f6c789eeff"
+          },
+          "work_passage_id": "AmbEp45.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:467e38c74691604ea0e6db3ca4c9fffd434c3f20042f8125cd9a723291aeb347",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:00d19dc20d3fdadcef07118749c8bd52b85f57968331fc42e94a7afc902cc471",
+            "source_revision_id": "sha256:5406f323eaf8004d5e14f05848e6e645ce13dc89d8541d7d0bb45199b131bc2a",
+            "translation_revision_id": "sha256:93c0a0c33e5506b24c7f3b5d9e857323a3cfe2456d4b87c1fd5978f6c789eeff"
+          },
+          "work_passage_id": "AmbEp45.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3b642ad26d2a135c6027178a95c0fcd8d2d7818315fd8d011193245c93d1ba44",
+          "sha256:467e38c74691604ea0e6db3ca4c9fffd434c3f20042f8125cd9a723291aeb347"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:3b9ddb1203df1dab25c31d1472850329d51c9fc6aca3e1c9c68ca8a2be1bffa3",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Ergo paradisus in principali nostro est, silvescens plurimarum opinionum plantariis: in quo principaliter lignum vitae constituit Deus, id est, pietatis radicem; ea est enim vitae nostrae substantia, si Domino et Deo nostro deditos cultus deferamus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:5406f323eaf8004d5e14f05848e6e645ce13dc89d8541d7d0bb45199b131bc2a",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Ergo paradisus in principali nostro est, silvescens plurimarum opinionum plantariis: in quo principaliter lignum vitae constituit Deus, id est, pietatis radicem; ea est enim vitae nostrae substantia, si Domino et Deo nostro deditos cultus deferamus.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "99518d4f40b137572a0b44ba36c124b5040798509c7313717070377e555bb822",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 7",
+        "work_passage_id": "AmbEp45.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:3b9ddb1203df1dab25c31d1472850329d51c9fc6aca3e1c9c68ca8a2be1bffa3"
+            ],
+            "text": "그러므로 낙원은 우리 안에서 주도권을 쥔 부분에 있습니다. 거기에는 온갖 생각의 묘목들이 숲을 이룹니다. 하나님께서는 그 가운데서도 생명나무 곧 경건의 뿌리를 으뜸으로 두셨습니다. 우리 주 하나님께 온 마음을 바쳐 예배드리면 이 경건이야말로 우리 생명의 바탕이 되기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:5406f323eaf8004d5e14f05848e6e645ce13dc89d8541d7d0bb45199b131bc2a"
+        ],
+        "text": "그러므로 낙원은 우리 안에서 주도권을 쥔 부분에 있습니다. 거기에는 온갖 생각의 묘목들이 숲을 이룹니다. 하나님께서는 그 가운데서도 생명나무 곧 경건의 뿌리를 으뜸으로 두셨습니다. 우리 주 하나님께 온 마음을 바쳐 예배드리면 이 경건이야말로 우리 생명의 바탕이 되기 때문입니다.",
+        "translation_revision_id": "sha256:93c0a0c33e5506b24c7f3b5d9e857323a3cfe2456d4b87c1fd5978f6c789eeff",
+        "work_passage_id": "AmbEp45.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp45.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:695efce54daefedff13ec0c25639ac4a0903ee0821fd2e53e4d25b2dac0da1e9",
+        "part_links": [
+          [
+            "sha256:b0a3b68f278cfbc724534a7e946f29cbc7143ef5b221f681cb29ff6d38d948ef"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:278801b4e4961209eebd0d7cae2eb08a1214f21b268f57ec89573d03fecdf87c"
+        ],
+        "translation_revision_ids": [
+          "sha256:f70ea6fd5ee676588ea53319ee5a1f66f10a788446726b5afc91b3c0d54b087e"
+        ],
+        "work_passage_id": "AmbEp45.8"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:b8381fc448e7838c03907c28d2fdcdb82ba8b4c32a68b6293c625a02c905c991",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:695efce54daefedff13ec0c25639ac4a0903ee0821fd2e53e4d25b2dac0da1e9",
+            "source_revision_id": "sha256:278801b4e4961209eebd0d7cae2eb08a1214f21b268f57ec89573d03fecdf87c",
+            "translation_revision_id": "sha256:f70ea6fd5ee676588ea53319ee5a1f66f10a788446726b5afc91b3c0d54b087e"
+          },
+          "work_passage_id": "AmbEp45.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:30f7158dc822d947e6f4b4dec7f3af05800e588fa274cabf3557c5f516773a6a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:695efce54daefedff13ec0c25639ac4a0903ee0821fd2e53e4d25b2dac0da1e9",
+            "source_revision_id": "sha256:278801b4e4961209eebd0d7cae2eb08a1214f21b268f57ec89573d03fecdf87c",
+            "translation_revision_id": "sha256:f70ea6fd5ee676588ea53319ee5a1f66f10a788446726b5afc91b3c0d54b087e"
+          },
+          "work_passage_id": "AmbEp45.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:b8381fc448e7838c03907c28d2fdcdb82ba8b4c32a68b6293c625a02c905c991",
+          "sha256:30f7158dc822d947e6f4b4dec7f3af05800e588fa274cabf3557c5f516773a6a"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:b0a3b68f278cfbc724534a7e946f29cbc7143ef5b221f681cb29ff6d38d948ef",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Constituit etiam scientiae boni et mali seminarium; homo enim solus in caeteris animantibus terrenis habet scientiam boni et mali. Alia quoque illic plantaria diversa, quorum fructus virtutes sunt.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:278801b4e4961209eebd0d7cae2eb08a1214f21b268f57ec89573d03fecdf87c",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Constituit etiam scientiae boni et mali seminarium; homo enim solus in caeteris animantibus terrenis habet scientiam boni et mali. Alia quoque illic plantaria diversa, quorum fructus virtutes sunt.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "8ffd77dc3575ca5aa06f2ddecda3b0125ffc94265bb35a3f7f0ff6f44a47f1e5",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 8",
+        "work_passage_id": "AmbEp45.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b0a3b68f278cfbc724534a7e946f29cbc7143ef5b221f681cb29ff6d38d948ef"
+            ],
+            "text": "하나님께서는 선악을 아는 지식의 씨앗도 심으셨습니다. 땅에 사는 생물 가운데 오직 사람만이 선악을 아는 지식을 지녔습니다. 거기에는 그 밖에도 여러 묘목이 있는데 그 나무들의 열매가 덕입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:278801b4e4961209eebd0d7cae2eb08a1214f21b268f57ec89573d03fecdf87c"
+        ],
+        "text": "하나님께서는 선악을 아는 지식의 씨앗도 심으셨습니다. 땅에 사는 생물 가운데 오직 사람만이 선악을 아는 지식을 지녔습니다. 거기에는 그 밖에도 여러 묘목이 있는데 그 나무들의 열매가 덕입니다.",
+        "translation_revision_id": "sha256:f70ea6fd5ee676588ea53319ee5a1f66f10a788446726b5afc91b3c0d54b087e",
+        "work_passage_id": "AmbEp45.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp45.8"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:de8697ffed0cd9c25cf64c0b0cf6297423953f295d957f1ea6464e8328b6e167",
+        "part_links": [
+          [
+            "sha256:588ba53eaabae98150fa05647765b36560942f350f15b7692f5e3c18a81dab51"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:6e288b029c3374fff2959346c813e46ebfc8be83fbc4702f190605857dbf936d"
+        ],
+        "translation_revision_ids": [
+          "sha256:f8c64314780319e97c8a1dc89c8dcc31be03bf74fcf53badd25ff266a76baa1d"
+        ],
+        "work_passage_id": "AmbEp45.9"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 9, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-9",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-9",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7e286d9df0e6530a52fcacf9f08dae7d1757da16c472347d76cfb5a9848a7b48",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:de8697ffed0cd9c25cf64c0b0cf6297423953f295d957f1ea6464e8328b6e167",
+            "source_revision_id": "sha256:6e288b029c3374fff2959346c813e46ebfc8be83fbc4702f190605857dbf936d",
+            "translation_revision_id": "sha256:f8c64314780319e97c8a1dc89c8dcc31be03bf74fcf53badd25ff266a76baa1d"
+          },
+          "work_passage_id": "AmbEp45.9"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d7d54b65ce22b4310b4caae13be5756ef1b037b51bbd8f18e112f0621694c394",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:de8697ffed0cd9c25cf64c0b0cf6297423953f295d957f1ea6464e8328b6e167",
+            "source_revision_id": "sha256:6e288b029c3374fff2959346c813e46ebfc8be83fbc4702f190605857dbf936d",
+            "translation_revision_id": "sha256:f8c64314780319e97c8a1dc89c8dcc31be03bf74fcf53badd25ff266a76baa1d"
+          },
+          "work_passage_id": "AmbEp45.9"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:7e286d9df0e6530a52fcacf9f08dae7d1757da16c472347d76cfb5a9848a7b48",
+          "sha256:d7d54b65ce22b4310b4caae13be5756ef1b037b51bbd8f18e112f0621694c394"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-9",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 9
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Gen. III, 2, 3)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:588ba53eaabae98150fa05647765b36560942f350f15b7692f5e3c18a81dab51",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Sed quia scientiae capax hominis affectus cognitus est Deo, quod citius ad astutiam inclinaretur, quam ad summum prudentiae (neque enim judicem, qui fines certos in anima nostra constituit, operis sui qualitas latere poterat), eliminare voluit astutiam de paradiso, quasi providus auctor nostrae salutis, et vitae studium, et disciplinam pietatis infundere; ideoque praecepit homini ab omni ligno, quod est in paradiso, esse gustandum, de ligno autem scientiae boni et mali non esse gustandum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:6e288b029c3374fff2959346c813e46ebfc8be83fbc4702f190605857dbf936d",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Sed quia scientiae capax hominis affectus cognitus est Deo, quod citius ad astutiam inclinaretur, quam ad summum prudentiae (neque enim judicem, qui fines certos in anima nostra constituit, operis sui qualitas latere poterat), eliminare voluit astutiam de paradiso, quasi providus auctor nostrae salutis, et vitae studium, et disciplinam pietatis infundere; ideoque praecepit homini ab omni ligno, quod est in paradiso, esse gustandum, de ligno autem scientiae boni et mali non esse gustandum.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "6728eb93b99ef7dee06a860423a2a1f21e17043605fea3179bab755182c0a28f",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 9",
+        "work_passage_id": "AmbEp45.9"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "창 2:16-17 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:588ba53eaabae98150fa05647765b36560942f350f15b7692f5e3c18a81dab51"
+            ],
+            "text": "그런데 하나님께서는 지식을 받아들일 수 있는 사람의 마음이 더없이 높은 슬기에 이르기보다 먼저 간교함에 기울 것을 아셨습니다. 우리 영혼 안에 일정한 경계를 정해 두신 재판관이 자신이 만든 작품의 성질을 모르실 리 없었습니다. 그래서 우리 구원의 앞날을 내다보시는 창조주께서는 낙원에서 간교함을 내보내시고 생명을 추구하는 열의와 경건을 익히는 훈련을 사람 안에 심어 주고자 하셨습니다. 그리하여 사람에게 낙원의 모든 나무에서 열매를 따 먹되 선악을 아는 지식의 나무에서는 따 먹지 말라고 명하셨습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:6e288b029c3374fff2959346c813e46ebfc8be83fbc4702f190605857dbf936d"
+        ],
+        "text": "그런데 하나님께서는 지식을 받아들일 수 있는 사람의 마음이 더없이 높은 슬기에 이르기보다 먼저 간교함에 기울 것을 아셨습니다. 우리 영혼 안에 일정한 경계를 정해 두신 재판관이 자신이 만든 작품의 성질을 모르실 리 없었습니다. 그래서 우리 구원의 앞날을 내다보시는 창조주께서는 낙원에서 간교함을 내보내시고 생명을 추구하는 열의와 경건을 익히는 훈련을 사람 안에 심어 주고자 하셨습니다. 그리하여 사람에게 낙원의 모든 나무에서 열매를 따 먹되 선악을 아는 지식의 나무에서는 따 먹지 말라고 명하셨습니다.",
+        "translation_revision_id": "sha256:f8c64314780319e97c8a1dc89c8dcc31be03bf74fcf53badd25ff266a76baa1d",
+        "work_passage_id": "AmbEp45.9"
+      },
+      "work_location": "9",
+      "work_passage_id": "AmbEp45.9"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:e8db36bb8fe719484fd28969323ba5fc1d105911f447f1b35b739dd2fbcf7ab6",
+        "part_links": [
+          [
+            "sha256:952f3eb75e08d56cb1392b82baf2d3116a14b5c77cb6958b6f1ec3244b42274b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:8ec41ecc43b5cc8de2abc69abb7d2b7d48b7a1ff9eddbf022583f717307c5ba6"
+        ],
+        "translation_revision_ids": [
+          "sha256:1b2bffbd99d3098be534ddb6dc1cdb4a94649825484eaabd49b04711e0642407"
+        ],
+        "work_passage_id": "AmbEp45.10"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 10, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-10",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-10",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:227ec76f9ad587e4cc2cb041fcc62e10b45bdafb3fb52aa635a73366c78d65be",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:e8db36bb8fe719484fd28969323ba5fc1d105911f447f1b35b739dd2fbcf7ab6",
+            "source_revision_id": "sha256:8ec41ecc43b5cc8de2abc69abb7d2b7d48b7a1ff9eddbf022583f717307c5ba6",
+            "translation_revision_id": "sha256:1b2bffbd99d3098be534ddb6dc1cdb4a94649825484eaabd49b04711e0642407"
+          },
+          "work_passage_id": "AmbEp45.10"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d1c96b996e8f4b36c0f51de7ba402a035d99acb218f79ad50009405f3efed9d4",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:e8db36bb8fe719484fd28969323ba5fc1d105911f447f1b35b739dd2fbcf7ab6",
+            "source_revision_id": "sha256:8ec41ecc43b5cc8de2abc69abb7d2b7d48b7a1ff9eddbf022583f717307c5ba6",
+            "translation_revision_id": "sha256:1b2bffbd99d3098be534ddb6dc1cdb4a94649825484eaabd49b04711e0642407"
+          },
+          "work_passage_id": "AmbEp45.10"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:227ec76f9ad587e4cc2cb041fcc62e10b45bdafb3fb52aa635a73366c78d65be",
+          "sha256:d1c96b996e8f4b36c0f51de7ba402a035d99acb218f79ad50009405f3efed9d4"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-10",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 10
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:952f3eb75e08d56cb1392b82baf2d3116a14b5c77cb6958b6f1ec3244b42274b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Sed quia creatura omnis passioni obnoxia, ideo delectatio, sicut serpentino illapsu, humanis irrepsit affectibus. Itaque non immerito sanctus Moyses delectationem serpentis figuravit similitudine; prona est enim in ventrem sicut serpens, non pedibus incedens, aut ullis elevata cruribus, sed sinuoso flexu totius velut corporis sui lubrica. Ei terra cibus est sicut serpenti, quoniam escam nescit coelestem; corporalibus enim pascitur, atque in varias mutatur species cupiditatum, et tortuosis angulatur anfractibus. Venenum in dentibus habet, quibus unusquisque se eviscerat luxuriosus, helluo internecat, abliguritor perimit. Quantos ruperunt vina, dissolvit ebrietas, distendit cruditas?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:8ec41ecc43b5cc8de2abc69abb7d2b7d48b7a1ff9eddbf022583f717307c5ba6",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Sed quia creatura omnis passioni obnoxia, ideo delectatio, sicut serpentino illapsu, humanis irrepsit affectibus. Itaque non immerito sanctus Moyses delectationem serpentis figuravit similitudine; prona est enim in ventrem sicut serpens, non pedibus incedens, aut ullis elevata cruribus, sed sinuoso flexu totius velut corporis sui lubrica. Ei terra cibus est sicut serpenti, quoniam escam nescit coelestem; corporalibus enim pascitur, atque in varias mutatur species cupiditatum, et tortuosis angulatur anfractibus. Venenum in dentibus habet, quibus unusquisque se eviscerat luxuriosus, helluo internecat, abliguritor perimit. Quantos ruperunt vina, dissolvit ebrietas, distendit cruditas?",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "7c401004bc49b73264ce043c290e6206ce7e786b06464779511f54d590e7d425",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 10",
+        "work_passage_id": "AmbEp45.10"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:952f3eb75e08d56cb1392b82baf2d3116a14b5c77cb6958b6f1ec3244b42274b"
+            ],
+            "text": "그러나 피조물은 모두 정념에 휘둘릴 수 있어 쾌락이 뱀처럼 미끄러져 사람의 마음속에 몰래 들어왔습니다. 그러니 거룩한 모세가 쾌락을 뱀의 모습으로 그려 낸 데는 까닭이 있습니다. 쾌락은 뱀처럼 배를 땅에 댑니다. 발로 걷지도 않고 다리로 몸을 들어 올리지도 않으며 온몸을 구불구불 비틀어 미끄러지듯 나아갑니다. 뱀과 마찬가지로 쾌락도 땅을 양식으로 삼습니다. 하늘의 양식을 모르기 때문입니다. 육체에 속한 것을 먹고살며 온갖 욕망의 모습으로 변신하여 꼬불꼬불 꺾여 돌아갑니다. 이빨에 독을 품고 있습니다. 사치에 빠진 이는 그 이빨로 제 속을 파먹고 탐식가는 자기 목숨을 끊으며 맛있는 것만 찾아다니는 이는 자신을 파멸시킵니다. 얼마나 많은 이가 포도주 때문에 몸이 터지고 술에 취해 맥이 풀리고 소화가 안 되어 배가 부풀었습니까?"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:8ec41ecc43b5cc8de2abc69abb7d2b7d48b7a1ff9eddbf022583f717307c5ba6"
+        ],
+        "text": "그러나 피조물은 모두 정념에 휘둘릴 수 있어 쾌락이 뱀처럼 미끄러져 사람의 마음속에 몰래 들어왔습니다. 그러니 거룩한 모세가 쾌락을 뱀의 모습으로 그려 낸 데는 까닭이 있습니다. 쾌락은 뱀처럼 배를 땅에 댑니다. 발로 걷지도 않고 다리로 몸을 들어 올리지도 않으며 온몸을 구불구불 비틀어 미끄러지듯 나아갑니다. 뱀과 마찬가지로 쾌락도 땅을 양식으로 삼습니다. 하늘의 양식을 모르기 때문입니다. 육체에 속한 것을 먹고살며 온갖 욕망의 모습으로 변신하여 꼬불꼬불 꺾여 돌아갑니다. 이빨에 독을 품고 있습니다. 사치에 빠진 이는 그 이빨로 제 속을 파먹고 탐식가는 자기 목숨을 끊으며 맛있는 것만 찾아다니는 이는 자신을 파멸시킵니다. 얼마나 많은 이가 포도주 때문에 몸이 터지고 술에 취해 맥이 풀리고 소화가 안 되어 배가 부풀었습니까?",
+        "translation_revision_id": "sha256:1b2bffbd99d3098be534ddb6dc1cdb4a94649825484eaabd49b04711e0642407",
+        "work_passage_id": "AmbEp45.10"
+      },
+      "work_location": "10",
+      "work_passage_id": "AmbEp45.10"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:944600c328623781e1785e4a5712b63b8c3670a07fdd872d9ffc580a292968f7",
+        "part_links": [
+          [
+            "sha256:92804e3fe9450ee5ed0476347d8dcc721f9ea81b7f3fed5912c49513971ebfe0",
+            "sha256:dbc6b663d7eaf474204fc467ab6e59f001bc6b8402f3909897e99f4a522cfc5d"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ad6c0781a0e289de875479299de4469356722edd376678adf26d5968f63268cf"
+        ],
+        "translation_revision_ids": [
+          "sha256:3c9aa7856772b2d008aa3ac148403987d6f49776a67f1a65199e5892bba59892"
+        ],
+        "work_passage_id": "AmbEp45.11"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 11, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-11",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-11",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:fa58c47f3071618f34f6a59a7ff2a17030e0b1bfcc108685346f15c4892a97cc",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:944600c328623781e1785e4a5712b63b8c3670a07fdd872d9ffc580a292968f7",
+            "source_revision_id": "sha256:ad6c0781a0e289de875479299de4469356722edd376678adf26d5968f63268cf",
+            "translation_revision_id": "sha256:3c9aa7856772b2d008aa3ac148403987d6f49776a67f1a65199e5892bba59892"
+          },
+          "work_passage_id": "AmbEp45.11"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0ae706ae3813befc9c64f5c23782512104ff51cdb9beafeb0ee6950efc15f477",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:944600c328623781e1785e4a5712b63b8c3670a07fdd872d9ffc580a292968f7",
+            "source_revision_id": "sha256:ad6c0781a0e289de875479299de4469356722edd376678adf26d5968f63268cf",
+            "translation_revision_id": "sha256:3c9aa7856772b2d008aa3ac148403987d6f49776a67f1a65199e5892bba59892"
+          },
+          "work_passage_id": "AmbEp45.11"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:fa58c47f3071618f34f6a59a7ff2a17030e0b1bfcc108685346f15c4892a97cc",
+          "sha256:0ae706ae3813befc9c64f5c23782512104ff51cdb9beafeb0ee6950efc15f477"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-11",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 11
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Gen. II, 7)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "page_key": "599",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1191-1192열",
+            "segment_id": "sha256:92804e3fe9450ee5ed0476347d8dcc721f9ea81b7f3fed5912c49513971ebfe0",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n599/mode/1up",
+            "text": "Nunc intelligo qua causa Dominus Deus insufflavit in faciem hominis: ibi enim sensus omnis, ibi sedes atque illecebra delectationis, in oculis, auribus, naribus, atque in ore; ut sensus nostros adversus delectationem fortiores faceret. Haec ergo nobis, sicut serpens astutiam infudit; non enim delectatio, sed labor et diuturna",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "page_key": "600",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1193-1194열",
+            "segment_id": "sha256:dbc6b663d7eaf474204fc467ab6e59f001bc6b8402f3909897e99f4a522cfc5d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "text": "meditatio cum Dei gratia dat perfectam prudentiam.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:ad6c0781a0e289de875479299de4469356722edd376678adf26d5968f63268cf",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Nunc intelligo qua causa Dominus Deus insufflavit in faciem hominis: ibi enim sensus omnis, ibi sedes atque illecebra delectationis, in oculis, auribus, naribus, atque in ore; ut sensus nostros adversus delectationem fortiores faceret. Haec ergo nobis, sicut serpens astutiam infudit; non enim delectatio, sed labor et diuturna meditatio cum Dei gratia dat perfectam prudentiam.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "8955d2786f60c9482d4c5fc23f954a3c6abc7ebcf8dd828c4c9aba45d263dc03",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 11",
+        "work_passage_id": "AmbEp45.11"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "창 2:7 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:92804e3fe9450ee5ed0476347d8dcc721f9ea81b7f3fed5912c49513971ebfe0",
+              "sha256:dbc6b663d7eaf474204fc467ab6e59f001bc6b8402f3909897e99f4a522cfc5d"
+            ],
+            "text": "이제야 주 하나님께서 왜 사람의 얼굴에 숨을 불어넣으셨는지 알겠습니다. 얼굴에 모든 감각이 모여 있기 때문입니다. 눈과 귀와 코와 입에 쾌락이 자리를 잡고 유혹합니다. 하나님께서는 쾌락에 맞설 힘을 우리 감각에 더해 주시려고 그리하셨습니다. 그러니 뱀처럼 우리에게 간교함을 불어넣은 것은 쾌락입니다. 온전한 슬기를 주는 것은 쾌락이 아니라 하나님의 은혜가 따르는 수고와 오랜 묵상입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ad6c0781a0e289de875479299de4469356722edd376678adf26d5968f63268cf"
+        ],
+        "text": "이제야 주 하나님께서 왜 사람의 얼굴에 숨을 불어넣으셨는지 알겠습니다. 얼굴에 모든 감각이 모여 있기 때문입니다. 눈과 귀와 코와 입에 쾌락이 자리를 잡고 유혹합니다. 하나님께서는 쾌락에 맞설 힘을 우리 감각에 더해 주시려고 그리하셨습니다. 그러니 뱀처럼 우리에게 간교함을 불어넣은 것은 쾌락입니다. 온전한 슬기를 주는 것은 쾌락이 아니라 하나님의 은혜가 따르는 수고와 오랜 묵상입니다.",
+        "translation_revision_id": "sha256:3c9aa7856772b2d008aa3ac148403987d6f49776a67f1a65199e5892bba59892",
+        "work_passage_id": "AmbEp45.11"
+      },
+      "work_location": "11",
+      "work_passage_id": "AmbEp45.11"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:6487710b7c0e60dec7e214cf73f55c2181e473cd61a90fd1cf3d8b2fe76c62de",
+        "part_links": [
+          [
+            "sha256:766aa36e55d81f99e1f92e594f0fa0c6853469f72afd6baaaadfefb2aea643af"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:3015f39d1ac6457de0d11b5a0e7e8d6b477c32ddef4a90aac6ddcb08c5a85c6d"
+        ],
+        "translation_revision_ids": [
+          "sha256:90bca270b0f889d077b18a533a1ee4260dbc89a216b974ff9b6de6d77e8ee2b2"
+        ],
+        "work_passage_id": "AmbEp45.12"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 12, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-12",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-12",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:dbc5255bc6bd5177d3a6065350618f97c68cba402417d3f04d6ccc16539d00d4",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:6487710b7c0e60dec7e214cf73f55c2181e473cd61a90fd1cf3d8b2fe76c62de",
+            "source_revision_id": "sha256:3015f39d1ac6457de0d11b5a0e7e8d6b477c32ddef4a90aac6ddcb08c5a85c6d",
+            "translation_revision_id": "sha256:90bca270b0f889d077b18a533a1ee4260dbc89a216b974ff9b6de6d77e8ee2b2"
+          },
+          "work_passage_id": "AmbEp45.12"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:81f73a73e09b758d3a1f9ab6967f63f54e3bc9ba133fdb93ec2da524874cd55b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:6487710b7c0e60dec7e214cf73f55c2181e473cd61a90fd1cf3d8b2fe76c62de",
+            "source_revision_id": "sha256:3015f39d1ac6457de0d11b5a0e7e8d6b477c32ddef4a90aac6ddcb08c5a85c6d",
+            "translation_revision_id": "sha256:90bca270b0f889d077b18a533a1ee4260dbc89a216b974ff9b6de6d77e8ee2b2"
+          },
+          "work_passage_id": "AmbEp45.12"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:dbc5255bc6bd5177d3a6065350618f97c68cba402417d3f04d6ccc16539d00d4",
+          "sha256:81f73a73e09b758d3a1f9ab6967f63f54e3bc9ba133fdb93ec2da524874cd55b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-12",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 12
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Cor. XI, 3)",
+            "(Eccl. VII, 12)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "page_key": "600",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1193-1194열",
+            "segment_id": "sha256:766aa36e55d81f99e1f92e594f0fa0c6853469f72afd6baaaadfefb2aea643af",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "text": "Tamen quia serpentis fraudibus involuta est humani generis haereditas, in eo astutiam serpentis sequamur; ut caput nostrum non projiciamus in pericula, sed prae caeteris integrum custodiamus: Caput autem nostrum Christus est. Hoc maneat incolume, ut serpentis venena nobis non possint nocere: Bona est enim sapientia cum haereditate, id est, cum fide; quoniam est haereditas credentibus in Domino.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:3015f39d1ac6457de0d11b5a0e7e8d6b477c32ddef4a90aac6ddcb08c5a85c6d",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Tamen quia serpentis fraudibus involuta est humani generis haereditas, in eo astutiam serpentis sequamur; ut caput nostrum non projiciamus in pericula, sed prae caeteris integrum custodiamus: Caput autem nostrum Christus est. Hoc maneat incolume, ut serpentis venena nobis non possint nocere: Bona est enim sapientia cum haereditate, id est, cum fide; quoniam est haereditas credentibus in Domino.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "842bd3508078dafee4b932a6b00ca2e705b14947ac625d7798d539edcd9ae172",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 12",
+        "work_passage_id": "AmbEp45.12"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "마 10:16 및 고전 11:3, 전 7:11 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:766aa36e55d81f99e1f92e594f0fa0c6853469f72afd6baaaadfefb2aea643af"
+            ],
+            "text": "그렇지만 인류가 물려받은 유산이 뱀의 속임수에 얽혀 있으니 이 한 가지에서는 뱀의 영리함을 본받읍시다. 머리를 위험에 내던지지 말고 무엇보다 먼저 온전하게 지킵시다. 우리의 머리는 그리스도이십니다. 이 머리가 무사하면 뱀의 독도 우리를 해치지 못합니다. “지혜는 유산과 함께 있을 때 좋다”라고 했기 때문입니다. 곧 믿음과 함께 있을 때 좋다는 뜻입니다. 주님을 믿는 이들에게 유산이 있기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:3015f39d1ac6457de0d11b5a0e7e8d6b477c32ddef4a90aac6ddcb08c5a85c6d"
+        ],
+        "text": "그렇지만 인류가 물려받은 유산이 뱀의 속임수에 얽혀 있으니 이 한 가지에서는 뱀의 영리함을 본받읍시다. 머리를 위험에 내던지지 말고 무엇보다 먼저 온전하게 지킵시다. 우리의 머리는 그리스도이십니다. 이 머리가 무사하면 뱀의 독도 우리를 해치지 못합니다. “지혜는 유산과 함께 있을 때 좋다”라고 했기 때문입니다. 곧 믿음과 함께 있을 때 좋다는 뜻입니다. 주님을 믿는 이들에게 유산이 있기 때문입니다.",
+        "translation_revision_id": "sha256:90bca270b0f889d077b18a533a1ee4260dbc89a216b974ff9b6de6d77e8ee2b2",
+        "work_passage_id": "AmbEp45.12"
+      },
+      "work_location": "12",
+      "work_passage_id": "AmbEp45.12"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1d9ec620b846f96af9dd77dcd8658c70eef85fd0a32355e99207c7b17172d922",
+        "part_links": [
+          [
+            "sha256:ef18cd18845ccc3e3dd4948701d9a358d58d375e9677f14f19e765ce56c57eef"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9268e4f416b41d570c6736b6780f20a443bf1109c167cd05b93900b394dd1139"
+        ],
+        "translation_revision_ids": [
+          "sha256:a921bb1a9141c8d6d8a6f3c91ef459bac076a220d9f056b2b7e00c619dc61731"
+        ],
+        "work_passage_id": "AmbEp45.13"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 13, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-13",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-13",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d5d31315f7d2089564d5e1a4c5934f7cd0ef3bc5afa2f1cc238cdaac5a59a5e4",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1d9ec620b846f96af9dd77dcd8658c70eef85fd0a32355e99207c7b17172d922",
+            "source_revision_id": "sha256:9268e4f416b41d570c6736b6780f20a443bf1109c167cd05b93900b394dd1139",
+            "translation_revision_id": "sha256:a921bb1a9141c8d6d8a6f3c91ef459bac076a220d9f056b2b7e00c619dc61731"
+          },
+          "work_passage_id": "AmbEp45.13"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3694d0b12bfe7f1a1fc81a66548ed54b80133b6c9adf904ac0281326697d6237",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1d9ec620b846f96af9dd77dcd8658c70eef85fd0a32355e99207c7b17172d922",
+            "source_revision_id": "sha256:9268e4f416b41d570c6736b6780f20a443bf1109c167cd05b93900b394dd1139",
+            "translation_revision_id": "sha256:a921bb1a9141c8d6d8a6f3c91ef459bac076a220d9f056b2b7e00c619dc61731"
+          },
+          "work_passage_id": "AmbEp45.13"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d5d31315f7d2089564d5e1a4c5934f7cd0ef3bc5afa2f1cc238cdaac5a59a5e4",
+          "sha256:3694d0b12bfe7f1a1fc81a66548ed54b80133b6c9adf904ac0281326697d6237"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-13",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 13
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Gen. II, 15)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "page_key": "600",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1193-1194열",
+            "segment_id": "sha256:ef18cd18845ccc3e3dd4948701d9a358d58d375e9677f14f19e765ce56c57eef",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "text": "Quod si primus ille homo, qui cum Deo loquebatur in paradiso positus, labi tam facile potuit, ex terra creatus virgine, quae ad verbum Dei formata et creata recenti fuerat exortu, nondum ea parricidali caediumque concreta sanguine, flagitiis et dedecore polluta, nondum carne nostra damnata maledicto obnoxiae haereditatis; quanto facilius postea lubrica ad peccandum via majus advexit humano generi praecipitium, cum deterior tolerabiliori per vices generationis successerit?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9268e4f416b41d570c6736b6780f20a443bf1109c167cd05b93900b394dd1139",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Quod si primus ille homo, qui cum Deo loquebatur in paradiso positus, labi tam facile potuit, ex terra creatus virgine, quae ad verbum Dei formata et creata recenti fuerat exortu, nondum ea parricidali caediumque concreta sanguine, flagitiis et dedecore polluta, nondum carne nostra damnata maledicto obnoxiae haereditatis; quanto facilius postea lubrica ad peccandum via majus advexit humano generi praecipitium, cum deterior tolerabiliori per vices generationis successerit?",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "a470216d4fed806ce9fcbabd3ea77521b0b750b9a2cc3c91cd2efd90414168c8",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 13",
+        "work_passage_id": "AmbEp45.13"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:ef18cd18845ccc3e3dd4948701d9a358d58d375e9677f14f19e765ce56c57eef"
+            ],
+            "text": "첫 사람은 낙원에서 하나님과 이야기를 나누었습니다. 하나님의 말씀에 따라 갓 생겨나 빚어진 처녀 땅에서 창조되었습니다. 그 땅에는 아직 골육을 죽이거나 사람을 살해하여 흘린 피가 굳어붙지 않았고 범죄와 수치로 더럽혀지지도 않았습니다. 우리 육신에도 아직 저주가 걸린 유산 때문에 유죄 판결이 내려지지 않았습니다. 그런 첫 사람도 그토록 쉽게 넘어질 수 있었습니다. 하물며 그 뒤 세대가 바뀔 때마다 그나마 나은 이의 자리를 더 못한 이가 이었으니 죄로 미끄러지는 길이 인류를 얼마나 더 쉽게 큰 파멸로 몰아갔겠습니까?"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9268e4f416b41d570c6736b6780f20a443bf1109c167cd05b93900b394dd1139"
+        ],
+        "text": "첫 사람은 낙원에서 하나님과 이야기를 나누었습니다. 하나님의 말씀에 따라 갓 생겨나 빚어진 처녀 땅에서 창조되었습니다. 그 땅에는 아직 골육을 죽이거나 사람을 살해하여 흘린 피가 굳어붙지 않았고 범죄와 수치로 더럽혀지지도 않았습니다. 우리 육신에도 아직 저주가 걸린 유산 때문에 유죄 판결이 내려지지 않았습니다. 그런 첫 사람도 그토록 쉽게 넘어질 수 있었습니다. 하물며 그 뒤 세대가 바뀔 때마다 그나마 나은 이의 자리를 더 못한 이가 이었으니 죄로 미끄러지는 길이 인류를 얼마나 더 쉽게 큰 파멸로 몰아갔겠습니까?",
+        "translation_revision_id": "sha256:a921bb1a9141c8d6d8a6f3c91ef459bac076a220d9f056b2b7e00c619dc61731",
+        "work_passage_id": "AmbEp45.13"
+      },
+      "work_location": "13",
+      "work_passage_id": "AmbEp45.13"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:d4bc92d302a4678e2c3d66da876b59383a27c7f32f82b9be4b852229d10847ba",
+        "part_links": [
+          [
+            "sha256:7ce26334b25c89742fc9be32b173a679b839bf01ab590d28acdc8ae611df4e04"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:04e1282d8252d5947ee4debe3a46e1abc6cba3d56e919ebda5f9836cb78b122e"
+        ],
+        "translation_revision_ids": [
+          "sha256:331cc967784f5fabd2e5e69e3ecd463edafecc16749111693167b9570ba9553f"
+        ],
+        "work_passage_id": "AmbEp45.14"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 14, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-14",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-14",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3e6699f91d44c1969aa7c453f44a82e79554ab9fb42aec986eacedc0527fe4ce",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:d4bc92d302a4678e2c3d66da876b59383a27c7f32f82b9be4b852229d10847ba",
+            "source_revision_id": "sha256:04e1282d8252d5947ee4debe3a46e1abc6cba3d56e919ebda5f9836cb78b122e",
+            "translation_revision_id": "sha256:331cc967784f5fabd2e5e69e3ecd463edafecc16749111693167b9570ba9553f"
+          },
+          "work_passage_id": "AmbEp45.14"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:482d8364a2d18cbc9da894f04161dc85b83f3aee8fb237a0a993ebe782456aec",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:d4bc92d302a4678e2c3d66da876b59383a27c7f32f82b9be4b852229d10847ba",
+            "source_revision_id": "sha256:04e1282d8252d5947ee4debe3a46e1abc6cba3d56e919ebda5f9836cb78b122e",
+            "translation_revision_id": "sha256:331cc967784f5fabd2e5e69e3ecd463edafecc16749111693167b9570ba9553f"
+          },
+          "work_passage_id": "AmbEp45.14"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3e6699f91d44c1969aa7c453f44a82e79554ab9fb42aec986eacedc0527fe4ce",
+          "sha256:482d8364a2d18cbc9da894f04161dc85b83f3aee8fb237a0a993ebe782456aec"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-14",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "ad eum lapidem",
+            "before": "ad cum lapidem",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "kind": "print_collation",
+            "work_location": "14"
+          }
+        ],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 14
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "page_key": "600",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1193-1194열",
+            "segment_id": "sha256:7ce26334b25c89742fc9be32b173a679b839bf01ab590d28acdc8ae611df4e04",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "text": "Etenim si magnetis lapis tantam naturae vim habet, ut ferrum ad se trahat, et transfundat se in illius speciem, ita ut plerisque experiri volentibus cum plures annulos ferreos ad eum lapidem admoverint, omnes pari teneat modo: deinde si ei annulo cui adhaeserit lapis, alium admoveas annulum, et rursus per ordinem singulis substituas; licet in omnes penetret per ordinem, ex illo lapide vis naturae, tamen priores nexu vehementiore constringit, posteriores remissiore: quanto magis humani generis conditio atque natura ex puriore statu in deteriorem lapsa est, quando nequiorem attigit!",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:04e1282d8252d5947ee4debe3a46e1abc6cba3d56e919ebda5f9836cb78b122e",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Etenim si magnetis lapis tantam naturae vim habet, ut ferrum ad se trahat, et transfundat se in illius speciem, ita ut plerisque experiri volentibus cum plures annulos ferreos ad eum lapidem admoverint, omnes pari teneat modo: deinde si ei annulo cui adhaeserit lapis, alium admoveas annulum, et rursus per ordinem singulis substituas; licet in omnes penetret per ordinem, ex illo lapide vis naturae, tamen priores nexu vehementiore constringit, posteriores remissiore: quanto magis humani generis conditio atque natura ex puriore statu in deteriorem lapsa est, quando nequiorem attigit!",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "226f241c6972c5acba82471c42e1ac24c90786e588bbf563d5d2471482151746",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 14",
+        "work_passage_id": "AmbEp45.14"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "먼저 붙인 쇠고리에서 뒤의 쇠고리로 이어지는 자석의 힘을 인류의 세대에 견준다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:7ce26334b25c89742fc9be32b173a679b839bf01ab590d28acdc8ae611df4e04"
+            ],
+            "text": "자석은 본래 지닌 힘이 강해 쇠를 자기에게 끌어당기고 쇠붙이에 제 힘을 옮겨 줍니다. 많은 이가 시험해 보려고 쇠고리 여러 개를 돌에 대 보면 그 돌은 모두를 똑같이 붙듭니다. 이번에는 돌에 붙은 고리에 다른 고리를 대고 다시 그 아래로 고리를 하나씩 차례로 붙여 보십시오. 그 돌에서 나오는 자연의 힘이 고리마다 차례로 스며들어도 앞의 것들은 더 단단히 묶고 뒤의 것들은 더 느슨하게 묶습니다. 그렇다면 인류의 처지와 본성은 한층 악한 이에게 이르렀을 때 얼마나 더 깨끗했던 상태에서 더 나쁜 상태로 떨어졌겠습니까!"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:04e1282d8252d5947ee4debe3a46e1abc6cba3d56e919ebda5f9836cb78b122e"
+        ],
+        "text": "자석은 본래 지닌 힘이 강해 쇠를 자기에게 끌어당기고 쇠붙이에 제 힘을 옮겨 줍니다. 많은 이가 시험해 보려고 쇠고리 여러 개를 돌에 대 보면 그 돌은 모두를 똑같이 붙듭니다. 이번에는 돌에 붙은 고리에 다른 고리를 대고 다시 그 아래로 고리를 하나씩 차례로 붙여 보십시오. 그 돌에서 나오는 자연의 힘이 고리마다 차례로 스며들어도 앞의 것들은 더 단단히 묶고 뒤의 것들은 더 느슨하게 묶습니다. 그렇다면 인류의 처지와 본성은 한층 악한 이에게 이르렀을 때 얼마나 더 깨끗했던 상태에서 더 나쁜 상태로 떨어졌겠습니까!",
+        "translation_revision_id": "sha256:331cc967784f5fabd2e5e69e3ecd463edafecc16749111693167b9570ba9553f",
+        "work_passage_id": "AmbEp45.14"
+      },
+      "work_location": "14",
+      "work_passage_id": "AmbEp45.14"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:7708b80700498a4263dea39b88e0eeb5a57fecbd88d060426d1c6f22e06d080b",
+        "part_links": [
+          [
+            "sha256:274e10e9e0e9b74371b5bed76b0a20e52bf03630fc7c09d13619ba6886b8d276"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9a3d1dcfe2bee1afbc891d98a4e2f21e46fdd2e6ee2d45fe4344986f03254f19"
+        ],
+        "translation_revision_ids": [
+          "sha256:bb40b508ac9c23c6159e0a6665c9648bac5cf5e1df1718a895effaf5f76a3dc9"
+        ],
+        "work_passage_id": "AmbEp45.15"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 15, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-15",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-15",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:cc1472f921d9a753f0f0702803556630b9ffe48f55ac9496d16dfe5426386dbc",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:7708b80700498a4263dea39b88e0eeb5a57fecbd88d060426d1c6f22e06d080b",
+            "source_revision_id": "sha256:9a3d1dcfe2bee1afbc891d98a4e2f21e46fdd2e6ee2d45fe4344986f03254f19",
+            "translation_revision_id": "sha256:bb40b508ac9c23c6159e0a6665c9648bac5cf5e1df1718a895effaf5f76a3dc9"
+          },
+          "work_passage_id": "AmbEp45.15"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:00ef8d40e517cba7e9761c75dd824b9d9c40429fbe309f7b4c6f7bf8f73c67ea",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:7708b80700498a4263dea39b88e0eeb5a57fecbd88d060426d1c6f22e06d080b",
+            "source_revision_id": "sha256:9a3d1dcfe2bee1afbc891d98a4e2f21e46fdd2e6ee2d45fe4344986f03254f19",
+            "translation_revision_id": "sha256:bb40b508ac9c23c6159e0a6665c9648bac5cf5e1df1718a895effaf5f76a3dc9"
+          },
+          "work_passage_id": "AmbEp45.15"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:cc1472f921d9a753f0f0702803556630b9ffe48f55ac9496d16dfe5426386dbc",
+          "sha256:00ef8d40e517cba7e9761c75dd824b9d9c40429fbe309f7b4c6f7bf8f73c67ea"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-15",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 15
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Psal. XIII, 1)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "page_key": "600",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1193-1194열",
+            "segment_id": "sha256:274e10e9e0e9b74371b5bed76b0a20e52bf03630fc7c09d13619ba6886b8d276",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "text": "Nam si per eas species minuitur natura, quae non sunt culpae capaces; quanto magis per animos atque artus labe pollutos scelerum virtus ejus hebetatur! Unde quia excreverat malitia, abolita innocentia fuerat, non erat qui faceret bonitatem, non erat usque ad unum: venit Dominus, qui reformaret naturae gratiam, immo augeret; ut ubi superabundavit peccatum, superabundaret gratia. Ergo liquet et quia auctor hominis Deus, et quod Deus unus, non multi dii: sed unus qui mundum operatus est; et unum, non multos mundos, ut dicunt philosophi.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9a3d1dcfe2bee1afbc891d98a4e2f21e46fdd2e6ee2d45fe4344986f03254f19",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Nam si per eas species minuitur natura, quae non sunt culpae capaces; quanto magis per animos atque artus labe pollutos scelerum virtus ejus hebetatur! Unde quia excreverat malitia, abolita innocentia fuerat, non erat qui faceret bonitatem, non erat usque ad unum: venit Dominus, qui reformaret naturae gratiam, immo augeret; ut ubi superabundavit peccatum, superabundaret gratia. Ergo liquet et quia auctor hominis Deus, et quod Deus unus, non multi dii: sed unus qui mundum operatus est; et unum, non multos mundos, ut dicunt philosophi.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "35370a8cffb1c337634822da91d83df7421220b63638b50148cd60f0143352dd",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 15",
+        "work_passage_id": "AmbEp45.15"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "롬 3:12 및 롬 5:20 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:274e10e9e0e9b74371b5bed76b0a20e52bf03630fc7c09d13619ba6886b8d276"
+            ],
+            "text": "잘못을 저지를 수도 없는 물체들을 거치는 동안에도 자연의 힘이 약해집니다. 하물며 범죄의 때로 더럽혀진 마음과 몸을 거치는 동안 그 힘이 얼마나 더 무뎌지겠습니까! 그리하여 악이 자라나고 결백은 사라져 선을 행하는 이가 없었습니다. 단 한 명도 없었습니다. 그때 주님께서 오셔서 본성이 지녔던 은혜를 회복하시고 실로 그 은혜를 더하셨습니다. 죄가 넘쳐흐른 곳에 은혜가 더욱 넘치게 하시려는 것이었습니다. 그러므로 사람을 지으신 분은 하나님이시며 신이 여럿 있는 것이 아니라 하나님 한 분뿐이심이 분명합니다. 세상을 만드신 분은 한 분이시며 그분이 지으신 세상도 철학자들이 말하듯 여럿이 아니라 하나입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9a3d1dcfe2bee1afbc891d98a4e2f21e46fdd2e6ee2d45fe4344986f03254f19"
+        ],
+        "text": "잘못을 저지를 수도 없는 물체들을 거치는 동안에도 자연의 힘이 약해집니다. 하물며 범죄의 때로 더럽혀진 마음과 몸을 거치는 동안 그 힘이 얼마나 더 무뎌지겠습니까! 그리하여 악이 자라나고 결백은 사라져 선을 행하는 이가 없었습니다. 단 한 명도 없었습니다. 그때 주님께서 오셔서 본성이 지녔던 은혜를 회복하시고 실로 그 은혜를 더하셨습니다. 죄가 넘쳐흐른 곳에 은혜가 더욱 넘치게 하시려는 것이었습니다. 그러므로 사람을 지으신 분은 하나님이시며 신이 여럿 있는 것이 아니라 하나님 한 분뿐이심이 분명합니다. 세상을 만드신 분은 한 분이시며 그분이 지으신 세상도 철학자들이 말하듯 여럿이 아니라 하나입니다.",
+        "translation_revision_id": "sha256:bb40b508ac9c23c6159e0a6665c9648bac5cf5e1df1718a895effaf5f76a3dc9",
+        "work_passage_id": "AmbEp45.15"
+      },
+      "work_location": "15",
+      "work_passage_id": "AmbEp45.15"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:0f731788a77d5a823ed80dc2f71cc98e9547d8adb317cfdd1c1e6e3acce8e10a",
+        "part_links": [
+          [
+            "sha256:6f4c331b84f9ea4d14e485a0677c77e2ed01293e0f4875ee91448d9ec20ee647"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:8af2fe23228256c4496606242486ed4611d9ebf65aa08fd1fd008e03b829aa7a"
+        ],
+        "translation_revision_ids": [
+          "sha256:68964ce2a1acb109e1dd4d51a59e7810732a43bbe1d0d1a44aaa69a6e6a212be"
+        ],
+        "work_passage_id": "AmbEp45.16"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 16, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-16",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-16",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:4b0c8c5e1f20140154a3562c45a6084857d7fc15b695490956dbc47d3a9ee1b9",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:0f731788a77d5a823ed80dc2f71cc98e9547d8adb317cfdd1c1e6e3acce8e10a",
+            "source_revision_id": "sha256:8af2fe23228256c4496606242486ed4611d9ebf65aa08fd1fd008e03b829aa7a",
+            "translation_revision_id": "sha256:68964ce2a1acb109e1dd4d51a59e7810732a43bbe1d0d1a44aaa69a6e6a212be"
+          },
+          "work_passage_id": "AmbEp45.16"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3b6c26b22def6dd121f0dd281f456560622aac427851b9a2ffc430545cb243de",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:0f731788a77d5a823ed80dc2f71cc98e9547d8adb317cfdd1c1e6e3acce8e10a",
+            "source_revision_id": "sha256:8af2fe23228256c4496606242486ed4611d9ebf65aa08fd1fd008e03b829aa7a",
+            "translation_revision_id": "sha256:68964ce2a1acb109e1dd4d51a59e7810732a43bbe1d0d1a44aaa69a6e6a212be"
+          },
+          "work_passage_id": "AmbEp45.16"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:4b0c8c5e1f20140154a3562c45a6084857d7fc15b695490956dbc47d3a9ee1b9",
+          "sha256:3b6c26b22def6dd121f0dd281f456560622aac427851b9a2ffc430545cb243de"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-16",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 16
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "page_key": "600",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1193-1194열",
+            "segment_id": "sha256:6f4c331b84f9ea4d14e485a0677c77e2ed01293e0f4875ee91448d9ec20ee647",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "text": "Primum igitur mundum creavit, deinde habitatorem mundi, cui totus mundus patria foret. Nam si hodie quocumque accesserit sapiens, ubique civis est, ubique sua intelligit, nusquam se peregrinum, nusquam hospitem judicat; quanto magis ille primus homo totius erat mundi incola, et, ut Graeci dicunt, κοσμοπολίτης, opus Dei recens, confabulator assiduus, civis sanctorum, complantatus virtutibus, praepositus omnibus terrenis animantibus, marinis, volatilibus, totum mundum suam possessionem putabat: quem Dominus tuebatur, ut opus suum, neque ut bonus parens atque auctor deserebat! Denique eo usque creatum fovit, ut abdicatum redimeret, eliminatum reciperet, mortuum passione Filii sui unigeniti resuscitaret. Est ergo hominis auctor Deus, et diligit opus suum operator bonus, nec derelinquit bonus Pater, quem etiam, sicut dives paterfamilias, censu propriae haereditatis redemit.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:8af2fe23228256c4496606242486ed4611d9ebf65aa08fd1fd008e03b829aa7a",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Primum igitur mundum creavit, deinde habitatorem mundi, cui totus mundus patria foret. Nam si hodie quocumque accesserit sapiens, ubique civis est, ubique sua intelligit, nusquam se peregrinum, nusquam hospitem judicat; quanto magis ille primus homo totius erat mundi incola, et, ut Graeci dicunt, κοσμοπολίτης, opus Dei recens, confabulator assiduus, civis sanctorum, complantatus virtutibus, praepositus omnibus terrenis animantibus, marinis, volatilibus, totum mundum suam possessionem putabat: quem Dominus tuebatur, ut opus suum, neque ut bonus parens atque auctor deserebat! Denique eo usque creatum fovit, ut abdicatum redimeret, eliminatum reciperet, mortuum passione Filii sui unigeniti resuscitaret. Est ergo hominis auctor Deus, et diligit opus suum operator bonus, nec derelinquit bonus Pater, quem etiam, sicut dives paterfamilias, censu propriae haereditatis redemit.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "1bfa66cc1e076e3f3c6151dd0228d7fa95150e278c2e6689d1d9dcecfc600e87",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 16",
+        "work_passage_id": "AmbEp45.16"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6f4c331b84f9ea4d14e485a0677c77e2ed01293e0f4875ee91448d9ec20ee647"
+            ],
+            "text": "그러므로 그분은 먼저 세상을 창조하시고 그다음 온 세상을 고향으로 삼을 주민을 지으셨습니다. 오늘날에도 지혜로운 이는 어디로 가든 그곳의 시민입니다. 어디서나 그곳의 것을 제 것으로 알고 어디에서도 자신을 타향 사람이나 나그네로 여기지 않습니다. 하물며 첫 사람이야 얼마나 더 온 세상에 속한 주민, 그리스인들이 말하는 세계 시민이었겠습니까! 하나님께서 갓 지으신 작품이요 늘 그분과 이야기를 나누던 상대이며 성도들과 같은 시민으로서 온갖 덕과 더불어 심겼고 땅과 바다의 모든 동물과 날짐승을 다스리게 되었으니 그는 온 세상을 자기 소유로 여겼습니다. 주님은 친히 만드신 작품을 보살피시며 선한 아버지요 창조주로서 그를 버리지 않으셨습니다. 그분은 손수 지으신 사람을 이토록 아끼셨습니다. 버림받은 그를 속량하시고 쫓겨난 그를 다시 받아 주셨으며 죽은 그를 외아들의 수난으로 살리셨습니다. 그러므로 하나님은 사람의 창조주이십니다. 선한 장인은 자기 작품을 사랑하고 선한 아버지는 자기 자녀를 버리지 않습니다. 부유한 집주인처럼 자기 재산을 들여 그를 속량하기까지 하셨습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:8af2fe23228256c4496606242486ed4611d9ebf65aa08fd1fd008e03b829aa7a"
+        ],
+        "text": "그러므로 그분은 먼저 세상을 창조하시고 그다음 온 세상을 고향으로 삼을 주민을 지으셨습니다. 오늘날에도 지혜로운 이는 어디로 가든 그곳의 시민입니다. 어디서나 그곳의 것을 제 것으로 알고 어디에서도 자신을 타향 사람이나 나그네로 여기지 않습니다. 하물며 첫 사람이야 얼마나 더 온 세상에 속한 주민, 그리스인들이 말하는 세계 시민이었겠습니까! 하나님께서 갓 지으신 작품이요 늘 그분과 이야기를 나누던 상대이며 성도들과 같은 시민으로서 온갖 덕과 더불어 심겼고 땅과 바다의 모든 동물과 날짐승을 다스리게 되었으니 그는 온 세상을 자기 소유로 여겼습니다. 주님은 친히 만드신 작품을 보살피시며 선한 아버지요 창조주로서 그를 버리지 않으셨습니다. 그분은 손수 지으신 사람을 이토록 아끼셨습니다. 버림받은 그를 속량하시고 쫓겨난 그를 다시 받아 주셨으며 죽은 그를 외아들의 수난으로 살리셨습니다. 그러므로 하나님은 사람의 창조주이십니다. 선한 장인은 자기 작품을 사랑하고 선한 아버지는 자기 자녀를 버리지 않습니다. 부유한 집주인처럼 자기 재산을 들여 그를 속량하기까지 하셨습니다.",
+        "translation_revision_id": "sha256:68964ce2a1acb109e1dd4d51a59e7810732a43bbe1d0d1a44aaa69a6e6a212be",
+        "work_passage_id": "AmbEp45.16"
+      },
+      "work_location": "16",
+      "work_passage_id": "AmbEp45.16"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:a37d8339046f53e70f671b537c20f350f4395b2f6c0cd957f1e7da58b11ac02e",
+        "part_links": [
+          [
+            "sha256:7d51203cafed84c086e094d86261237aff00cf836a559c997b0cf74922ba3c05"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:bdce4f3760854a8156f0f2a65708fc0d65684ce29f0170ecdef083a36f1cb0b3"
+        ],
+        "translation_revision_ids": [
+          "sha256:23d05db781eeb7d257b3b712d63d959def80479e5d0c6c365c300a49484decc9"
+        ],
+        "work_passage_id": "AmbEp45.17"
+      },
+      "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 45번 · 사비누스에게 보낸 편지』 자체 단락 17, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.64, https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-17",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.64/ambrose-letter-45/index.html#p-17",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:b6be0637873d2f8b4f900193001d43c0461a94683df2710dfbb834c34605d8a9",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:a37d8339046f53e70f671b537c20f350f4395b2f6c0cd957f1e7da58b11ac02e",
+            "source_revision_id": "sha256:bdce4f3760854a8156f0f2a65708fc0d65684ce29f0170ecdef083a36f1cb0b3",
+            "translation_revision_id": "sha256:23d05db781eeb7d257b3b712d63d959def80479e5d0c6c365c300a49484decc9"
+          },
+          "work_passage_id": "AmbEp45.17"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:8814b9c696378d9c821929cf19b90d2a28af311642811917bf07e9d8681c5c82",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:a37d8339046f53e70f671b537c20f350f4395b2f6c0cd957f1e7da58b11ac02e",
+            "source_revision_id": "sha256:bdce4f3760854a8156f0f2a65708fc0d65684ce29f0170ecdef083a36f1cb0b3",
+            "translation_revision_id": "sha256:23d05db781eeb7d257b3b712d63d959def80479e5d0c6c365c300a49484decc9"
+          },
+          "work_passage_id": "AmbEp45.17"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:b6be0637873d2f8b4f900193001d43c0461a94683df2710dfbb834c34605d8a9",
+          "sha256:8814b9c696378d9c821929cf19b90d2a28af311642811917bf07e9d8681c5c82"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.64/ambrose-letter-45/index.html#p-17",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-45",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1191-1194열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1191-1194",
+          "letter_csel": 34,
+          "letter_maurist": 45,
+          "section": 17
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1191-1194",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-45-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "page_key": "600",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1193-1194열",
+            "segment_id": "sha256:7d51203cafed84c086e094d86261237aff00cf836a559c997b0cf74922ba3c05",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n600/mode/1up",
+            "text": "Caveamus ergo ne hominem istum, id est, νοῦν, mulier illa, id est, passio sensuum nostrorum delectatione et ipsa decepta atque illusa effeminet, et circumscriptum in leges suas et sententiam trahat. Fugiamus delectationem sicut serpentem: multas artes habet, et maxime in homine. Nam alia animantia cibi aviditate capiuntur? homo quanto plures sensus oculorum auriumque habet, tanto majora pericula. Vale, et nos dilige, ut facis; quia nos te diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1191-1194열",
+        "source_review_observation": "PL 16 (1880) 1191-1194열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:bdce4f3760854a8156f0f2a65708fc0d65684ce29f0170ecdef083a36f1cb0b3",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Caveamus ergo ne hominem istum, id est, νοῦν, mulier illa, id est, passio sensuum nostrorum delectatione et ipsa decepta atque illusa effeminet, et circumscriptum in leges suas et sententiam trahat. Fugiamus delectationem sicut serpentem: multas artes habet, et maxime in homine. Nam alia animantia cibi aviditate capiuntur? homo quanto plures sensus oculorum auriumque habet, tanto majora pericula. Vale, et nos dilige, ut facis; quia nos te diligimus.",
+        "transcription_input_path": "data/ambrose-letter-45/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "28307da4e4ab2f1780306fc205ea6cd4c51e217d5357e73c474329158cdb6111",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula 45, 17",
+        "work_passage_id": "AmbEp45.17"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "지성을 남자에, 감각의 정념을 여자에 견주는 것은 암브로시우스가 창세기를 비유로 읽는 방식이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:7d51203cafed84c086e094d86261237aff00cf836a559c997b0cf74922ba3c05"
+            ],
+            "text": "그러므로 저 여자 곧 우리 감각의 정념이 쾌락에 속아 농락당하고는 저 남자 곧 지성을 나약하게 만들어 속여 넘기고 자기 법과 뜻을 따르게 하지 않도록 조심합시다. 뱀을 피하듯 쾌락을 피합시다. 쾌락에는 여러 수법이 있으며 특히 사람 안에서 그렇습니다. 다른 동물들은 먹이를 탐내다가 사로잡히지 않습니까? 사람은 눈과 귀로 느끼는 것이 그만큼 더 많아 위험도 훨씬 큽니다. 평안하십시오. 지금까지 그랬듯이 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:bdce4f3760854a8156f0f2a65708fc0d65684ce29f0170ecdef083a36f1cb0b3"
+        ],
+        "text": "그러므로 저 여자 곧 우리 감각의 정념이 쾌락에 속아 농락당하고는 저 남자 곧 지성을 나약하게 만들어 속여 넘기고 자기 법과 뜻을 따르게 하지 않도록 조심합시다. 뱀을 피하듯 쾌락을 피합시다. 쾌락에는 여러 수법이 있으며 특히 사람 안에서 그렇습니다. 다른 동물들은 먹이를 탐내다가 사로잡히지 않습니까? 사람은 눈과 귀로 느끼는 것이 그만큼 더 많아 위험도 훨씬 큽니다. 평안하십시오. 지금까지 그랬듯이 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.",
+        "translation_revision_id": "sha256:23d05db781eeb7d257b3b712d63d959def80479e5d0c6c365c300a49484decc9",
+        "work_passage_id": "AmbEp45.17"
+      },
+      "work_location": "17",
+      "work_passage_id": "AmbEp45.17"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-45/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.64",
+  "rights": {
+    "ambrose-letter-45-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-45-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 45. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1191-1194. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167414.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 45",
+      "PL 45번",
+      "PL 서신 45",
+      "PL 서신 45번",
+      "PL 16 서신 45",
+      "PL 16 서신 45번",
+      "마우리스트 45",
+      "마우리스트 45번",
+      "마우리스트 서신 45",
+      "마우리스트 서신 45번",
+      "구판 45",
+      "구판 45번",
+      "구판 서신 45",
+      "구판 서신 45번",
+      "미뉴판 45",
+      "미뉴판 45번",
+      "서신 45",
+      "서신 45번",
+      "서간 45",
+      "서간 45번",
+      "Epistula 45",
+      "Epistula 45번",
+      "Letter 45",
+      "Letter 45번",
+      "CSEL 34",
+      "CSEL 34번",
+      "CSEL 서신 34",
+      "CSEL 서신 34번",
+      "CSEL 82/1 34",
+      "CSEL 82/1 34번",
+      "CSEL 82/1 서신 34",
+      "CSEL 82/1 서신 34번",
+      "사비누스에게 보낸 편지 45",
+      "Letter to Sabinus 45"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-45-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-45",
+    "passages": 17,
+    "scope": "미뉴판 45번, CSEL 정규 서신 34번. 1-17절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 45번 · 사비누스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
