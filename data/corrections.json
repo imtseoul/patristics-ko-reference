@@ -113956,5 +113956,90 @@
     ],
     "location": "22.135",
     "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "praedicando: Non",
+        "before": "praedicando Non",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n460/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "gratian-ambrose-letter"
+  },
+  {
+    "corrections": [
+      {
+        "after": "gratia.",
+        "before": "gratia..",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n463/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11"
+      },
+      {
+        "after": "usui. Viatores",
+        "before": "usui, Viatores",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n463/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "ambrose-letter-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "subsequantur; omnia",
+        "before": "subsequantur omnia",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n464/mode/1up",
+        "kind": "print_collation",
+        "work_location": "14"
+      }
+    ],
+    "location": "14",
+    "work_id": "ambrose-letter-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "statera",
+        "before": "stalera",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n464/mode/1up",
+        "kind": "print_collation",
+        "work_location": "16"
+      }
+    ],
+    "location": "16",
+    "work_id": "ambrose-letter-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "erubescebat",
+        "before": "crubescebat",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n464/mode/1up",
+        "kind": "print_collation",
+        "work_location": "21"
+      }
+    ],
+    "location": "21",
+    "work_id": "ambrose-letter-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "decolorato. Expertus",
+        "before": "decolorato Expertus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n465/mode/1up",
+        "kind": "print_collation",
+        "work_location": "24"
+      }
+    ],
+    "location": "24",
+    "work_id": "ambrose-letter-2"
   }
 ]

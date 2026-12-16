@@ -1,0 +1,614 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:2eff317dc9909ec17742455951dbaa50a568e49759a16dc93871d30a988bb0fa",
+        "part_links": [
+          [
+            "sha256:e5248c6c05964c36bed231fd0c842d88e3e34c8f92f9031be4d7eee822e0a9c6"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:c07b51dadeb82476e474d47247e0de58c7f8ff00c89fdeee61c943f2c34aacc0"
+        ],
+        "translation_revision_ids": [
+          "sha256:c8670c3ffd71d78ded7f36b36beb6ce9dba52b79c06ff4e62ae2701a1a9a1e11"
+        ],
+        "work_passage_id": "AmbEp3.1"
+      },
+      "annotation_rights_id": "ambrose-letter-3-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 3번 · 펠릭스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.52, https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 926열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:1eaaa6ac31ce76f9f608ca05c732abf7b828f787689ddff7fbe2b49fb12bcc2d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:2eff317dc9909ec17742455951dbaa50a568e49759a16dc93871d30a988bb0fa",
+            "source_revision_id": "sha256:c07b51dadeb82476e474d47247e0de58c7f8ff00c89fdeee61c943f2c34aacc0",
+            "translation_revision_id": "sha256:c8670c3ffd71d78ded7f36b36beb6ce9dba52b79c06ff4e62ae2701a1a9a1e11"
+          },
+          "work_passage_id": "AmbEp3.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:d6defc3fc75c2069d1999ddd74a4dcfccf8f2b25226c4232ea80ccb0438e6a34",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:2eff317dc9909ec17742455951dbaa50a568e49759a16dc93871d30a988bb0fa",
+            "source_revision_id": "sha256:c07b51dadeb82476e474d47247e0de58c7f8ff00c89fdeee61c943f2c34aacc0",
+            "translation_revision_id": "sha256:c8670c3ffd71d78ded7f36b36beb6ce9dba52b79c06ff4e62ae2701a1a9a1e11"
+          },
+          "work_passage_id": "AmbEp3.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:1eaaa6ac31ce76f9f608ca05c732abf7b828f787689ddff7fbe2b49fb12bcc2d",
+          "sha256:d6defc3fc75c2069d1999ddd74a4dcfccf8f2b25226c4232ea80ccb0438e6a34"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.52/ambrose-letter-3/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 3번, CSEL 정규 서신 43번. 1-3절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-3",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 926열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "926",
+          "letter_csel": 43,
+          "letter_maurist": 3,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "926",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-3-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n466/mode/1up",
+            "page_key": "466",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 925-926열",
+            "segment_id": "sha256:e5248c6c05964c36bed231fd0c842d88e3e34c8f92f9031be4d7eee822e0a9c6",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n466/mode/1up",
+            "text": "AMBROSIUS FELICI. Misisti mihi tubera, et quidem mirae magnitudinis, ut stupori forent ea tam grandia. Nolui in sinu, ut aiunt, abscondere: sed aliis quoque demonstrare malui. Itaque partem direxi amicis, partem mihi reservavi.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 926열",
+        "source_review_observation": "PL 16 (1880) 926열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:c07b51dadeb82476e474d47247e0de58c7f8ff00c89fdeee61c943f2c34aacc0",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "text": "AMBROSIUS FELICI. Misisti mihi tubera, et quidem mirae magnitudinis, ut stupori forent ea tam grandia. Nolui in sinu, ut aiunt, abscondere: sed aliis quoque demonstrare malui. Itaque partem direxi amicis, partem mihi reservavi.",
+        "transcription_input_path": "data/ambrose-letter-3/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5ff7929f4a73c77238330862a2c46ffdfaad818b561f15790aae986c6d8e734e",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "4622a0d4e5eba58d661a9a53af97672d75b13eb3b4d1aeed040cf1ad6d79e693",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "upstream_work_location": "Epistula 3, 1",
+        "work_passage_id": "AmbEp3.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-16",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:e5248c6c05964c36bed231fd0c842d88e3e34c8f92f9031be4d7eee822e0a9c6"
+            ],
+            "text": "암브로시우스가 펠릭스에게. 그대가 내게 송로버섯을 보냈는데 참으로 놀랄 만큼 커서 그 크기에 눈이 휘둥그레졌습니다. 흔히 하는 말로 품에 감추어 두고 싶지는 않아서 다른 이들에게도 보여 주는 편을 택했습니다. 그래서 일부는 벗들에게 보내고 일부는 내 몫으로 남겨 두었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:c07b51dadeb82476e474d47247e0de58c7f8ff00c89fdeee61c943f2c34aacc0"
+        ],
+        "text": "암브로시우스가 펠릭스에게. 그대가 내게 송로버섯을 보냈는데 참으로 놀랄 만큼 커서 그 크기에 눈이 휘둥그레졌습니다. 흔히 하는 말로 품에 감추어 두고 싶지는 않아서 다른 이들에게도 보여 주는 편을 택했습니다. 그래서 일부는 벗들에게 보내고 일부는 내 몫으로 남겨 두었습니다.",
+        "translation_revision_id": "sha256:c8670c3ffd71d78ded7f36b36beb6ce9dba52b79c06ff4e62ae2701a1a9a1e11",
+        "work_passage_id": "AmbEp3.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp3.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:4621cb0e42f386728c84f891503f1af139e8635722afdea65748999cefcb4b3c",
+        "part_links": [
+          [
+            "sha256:73839c06b19ba27aa2e06b57998914bece98e1c6199a882d28b93c659dd79571"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:fd1ac3c6a235e49db0f8864fbb7e67b69c351023957a024ae526471cd9e5c03d"
+        ],
+        "translation_revision_ids": [
+          "sha256:7d09933d14b13462218c3ff9fb494cc1dc510c6f15022b0f21fb2d62c374b633"
+        ],
+        "work_passage_id": "AmbEp3.2"
+      },
+      "annotation_rights_id": "ambrose-letter-3-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 3번 · 펠릭스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.52, https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 926열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:3e3df4a3cc2f0d99595dbaa061e70274fa9148d3630c619a3cb93e8c0f47c343",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:4621cb0e42f386728c84f891503f1af139e8635722afdea65748999cefcb4b3c",
+            "source_revision_id": "sha256:fd1ac3c6a235e49db0f8864fbb7e67b69c351023957a024ae526471cd9e5c03d",
+            "translation_revision_id": "sha256:7d09933d14b13462218c3ff9fb494cc1dc510c6f15022b0f21fb2d62c374b633"
+          },
+          "work_passage_id": "AmbEp3.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:c83bc3da2c7458cff9f351ffcc50406d261c774bf936c57a0ba2ca05c194b8c6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:4621cb0e42f386728c84f891503f1af139e8635722afdea65748999cefcb4b3c",
+            "source_revision_id": "sha256:fd1ac3c6a235e49db0f8864fbb7e67b69c351023957a024ae526471cd9e5c03d",
+            "translation_revision_id": "sha256:7d09933d14b13462218c3ff9fb494cc1dc510c6f15022b0f21fb2d62c374b633"
+          },
+          "work_passage_id": "AmbEp3.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3e3df4a3cc2f0d99595dbaa061e70274fa9148d3630c619a3cb93e8c0f47c343",
+          "sha256:c83bc3da2c7458cff9f351ffcc50406d261c774bf936c57a0ba2ca05c194b8c6"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.52/ambrose-letter-3/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 3번, CSEL 정규 서신 43번. 1-3절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-3",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 926열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "926",
+          "letter_csel": 43,
+          "letter_maurist": 3,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "926",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-3-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n466/mode/1up",
+            "page_key": "466",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 925-926열",
+            "segment_id": "sha256:73839c06b19ba27aa2e06b57998914bece98e1c6199a882d28b93c659dd79571",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n466/mode/1up",
+            "text": "Suave munus, non tamen ita praepollens, ut comprimeret querelam meam jure excitatam, quod nos tamdiu amantes tui nequaquam revisas. Et cave posthac ne majora invenias doloris tubera. Nam hujus nominis diversa ratio; ut enim grata in munere, ita in corpore atque in affectu molesta sunt. De te impetra, quominus te abesse doleam; nam causa commotionis meae, desiderium est tui. Effice, si potes, ut minus gratus sis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 926열",
+        "source_review_observation": "PL 16 (1880) 926열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:fd1ac3c6a235e49db0f8864fbb7e67b69c351023957a024ae526471cd9e5c03d",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "text": "Suave munus, non tamen ita praepollens, ut comprimeret querelam meam jure excitatam, quod nos tamdiu amantes tui nequaquam revisas. Et cave posthac ne majora invenias doloris tubera. Nam hujus nominis diversa ratio; ut enim grata in munere, ita in corpore atque in affectu molesta sunt. De te impetra, quominus te abesse doleam; nam causa commotionis meae, desiderium est tui. Effice, si potes, ut minus gratus sis.",
+        "transcription_input_path": "data/ambrose-letter-3/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "f6eab33230733cc8d35914135e4ad1ba877ef85ca663236e224eacf030554b19",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "4622a0d4e5eba58d661a9a53af97672d75b13eb3b4d1aeed040cf1ad6d79e693",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "upstream_work_location": "Epistula 3, 2",
+        "work_passage_id": "AmbEp3.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-16",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "라틴어 투베라(tubera)는 송로버섯과 몸에 생긴 혹을 모두 뜻한다. 여기서는 마음에 맺힌 서운함까지 가리킨다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:73839c06b19ba27aa2e06b57998914bece98e1c6199a882d28b93c659dd79571"
+            ],
+            "text": "반가운 선물이었습니다. 그래도 그대를 사랑하는 우리를 이토록 오래 찾아오지 않았으니 내게 마땅히 할 말이 있는데 이 선물로 그 불평까지 누를 수는 없습니다. 앞으로는 더 큰 아픔의 혹을 만나는 일이 없도록 조심하십시오. 이 말에는 서로 다른 뜻이 있습니다. 선물로 받으면 반갑지만 몸이나 마음에 생기면 괴롭습니다. 그대가 곁에 없다고 내가 서운해하지 않도록 그대 자신을 좀 설득해 보십시오. 내가 이처럼 속이 상한 것은 그대가 그립기 때문입니다. 할 수 있거든 내가 그대를 덜 좋아하게 만들어 보십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:fd1ac3c6a235e49db0f8864fbb7e67b69c351023957a024ae526471cd9e5c03d"
+        ],
+        "text": "반가운 선물이었습니다. 그래도 그대를 사랑하는 우리를 이토록 오래 찾아오지 않았으니 내게 마땅히 할 말이 있는데 이 선물로 그 불평까지 누를 수는 없습니다. 앞으로는 더 큰 아픔의 혹을 만나는 일이 없도록 조심하십시오. 이 말에는 서로 다른 뜻이 있습니다. 선물로 받으면 반갑지만 몸이나 마음에 생기면 괴롭습니다. 그대가 곁에 없다고 내가 서운해하지 않도록 그대 자신을 좀 설득해 보십시오. 내가 이처럼 속이 상한 것은 그대가 그립기 때문입니다. 할 수 있거든 내가 그대를 덜 좋아하게 만들어 보십시오.",
+        "translation_revision_id": "sha256:7d09933d14b13462218c3ff9fb494cc1dc510c6f15022b0f21fb2d62c374b633",
+        "work_passage_id": "AmbEp3.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp3.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:9509823322194de86fb99b3c989f7ec9f068d69bbf38c0c054b25749178b3e64",
+        "part_links": [
+          [
+            "sha256:2a7291ac59bdeed2d16acc7f8a17432d43dcd27cce2548d84faa88f3b412b5f9"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:e979af1811ca70d120282dc31ed73de6b1318eef3f2db82258a523e025116d2b"
+        ],
+        "translation_revision_ids": [
+          "sha256:08e7944a62bbc4fb0837b3c15a4d3aebda582218c14dae9cb7f31da146936ba9"
+        ],
+        "work_passage_id": "AmbEp3.3"
+      },
+      "annotation_rights_id": "ambrose-letter-3-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 3번 · 펠릭스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.52, https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.52/ambrose-letter-3/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 926열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:245146abca5a04d410ea6ecdcce8e16f4c2e4fd761ced67241686f0495d8bb24",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:9509823322194de86fb99b3c989f7ec9f068d69bbf38c0c054b25749178b3e64",
+            "source_revision_id": "sha256:e979af1811ca70d120282dc31ed73de6b1318eef3f2db82258a523e025116d2b",
+            "translation_revision_id": "sha256:08e7944a62bbc4fb0837b3c15a4d3aebda582218c14dae9cb7f31da146936ba9"
+          },
+          "work_passage_id": "AmbEp3.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:a03dc164dd8226ed32bf5a20bb77f818e7603aba4186dc58e35c0a21ef7b75ba",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:9509823322194de86fb99b3c989f7ec9f068d69bbf38c0c054b25749178b3e64",
+            "source_revision_id": "sha256:e979af1811ca70d120282dc31ed73de6b1318eef3f2db82258a523e025116d2b",
+            "translation_revision_id": "sha256:08e7944a62bbc4fb0837b3c15a4d3aebda582218c14dae9cb7f31da146936ba9"
+          },
+          "work_passage_id": "AmbEp3.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:245146abca5a04d410ea6ecdcce8e16f4c2e4fd761ced67241686f0495d8bb24",
+          "sha256:a03dc164dd8226ed32bf5a20bb77f818e7603aba4186dc58e35c0a21ef7b75ba"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.52/ambrose-letter-3/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 3번, CSEL 정규 서신 43번. 1-3절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-3",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 926열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "926",
+          "letter_csel": 43,
+          "letter_maurist": 3,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "926",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-3-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n466/mode/1up",
+            "page_key": "466",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 925-926열",
+            "segment_id": "sha256:2a7291ac59bdeed2d16acc7f8a17432d43dcd27cce2548d84faa88f3b412b5f9",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n466/mode/1up",
+            "text": "Rem exposui, causam probavi. Intorquenda est amentata illa non manipularis sententia. Metuisti certe: sed vide quam movear, ut delectet jocari. Postea tamen ne excusaveris: etenim quamvis tua haec vectigalis mihi sit excusatio; male tamen de te judicat, nec de me melius, si aut tuam absentiam muneribus compensandam, aut me muneribus redimendum putes. Vale, et nos amantes tui dilige.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 926열",
+        "source_review_observation": "PL 16 (1880) 926열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:e979af1811ca70d120282dc31ed73de6b1318eef3f2db82258a523e025116d2b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "text": "Rem exposui, causam probavi. Intorquenda est amentata illa non manipularis sententia. Metuisti certe: sed vide quam movear, ut delectet jocari. Postea tamen ne excusaveris: etenim quamvis tua haec vectigalis mihi sit excusatio; male tamen de te judicat, nec de me melius, si aut tuam absentiam muneribus compensandam, aut me muneribus redimendum putes. Vale, et nos amantes tui dilige.",
+        "transcription_input_path": "data/ambrose-letter-3/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "7f566a82b80bae6def4e3a42334aa25703422930fb3ccead53b832db7c78ecec",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "4622a0d4e5eba58d661a9a53af97672d75b13eb3b4d1aeed040cf1ad6d79e693",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "upstream_work_location": "Epistula 3, 3",
+        "work_passage_id": "AmbEp3.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-16",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "암브로시우스는 판결을 던진다는 표현에 군대의 비유를 겹쳐 농담한다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2a7291ac59bdeed2d16acc7f8a17432d43dcd27cce2548d84faa88f3b412b5f9"
+            ],
+            "text": "사실을 밝혔고 내 주장이 옳다는 것도 입증했습니다. 이제 보통 병사와는 격이 다른, 던지는 끈까지 달린 저 판결을 힘껏 내던질 차례입니다. 틀림없이 겁이 났겠지요. 하지만 내가 얼마나 화가 났는지 보십시오. 농담이 즐거울 지경입니다. 그래도 다음에는 변명하지 마십시오. 그대의 이 변명이 내게는 수입이 되기는 합니다. 그러나 그대가 찾아오지 않은 것을 선물로 벌충해야 한다고 생각하거나 선물로 나를 매수해야 한다고 생각한다면 그대 자신을 너무 나쁘게 보는 것이며 나를 대하는 평가도 그보다 나을 것이 없습니다. 평안하십시오. 그대를 사랑하는 우리를 사랑해 주십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:e979af1811ca70d120282dc31ed73de6b1318eef3f2db82258a523e025116d2b"
+        ],
+        "text": "사실을 밝혔고 내 주장이 옳다는 것도 입증했습니다. 이제 보통 병사와는 격이 다른, 던지는 끈까지 달린 저 판결을 힘껏 내던질 차례입니다. 틀림없이 겁이 났겠지요. 하지만 내가 얼마나 화가 났는지 보십시오. 농담이 즐거울 지경입니다. 그래도 다음에는 변명하지 마십시오. 그대의 이 변명이 내게는 수입이 되기는 합니다. 그러나 그대가 찾아오지 않은 것을 선물로 벌충해야 한다고 생각하거나 선물로 나를 매수해야 한다고 생각한다면 그대 자신을 너무 나쁘게 보는 것이며 나를 대하는 평가도 그보다 나을 것이 없습니다. 평안하십시오. 그대를 사랑하는 우리를 사랑해 주십시오.",
+        "translation_revision_id": "sha256:08e7944a62bbc4fb0837b3c15a4d3aebda582218c14dae9cb7f31da146936ba9",
+        "work_passage_id": "AmbEp3.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp3.3"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-3/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.52",
+  "rights": {
+    "ambrose-letter-3-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-3-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 3. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 926. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167409.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 3번, CSEL 정규 서신 43번. 1-3절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 3",
+      "PL 3번",
+      "PL 서신 3",
+      "PL 서신 3번",
+      "PL 16 서신 3",
+      "PL 16 서신 3번",
+      "마우리스트 3",
+      "마우리스트 3번",
+      "마우리스트 서신 3",
+      "마우리스트 서신 3번",
+      "구판 3",
+      "구판 3번",
+      "구판 서신 3",
+      "구판 서신 3번",
+      "미뉴판 3",
+      "미뉴판 3번",
+      "서신 3",
+      "서신 3번",
+      "서간 3",
+      "서간 3번",
+      "Epistula 3",
+      "Epistula 3번",
+      "Letter 3",
+      "Letter 3번",
+      "CSEL 43",
+      "CSEL 43번",
+      "CSEL 서신 43",
+      "CSEL 서신 43번",
+      "CSEL 82/2 43",
+      "CSEL 82/2 43번",
+      "CSEL 82/2 서신 43",
+      "CSEL 82/2 서신 43번",
+      "펠릭스에게 보낸 편지 3",
+      "Letter to Felix 3"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-3-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-3",
+    "passages": 3,
+    "scope": "미뉴판 3번, CSEL 정규 서신 43번. 1-3절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 3번 · 펠릭스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
