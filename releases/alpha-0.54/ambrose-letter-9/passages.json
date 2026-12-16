@@ -1,0 +1,455 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:6b62deea7e0ee958229f5693ab17a168d4221136ab075362b004182ed9ecd3d3",
+        "part_links": [
+          [
+            "sha256:d6e67d3f6365cd634905d8ffac222647dc9edcfb9edf7f36e69a24fb92c59ee4"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ccfe859270c2821e97add0b31c2a8f970dcf60e5f53b0bc4738fde96aea286b4"
+        ],
+        "translation_revision_ids": [
+          "sha256:4f14815cd475e940b931eb26c7f4d67e34f0041c7cdb7bf57a8e3e2b954de0cc"
+        ],
+        "work_passage_id": "AmbEp9.1"
+      },
+      "annotation_rights_id": "ambrose-letter-9-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 9번 · 갈리아의 감독들에게 보낸 공동 서신』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-9/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-9/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 979-980열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d90d097c82605a37c837286580b1e27217b523961bdd85949575253a4b6f33c0",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:6b62deea7e0ee958229f5693ab17a168d4221136ab075362b004182ed9ecd3d3",
+            "source_revision_id": "sha256:ccfe859270c2821e97add0b31c2a8f970dcf60e5f53b0bc4738fde96aea286b4",
+            "translation_revision_id": "sha256:4f14815cd475e940b931eb26c7f4d67e34f0041c7cdb7bf57a8e3e2b954de0cc"
+          },
+          "work_passage_id": "AmbEp9.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2f131485f1b6b285140c80e3f28ee91bf41a1fa90f4cf299b55aa03aab0066fa",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:6b62deea7e0ee958229f5693ab17a168d4221136ab075362b004182ed9ecd3d3",
+            "source_revision_id": "sha256:ccfe859270c2821e97add0b31c2a8f970dcf60e5f53b0bc4738fde96aea286b4",
+            "translation_revision_id": "sha256:4f14815cd475e940b931eb26c7f4d67e34f0041c7cdb7bf57a8e3e2b954de0cc"
+          },
+          "work_passage_id": "AmbEp9.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d90d097c82605a37c837286580b1e27217b523961bdd85949575253a4b6f33c0",
+          "sha256:2f131485f1b6b285140c80e3f28ee91bf41a1fa90f4cf299b55aa03aab0066fa"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-9/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 9번, CSEL 아퀼레이아 문서 1번. 1-2절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-9",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 979-980열",
+        "edition_reference": {
+          "collection": "아퀼레이아 문서",
+          "collection_numbers": [
+            "Aquileia 1"
+          ],
+          "columns": "979-980",
+          "letter_csel": "Aquileia 1",
+          "letter_maurist": 9,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "979-980",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-9-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n493/mode/1up",
+            "page_key": "493",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 979-980열",
+            "segment_id": "sha256:d6e67d3f6365cd634905d8ffac222647dc9edcfb9edf7f36e69a24fb92c59ee4",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n493/mode/1up",
+            "text": "Concilium quod convenit Aquileiae, dilectissimis fratribus episcopis Galliarum provinciae Viennensis et Narbonensis primae et secundae. Agimus gratias sanctae unanimitati vestrae, quod in dominis et fratribus nostris Constantio et Proculo omnium vestri praesentiam nobis contulistis: simulque praescripta majorum sequentes, non mediocre addidistis pondus sententiis nostris, cum quibus etiam vestrae sanctitatis convenit professio, domini fratres dilectissimi. Itaque ut libenter suscepimus memoratos de vestro nostroque consortio sanctos viros, ita etiam uberi gratiarum actione dimittimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 979-980열",
+        "source_review_observation": "PL 16 (1880) 979-980열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:ccfe859270c2821e97add0b31c2a8f970dcf60e5f53b0bc4738fde96aea286b4",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "text": "Concilium quod convenit Aquileiae, dilectissimis fratribus episcopis Galliarum provinciae Viennensis et Narbonensis primae et secundae. Agimus gratias sanctae unanimitati vestrae, quod in dominis et fratribus nostris Constantio et Proculo omnium vestri praesentiam nobis contulistis: simulque praescripta majorum sequentes, non mediocre addidistis pondus sententiis nostris, cum quibus etiam vestrae sanctitatis convenit professio, domini fratres dilectissimi. Itaque ut libenter suscepimus memoratos de vestro nostroque consortio sanctos viros, ita etiam uberi gratiarum actione dimittimus.",
+        "transcription_input_path": "data/ambrose-letter-9/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "da56a0c2f1ed71e0527b0e7ebc7cd7ac8040e8d9c4969720eb055fc916823ecc",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "4622a0d4e5eba58d661a9a53af97672d75b13eb3b4d1aeed040cf1ad6d79e693",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 9), 1",
+        "work_passage_id": "AmbEp9.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "381년 아퀼레이아 공의회가 갈리아의 세 속주 감독들에게 보낸 공동 서신이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:d6e67d3f6365cd634905d8ffac222647dc9edcfb9edf7f36e69a24fb92c59ee4"
+            ],
+            "text": "아퀼레이아에 모인 공의회가 갈리아의 비엔넨시스와 제1·제2 나르보넨시스 속주에 있는 지극히 사랑하는 형제 감독들에게. 여러분께서 거룩하게 한마음을 이루어 우리 주님들이요 형제들인 콘스탄티우스와 프로쿨루스를 통해 여러분 모두가 우리 곁에 있는 것과 같은 기쁨을 주신 데 감사드립니다. 지극히 사랑하는 주님들이요 형제들이여, 여러분은 조상들의 규정을 따르면서 우리의 판결에도 적잖은 무게를 더해 주셨습니다. 거룩하신 여러분이 고백하는 바와 우리의 판결이 일치하기 때문입니다. 그래서 우리는 여러분과 우리의 사귐에 속한 저 거룩한 분들을 기쁘게 맞았던 것처럼 이제도 마음 깊이 감사드리며 떠나보냅니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ccfe859270c2821e97add0b31c2a8f970dcf60e5f53b0bc4738fde96aea286b4"
+        ],
+        "text": "아퀼레이아에 모인 공의회가 갈리아의 비엔넨시스와 제1·제2 나르보넨시스 속주에 있는 지극히 사랑하는 형제 감독들에게. 여러분께서 거룩하게 한마음을 이루어 우리 주님들이요 형제들인 콘스탄티우스와 프로쿨루스를 통해 여러분 모두가 우리 곁에 있는 것과 같은 기쁨을 주신 데 감사드립니다. 지극히 사랑하는 주님들이요 형제들이여, 여러분은 조상들의 규정을 따르면서 우리의 판결에도 적잖은 무게를 더해 주셨습니다. 거룩하신 여러분이 고백하는 바와 우리의 판결이 일치하기 때문입니다. 그래서 우리는 여러분과 우리의 사귐에 속한 저 거룩한 분들을 기쁘게 맞았던 것처럼 이제도 마음 깊이 감사드리며 떠나보냅니다.",
+        "translation_revision_id": "sha256:4f14815cd475e940b931eb26c7f4d67e34f0041c7cdb7bf57a8e3e2b954de0cc",
+        "work_passage_id": "AmbEp9.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp9.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1d920b49a49a6dbedf03a7d686a75d9bac3b018a1dca20f4ad0888d3bafd7e85",
+        "part_links": [
+          [
+            "sha256:96ebb6ce1a6466901dac4a18b2cb38654469e56858514346e2060da986f653ef"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:08c90081c89cccc42588159c7b69c445e08519d6db2b88f9f05af18701e47524"
+        ],
+        "translation_revision_ids": [
+          "sha256:2e3336586503374119120eca0a3cf6ab05313590fd65b07ef741d8df825df18a"
+        ],
+        "work_passage_id": "AmbEp9.2"
+      },
+      "annotation_rights_id": "ambrose-letter-9-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 9번 · 갈리아의 감독들에게 보낸 공동 서신』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-9/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-9/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 979-980열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:ff14dd0f50eb32993e31675641f2c6095149abcb630960ed2d312642bd15f61d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1d920b49a49a6dbedf03a7d686a75d9bac3b018a1dca20f4ad0888d3bafd7e85",
+            "source_revision_id": "sha256:08c90081c89cccc42588159c7b69c445e08519d6db2b88f9f05af18701e47524",
+            "translation_revision_id": "sha256:2e3336586503374119120eca0a3cf6ab05313590fd65b07ef741d8df825df18a"
+          },
+          "work_passage_id": "AmbEp9.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:71e0d6d2f43afa076740bd57684c04ba92d5f61de56f5ce82f87c77f3f9b7b19",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1d920b49a49a6dbedf03a7d686a75d9bac3b018a1dca20f4ad0888d3bafd7e85",
+            "source_revision_id": "sha256:08c90081c89cccc42588159c7b69c445e08519d6db2b88f9f05af18701e47524",
+            "translation_revision_id": "sha256:2e3336586503374119120eca0a3cf6ab05313590fd65b07ef741d8df825df18a"
+          },
+          "work_passage_id": "AmbEp9.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:ff14dd0f50eb32993e31675641f2c6095149abcb630960ed2d312642bd15f61d",
+          "sha256:71e0d6d2f43afa076740bd57684c04ba92d5f61de56f5ce82f87c77f3f9b7b19"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-9/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 9번, CSEL 아퀼레이아 문서 1번. 1-2절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-9",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 979-980열",
+        "edition_reference": {
+          "collection": "아퀼레이아 문서",
+          "collection_numbers": [
+            "Aquileia 1"
+          ],
+          "columns": "979-980",
+          "letter_csel": "Aquileia 1",
+          "letter_maurist": 9,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "979-980",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-9-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n493/mode/1up",
+            "page_key": "493",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 979-980열",
+            "segment_id": "sha256:96ebb6ce1a6466901dac4a18b2cb38654469e56858514346e2060da986f653ef",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n493/mode/1up",
+            "text": "Quam necessarius autem conventus hic fuerit, rebus ipsis patescet, quando adversarii et inimici Dei, Arianae sectae ac haeresis defensores, Palladius ac Secundianus, duo tantum, qui ausi sunt ad Concilium convenire, debitam praesentes excepere sententiam, super impietate convicti. Valete. Incolumes vos et florentissimos Deus noster tueatur omnipotens domini, fratres dilectissimi. Amen.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 979-980열",
+        "source_review_observation": "PL 16 (1880) 979-980열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:08c90081c89cccc42588159c7b69c445e08519d6db2b88f9f05af18701e47524",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "text": "Quam necessarius autem conventus hic fuerit, rebus ipsis patescet, quando adversarii et inimici Dei, Arianae sectae ac haeresis defensores, Palladius ac Secundianus, duo tantum, qui ausi sunt ad Concilium convenire, debitam praesentes excepere sententiam, super impietate convicti. Valete. Incolumes vos et florentissimos Deus noster tueatur omnipotens domini, fratres dilectissimi. Amen.",
+        "transcription_input_path": "data/ambrose-letter-9/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "286ac0534a01f5e4744472cc86febf5e3e6bb4344165e65f0092e307de139a19",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "4622a0d4e5eba58d661a9a53af97672d75b13eb3b4d1aeed040cf1ad6d79e693",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 9), 2",
+        "work_passage_id": "AmbEp9.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "두 감독에 대한 판결은 미뉴판 10번 8절에도 나온다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:96ebb6ce1a6466901dac4a18b2cb38654469e56858514346e2060da986f653ef"
+            ],
+            "text": "이 모임이 얼마나 필요했는지는 일어난 일 자체로 분명해질 것입니다. 하나님을 대적하는 원수들이요 아리우스 분파와 그 이단을 옹호하는 자들 가운데 감히 공의회에 온 것은 팔라디우스와 세쿤디아누스 두 사람뿐이었습니다. 그들은 불경하다는 사실이 입증되어 그 자리에서 마땅한 판결을 받았습니다. 평안하십시오. 지극히 사랑하는 주님들이요 형제들이여, 전능하신 우리 하나님께서 여러분을 건강하고 더욱 번성하게 지켜 주시기를 빕니다. 아멘."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:08c90081c89cccc42588159c7b69c445e08519d6db2b88f9f05af18701e47524"
+        ],
+        "text": "이 모임이 얼마나 필요했는지는 일어난 일 자체로 분명해질 것입니다. 하나님을 대적하는 원수들이요 아리우스 분파와 그 이단을 옹호하는 자들 가운데 감히 공의회에 온 것은 팔라디우스와 세쿤디아누스 두 사람뿐이었습니다. 그들은 불경하다는 사실이 입증되어 그 자리에서 마땅한 판결을 받았습니다. 평안하십시오. 지극히 사랑하는 주님들이요 형제들이여, 전능하신 우리 하나님께서 여러분을 건강하고 더욱 번성하게 지켜 주시기를 빕니다. 아멘.",
+        "translation_revision_id": "sha256:2e3336586503374119120eca0a3cf6ab05313590fd65b07ef741d8df825df18a",
+        "work_passage_id": "AmbEp9.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp9.2"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-9/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.54",
+  "rights": {
+    "ambrose-letter-9-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-9-pl16-wikisource": {
+      "attribution": "Concilium Aquileiense, Epistula concilii Aquileiensis (Maur. 9). J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 979-980. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167409.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167409",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 9번, CSEL 아퀼레이아 문서 1번. 1-2절 전문. 아퀼레이아 공의회 명의의 공동 문서. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 9",
+      "PL 9번",
+      "PL 서신 9",
+      "PL 서신 9번",
+      "PL 16 서신 9",
+      "PL 16 서신 9번",
+      "마우리스트 9",
+      "마우리스트 9번",
+      "마우리스트 서신 9",
+      "마우리스트 서신 9번",
+      "구판 9",
+      "구판 9번",
+      "구판 서신 9",
+      "구판 서신 9번",
+      "미뉴판 9",
+      "미뉴판 9번",
+      "서신 9",
+      "서신 9번",
+      "서간 9",
+      "서간 9번",
+      "Epistula 9",
+      "Epistula 9번",
+      "Letter 9",
+      "Letter 9번",
+      "CSEL 아퀼레이아 1",
+      "CSEL 아퀼레이아 1번",
+      "아퀼레이아 서신 1",
+      "아퀼레이아 서신 1번",
+      "아퀼레이아 문서 1",
+      "아퀼레이아 문서 1번",
+      "CSEL Aquileia 1",
+      "CSEL Aquileia 1번",
+      "Aquileia 1",
+      "Aquileia 1번",
+      "갈리아의 감독들에게 보낸 편지 9",
+      "Letter to Bishops of Gaul 9"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-9-notes-cc-by-sa-4.0",
+    "author": "아퀼레이아 공의회",
+    "author_aliases": [
+      "아퀼레이아 공의회",
+      "Concilium Aquileiense",
+      "아퀼레이아 회의",
+      "Council of Aquileia"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-9",
+    "passages": 2,
+    "scope": "미뉴판 9번, CSEL 아퀼레이아 문서 1번. 1-2절 전문. 아퀼레이아 공의회 명의의 공동 문서. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 9번 · 갈리아의 감독들에게 보낸 공동 서신",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

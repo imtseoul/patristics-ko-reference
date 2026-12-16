@@ -114140,5 +114140,31 @@
     ],
     "location": "11",
     "work_id": "ambrose-letter-8"
+  },
+  {
+    "corrections": [
+      {
+        "after": "VALENTINIANO",
+        "before": "VALENTIANO",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n497/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "ambrose-letter-12"
+  },
+  {
+    "corrections": [
+      {
+        "after": "eorum, altero",
+        "before": "eorum. altero",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n498/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-13"
   }
 ]

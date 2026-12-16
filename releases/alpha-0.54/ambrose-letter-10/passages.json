@@ -1,0 +1,2184 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "13"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:4e31994e0152ba49ad11bb52819ed5f1f711f5a39ba6a96b4165279f121b8a42",
+        "part_links": [
+          [
+            "sha256:2a85ec05eb24ecce152282e5decf5d113d1e724496728988ff616b1a9b4c7774"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:c8a34bd57c8ba5f6517bd3bb4637a9e9bb7ec92ddcc92bc5ba23ac0727865261"
+        ],
+        "translation_revision_ids": [
+          "sha256:a4007ae0c462ae0503891cf0930c6e4651bcdeaf7d1024ac6951d0f5deefddec"
+        ],
+        "work_passage_id": "AmbEp10.1"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f39add70d67b1d56e7f4da3bcb2f50bae8247fade4580deb399eff88b870cbf7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:4e31994e0152ba49ad11bb52819ed5f1f711f5a39ba6a96b4165279f121b8a42",
+            "source_revision_id": "sha256:c8a34bd57c8ba5f6517bd3bb4637a9e9bb7ec92ddcc92bc5ba23ac0727865261",
+            "translation_revision_id": "sha256:a4007ae0c462ae0503891cf0930c6e4651bcdeaf7d1024ac6951d0f5deefddec"
+          },
+          "work_passage_id": "AmbEp10.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:38b14da62e32066166890e6ac8bf883aa6cb33660c33a6d3ee75584940905d4e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:4e31994e0152ba49ad11bb52819ed5f1f711f5a39ba6a96b4165279f121b8a42",
+            "source_revision_id": "sha256:c8a34bd57c8ba5f6517bd3bb4637a9e9bb7ec92ddcc92bc5ba23ac0727865261",
+            "translation_revision_id": "sha256:a4007ae0c462ae0503891cf0930c6e4651bcdeaf7d1024ac6951d0f5deefddec"
+          },
+          "work_passage_id": "AmbEp10.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:f39add70d67b1d56e7f4da3bcb2f50bae8247fade4580deb399eff88b870cbf7",
+          "sha256:38b14da62e32066166890e6ac8bf883aa6cb33660c33a6d3ee75584940905d4e"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n493/mode/1up",
+            "page_key": "493",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 979-980열",
+            "segment_id": "sha256:2a85ec05eb24ecce152282e5decf5d113d1e724496728988ff616b1a9b4c7774",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n493/mode/1up",
+            "text": "Imperatoribus clementissimis et christianis, beatissimisque principibus GRATIANO, VALENTINIANO et THEODOSIO, sanctum Concilium quod convenit Aquileiae. Benedictus Deus Pater Domini nostri Jesu Christi, qui vobis Romanum imperium dedit, et benedictus Dominus noster Jesus Christus unigenitus Dei Filius, qui regnum vestrum sua pietate custodit, apud quem gratias agimus vobis, clementissimi principes, quod et fidei vestrae studium probavistis, qui ad removendas altercationes congregare studuistis sacerdotale Concilium, et episcopis dignatione vestra honorificentiam reservastis; ut nemo deesset volens, nemo cogeretur invitus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:c8a34bd57c8ba5f6517bd3bb4637a9e9bb7ec92ddcc92bc5ba23ac0727865261",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Imperatoribus clementissimis et christianis, beatissimisque principibus GRATIANO, VALENTINIANO et THEODOSIO, sanctum Concilium quod convenit Aquileiae. Benedictus Deus Pater Domini nostri Jesu Christi, qui vobis Romanum imperium dedit, et benedictus Dominus noster Jesus Christus unigenitus Dei Filius, qui regnum vestrum sua pietate custodit, apud quem gratias agimus vobis, clementissimi principes, quod et fidei vestrae studium probavistis, qui ad removendas altercationes congregare studuistis sacerdotale Concilium, et episcopis dignatione vestra honorificentiam reservastis; ut nemo deesset volens, nemo cogeretur invitus.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "0d0e0e874d592b594a92c2ebd6245fde5ce3c2e3c19819d0dacdbf7de824942d",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 1",
+        "work_passage_id": "AmbEp10.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "381년 아퀼레이아 공의회가 그라티아누스, 발렌티니아누스, 테오도시우스에게 보낸 공동 서신이다. CSEL 별집 4번과 아퀼레이아 문서 2번은 같은 편지다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2a85ec05eb24ecce152282e5decf5d113d1e724496728988ff616b1a9b4c7774"
+            ],
+            "text": "더없이 자비롭고 신실한 그리스도인이시며 지극히 복되신 군주 그라티아누스와 발렌티니아누스와 테오도시우스 황제 폐하들께 아퀼레이아에 모인 거룩한 공의회가 올립니다. 폐하들께 로마 제국의 통치권을 주신 하나님, 곧 우리 주 예수 그리스도의 아버지께 찬양을 드립니다. 또 당신의 인자하심으로 폐하들의 나라를 지켜 주시는 하나님의 독생자 우리 주 예수 그리스도께 찬양을 드립니다. 더없이 자비로우신 군주들이여, 그분 앞에서 폐하들께 감사를 드립니다. 폐하들께서는 논쟁을 끝내려고 사제들의 공의회를 모으는 데 힘써 믿음을 위한 열성을 입증하셨습니다. 또 배려를 베풀어 참석하고 싶은 이는 빠지는 일이 없고 원치 않는 이는 강요당하는 일이 없게 하여 감독들의 존엄을 지켜 주셨습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:c8a34bd57c8ba5f6517bd3bb4637a9e9bb7ec92ddcc92bc5ba23ac0727865261"
+        ],
+        "text": "더없이 자비롭고 신실한 그리스도인이시며 지극히 복되신 군주 그라티아누스와 발렌티니아누스와 테오도시우스 황제 폐하들께 아퀼레이아에 모인 거룩한 공의회가 올립니다. 폐하들께 로마 제국의 통치권을 주신 하나님, 곧 우리 주 예수 그리스도의 아버지께 찬양을 드립니다. 또 당신의 인자하심으로 폐하들의 나라를 지켜 주시는 하나님의 독생자 우리 주 예수 그리스도께 찬양을 드립니다. 더없이 자비로우신 군주들이여, 그분 앞에서 폐하들께 감사를 드립니다. 폐하들께서는 논쟁을 끝내려고 사제들의 공의회를 모으는 데 힘써 믿음을 위한 열성을 입증하셨습니다. 또 배려를 베풀어 참석하고 싶은 이는 빠지는 일이 없고 원치 않는 이는 강요당하는 일이 없게 하여 감독들의 존엄을 지켜 주셨습니다.",
+        "translation_revision_id": "sha256:a4007ae0c462ae0503891cf0930c6e4651bcdeaf7d1024ac6951d0f5deefddec",
+        "work_passage_id": "AmbEp10.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp10.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:a9e4e4046db5c4912cc638bcba9ba3e313769c90656654ce665f8804f3fb6e43",
+        "part_links": [
+          [
+            "sha256:22024b4a367b5b66942f56837504a2c0782208d27d87c04821ba21f658d0058b",
+            "sha256:943134410676b1225cf26b15c2c9b56178ee441529dd67fff483f1e6e76c8a85"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:854193a538f81163e83eb30d88584bf02b9c257edae4a4c0be0c3f16511e2eb1"
+        ],
+        "translation_revision_ids": [
+          "sha256:22c6ab978caaedef6968269d6268a538f182e85c3ee381933078bce5143e1ab2"
+        ],
+        "work_passage_id": "AmbEp10.2"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:077b25890c85a3fddbe2951d3dacbcb22610f1342e2faca88688ca4361b05257",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:a9e4e4046db5c4912cc638bcba9ba3e313769c90656654ce665f8804f3fb6e43",
+            "source_revision_id": "sha256:854193a538f81163e83eb30d88584bf02b9c257edae4a4c0be0c3f16511e2eb1",
+            "translation_revision_id": "sha256:22c6ab978caaedef6968269d6268a538f182e85c3ee381933078bce5143e1ab2"
+          },
+          "work_passage_id": "AmbEp10.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:9df96dce4434d1a138a031fa4d4aca49ecacafd0fa83c574e2e5b5ed0238dba2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:a9e4e4046db5c4912cc638bcba9ba3e313769c90656654ce665f8804f3fb6e43",
+            "source_revision_id": "sha256:854193a538f81163e83eb30d88584bf02b9c257edae4a4c0be0c3f16511e2eb1",
+            "translation_revision_id": "sha256:22c6ab978caaedef6968269d6268a538f182e85c3ee381933078bce5143e1ab2"
+          },
+          "work_passage_id": "AmbEp10.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:077b25890c85a3fddbe2951d3dacbcb22610f1342e2faca88688ca4361b05257",
+          "sha256:9df96dce4434d1a138a031fa4d4aca49ecacafd0fa83c574e2e5b5ed0238dba2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Psal. XL, 2)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n493/mode/1up",
+            "page_key": "493",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 979-980열",
+            "segment_id": "sha256:22024b4a367b5b66942f56837504a2c0782208d27d87c04821ba21f658d0058b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n493/mode/1up",
+            "text": "Itaque juxta mansuetudinis vestrae praeceptum convenimus sine invidia multitudinis, et cum affectu disceptationis: nec ulli de haereticis episcopi sunt reperti, nisi Palladius et Secundianus, nomina vetustae perfidiae, propter quos congregari concilium postulabant de extrema orbis parte Romani. Ecce nullus senectutis gravatus annis, cujus vel sola esset reverenda canities, de ultimo sinu maris Oceani venire compulsus est, et concilio nihil defuit: nullus debile corpus trahens,",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "page_key": "494",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 981-982열",
+            "segment_id": "sha256:943134410676b1225cf26b15c2c9b56178ee441529dd67fff483f1e6e76c8a85",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "text": "jejuniorum stipendiis oneratum, itineris est coactus injuria fortitudinis amissae damna deflere; nullus postremo pauperiem in sacerdotibus gloriosam subsidio veniendi destitutus ingemuit. Unde completum est in te, clementissime principum Gratiane, quod Scriptura divina laudavit: Beatus qui intelligit super egenum et pauperem.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:854193a538f81163e83eb30d88584bf02b9c257edae4a4c0be0c3f16511e2eb1",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Itaque juxta mansuetudinis vestrae praeceptum convenimus sine invidia multitudinis, et cum affectu disceptationis: nec ulli de haereticis episcopi sunt reperti, nisi Palladius et Secundianus, nomina vetustae perfidiae, propter quos congregari concilium postulabant de extrema orbis parte Romani. Ecce nullus senectutis gravatus annis, cujus vel sola esset reverenda canities, de ultimo sinu maris Oceani venire compulsus est, et concilio nihil defuit: nullus debile corpus trahens, jejuniorum stipendiis oneratum, itineris est coactus injuria fortitudinis amissae damna deflere; nullus postremo pauperiem in sacerdotibus gloriosam subsidio veniendi destitutus ingemuit. Unde completum est in te, clementissime principum Gratiane, quod Scriptura divina laudavit: Beatus qui intelligit super egenum et pauperem.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "411a8af9c5a0db829b9e7909cde099a151272a23e99dd6f0a576151677532b76",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 2",
+        "work_passage_id": "AmbEp10.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "시 41:1 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:22024b4a367b5b66942f56837504a2c0782208d27d87c04821ba21f658d0058b",
+              "sha256:943134410676b1225cf26b15c2c9b56178ee441529dd67fff483f1e6e76c8a85"
+            ],
+            "text": "그래서 우리는 온화하신 폐하들의 명령에 따라 모였습니다. 수많은 이를 불러 모았다는 비난을 살 일도 없었고 쟁점을 가려 보려는 뜻도 있었습니다. 그런데 이단에 속한 감독으로는 오래전부터 불신으로 이름난 팔라디우스와 세쿤디아누스밖에 없었습니다. 바로 이들 때문에 로마 세계의 먼 끝에서부터 사람들을 불러 공의회를 열자는 요구가 있었습니다. 보십시오. 흰 머리카락만으로도 공경을 받아 마땅한 고령의 노인에게 대양의 가장 먼 물굽이에서부터 오라고 강요하지 않고도 공의회에는 부족한 것이 없었습니다. 오랜 금식으로 쇠약해진 몸을 끌고 험한 여정을 견디느라 기력을 잃고 한탄해야 했던 이도 없었습니다. 끝으로 여비가 없어 사제에게는 영예로운 가난을 한탄한 이도 없었습니다. 그러므로 지극히 자비로우신 그라티아누스 폐하, 성경이 칭송한 이 말씀이 폐하에게서 이루어졌습니다. “궁핍하고 가난한 이를 헤아리는 이는 복되다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:854193a538f81163e83eb30d88584bf02b9c257edae4a4c0be0c3f16511e2eb1"
+        ],
+        "text": "그래서 우리는 온화하신 폐하들의 명령에 따라 모였습니다. 수많은 이를 불러 모았다는 비난을 살 일도 없었고 쟁점을 가려 보려는 뜻도 있었습니다. 그런데 이단에 속한 감독으로는 오래전부터 불신으로 이름난 팔라디우스와 세쿤디아누스밖에 없었습니다. 바로 이들 때문에 로마 세계의 먼 끝에서부터 사람들을 불러 공의회를 열자는 요구가 있었습니다. 보십시오. 흰 머리카락만으로도 공경을 받아 마땅한 고령의 노인에게 대양의 가장 먼 물굽이에서부터 오라고 강요하지 않고도 공의회에는 부족한 것이 없었습니다. 오랜 금식으로 쇠약해진 몸을 끌고 험한 여정을 견디느라 기력을 잃고 한탄해야 했던 이도 없었습니다. 끝으로 여비가 없어 사제에게는 영예로운 가난을 한탄한 이도 없었습니다. 그러므로 지극히 자비로우신 그라티아누스 폐하, 성경이 칭송한 이 말씀이 폐하에게서 이루어졌습니다. “궁핍하고 가난한 이를 헤아리는 이는 복되다.”",
+        "translation_revision_id": "sha256:22c6ab978caaedef6968269d6268a538f182e85c3ee381933078bce5143e1ab2",
+        "work_passage_id": "AmbEp10.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp10.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:f329d84064fe3dc2132aa98fbf86a414af5f78e0d5e9f198e2683a504df08640",
+        "part_links": [
+          [
+            "sha256:192ff3bfdae9336ee3fd1b3d22dd96bbf564d82009f8ca6571abef28125d64a4"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:37daf88813c748f36f621c87df221015407796cf51059d43f5ae5f6eadcd6830"
+        ],
+        "translation_revision_ids": [
+          "sha256:591882ed3637696d6b4e252f37c476401eb31b84d7cf875e2d55cc38a8d37dbc"
+        ],
+        "work_passage_id": "AmbEp10.3"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:84771be6a70f0f9d5f373a50a8cba3856b7d349e8986f715009f3fbb6308eede",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:f329d84064fe3dc2132aa98fbf86a414af5f78e0d5e9f198e2683a504df08640",
+            "source_revision_id": "sha256:37daf88813c748f36f621c87df221015407796cf51059d43f5ae5f6eadcd6830",
+            "translation_revision_id": "sha256:591882ed3637696d6b4e252f37c476401eb31b84d7cf875e2d55cc38a8d37dbc"
+          },
+          "work_passage_id": "AmbEp10.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d3a6f234b935d0d5da135400f490a5ca128f80c2c226b961637da3d0e4015dc1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:f329d84064fe3dc2132aa98fbf86a414af5f78e0d5e9f198e2683a504df08640",
+            "source_revision_id": "sha256:37daf88813c748f36f621c87df221015407796cf51059d43f5ae5f6eadcd6830",
+            "translation_revision_id": "sha256:591882ed3637696d6b4e252f37c476401eb31b84d7cf875e2d55cc38a8d37dbc"
+          },
+          "work_passage_id": "AmbEp10.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:84771be6a70f0f9d5f373a50a8cba3856b7d349e8986f715009f3fbb6308eede",
+          "sha256:d3a6f234b935d0d5da135400f490a5ca128f80c2c226b961637da3d0e4015dc1"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "page_key": "494",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 981-982열",
+            "segment_id": "sha256:192ff3bfdae9336ee3fd1b3d22dd96bbf564d82009f8ca6571abef28125d64a4",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "text": "Quam vero grave fuisset propter duos tantum in perfidia cariosos sacerdotes toto orbe essent Ecclesiae summis sacerdotibus destitutae! Qui etiamsi venire propter prolixitatem itineris nequiverint, tamen omnes prope ex omnibus provinciis occidentalibus, missis adfuere legatis, et attestationibus evidentibus id se tenere, quod nos asserimus, et in tractatu Nicaeni congruere concilii designarunt, sicut subjecta declarant. Ubique ergo nunc pro vestro imperio concinunt vota populorum, nec tamen arbitrio vestro fidei assertores defuerunt. Nam licet evidentia essent praescripta majorum, a quibus impium est et sacrilegum deviare; tamen disceptandi obtulimus facultatem.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:37daf88813c748f36f621c87df221015407796cf51059d43f5ae5f6eadcd6830",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Quam vero grave fuisset propter duos tantum in perfidia cariosos sacerdotes toto orbe essent Ecclesiae summis sacerdotibus destitutae! Qui etiamsi venire propter prolixitatem itineris nequiverint, tamen omnes prope ex omnibus provinciis occidentalibus, missis adfuere legatis, et attestationibus evidentibus id se tenere, quod nos asserimus, et in tractatu Nicaeni congruere concilii designarunt, sicut subjecta declarant. Ubique ergo nunc pro vestro imperio concinunt vota populorum, nec tamen arbitrio vestro fidei assertores defuerunt. Nam licet evidentia essent praescripta majorum, a quibus impium est et sacrilegum deviare; tamen disceptandi obtulimus facultatem.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "a5596365cda0243ca683f8f53292637a94220ba93f99b5e874518be7af0b0364",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 3",
+        "work_passage_id": "AmbEp10.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:192ff3bfdae9336ee3fd1b3d22dd96bbf564d82009f8ca6571abef28125d64a4"
+            ],
+            "text": "불신에 깊이 썩어 버린 사제 단 두 사람 때문에 온 세상의 교회에서 대사제들이 자리를 비워야 했다면 얼마나 큰 부담이 되었겠습니까! 길이 멀어 직접 오지는 못했어도 서방의 거의 모든 속주에서 대부분의 감독이 대표를 보내 참석했습니다. 아래에 덧붙인 자료에 나타나듯 그들은 우리가 주장하는 바를 자신들도 지키고 니케아 공의회의 결정에 동의한다고 명백히 증언했습니다. 이제 곳곳에서 백성은 폐하들의 통치를 위하여 한목소리로 기도합니다. 폐하들께서 결정을 내리시는 데에도 믿음을 옹호할 이들이 부족하지 않았습니다. 우리 조상들이 정한 규정은 분명하고 거기서 벗어나는 일은 불경하고 거룩함을 모독하는 일이지만 우리는 토론할 기회를 주었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:37daf88813c748f36f621c87df221015407796cf51059d43f5ae5f6eadcd6830"
+        ],
+        "text": "불신에 깊이 썩어 버린 사제 단 두 사람 때문에 온 세상의 교회에서 대사제들이 자리를 비워야 했다면 얼마나 큰 부담이 되었겠습니까! 길이 멀어 직접 오지는 못했어도 서방의 거의 모든 속주에서 대부분의 감독이 대표를 보내 참석했습니다. 아래에 덧붙인 자료에 나타나듯 그들은 우리가 주장하는 바를 자신들도 지키고 니케아 공의회의 결정에 동의한다고 명백히 증언했습니다. 이제 곳곳에서 백성은 폐하들의 통치를 위하여 한목소리로 기도합니다. 폐하들께서 결정을 내리시는 데에도 믿음을 옹호할 이들이 부족하지 않았습니다. 우리 조상들이 정한 규정은 분명하고 거기서 벗어나는 일은 불경하고 거룩함을 모독하는 일이지만 우리는 토론할 기회를 주었습니다.",
+        "translation_revision_id": "sha256:591882ed3637696d6b4e252f37c476401eb31b84d7cf875e2d55cc38a8d37dbc",
+        "work_passage_id": "AmbEp10.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp10.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:4329c5d717e7dfd258704b67528e1a6fd9aa836ce40ec72b2810dbaa4a13d5f0",
+        "part_links": [
+          [
+            "sha256:88b6b0fbf2fe3b9ab790d6e542ae9374fee57da1408f4f5929e58bcc262ba9ab"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:316ee388c0510caeeb2fa1f0a51385e8c0402ae5bd5ad90c3419c38e00829ad8"
+        ],
+        "translation_revision_ids": [
+          "sha256:502c7121dbfaa9f90cab98ec8785671def0d05f646123dbdf55b1a4c34dc58d6"
+        ],
+        "work_passage_id": "AmbEp10.4"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c34f3192af71d4277a6f653456ca08a10b70fb85d0eb2b79b6a2ded8e35be7bd",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:4329c5d717e7dfd258704b67528e1a6fd9aa836ce40ec72b2810dbaa4a13d5f0",
+            "source_revision_id": "sha256:316ee388c0510caeeb2fa1f0a51385e8c0402ae5bd5ad90c3419c38e00829ad8",
+            "translation_revision_id": "sha256:502c7121dbfaa9f90cab98ec8785671def0d05f646123dbdf55b1a4c34dc58d6"
+          },
+          "work_passage_id": "AmbEp10.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:67e7d36e1a51175e15eceec86b0ff87db7eade27ffa7dc33c2be69a0483a1aa7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:4329c5d717e7dfd258704b67528e1a6fd9aa836ce40ec72b2810dbaa4a13d5f0",
+            "source_revision_id": "sha256:316ee388c0510caeeb2fa1f0a51385e8c0402ae5bd5ad90c3419c38e00829ad8",
+            "translation_revision_id": "sha256:502c7121dbfaa9f90cab98ec8785671def0d05f646123dbdf55b1a4c34dc58d6"
+          },
+          "work_passage_id": "AmbEp10.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:c34f3192af71d4277a6f653456ca08a10b70fb85d0eb2b79b6a2ded8e35be7bd",
+          "sha256:67e7d36e1a51175e15eceec86b0ff87db7eade27ffa7dc33c2be69a0483a1aa7"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "page_key": "494",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 981-982열",
+            "segment_id": "sha256:88b6b0fbf2fe3b9ab790d6e542ae9374fee57da1408f4f5929e58bcc262ba9ab",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "text": "Ac primo principium ipsum obortae discussimus quaestionis, atque Arii epistolam putavimus esse recitandam, qui auctor Arianae haeresis invenitur, unde et haeresis nomen accepit; ea videlicet et gratia, ut quoniam Arianos se negare consueverant, Arii blasphemias aut incusando damnarent, aut astruendo defenderent, aut certe non recusarent nomen ejus, cujus impietatem perfidiamque sequerentur. Sed quia auctorem suum nec damnare poterant, nec probare volebant; cum ipsi ad disceptandum ante triduum provocassent loco et tempore constituto, non exspectata conventione, prodiissent, subito qui dixerant se quia christiani essent facile probaturos (quod nos libenter accepimus, et optavimus ut probarent), fugere congressum illico et disceptationem declinare coeperunt.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:316ee388c0510caeeb2fa1f0a51385e8c0402ae5bd5ad90c3419c38e00829ad8",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Ac primo principium ipsum obortae discussimus quaestionis, atque Arii epistolam putavimus esse recitandam, qui auctor Arianae haeresis invenitur, unde et haeresis nomen accepit; ea videlicet et gratia, ut quoniam Arianos se negare consueverant, Arii blasphemias aut incusando damnarent, aut astruendo defenderent, aut certe non recusarent nomen ejus, cujus impietatem perfidiamque sequerentur. Sed quia auctorem suum nec damnare poterant, nec probare volebant; cum ipsi ad disceptandum ante triduum provocassent loco et tempore constituto, non exspectata conventione, prodiissent, subito qui dixerant se quia christiani essent facile probaturos (quod nos libenter accepimus, et optavimus ut probarent), fugere congressum illico et disceptationem declinare coeperunt.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5a6f113bade91672cf4bbb411a30bd17c6486429d8126bb8fedd36db53f67595",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 4",
+        "work_passage_id": "AmbEp10.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "이하 두 감독의 발언은 공의회가 요약한 내용이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:88b6b0fbf2fe3b9ab790d6e542ae9374fee57da1408f4f5929e58bcc262ba9ab"
+            ],
+            "text": "우선 논쟁이 생겨난 뿌리부터 검토했습니다. 아리우스파 이단의 창시자이며 이 이단이 이름을 따온 아리우스의 편지를 낭독해야겠다고 판단했습니다. 그들이 평소 아리우스파라는 것을 부인했으므로 아리우스의 모독적인 주장을 비난하며 단죄하든지 아니면 옹호하며 변호하든지 하게 하려는 뜻도 있었습니다. 적어도 그의 불경과 불신을 따르면서 그의 이름까지 거부하지는 말아야 했습니다. 그러나 그들은 자기들의 창시자를 단죄할 수도 없고 그렇다고 인정하고 싶지도 않았습니다. 사흘 전에는 자신들이 먼저 토론을 요구했고 장소와 시간을 정해 놓고 정식 모임이 열리기를 기다리지도 않고 나왔습니다. 자기들이 그리스도인이라는 것을 쉽게 입증하겠다고 호언하여 우리도 기쁘게 받아들이고 그렇게 입증해 주기를 바랐습니다. 그런데 그들이 갑자기 대면을 피하고 토론에서 발을 빼기 시작했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:316ee388c0510caeeb2fa1f0a51385e8c0402ae5bd5ad90c3419c38e00829ad8"
+        ],
+        "text": "우선 논쟁이 생겨난 뿌리부터 검토했습니다. 아리우스파 이단의 창시자이며 이 이단이 이름을 따온 아리우스의 편지를 낭독해야겠다고 판단했습니다. 그들이 평소 아리우스파라는 것을 부인했으므로 아리우스의 모독적인 주장을 비난하며 단죄하든지 아니면 옹호하며 변호하든지 하게 하려는 뜻도 있었습니다. 적어도 그의 불경과 불신을 따르면서 그의 이름까지 거부하지는 말아야 했습니다. 그러나 그들은 자기들의 창시자를 단죄할 수도 없고 그렇다고 인정하고 싶지도 않았습니다. 사흘 전에는 자신들이 먼저 토론을 요구했고 장소와 시간을 정해 놓고 정식 모임이 열리기를 기다리지도 않고 나왔습니다. 자기들이 그리스도인이라는 것을 쉽게 입증하겠다고 호언하여 우리도 기쁘게 받아들이고 그렇게 입증해 주기를 바랐습니다. 그런데 그들이 갑자기 대면을 피하고 토론에서 발을 빼기 시작했습니다.",
+        "translation_revision_id": "sha256:502c7121dbfaa9f90cab98ec8785671def0d05f646123dbdf55b1a4c34dc58d6",
+        "work_passage_id": "AmbEp10.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp10.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:8b8dda3b74bdaa92826a30da8c5fcbb744c742ddfb7d756640728a341bbeb146",
+        "part_links": [
+          [
+            "sha256:00d04c5a917c7b30454b9ca9e362a5f02f2aa003c7bf52cbd3b24b1b59801378"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:8480836014912ad0069ac3c06570d934afa51afc2e436202732ca48f53b673a4"
+        ],
+        "translation_revision_ids": [
+          "sha256:0958a73ab524126b2ec4a03d98b869d28c3ea179350f1c560f8d6f3f5006c552"
+        ],
+        "work_passage_id": "AmbEp10.5"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:204bd0517a2f4d588c59bee96f1bebc0553a20341f58a12a1eb758088d6e39eb",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:8b8dda3b74bdaa92826a30da8c5fcbb744c742ddfb7d756640728a341bbeb146",
+            "source_revision_id": "sha256:8480836014912ad0069ac3c06570d934afa51afc2e436202732ca48f53b673a4",
+            "translation_revision_id": "sha256:0958a73ab524126b2ec4a03d98b869d28c3ea179350f1c560f8d6f3f5006c552"
+          },
+          "work_passage_id": "AmbEp10.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:8b1123d295a18094f3d64581922e787632b9120d60e3497155569f91c2717681",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:8b8dda3b74bdaa92826a30da8c5fcbb744c742ddfb7d756640728a341bbeb146",
+            "source_revision_id": "sha256:8480836014912ad0069ac3c06570d934afa51afc2e436202732ca48f53b673a4",
+            "translation_revision_id": "sha256:0958a73ab524126b2ec4a03d98b869d28c3ea179350f1c560f8d6f3f5006c552"
+          },
+          "work_passage_id": "AmbEp10.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:204bd0517a2f4d588c59bee96f1bebc0553a20341f58a12a1eb758088d6e39eb",
+          "sha256:8b1123d295a18094f3d64581922e787632b9120d60e3497155569f91c2717681"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "page_key": "494",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 981-982열",
+            "segment_id": "sha256:00d04c5a917c7b30454b9ca9e362a5f02f2aa003c7bf52cbd3b24b1b59801378",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "text": "Multus tamen nobis cum his sermo fuit, propositae divinae in medio Scripturae, disceptandi de primo ortu diei in horam septimam copia data, delata patientia. Atque utinam pauca dixissent, vel certe quae audivimus, possemus abolere! Nam sacrilegis vocibus cum Arius solum Patrem sempiternum, solum bonum, solum verum Deum, solum immortalitatem habentem, solum sapientem, solum potentem dicendo, expertem horum Filium impia commonitione voluisset intelligi; isti Arium potius sequi, quam sempiternum Deum Dei Filium, et verum Deum, et bonum Deum, et sapientem, et potentem, et immortalitatem habentem voluerunt fateri. Multas horas frustra consumpsimus. Crescebat illorum impietas, nec corrigi ullo poterat modo.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:8480836014912ad0069ac3c06570d934afa51afc2e436202732ca48f53b673a4",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Multus tamen nobis cum his sermo fuit, propositae divinae in medio Scripturae, disceptandi de primo ortu diei in horam septimam copia data, delata patientia. Atque utinam pauca dixissent, vel certe quae audivimus, possemus abolere! Nam sacrilegis vocibus cum Arius solum Patrem sempiternum, solum bonum, solum verum Deum, solum immortalitatem habentem, solum sapientem, solum potentem dicendo, expertem horum Filium impia commonitione voluisset intelligi; isti Arium potius sequi, quam sempiternum Deum Dei Filium, et verum Deum, et bonum Deum, et sapientem, et potentem, et immortalitatem habentem voluerunt fateri. Multas horas frustra consumpsimus. Crescebat illorum impietas, nec corrigi ullo poterat modo.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "7ecb6e7aebd8e225e59590aefb36ae4a6ba33375e8aac90ae7993fa4bed719b6",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 5",
+        "work_passage_id": "AmbEp10.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고대의 제칠시는 해 뜨는 시각부터 센다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:00d04c5a917c7b30454b9ca9e362a5f02f2aa003c7bf52cbd3b24b1b59801378"
+            ],
+            "text": "그래도 우리는 그들과 많은 말을 나누었습니다. 성경을 한가운데 펼쳐 놓고 동이 틀 때부터 제칠시까지 토론할 기회를 주며 참을성 있게 기다렸습니다. 차라리 그들이 몇 마디만 했더라면, 아니 우리가 들은 말만이라도 지워 버릴 수 있다면 얼마나 좋겠습니까! 아리우스는 아버지만 영원하시고 홀로 선하시며 홀로 참하나님이시고 홀로 불멸을 지니시며 홀로 지혜로우시고 홀로 능력이 있으시다는 불경한 말을 했습니다. 그런 불경한 가르침으로 아들에게는 이런 속성이 하나도 없다고 이해하게 하려는 것이었습니다. 그런데 이들은 하나님의 아들이 영원하신 하나님, 참하나님, 선하신 하나님이시며 지혜와 능력과 불멸을 지니셨다고 고백하기보다 아리우스를 따르기를 택했습니다. 우리는 여러 시간을 헛되이 보냈습니다. 그들의 불경은 더 심해졌고 무슨 수를 써도 바로잡을 수 없었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:8480836014912ad0069ac3c06570d934afa51afc2e436202732ca48f53b673a4"
+        ],
+        "text": "그래도 우리는 그들과 많은 말을 나누었습니다. 성경을 한가운데 펼쳐 놓고 동이 틀 때부터 제칠시까지 토론할 기회를 주며 참을성 있게 기다렸습니다. 차라리 그들이 몇 마디만 했더라면, 아니 우리가 들은 말만이라도 지워 버릴 수 있다면 얼마나 좋겠습니까! 아리우스는 아버지만 영원하시고 홀로 선하시며 홀로 참하나님이시고 홀로 불멸을 지니시며 홀로 지혜로우시고 홀로 능력이 있으시다는 불경한 말을 했습니다. 그런 불경한 가르침으로 아들에게는 이런 속성이 하나도 없다고 이해하게 하려는 것이었습니다. 그런데 이들은 하나님의 아들이 영원하신 하나님, 참하나님, 선하신 하나님이시며 지혜와 능력과 불멸을 지니셨다고 고백하기보다 아리우스를 따르기를 택했습니다. 우리는 여러 시간을 헛되이 보냈습니다. 그들의 불경은 더 심해졌고 무슨 수를 써도 바로잡을 수 없었습니다.",
+        "translation_revision_id": "sha256:0958a73ab524126b2ec4a03d98b869d28c3ea179350f1c560f8d6f3f5006c552",
+        "work_passage_id": "AmbEp10.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp10.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:b5b36bc36d1b5701228a96c98efa7ba4628f79731410804c6f8e1080f340dc1c",
+        "part_links": [
+          [
+            "sha256:31fce9ea2c9f26f6af012ef8876bbc7fc0b930de5934438657791fd9f75889d6"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:6175098f560e0f00b06efd1e769667c6b6ec1dbeb72cd4b12478e339e3d65222"
+        ],
+        "translation_revision_ids": [
+          "sha256:a390f05d25028789baa4a774ec02f50907f6853509e0e4ebe066a4474c5d61a9"
+        ],
+        "work_passage_id": "AmbEp10.6"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c0ef39b3b54c5fd8f842730505c2a18a734de7fb1da75b3e887935ac3a0b69e2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:b5b36bc36d1b5701228a96c98efa7ba4628f79731410804c6f8e1080f340dc1c",
+            "source_revision_id": "sha256:6175098f560e0f00b06efd1e769667c6b6ec1dbeb72cd4b12478e339e3d65222",
+            "translation_revision_id": "sha256:a390f05d25028789baa4a774ec02f50907f6853509e0e4ebe066a4474c5d61a9"
+          },
+          "work_passage_id": "AmbEp10.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:872bb5cc5d72c471fcf85d1cb721ced66792c9c867f44596377dd64dba29d9f6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:b5b36bc36d1b5701228a96c98efa7ba4628f79731410804c6f8e1080f340dc1c",
+            "source_revision_id": "sha256:6175098f560e0f00b06efd1e769667c6b6ec1dbeb72cd4b12478e339e3d65222",
+            "translation_revision_id": "sha256:a390f05d25028789baa4a774ec02f50907f6853509e0e4ebe066a4474c5d61a9"
+          },
+          "work_passage_id": "AmbEp10.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:c0ef39b3b54c5fd8f842730505c2a18a734de7fb1da75b3e887935ac3a0b69e2",
+          "sha256:872bb5cc5d72c471fcf85d1cb721ced66792c9c867f44596377dd64dba29d9f6"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "page_key": "494",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 981-982열",
+            "segment_id": "sha256:31fce9ea2c9f26f6af012ef8876bbc7fc0b930de5934438657791fd9f75889d6",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "text": "Denique cum viderent se Arii epistolae sacrilegiis perurgeri (quam ideo subdidimus, ut eam etiam vestra clementia perhorresceret), resilientes de media epistolae lectione, petierunt ut eorum propositis responderemus. Quamquam non esset ordinis neque rationis, ut proposita interrumperemus; responsumque esset a nobis ut damnarent Arii impietates, et de quibus vellent, ordine, locoque servato, eorum intentionibus responderemus: tamen acquievimus praeposterae voluntati. Ibi tum Evangelii scripta falsantes, proposuerunt nobis, dixisse Dominum: Qui me misit, major me est; cum aliter scriptum doceat series Scripturarum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:6175098f560e0f00b06efd1e769667c6b6ec1dbeb72cd4b12478e339e3d65222",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Denique cum viderent se Arii epistolae sacrilegiis perurgeri (quam ideo subdidimus, ut eam etiam vestra clementia perhorresceret), resilientes de media epistolae lectione, petierunt ut eorum propositis responderemus. Quamquam non esset ordinis neque rationis, ut proposita interrumperemus; responsumque esset a nobis ut damnarent Arii impietates, et de quibus vellent, ordine, locoque servato, eorum intentionibus responderemus: tamen acquievimus praeposterae voluntati. Ibi tum Evangelii scripta falsantes, proposuerunt nobis, dixisse Dominum: Qui me misit, major me est; cum aliter scriptum doceat series Scripturarum.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "666e8532caad82efbd26b00561d8d87194c82f0855e2247a5269747899247d6b",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 6",
+        "work_passage_id": "AmbEp10.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요 14:28의 문구를 둘러싼 논쟁이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:31fce9ea2c9f26f6af012ef8876bbc7fc0b930de5934438657791fd9f75889d6"
+            ],
+            "text": "마침내 그들은 아리우스의 편지에 담긴 모독적인 말들 때문에 궁지에 몰리는 것을 보고 편지를 읽는 도중에 뒤로 물러서서 우리에게 자기들이 제시하는 문제에 대답해 달라고 했습니다. 그 편지는 자비로우신 폐하들께서도 읽고 몸서리치실 만한 내용을 아시도록 아래에 첨부했습니다. 이미 시작한 논의를 중단하는 것은 순서에도 이치에도 맞지 않았습니다. 우리는 그들이 아리우스의 불경한 주장들을 단죄하면 무엇을 묻든 정해진 순서와 때에 따라 그들의 질문에 답하겠다고 했습니다. 그래도 결국 순서를 뒤집자는 그들의 요구를 들어주었습니다. 그때 그들은 복음서의 기록을 왜곡하여 주님께서 “나를 보내신 분은 나보다 크시다”라고 하셨다고 우리에게 내놓았습니다. 성경의 문맥을 따르면 기록된 말씀은 그와 다릅니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:6175098f560e0f00b06efd1e769667c6b6ec1dbeb72cd4b12478e339e3d65222"
+        ],
+        "text": "마침내 그들은 아리우스의 편지에 담긴 모독적인 말들 때문에 궁지에 몰리는 것을 보고 편지를 읽는 도중에 뒤로 물러서서 우리에게 자기들이 제시하는 문제에 대답해 달라고 했습니다. 그 편지는 자비로우신 폐하들께서도 읽고 몸서리치실 만한 내용을 아시도록 아래에 첨부했습니다. 이미 시작한 논의를 중단하는 것은 순서에도 이치에도 맞지 않았습니다. 우리는 그들이 아리우스의 불경한 주장들을 단죄하면 무엇을 묻든 정해진 순서와 때에 따라 그들의 질문에 답하겠다고 했습니다. 그래도 결국 순서를 뒤집자는 그들의 요구를 들어주었습니다. 그때 그들은 복음서의 기록을 왜곡하여 주님께서 “나를 보내신 분은 나보다 크시다”라고 하셨다고 우리에게 내놓았습니다. 성경의 문맥을 따르면 기록된 말씀은 그와 다릅니다.",
+        "translation_revision_id": "sha256:a390f05d25028789baa4a774ec02f50907f6853509e0e4ebe066a4474c5d61a9",
+        "work_passage_id": "AmbEp10.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp10.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:4b03ed24b534a3ef741a1388615d5b9c91a824801fdc8fb2471579d367b10954",
+        "part_links": [
+          [
+            "sha256:830556ee6792b188a04ae93273e5da9b608475129584ef0bfc7bc656e39c871c"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b90cfb2e8f80a3151f0a3bfb37e4ad44cab0c514829093cd383fecef3ff1ab8e"
+        ],
+        "translation_revision_ids": [
+          "sha256:eb5c02c4db91081da47bbedbfd6eb3626200c9029477a6d2561b270e00bc34e8"
+        ],
+        "work_passage_id": "AmbEp10.7"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:940512ba20cd07c9a51bbaf7353586a7914032b0780f4f3612c7f5a75527c124",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:4b03ed24b534a3ef741a1388615d5b9c91a824801fdc8fb2471579d367b10954",
+            "source_revision_id": "sha256:b90cfb2e8f80a3151f0a3bfb37e4ad44cab0c514829093cd383fecef3ff1ab8e",
+            "translation_revision_id": "sha256:eb5c02c4db91081da47bbedbfd6eb3626200c9029477a6d2561b270e00bc34e8"
+          },
+          "work_passage_id": "AmbEp10.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e5393a7b67f799e2e0d237835529f50fe2866df1c2ad3eba165a7169fcb62344",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:4b03ed24b534a3ef741a1388615d5b9c91a824801fdc8fb2471579d367b10954",
+            "source_revision_id": "sha256:b90cfb2e8f80a3151f0a3bfb37e4ad44cab0c514829093cd383fecef3ff1ab8e",
+            "translation_revision_id": "sha256:eb5c02c4db91081da47bbedbfd6eb3626200c9029477a6d2561b270e00bc34e8"
+          },
+          "work_passage_id": "AmbEp10.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:940512ba20cd07c9a51bbaf7353586a7914032b0780f4f3612c7f5a75527c124",
+          "sha256:e5393a7b67f799e2e0d237835529f50fe2866df1c2ad3eba165a7169fcb62344"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "page_key": "494",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 981-982열",
+            "segment_id": "sha256:830556ee6792b188a04ae93273e5da9b608475129584ef0bfc7bc656e39c871c",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "text": "Redarguti de falsitate sunt, ut faterentur; nec tamen ratione correcti. Nam cum diceremus secundum carnis susceptionem minorem Patre suo Filium dici, secundum divinitatem autem pro testimoniis Scripturarum parem Patri et aequalem probari, nec posse ibi esse discretionis gradus alicujus, aut magnitudinis, ubi esset unitas potestatis; non solum illi noluerunt emendare errorem, sed etiam vesaniam augere coeperunt, ut et subjectum secundum divinitatem dicerent Filium, quasi ulla Dei secundum divinitatem et majestatem suam possit esse subjectio. Mortem denique ejus non ad sacramentum nostrae salutis, sed ad infirmitatem quamdam divinitatis referunt.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b90cfb2e8f80a3151f0a3bfb37e4ad44cab0c514829093cd383fecef3ff1ab8e",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Redarguti de falsitate sunt, ut faterentur; nec tamen ratione correcti. Nam cum diceremus secundum carnis susceptionem minorem Patre suo Filium dici, secundum divinitatem autem pro testimoniis Scripturarum parem Patri et aequalem probari, nec posse ibi esse discretionis gradus alicujus, aut magnitudinis, ubi esset unitas potestatis; non solum illi noluerunt emendare errorem, sed etiam vesaniam augere coeperunt, ut et subjectum secundum divinitatem dicerent Filium, quasi ulla Dei secundum divinitatem et majestatem suam possit esse subjectio. Mortem denique ejus non ad sacramentum nostrae salutis, sed ad infirmitatem quamdam divinitatis referunt.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "385b5276d4c7efd969fa6bdccb4403304d3f070f8c132bae3341061820cfa13e",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 7",
+        "work_passage_id": "AmbEp10.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:830556ee6792b188a04ae93273e5da9b608475129584ef0bfc7bc656e39c871c"
+            ],
+            "text": "그들은 잘못 인용한 사실이 드러나 인정하고 말았습니다. 그래도 이치에 따른 설명으로 바로잡히지는 않았습니다. 우리는 아들이 아버지보다 작다고 하는 것은 육신을 취하신 일에 따른 말씀이며 신성에 있어서는 성경의 증언으로 보아 아버지와 대등하고 동등하시다는 것이 입증된다고 설명했습니다. 권능이 하나인 곳에서는 등급이나 크기의 차이가 있을 수 없다고 했습니다. 그런데 그들은 잘못을 바로잡기는커녕 더 터무니없는 주장까지 펴기 시작했습니다. 아들이 신성에 있어서도 종속된다고 했습니다. 마치 하나님께서 당신의 신성과 위엄에 있어서 무슨 종속을 당하실 수 있는 것처럼 말입니다. 심지어 그분의 죽음도 우리 구원의 신비가 아니라 신성이 지닌 어떤 약함에서 비롯한 것으로 돌립니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b90cfb2e8f80a3151f0a3bfb37e4ad44cab0c514829093cd383fecef3ff1ab8e"
+        ],
+        "text": "그들은 잘못 인용한 사실이 드러나 인정하고 말았습니다. 그래도 이치에 따른 설명으로 바로잡히지는 않았습니다. 우리는 아들이 아버지보다 작다고 하는 것은 육신을 취하신 일에 따른 말씀이며 신성에 있어서는 성경의 증언으로 보아 아버지와 대등하고 동등하시다는 것이 입증된다고 설명했습니다. 권능이 하나인 곳에서는 등급이나 크기의 차이가 있을 수 없다고 했습니다. 그런데 그들은 잘못을 바로잡기는커녕 더 터무니없는 주장까지 펴기 시작했습니다. 아들이 신성에 있어서도 종속된다고 했습니다. 마치 하나님께서 당신의 신성과 위엄에 있어서 무슨 종속을 당하실 수 있는 것처럼 말입니다. 심지어 그분의 죽음도 우리 구원의 신비가 아니라 신성이 지닌 어떤 약함에서 비롯한 것으로 돌립니다.",
+        "translation_revision_id": "sha256:eb5c02c4db91081da47bbedbfd6eb3626200c9029477a6d2561b270e00bc34e8",
+        "work_passage_id": "AmbEp10.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp10.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c33b012e176515c2aee5bda8c9e7d3bfd43121175a3d1ea0c58a352bd8c3ab0d",
+        "part_links": [
+          [
+            "sha256:ecd190f84f2be7582c0f174fd97667263815d2bae76c7a101f636cb77aeaa9e6",
+            "sha256:0670940caafec49b28ad3584980a9d92fb34b091ec3b4279db5c456d29610536"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b5369dc52b59e23e9b57743f0bab7a1ed878b31578bbdaaf5b07d0bde95fe6ba"
+        ],
+        "translation_revision_ids": [
+          "sha256:c1992dec4ad94ed5e40088db32e94147bd32abec82589d96def2b6570419a3b3"
+        ],
+        "work_passage_id": "AmbEp10.8"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d89e6048f731ffd48ce489cee19e9c703092bea5d8afea6a9698f7e16a36422a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c33b012e176515c2aee5bda8c9e7d3bfd43121175a3d1ea0c58a352bd8c3ab0d",
+            "source_revision_id": "sha256:b5369dc52b59e23e9b57743f0bab7a1ed878b31578bbdaaf5b07d0bde95fe6ba",
+            "translation_revision_id": "sha256:c1992dec4ad94ed5e40088db32e94147bd32abec82589d96def2b6570419a3b3"
+          },
+          "work_passage_id": "AmbEp10.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:175fe2985a39b491eeb59f7bb02d2e9ed9a7dda458c08baf6273cc161e12bb63",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c33b012e176515c2aee5bda8c9e7d3bfd43121175a3d1ea0c58a352bd8c3ab0d",
+            "source_revision_id": "sha256:b5369dc52b59e23e9b57743f0bab7a1ed878b31578bbdaaf5b07d0bde95fe6ba",
+            "translation_revision_id": "sha256:c1992dec4ad94ed5e40088db32e94147bd32abec82589d96def2b6570419a3b3"
+          },
+          "work_passage_id": "AmbEp10.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d89e6048f731ffd48ce489cee19e9c703092bea5d8afea6a9698f7e16a36422a",
+          "sha256:175fe2985a39b491eeb59f7bb02d2e9ed9a7dda458c08baf6273cc161e12bb63"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "page_key": "494",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 981-982열",
+            "segment_id": "sha256:ecd190f84f2be7582c0f174fd97667263815d2bae76c7a101f636cb77aeaa9e6",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n494/mode/1up",
+            "text": "Horremus, clementissimi principes, tam dira sacrilegia, pravosque doctores; et ne ulterius populos deciperent quos tenebant, sacerdotio",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "page_key": "495",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 983-984열",
+            "segment_id": "sha256:0670940caafec49b28ad3584980a9d92fb34b091ec3b4279db5c456d29610536",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "text": "putavimus abdicandos; quoniam subditi libelli impietatibus concinebant. Neque enim dignum est ut ejus sacerdotium sibi vindicent, quem negarunt. Vestram fidem, vestram gloriam deprecamur, ut reverentiam imperii vestri deferatis auctori, censeatisque impietatis assertores, et adulteros veritatis, datis apicibus clementiae vestrae ad judicia competentia, ab Ecclesiae arcendos esse liminibus, et ut in damnatorum locum per nostrae parvitatis legatos sancti subrogentur sacerdotes.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b5369dc52b59e23e9b57743f0bab7a1ed878b31578bbdaaf5b07d0bde95fe6ba",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Horremus, clementissimi principes, tam dira sacrilegia, pravosque doctores; et ne ulterius populos deciperent quos tenebant, sacerdotio putavimus abdicandos; quoniam subditi libelli impietatibus concinebant. Neque enim dignum est ut ejus sacerdotium sibi vindicent, quem negarunt. Vestram fidem, vestram gloriam deprecamur, ut reverentiam imperii vestri deferatis auctori, censeatisque impietatis assertores, et adulteros veritatis, datis apicibus clementiae vestrae ad judicia competentia, ab Ecclesiae arcendos esse liminibus, et ut in damnatorum locum per nostrae parvitatis legatos sancti subrogentur sacerdotes.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "d59e1396098caf1d4703940a070859183f0e3433da6e02c841daa9e7c4a59e80",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 8",
+        "work_passage_id": "AmbEp10.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "여기서 말하는 사제직에는 두 감독의 직무가 포함된다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:ecd190f84f2be7582c0f174fd97667263815d2bae76c7a101f636cb77aeaa9e6",
+              "sha256:0670940caafec49b28ad3584980a9d92fb34b091ec3b4279db5c456d29610536"
+            ],
+            "text": "더없이 자비로우신 군주들이여, 우리는 이처럼 무서운 신성 모독과 그릇된 교사들에게 몸서리를 칩니다. 그들이 아래에 실은 문서의 불경한 내용에 동조했으므로 자기들 손아귀에 있던 백성을 더는 속이지 못하도록 사제직에서 물러나게 해야 한다고 판단했습니다. 자신들이 부인한 분의 사제직을 자기 권리라고 주장하는 것은 합당하지 않습니다. 믿음과 영광을 지니신 폐하들께 간청합니다. 폐하들의 통치권을 세우신 분께 경의를 표하여 주십시오. 자비로우신 폐하들께서 관할 법정에 친서를 내려 불경을 옹호하고 진리를 변조하는 자들이 교회 문턱을 넘지 못하게 하시고, 미천한 저희의 대표들을 통하여 단죄받은 이들의 자리에 거룩한 사제들을 세우도록 결정해 주십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b5369dc52b59e23e9b57743f0bab7a1ed878b31578bbdaaf5b07d0bde95fe6ba"
+        ],
+        "text": "더없이 자비로우신 군주들이여, 우리는 이처럼 무서운 신성 모독과 그릇된 교사들에게 몸서리를 칩니다. 그들이 아래에 실은 문서의 불경한 내용에 동조했으므로 자기들 손아귀에 있던 백성을 더는 속이지 못하도록 사제직에서 물러나게 해야 한다고 판단했습니다. 자신들이 부인한 분의 사제직을 자기 권리라고 주장하는 것은 합당하지 않습니다. 믿음과 영광을 지니신 폐하들께 간청합니다. 폐하들의 통치권을 세우신 분께 경의를 표하여 주십시오. 자비로우신 폐하들께서 관할 법정에 친서를 내려 불경을 옹호하고 진리를 변조하는 자들이 교회 문턱을 넘지 못하게 하시고, 미천한 저희의 대표들을 통하여 단죄받은 이들의 자리에 거룩한 사제들을 세우도록 결정해 주십시오.",
+        "translation_revision_id": "sha256:c1992dec4ad94ed5e40088db32e94147bd32abec82589d96def2b6570419a3b3",
+        "work_passage_id": "AmbEp10.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp10.8"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:3c063d77ca0b739568cdf1eca3d15460ca6ffdefd5bbef0e1adeefd2c303784a",
+        "part_links": [
+          [
+            "sha256:3e101a691043bdc3aaffab3322b6c56b28d74d524e72e736d2b6da314a846f06"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9458df970e3cbeefdbbaec526aece342cad5848ebe8ebc381f098cebde2bf266"
+        ],
+        "translation_revision_ids": [
+          "sha256:6a583860fa2de6e418ee9cdbd0b87667f714fe5e064370d5de1ed60fe211bfb7"
+        ],
+        "work_passage_id": "AmbEp10.9"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 9, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-9",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-9",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d9fa2f790d5f2216a946cd59c3f3a9474ba849c41b570f383505773039070ee0",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:3c063d77ca0b739568cdf1eca3d15460ca6ffdefd5bbef0e1adeefd2c303784a",
+            "source_revision_id": "sha256:9458df970e3cbeefdbbaec526aece342cad5848ebe8ebc381f098cebde2bf266",
+            "translation_revision_id": "sha256:6a583860fa2de6e418ee9cdbd0b87667f714fe5e064370d5de1ed60fe211bfb7"
+          },
+          "work_passage_id": "AmbEp10.9"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5bd5732698beb62589567c60252b73b26abdc76489cf0594fb270f8fcd6a8c0a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:3c063d77ca0b739568cdf1eca3d15460ca6ffdefd5bbef0e1adeefd2c303784a",
+            "source_revision_id": "sha256:9458df970e3cbeefdbbaec526aece342cad5848ebe8ebc381f098cebde2bf266",
+            "translation_revision_id": "sha256:6a583860fa2de6e418ee9cdbd0b87667f714fe5e064370d5de1ed60fe211bfb7"
+          },
+          "work_passage_id": "AmbEp10.9"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d9fa2f790d5f2216a946cd59c3f3a9474ba849c41b570f383505773039070ee0",
+          "sha256:5bd5732698beb62589567c60252b73b26abdc76489cf0594fb270f8fcd6a8c0a"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-9",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 9
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "page_key": "495",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 983-984열",
+            "segment_id": "sha256:3e101a691043bdc3aaffab3322b6c56b28d74d524e72e736d2b6da314a846f06",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "text": "Attalum quoque presbyterum de praevaricatione confessum, et Palladii sacrilegiis inhaerentem, parilis sententia comprehendit. Nam quid de magistro ejus Juliano Valente dicamus? qui cum esset proximus, declinavit sacerdotale concilium; ne eversae patriae, proditorumque civium praestare causas sacerdotibus cogeretur. Qui etiam torquem, ut asseritur, et brachiale, Gothica profanatus impietate, more indutus gentilium, ausus sit in conspectu exercitus prodire Romani: quod sine dubio non solum in sacerdote sacrilegium, sed etiam in quocumque christiano est; etenim abhorret a more Romano. Nisi forte sic solent idololatrae sacerdotes prodire Gothorum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9458df970e3cbeefdbbaec526aece342cad5848ebe8ebc381f098cebde2bf266",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Attalum quoque presbyterum de praevaricatione confessum, et Palladii sacrilegiis inhaerentem, parilis sententia comprehendit. Nam quid de magistro ejus Juliano Valente dicamus? qui cum esset proximus, declinavit sacerdotale concilium; ne eversae patriae, proditorumque civium praestare causas sacerdotibus cogeretur. Qui etiam torquem, ut asseritur, et brachiale, Gothica profanatus impietate, more indutus gentilium, ausus sit in conspectu exercitus prodire Romani: quod sine dubio non solum in sacerdote sacrilegium, sed etiam in quocumque christiano est; etenim abhorret a more Romano. Nisi forte sic solent idololatrae sacerdotes prodire Gothorum.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5b4ff1aee5e3e05f3dbf88d7467a2f89620e2d3766e737ef1e9e1ae6f4d323c5",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 9",
+        "work_passage_id": "AmbEp10.9"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "율리아누스 발렌스에 관한 주장은 공의회가 황제들에게 제기한 고발 내용이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:3e101a691043bdc3aaffab3322b6c56b28d74d524e72e736d2b6da314a846f06"
+            ],
+            "text": "장로 아탈루스도 믿음을 저버린 사실을 인정하고 팔라디우스의 불경한 주장들을 고수했으므로 같은 판결을 받았습니다. 그의 스승 율리아누스 발렌스에 관해서는 무슨 말씀을 드려야 하겠습니까? 그는 아주 가까이 있으면서도 사제들의 공의회를 피했습니다. 조국이 무너지고 동료 시민들이 배신당한 일에 대하여 사제들 앞에서 해명하지 않으려는 것이었습니다. 사람들이 말하는 대로라면 그는 고트족의 불경에 물들어 이교도들의 관습대로 목걸이와 팔찌까지 두르고 감히 로마 군대 앞에 나왔다고 합니다. 로마의 관습과 어긋나는 일이니 사제는 물론이고 어떤 그리스도인이 해도 분명 불경한 일입니다. 혹시 고트족의 우상 숭배 사제들이야 그렇게 차려입고 나오는지 모르겠습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9458df970e3cbeefdbbaec526aece342cad5848ebe8ebc381f098cebde2bf266"
+        ],
+        "text": "장로 아탈루스도 믿음을 저버린 사실을 인정하고 팔라디우스의 불경한 주장들을 고수했으므로 같은 판결을 받았습니다. 그의 스승 율리아누스 발렌스에 관해서는 무슨 말씀을 드려야 하겠습니까? 그는 아주 가까이 있으면서도 사제들의 공의회를 피했습니다. 조국이 무너지고 동료 시민들이 배신당한 일에 대하여 사제들 앞에서 해명하지 않으려는 것이었습니다. 사람들이 말하는 대로라면 그는 고트족의 불경에 물들어 이교도들의 관습대로 목걸이와 팔찌까지 두르고 감히 로마 군대 앞에 나왔다고 합니다. 로마의 관습과 어긋나는 일이니 사제는 물론이고 어떤 그리스도인이 해도 분명 불경한 일입니다. 혹시 고트족의 우상 숭배 사제들이야 그렇게 차려입고 나오는지 모르겠습니다.",
+        "translation_revision_id": "sha256:6a583860fa2de6e418ee9cdbd0b87667f714fe5e064370d5de1ed60fe211bfb7",
+        "work_passage_id": "AmbEp10.9"
+      },
+      "work_location": "9",
+      "work_passage_id": "AmbEp10.9"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:bdfb260504dc08b8e3a55854eb5247a597c738a49aa02108884916eac88dd484",
+        "part_links": [
+          [
+            "sha256:a7613ab71ef258b2272715d2c15c851233e431b74048ebd13e41b5fc6fd7c949"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:313aa2fe4b31a20b0f6c16b723381bb8050c9c1b1eaf951e1332e6bf875bac91"
+        ],
+        "translation_revision_ids": [
+          "sha256:03ebf7754dab7f263da352a4086389767c5037c26749a00439b19a6979045836"
+        ],
+        "work_passage_id": "AmbEp10.10"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 10, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-10",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-10",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:a26bc1b6b99d3adf196ff203c6c9567af3720c1f993c58cb5ed56824b7c1d936",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:bdfb260504dc08b8e3a55854eb5247a597c738a49aa02108884916eac88dd484",
+            "source_revision_id": "sha256:313aa2fe4b31a20b0f6c16b723381bb8050c9c1b1eaf951e1332e6bf875bac91",
+            "translation_revision_id": "sha256:03ebf7754dab7f263da352a4086389767c5037c26749a00439b19a6979045836"
+          },
+          "work_passage_id": "AmbEp10.10"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:691bcb5715af4c40ba0eaeb319e2c5d3fd3fc8bdf451d26a65ffd697ffc57b69",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:bdfb260504dc08b8e3a55854eb5247a597c738a49aa02108884916eac88dd484",
+            "source_revision_id": "sha256:313aa2fe4b31a20b0f6c16b723381bb8050c9c1b1eaf951e1332e6bf875bac91",
+            "translation_revision_id": "sha256:03ebf7754dab7f263da352a4086389767c5037c26749a00439b19a6979045836"
+          },
+          "work_passage_id": "AmbEp10.10"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:a26bc1b6b99d3adf196ff203c6c9567af3720c1f993c58cb5ed56824b7c1d936",
+          "sha256:691bcb5715af4c40ba0eaeb319e2c5d3fd3fc8bdf451d26a65ffd697ffc57b69"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-10",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 10
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "page_key": "495",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 983-984열",
+            "segment_id": "sha256:a7613ab71ef258b2272715d2c15c851233e431b74048ebd13e41b5fc6fd7c949",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "text": "Moveat pietatem vestram sacerdotale nomen, quod ille sacrilegus infamat; qui etiam suorum vocibus, si qui tamen superesse possunt, nefandi sceleris arguitur. Certe domum repetat suam, non contaminet florentissimae Italiae civitates, qui nunc illicitis ordinationibus consimiles sui sociat sibi, et seminarium quaerit suae impietatis atque perfidiae per quosque perditos derelinquere; qui episcopus esse nec coepit. Nam primo Patavione superpositus fuerat sancto viro Marco, admirabilis memoriae sacerdoti; sed posteaquam deformiter dejectus a plebe est, qui Patavione esse non potuit, is nunc Mediolani post eversionem patriae, dicamus proditionem, inequitavit.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:313aa2fe4b31a20b0f6c16b723381bb8050c9c1b1eaf951e1332e6bf875bac91",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Moveat pietatem vestram sacerdotale nomen, quod ille sacrilegus infamat; qui etiam suorum vocibus, si qui tamen superesse possunt, nefandi sceleris arguitur. Certe domum repetat suam, non contaminet florentissimae Italiae civitates, qui nunc illicitis ordinationibus consimiles sui sociat sibi, et seminarium quaerit suae impietatis atque perfidiae per quosque perditos derelinquere; qui episcopus esse nec coepit. Nam primo Patavione superpositus fuerat sancto viro Marco, admirabilis memoriae sacerdoti; sed posteaquam deformiter dejectus a plebe est, qui Patavione esse non potuit, is nunc Mediolani post eversionem patriae, dicamus proditionem, inequitavit.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "6486a79271db378559d7991a525cbec095b7dd561866d85857189d9e086a053d",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 10",
+        "work_passage_id": "AmbEp10.10"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:a7613ab71ef258b2272715d2c15c851233e431b74048ebd13e41b5fc6fd7c949"
+            ],
+            "text": "저 불경한 자가 더럽히는 사제의 이름을 생각하여 경건하신 폐하들께서 마음을 움직여 주십시오. 그의 동향인들이 아직 살아남아 있다면 그들 자신의 증언으로도 그가 차마 입에 담지 못할 범죄를 저질렀다는 비난을 받습니다. 제발 그를 제집으로 돌아가게 해 주십시오. 번영하는 이탈리아의 도시들을 더럽히지 못하게 해 주십시오. 그는 지금 불법으로 직분을 주어 자기와 비슷한 자들을 자기편에 끌어들이고 온갖 타락한 자들을 통해 자기의 불경과 불신이 자라날 씨를 남기려 듭니다. 그는 애초에 감독이 된 적도 없습니다. 처음에는 훌륭한 기억을 남긴 사제요 거룩한 인물인 마르쿠스가 있던 파타비움에 그를 덧세웠습니다. 그러나 백성에게 수치스럽게 쫓겨나 파타비움에 있을 수 없었습니다. 그런 그가 이제 조국이 무너진 뒤, 더 정확히는 조국을 배신한 뒤 밀라노에까지 올라타 군림하고 있습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:313aa2fe4b31a20b0f6c16b723381bb8050c9c1b1eaf951e1332e6bf875bac91"
+        ],
+        "text": "저 불경한 자가 더럽히는 사제의 이름을 생각하여 경건하신 폐하들께서 마음을 움직여 주십시오. 그의 동향인들이 아직 살아남아 있다면 그들 자신의 증언으로도 그가 차마 입에 담지 못할 범죄를 저질렀다는 비난을 받습니다. 제발 그를 제집으로 돌아가게 해 주십시오. 번영하는 이탈리아의 도시들을 더럽히지 못하게 해 주십시오. 그는 지금 불법으로 직분을 주어 자기와 비슷한 자들을 자기편에 끌어들이고 온갖 타락한 자들을 통해 자기의 불경과 불신이 자라날 씨를 남기려 듭니다. 그는 애초에 감독이 된 적도 없습니다. 처음에는 훌륭한 기억을 남긴 사제요 거룩한 인물인 마르쿠스가 있던 파타비움에 그를 덧세웠습니다. 그러나 백성에게 수치스럽게 쫓겨나 파타비움에 있을 수 없었습니다. 그런 그가 이제 조국이 무너진 뒤, 더 정확히는 조국을 배신한 뒤 밀라노에까지 올라타 군림하고 있습니다.",
+        "translation_revision_id": "sha256:03ebf7754dab7f263da352a4086389767c5037c26749a00439b19a6979045836",
+        "work_passage_id": "AmbEp10.10"
+      },
+      "work_location": "10",
+      "work_passage_id": "AmbEp10.10"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:186a663cd90cd7fcf4ee3c4aa604349e6650307a3b8840d22f2e7f1ddf0eda14",
+        "part_links": [
+          [
+            "sha256:2e41441816031310ed8940c4667ddf55b31a078c20eb878e30ccffd07dbbecd6"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:6f46bf9625cd0f8a4cb131db6697dd1ee91168482696345adb3d696d9057025b"
+        ],
+        "translation_revision_ids": [
+          "sha256:b4ba422dbc42ad26c5864978ee93f1596723aaab893a09e53dce5ba360b1ecbd"
+        ],
+        "work_passage_id": "AmbEp10.11"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 11, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-11",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-11",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3a4f4ae4ffe20d6a284793cbfd45b4972f92fcd3d3ddbf58be34851e37092bf1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:186a663cd90cd7fcf4ee3c4aa604349e6650307a3b8840d22f2e7f1ddf0eda14",
+            "source_revision_id": "sha256:6f46bf9625cd0f8a4cb131db6697dd1ee91168482696345adb3d696d9057025b",
+            "translation_revision_id": "sha256:b4ba422dbc42ad26c5864978ee93f1596723aaab893a09e53dce5ba360b1ecbd"
+          },
+          "work_passage_id": "AmbEp10.11"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:770b73df4c0e9d0d66b4775d25cfe555f748a69d55c5846e27c0615ec8d54f86",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:186a663cd90cd7fcf4ee3c4aa604349e6650307a3b8840d22f2e7f1ddf0eda14",
+            "source_revision_id": "sha256:6f46bf9625cd0f8a4cb131db6697dd1ee91168482696345adb3d696d9057025b",
+            "translation_revision_id": "sha256:b4ba422dbc42ad26c5864978ee93f1596723aaab893a09e53dce5ba360b1ecbd"
+          },
+          "work_passage_id": "AmbEp10.11"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3a4f4ae4ffe20d6a284793cbfd45b4972f92fcd3d3ddbf58be34851e37092bf1",
+          "sha256:770b73df4c0e9d0d66b4775d25cfe555f748a69d55c5846e27c0615ec8d54f86"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-11",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 11
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "page_key": "495",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 983-984열",
+            "segment_id": "sha256:2e41441816031310ed8940c4667ddf55b31a078c20eb878e30ccffd07dbbecd6",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "text": "Super omnibus ergo pietas vestra nobis consulere dignetur; ne nos obtemperantes vestrae tranquillitatis statutis, frustra convenisse videamur. Non solum enim cavendum est, ne nostra, sed etiam vestra decreta infamentur. Petimus igitur ut legatos concilii, sanctos viros aeque clementia vestra audire dignetur, et cum effectu eorum quae poscimus, maturius redire praecipiat; ut mercedem recipiatis a Domino Deo Christo, cujus ecclesias ab omni sacrilegorum labe purgastis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:6f46bf9625cd0f8a4cb131db6697dd1ee91168482696345adb3d696d9057025b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Super omnibus ergo pietas vestra nobis consulere dignetur; ne nos obtemperantes vestrae tranquillitatis statutis, frustra convenisse videamur. Non solum enim cavendum est, ne nostra, sed etiam vestra decreta infamentur. Petimus igitur ut legatos concilii, sanctos viros aeque clementia vestra audire dignetur, et cum effectu eorum quae poscimus, maturius redire praecipiat; ut mercedem recipiatis a Domino Deo Christo, cujus ecclesias ab omni sacrilegorum labe purgastis.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "c7d1048bde128cf578bbc111fe1f050699cc338318e3ee09b3f576db97708e4f",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 11",
+        "work_passage_id": "AmbEp10.11"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2e41441816031310ed8940c4667ddf55b31a078c20eb878e30ccffd07dbbecd6"
+            ],
+            "text": "그러므로 이 모든 일에서 경건하신 폐하들께서 우리 사정을 돌보시어 폐하들의 평화로운 명령에 순종한 우리가 헛되이 모였다는 말을 듣지 않게 해 주십시오. 우리의 결정뿐 아니라 폐하들의 칙령도 불명예를 입지 않게 해야 하기 때문입니다. 자비로우신 폐하들께서 공의회를 대표하는 거룩한 이들의 말에도 귀 기울여 주시고 우리가 청하는 일들을 실행에 옮겨 그들이 속히 돌아가도록 명해 주시기를 바랍니다. 폐하들께서 교회들에서 불경한 자들의 모든 오점을 씻어 내셨으니 주 하나님이신 그리스도께 상을 받으시기 바랍니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:6f46bf9625cd0f8a4cb131db6697dd1ee91168482696345adb3d696d9057025b"
+        ],
+        "text": "그러므로 이 모든 일에서 경건하신 폐하들께서 우리 사정을 돌보시어 폐하들의 평화로운 명령에 순종한 우리가 헛되이 모였다는 말을 듣지 않게 해 주십시오. 우리의 결정뿐 아니라 폐하들의 칙령도 불명예를 입지 않게 해야 하기 때문입니다. 자비로우신 폐하들께서 공의회를 대표하는 거룩한 이들의 말에도 귀 기울여 주시고 우리가 청하는 일들을 실행에 옮겨 그들이 속히 돌아가도록 명해 주시기를 바랍니다. 폐하들께서 교회들에서 불경한 자들의 모든 오점을 씻어 내셨으니 주 하나님이신 그리스도께 상을 받으시기 바랍니다.",
+        "translation_revision_id": "sha256:b4ba422dbc42ad26c5864978ee93f1596723aaab893a09e53dce5ba360b1ecbd",
+        "work_passage_id": "AmbEp10.11"
+      },
+      "work_location": "11",
+      "work_passage_id": "AmbEp10.11"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:32ab52a4e667d76b3e65bc44a1bffa2364b5270f00b8f558e4381ae44650d754",
+        "part_links": [
+          [
+            "sha256:061c104393ac4620c8c03081ff44cca6fd21de035ee1d96116dd9b356df5d75b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:3d3ec7096818f0d3400fb188997ff6e9260727860248b7af20df1ff8977078b5"
+        ],
+        "translation_revision_ids": [
+          "sha256:5673f1b545bbb7b27a4be1cd143669befc3fa68c10ee21b1e289bdd076f6052a"
+        ],
+        "work_passage_id": "AmbEp10.13"
+      },
+      "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "아퀼레이아 공의회, 『서신 10번 · 세 황제에게 보낸 공동 서신』 자체 단락 13, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.54, https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-13",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.54/ambrose-letter-10/index.html#p-13",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3bf6a72316503b2a7e46a1227f478017cf0229c6d045592250c9565b8b73bea5",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:32ab52a4e667d76b3e65bc44a1bffa2364b5270f00b8f558e4381ae44650d754",
+            "source_revision_id": "sha256:3d3ec7096818f0d3400fb188997ff6e9260727860248b7af20df1ff8977078b5",
+            "translation_revision_id": "sha256:5673f1b545bbb7b27a4be1cd143669befc3fa68c10ee21b1e289bdd076f6052a"
+          },
+          "work_passage_id": "AmbEp10.13"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:03c4e94427dcf4684917489dce1d314330d5386a73be4bb6e35503974224c5bd",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:32ab52a4e667d76b3e65bc44a1bffa2364b5270f00b8f558e4381ae44650d754",
+            "source_revision_id": "sha256:3d3ec7096818f0d3400fb188997ff6e9260727860248b7af20df1ff8977078b5",
+            "translation_revision_id": "sha256:5673f1b545bbb7b27a4be1cd143669befc3fa68c10ee21b1e289bdd076f6052a"
+          },
+          "work_passage_id": "AmbEp10.13"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3bf6a72316503b2a7e46a1227f478017cf0229c6d045592250c9565b8b73bea5",
+          "sha256:03c4e94427dcf4684917489dce1d314330d5386a73be4bb6e35503974224c5bd"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.54/ambrose-letter-10/index.html#p-13",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-10",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 980-984열",
+        "edition_reference": {
+          "collection": "별집",
+          "collection_numbers": [
+            "extra 4",
+            "Aquileia 2"
+          ],
+          "columns": "980-984",
+          "electronic_section": 12,
+          "letter_csel": "extra 4",
+          "letter_maurist": 10,
+          "section": 13
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "980-984",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-10-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "page_key": "495",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 983-984열",
+            "segment_id": "sha256:061c104393ac4620c8c03081ff44cca6fd21de035ee1d96116dd9b356df5d75b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n495/mode/1up",
+            "text": "Photinianos quoque, quos et superiori lege censuistis nullos facere debere conventus, et eam quae de sacerdotum concilio data est congregando, removistis; petimus, ut quoniam in Sirmiensi oppido adhuc conventus tentare cognovimus, clementia vestra, interdicta etiam nunc coitione, reverentiam primum Ecclesiae catholicae, deinde etiam legibus vestris deferri jubeatis; ut et vos, Deo praesule, triumphetis, qui paci Ecclesiarum quietique consulitis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 980-984열",
+        "source_review_observation": "PL 16 (1880) 980-984열의 발신자와 수신자, 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:3d3ec7096818f0d3400fb188997ff6e9260727860248b7af20df1ff8977078b5",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "text": "Photinianos quoque, quos et superiori lege censuistis nullos facere debere conventus, et eam quae de sacerdotum concilio data est congregando, removistis; petimus, ut quoniam in Sirmiensi oppido adhuc conventus tentare cognovimus, clementia vestra, interdicta etiam nunc coitione, reverentiam primum Ecclesiae catholicae, deinde etiam legibus vestris deferri jubeatis; ut et vos, Deo praesule, triumphetis, qui paci Ecclesiarum quietique consulitis.",
+        "transcription_input_path": "data/ambrose-letter-10/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b0c7f48597793278457a510c786d38f9f6358c0969f88c22eefa0e1ba7dbe3b5",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "31f0dd6dce55a1cb729c1fbc2b69b3d177c2014dccf53cd0c8bbfb64b1a08d0d",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+        "upstream_work_location": "Epistula concilii Aquileiensis (Maur. 10), 12",
+        "work_passage_id": "AmbEp10.13"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "미뉴판 984열에서 11절 다음 번호는 13이다. 라틴어 위키문헌의 12절과 같은 문단이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:061c104393ac4620c8c03081ff44cca6fd21de035ee1d96116dd9b356df5d75b"
+            ],
+            "text": "포티누스파에 대해서도 청할 일이 있습니다. 폐하들께서는 앞선 법령으로 그들이 어떤 집회도 열 수 없다고 정하셨고 사제들의 공의회를 소집하라는 명령에서도 그들을 제외하셨습니다. 그런데도 그들이 시르미움에서 여전히 집회를 시도한다는 사실을 알았습니다. 자비로우신 폐하들께서 이번에도 그들의 모임을 금지하시고 먼저 보편 교회를, 다음으로 폐하들의 법을 존중하라고 명해 주십시오. 교회들의 평화와 안정을 돌보시는 폐하들께서도 하나님의 보호로 승리하시기를 빕니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:3d3ec7096818f0d3400fb188997ff6e9260727860248b7af20df1ff8977078b5"
+        ],
+        "text": "포티누스파에 대해서도 청할 일이 있습니다. 폐하들께서는 앞선 법령으로 그들이 어떤 집회도 열 수 없다고 정하셨고 사제들의 공의회를 소집하라는 명령에서도 그들을 제외하셨습니다. 그런데도 그들이 시르미움에서 여전히 집회를 시도한다는 사실을 알았습니다. 자비로우신 폐하들께서 이번에도 그들의 모임을 금지하시고 먼저 보편 교회를, 다음으로 폐하들의 법을 존중하라고 명해 주십시오. 교회들의 평화와 안정을 돌보시는 폐하들께서도 하나님의 보호로 승리하시기를 빕니다.",
+        "translation_revision_id": "sha256:5673f1b545bbb7b27a4be1cd143669befc3fa68c10ee21b1e289bdd076f6052a",
+        "work_passage_id": "AmbEp10.13"
+      },
+      "work_location": "13",
+      "work_passage_id": "AmbEp10.13"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-10/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.54",
+  "rights": {
+    "ambrose-letter-10-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-10-pl16-wikisource": {
+      "attribution": "Concilium Aquileiense, Epistula concilii Aquileiensis (Maur. 10). J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 980-984. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167410.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167410",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 10",
+      "PL 10번",
+      "PL 서신 10",
+      "PL 서신 10번",
+      "PL 16 서신 10",
+      "PL 16 서신 10번",
+      "마우리스트 10",
+      "마우리스트 10번",
+      "마우리스트 서신 10",
+      "마우리스트 서신 10번",
+      "구판 10",
+      "구판 10번",
+      "구판 서신 10",
+      "구판 서신 10번",
+      "미뉴판 10",
+      "미뉴판 10번",
+      "서신 10",
+      "서신 10번",
+      "서간 10",
+      "서간 10번",
+      "Epistula 10",
+      "Epistula 10번",
+      "Letter 10",
+      "Letter 10번",
+      "CSEL 별집 4",
+      "CSEL 별집 4번",
+      "CSEL 별집 서신 4",
+      "CSEL 별집 서신 4번",
+      "CSEL extra 4",
+      "CSEL extra 4번",
+      "CSEL extra collectionem 4",
+      "CSEL extra collectionem 4번",
+      "별집 4",
+      "별집 4번",
+      "별집 서신 4",
+      "별집 서신 4번",
+      "CSEL 82/3 별집 4",
+      "CSEL 82/3 별집 4번",
+      "CSEL 아퀼레이아 2",
+      "CSEL 아퀼레이아 2번",
+      "아퀼레이아 서신 2",
+      "아퀼레이아 서신 2번",
+      "아퀼레이아 문서 2",
+      "아퀼레이아 문서 2번",
+      "CSEL Aquileia 2",
+      "CSEL Aquileia 2번",
+      "Aquileia 2",
+      "Aquileia 2번",
+      "세 황제에게 보낸 편지 10",
+      "Letter to The three emperors 10"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-10-notes-cc-by-sa-4.0",
+    "author": "아퀼레이아 공의회",
+    "author_aliases": [
+      "아퀼레이아 공의회",
+      "Concilium Aquileiense",
+      "아퀼레이아 회의",
+      "Council of Aquileia"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-10",
+    "passages": 12,
+    "scope": "미뉴판 10번, CSEL 별집 4번(아퀼레이아 문서 2번). 1-11절과 13절 전문. 아퀼레이아 공의회 명의의 공동 문서. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 10번 · 세 황제에게 보낸 공동 서신",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
