@@ -114844,5 +114844,64 @@
     ],
     "location": "24",
     "work_id": "ambrose-letter-41"
+  },
+  {
+    "corrections": [
+      {
+        "after": "fatigaverunt",
+        "before": "fatiga verunt",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+        "kind": "print_collation",
+        "work_location": "4"
+      }
+    ],
+    "location": "4",
+    "work_id": "siricius-milan-letter"
+  },
+  {
+    "corrections": [
+      {
+        "after": "consiliarium",
+        "before": "consiliarum",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n592/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-43"
+  },
+  {
+    "corrections": [
+      {
+        "after": "bestiis, lucta",
+        "before": "bestiis. lucta",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n593/mode/1up",
+        "kind": "print_collation",
+        "work_location": "6"
+      },
+      {
+        "after": "apostoli. Vides",
+        "before": "apostoli Vides",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n593/mode/1up",
+        "kind": "print_collation",
+        "work_location": "6"
+      }
+    ],
+    "location": "6",
+    "work_id": "ambrose-letter-43"
+  },
+  {
+    "corrections": [
+      {
+        "after": "exterioris",
+        "before": "exterio ris",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n594/mode/1up",
+        "kind": "print_collation",
+        "work_location": "12"
+      }
+    ],
+    "location": "12",
+    "work_id": "ambrose-letter-43"
   }
 ]

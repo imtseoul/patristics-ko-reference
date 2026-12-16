@@ -1,0 +1,1277 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:72fbde485471a131e7346bb53b531ef66cf27dfa41bc9efe4a1ed1453f5c1300",
+        "part_links": [
+          [
+            "sha256:afcb81956c56cf5056afc861d812ec55c2c9c2c56f7558fdf116d3245c7839e4"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:1b9ef18b8e04a96ed71ccebe7b7b6db99c070b2685a1e85de9ef594417579d8e"
+        ],
+        "translation_revision_ids": [
+          "sha256:6aa8ae55e7359c6665a91f928d0013d27a2eef6ddc831e22d47924637ceb489d"
+        ],
+        "work_passage_id": "SiriciusEpMilan.1"
+      },
+      "annotation_rights_id": "siricius-milan-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "로마의 시리키우스, 『시리키우스가 밀라노 교회에 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.63, https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:aa8e9732b587906560a279b718dfc3f045d9b13606f7679e84c02b01fdd6f70c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:72fbde485471a131e7346bb53b531ef66cf27dfa41bc9efe4a1ed1453f5c1300",
+            "source_revision_id": "sha256:1b9ef18b8e04a96ed71ccebe7b7b6db99c070b2685a1e85de9ef594417579d8e",
+            "translation_revision_id": "sha256:6aa8ae55e7359c6665a91f928d0013d27a2eef6ddc831e22d47924637ceb489d"
+          },
+          "work_passage_id": "SiriciusEpMilan.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c8089ea09018a4a60ba03e35f20fad37ec49347e4f5b10bf5788499cbd05ed83",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:72fbde485471a131e7346bb53b531ef66cf27dfa41bc9efe4a1ed1453f5c1300",
+            "source_revision_id": "sha256:1b9ef18b8e04a96ed71ccebe7b7b6db99c070b2685a1e85de9ef594417579d8e",
+            "translation_revision_id": "sha256:6aa8ae55e7359c6665a91f928d0013d27a2eef6ddc831e22d47924637ceb489d"
+          },
+          "work_passage_id": "SiriciusEpMilan.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:aa8e9732b587906560a279b718dfc3f045d9b13606f7679e84c02b01fdd6f70c",
+          "sha256:c8089ea09018a4a60ba03e35f20fad37ec49347e4f5b10bf5788499cbd05ed83"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.63/siricius-milan-letter/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-41a",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1169-1171열",
+        "edition_reference": {
+          "collection": "수신 서신",
+          "columns": "1169-1171",
+          "letter_csel": "extra Sirici",
+          "letter_maurist": "41a",
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1169-1171",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Cor. XXV, 32)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "siricius-milan-letter-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "page_key": "588",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1169-1170열",
+            "segment_id": "sha256:afcb81956c56cf5056afc861d812ec55c2c9c2c56f7558fdf116d3245c7839e4",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "text": "SYRICIUS Mediolanensi Ecclesiae. Optarem semper, fratres charissimi, dilectionis et pacis vestrae sinceritati gaudia nuntiare, ita ut vicissim discurrentibus litteris sospitatis vestrae juvaremur judicio. At vero quia non patitur quiete nos vacare ab incursione sua hostis antiquus, ab initio mendax, inimicus veritatis, aemulus hominis, quem ut deciperet, se ante decepit, pudicitiae adversarius, luxuriae magister, crudelitatibus pascitur, abstinentia punitur, odit jejunia, ministris suis praedicantibus, dum dicit esse superflua, spem non habens de futuris, Apostoli sententia repercussus dicentis: Manducemus et bibamus; cras enim moriemur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1169-1171열",
+        "source_review_observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:1b9ef18b8e04a96ed71ccebe7b7b6db99c070b2685a1e85de9ef594417579d8e",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "SYRICIUS Mediolanensi Ecclesiae. Optarem semper, fratres charissimi, dilectionis et pacis vestrae sinceritati gaudia nuntiare, ita ut vicissim discurrentibus litteris sospitatis vestrae juvaremur judicio. At vero quia non patitur quiete nos vacare ab incursione sua hostis antiquus, ab initio mendax, inimicus veritatis, aemulus hominis, quem ut deciperet, se ante decepit, pudicitiae adversarius, luxuriae magister, crudelitatibus pascitur, abstinentia punitur, odit jejunia, ministris suis praedicantibus, dum dicit esse superflua, spem non habens de futuris, Apostoli sententia repercussus dicentis: Manducemus et bibamus; cras enim moriemur.",
+        "transcription_input_path": "data/siricius-milan-letter/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "36b45f0aa0dabe8497e7ad43864a4006497dae3135469b0cba81a3f2612615a0",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula Syricii papae ad Mediolanensem Ecclesiam, 1",
+        "work_passage_id": "SiriciusEpMilan.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "밀라노 교회가 로마의 시리키우스에게서 받은 편지다. 미뉴판에서는 암브로시우스 서신 41번 뒤에 실려 있다. 고전 15:32 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:afcb81956c56cf5056afc861d812ec55c2c9c2c56f7558fdf116d3245c7839e4"
+            ],
+            "text": "시리키우스가 밀라노 교회에 보냅니다. 사랑하는 형제 여러분, 사랑과 평화 안에서 진실하게 살아가는 여러분에게 늘 기쁜 소식만 알리고 서로 편지를 주고받으며 여러분이 평안하다는 소식에 나도 기뻐할 수 있으면 좋겠습니다. 그런데 옛 원수가 쉬지 않고 쳐들어와 우리를 평온히 지내지 못하게 합니다. 그는 처음부터 거짓말쟁이요 진리의 원수이며 사람을 시기하는 자입니다. 사람을 속이려고 먼저 자신을 속였습니다. 정결을 적대하고 방탕을 가르치는 그는 잔혹한 짓을 먹고 살며 절제를 벌로 여깁니다. 금식을 미워하여 자기 일꾼들을 시켜 금식 따위는 쓸데없다고 떠들게 합니다. 장래에 대한 소망이 없는 그는 “먹고 마십시다. 내일이면 죽을 테니 말입니다”라고 한 사도의 말씀에 도리어 일격을 받았습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:1b9ef18b8e04a96ed71ccebe7b7b6db99c070b2685a1e85de9ef594417579d8e"
+        ],
+        "text": "시리키우스가 밀라노 교회에 보냅니다. 사랑하는 형제 여러분, 사랑과 평화 안에서 진실하게 살아가는 여러분에게 늘 기쁜 소식만 알리고 서로 편지를 주고받으며 여러분이 평안하다는 소식에 나도 기뻐할 수 있으면 좋겠습니다. 그런데 옛 원수가 쉬지 않고 쳐들어와 우리를 평온히 지내지 못하게 합니다. 그는 처음부터 거짓말쟁이요 진리의 원수이며 사람을 시기하는 자입니다. 사람을 속이려고 먼저 자신을 속였습니다. 정결을 적대하고 방탕을 가르치는 그는 잔혹한 짓을 먹고 살며 절제를 벌로 여깁니다. 금식을 미워하여 자기 일꾼들을 시켜 금식 따위는 쓸데없다고 떠들게 합니다. 장래에 대한 소망이 없는 그는 “먹고 마십시다. 내일이면 죽을 테니 말입니다”라고 한 사도의 말씀에 도리어 일격을 받았습니다.",
+        "translation_revision_id": "sha256:6aa8ae55e7359c6665a91f928d0013d27a2eef6ddc831e22d47924637ceb489d",
+        "work_passage_id": "SiriciusEpMilan.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "SiriciusEpMilan.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:820b08765729c2dce14921af2a428cf72aa7b6ed1b5be7fb2a2d1e0b625db790",
+        "part_links": [
+          [
+            "sha256:3968d6c8a721307b483b00d3acc983fd14cc908e6ddcd153aa83c298b3d6f9ff"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ae5bb1c00d01b0f0b6c64042818ad5143f22c85fabcd2548aa31360a6625aa8e"
+        ],
+        "translation_revision_ids": [
+          "sha256:5172392824789b694951dc535bc6029eeabab65c9b2f5cdef2d7ac4df452a18c"
+        ],
+        "work_passage_id": "SiriciusEpMilan.2"
+      },
+      "annotation_rights_id": "siricius-milan-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "로마의 시리키우스, 『시리키우스가 밀라노 교회에 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.63, https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:17386dfb9003ba6fc19b19afdfb42f538ddced051a73dc805645edbf2069da5d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:820b08765729c2dce14921af2a428cf72aa7b6ed1b5be7fb2a2d1e0b625db790",
+            "source_revision_id": "sha256:ae5bb1c00d01b0f0b6c64042818ad5143f22c85fabcd2548aa31360a6625aa8e",
+            "translation_revision_id": "sha256:5172392824789b694951dc535bc6029eeabab65c9b2f5cdef2d7ac4df452a18c"
+          },
+          "work_passage_id": "SiriciusEpMilan.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:11f88b412de0efcd3d122ad0ca1dd88eccfb98d6670ba69540a5f7bacb832397",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:820b08765729c2dce14921af2a428cf72aa7b6ed1b5be7fb2a2d1e0b625db790",
+            "source_revision_id": "sha256:ae5bb1c00d01b0f0b6c64042818ad5143f22c85fabcd2548aa31360a6625aa8e",
+            "translation_revision_id": "sha256:5172392824789b694951dc535bc6029eeabab65c9b2f5cdef2d7ac4df452a18c"
+          },
+          "work_passage_id": "SiriciusEpMilan.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:17386dfb9003ba6fc19b19afdfb42f538ddced051a73dc805645edbf2069da5d",
+          "sha256:11f88b412de0efcd3d122ad0ca1dd88eccfb98d6670ba69540a5f7bacb832397"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.63/siricius-milan-letter/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-41a",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1169-1171열",
+        "edition_reference": {
+          "collection": "수신 서신",
+          "columns": "1169-1171",
+          "letter_csel": "extra Sirici",
+          "letter_maurist": "41a",
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1169-1171",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "siricius-milan-letter-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "page_key": "588",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1169-1170열",
+            "segment_id": "sha256:3968d6c8a721307b483b00d3acc983fd14cc908e6ddcd153aa83c298b3d6f9ff",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "text": "O infelix audacia! o desperatae mentis astutia! Jam incognitus sermo haereticorum intra Ecclesiam cancri more serpebat, ut occupans pectus, totum hominem praecipitaret in mortem: et nisi Dominus Sabaoth laqueum, quem paraverant, dirupisset, scena tanti mali, et hypocrisis publicata multorum simplicium corda traxisset in ruinam; quia facile ad deteriorem partem mens humana traducitur, malens per spatiosa volare, quam per arctae viae iter cum labore transire.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1169-1171열",
+        "source_review_observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:ae5bb1c00d01b0f0b6c64042818ad5143f22c85fabcd2548aa31360a6625aa8e",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "O infelix audacia! o desperatae mentis astutia! Jam incognitus sermo haereticorum intra Ecclesiam cancri more serpebat, ut occupans pectus, totum hominem praecipitaret in mortem: et nisi Dominus Sabaoth laqueum, quem paraverant, dirupisset, scena tanti mali, et hypocrisis publicata multorum simplicium corda traxisset in ruinam; quia facile ad deteriorem partem mens humana traducitur, malens per spatiosa volare, quam per arctae viae iter cum labore transire.",
+        "transcription_input_path": "data/siricius-milan-letter/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b75d345487f41cf13acb20177bedebac59639083c8124a54b32c236d8cf3fa1a",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula Syricii papae ad Mediolanensem Ecclesiam, 2",
+        "work_passage_id": "SiriciusEpMilan.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "딤후 2:17 및 마 7:13-14 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:3968d6c8a721307b483b00d3acc983fd14cc908e6ddcd153aa83c298b3d6f9ff"
+            ],
+            "text": "이 얼마나 불행한 대담함입니까! 희망을 버린 마음은 어찌 이리도 교활합니까! 이단자들의 말이 이미 눈에 띄지 않게 교회 안에서 암처럼 번져 가슴을 점령하고 온 사람을 죽음으로 몰아넣으려 했습니다. 만군의 주님께서 그들이 마련한 올무를 찢어 버리지 않으셨더라면 그토록 큰 악을 연출하는 연극과 공공연한 위선이 많은 순박한 이들의 마음을 파멸로 끌고 갔을 것입니다. 사람의 마음은 힘들여 좁은 길을 지나가기보다 탁 트인 곳을 날아가기를 좋아하므로 쉽게 나쁜 쪽으로 끌려가기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ae5bb1c00d01b0f0b6c64042818ad5143f22c85fabcd2548aa31360a6625aa8e"
+        ],
+        "text": "이 얼마나 불행한 대담함입니까! 희망을 버린 마음은 어찌 이리도 교활합니까! 이단자들의 말이 이미 눈에 띄지 않게 교회 안에서 암처럼 번져 가슴을 점령하고 온 사람을 죽음으로 몰아넣으려 했습니다. 만군의 주님께서 그들이 마련한 올무를 찢어 버리지 않으셨더라면 그토록 큰 악을 연출하는 연극과 공공연한 위선이 많은 순박한 이들의 마음을 파멸로 끌고 갔을 것입니다. 사람의 마음은 힘들여 좁은 길을 지나가기보다 탁 트인 곳을 날아가기를 좋아하므로 쉽게 나쁜 쪽으로 끌려가기 때문입니다.",
+        "translation_revision_id": "sha256:5172392824789b694951dc535bc6029eeabab65c9b2f5cdef2d7ac4df452a18c",
+        "work_passage_id": "SiriciusEpMilan.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "SiriciusEpMilan.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1bc4e9755350b25561d14e3ef04de4faa41df30674e0435e02b7e889475466f0",
+        "part_links": [
+          [
+            "sha256:641344e382c349850d464f6378b001735dd78184e9d29b77f29376e5c973855c"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:30bd7ae7c7a62eb243133033d8b56ba01e32aad8e684fa053465e2270c7b4356"
+        ],
+        "translation_revision_ids": [
+          "sha256:75a3ee6fe448a33a5e3d8f6a49936f877ab8ee829b8cae3b8dc0194368296699"
+        ],
+        "work_passage_id": "SiriciusEpMilan.3"
+      },
+      "annotation_rights_id": "siricius-milan-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "로마의 시리키우스, 『시리키우스가 밀라노 교회에 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.63, https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:41e26db596489deba2b6a9652f789f94bcbc6a9bed7a14198667c3f7ae1857e0",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1bc4e9755350b25561d14e3ef04de4faa41df30674e0435e02b7e889475466f0",
+            "source_revision_id": "sha256:30bd7ae7c7a62eb243133033d8b56ba01e32aad8e684fa053465e2270c7b4356",
+            "translation_revision_id": "sha256:75a3ee6fe448a33a5e3d8f6a49936f877ab8ee829b8cae3b8dc0194368296699"
+          },
+          "work_passage_id": "SiriciusEpMilan.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:cade6438dc98d0efbb4d74786791489d3010a352c1ebcf2040c67ba0f9f52b67",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1bc4e9755350b25561d14e3ef04de4faa41df30674e0435e02b7e889475466f0",
+            "source_revision_id": "sha256:30bd7ae7c7a62eb243133033d8b56ba01e32aad8e684fa053465e2270c7b4356",
+            "translation_revision_id": "sha256:75a3ee6fe448a33a5e3d8f6a49936f877ab8ee829b8cae3b8dc0194368296699"
+          },
+          "work_passage_id": "SiriciusEpMilan.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:41e26db596489deba2b6a9652f789f94bcbc6a9bed7a14198667c3f7ae1857e0",
+          "sha256:cade6438dc98d0efbb4d74786791489d3010a352c1ebcf2040c67ba0f9f52b67"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.63/siricius-milan-letter/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-41a",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1169-1171열",
+        "edition_reference": {
+          "collection": "수신 서신",
+          "columns": "1169-1171",
+          "letter_csel": "extra Sirici",
+          "letter_maurist": "41a",
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1169-1171",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Matth. VII, 15, 16)",
+            "(Psal. X, 3)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "siricius-milan-letter-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "page_key": "588",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1169-1170열",
+            "segment_id": "sha256:641344e382c349850d464f6378b001735dd78184e9d29b77f29376e5c973855c",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "text": "Qua de re necessarium satis fuit, dilectissimi, quae hic gesta sunt, ad vestram conscientiam cognoscenda mandare; ne ignorantia sacerdotis cujuspiam pessimorum hominum Ecclesiam irrumpentium sub religioso nomine contagio violaret, sicut scriptum est, Domino dicente: Multi veniunt ad vos in vestimentis ovium, intus autem sunt lupi rapaces: a fructibus eorum cognoscetis eos. Hi sunt videlicet, qui sub vestium vilitate christianos sese jactant; ut sub velamento pii nominis gradientes, domum orationis ingressi, sermonem serpentinae disputationis effundant: ut sagittent in obscuro rectos corde, atque a veritate catholica avertendo, ad suae doctrinae rabiem diabolico more traducant, atque ovium simplicitatem defraudent.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1169-1171열",
+        "source_review_observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:30bd7ae7c7a62eb243133033d8b56ba01e32aad8e684fa053465e2270c7b4356",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Qua de re necessarium satis fuit, dilectissimi, quae hic gesta sunt, ad vestram conscientiam cognoscenda mandare; ne ignorantia sacerdotis cujuspiam pessimorum hominum Ecclesiam irrumpentium sub religioso nomine contagio violaret, sicut scriptum est, Domino dicente: Multi veniunt ad vos in vestimentis ovium, intus autem sunt lupi rapaces: a fructibus eorum cognoscetis eos. Hi sunt videlicet, qui sub vestium vilitate christianos sese jactant; ut sub velamento pii nominis gradientes, domum orationis ingressi, sermonem serpentinae disputationis effundant: ut sagittent in obscuro rectos corde, atque a veritate catholica avertendo, ad suae doctrinae rabiem diabolico more traducant, atque ovium simplicitatem defraudent.",
+        "transcription_input_path": "data/siricius-milan-letter/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "9b13e83d58f7583596848aeed1b671c9ca53269142f0a7f1baf9044bed646149",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula Syricii papae ad Mediolanensem Ecclesiam, 3",
+        "work_passage_id": "SiriciusEpMilan.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "마 7:15-16 및 시 11:2 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:641344e382c349850d464f6378b001735dd78184e9d29b77f29376e5c973855c"
+            ],
+            "text": "그러므로 사랑하는 여러분, 여기서 일어난 일을 여러분에게 알려 드릴 절실한 필요가 있었습니다. 사제 중 누가 이 일을 모르고 있다가 경건을 내세워 교회에 쳐들어오는 극악한 자들의 해독에 물들지 않게 하려는 것입니다. 주님께서 이렇게 말씀하셨다고 기록되어 있습니다. “많은 이가 양의 옷을 입고 너희에게 오지만 속은 약탈하는 이리들이다. 너희는 그들이 맺은 열매로 그들을 알아볼 것이다.” 이들이 바로 허름한 옷을 걸치고 자기가 그리스도인이라고 뽐내는 자들입니다. 경건한 이름을 앞세워 다니다가 기도하는 집에 들어와 뱀처럼 간교한 논리를 쏟아 냅니다. 어둠 속에서 마음이 곧은 이들에게 화살을 쏘아 보편 교회의 진리에서 돌아서게 하고 마귀의 수법으로 자기들의 광기 어린 가르침에 끌어들여 순박한 양들을 속이려고 합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:30bd7ae7c7a62eb243133033d8b56ba01e32aad8e684fa053465e2270c7b4356"
+        ],
+        "text": "그러므로 사랑하는 여러분, 여기서 일어난 일을 여러분에게 알려 드릴 절실한 필요가 있었습니다. 사제 중 누가 이 일을 모르고 있다가 경건을 내세워 교회에 쳐들어오는 극악한 자들의 해독에 물들지 않게 하려는 것입니다. 주님께서 이렇게 말씀하셨다고 기록되어 있습니다. “많은 이가 양의 옷을 입고 너희에게 오지만 속은 약탈하는 이리들이다. 너희는 그들이 맺은 열매로 그들을 알아볼 것이다.” 이들이 바로 허름한 옷을 걸치고 자기가 그리스도인이라고 뽐내는 자들입니다. 경건한 이름을 앞세워 다니다가 기도하는 집에 들어와 뱀처럼 간교한 논리를 쏟아 냅니다. 어둠 속에서 마음이 곧은 이들에게 화살을 쏘아 보편 교회의 진리에서 돌아서게 하고 마귀의 수법으로 자기들의 광기 어린 가르침에 끌어들여 순박한 양들을 속이려고 합니다.",
+        "translation_revision_id": "sha256:75a3ee6fe448a33a5e3d8f6a49936f877ab8ee829b8cae3b8dc0194368296699",
+        "work_passage_id": "SiriciusEpMilan.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "SiriciusEpMilan.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:566e26d48602a21cb39221636ad48d298f9387ba82067c516afb6f6f390ddca9",
+        "part_links": [
+          [
+            "sha256:ec21752c1f760f60b25d33c333bd18198f356d7e2b747d14d558edf622825d27",
+            "sha256:f25fcb5b5e0698ed28e51abd81ec8ee9d2bb140a5bcc10401fd95489ab4c1f68"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b1f9baf88e0031ea43aeff9a2d6b76f5ed49e5d67fae7b32b011b0e9baa69226"
+        ],
+        "translation_revision_ids": [
+          "sha256:47f158ab52ba205e40794e974e80f01bbf5b560da18defa58e562c223055702a"
+        ],
+        "work_passage_id": "SiriciusEpMilan.4"
+      },
+      "annotation_rights_id": "siricius-milan-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "로마의 시리키우스, 『시리키우스가 밀라노 교회에 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.63, https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:1596b8edf727e0de3463a0e22f74483784c21689e293a4c9f78c0ffa72ec2540",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:566e26d48602a21cb39221636ad48d298f9387ba82067c516afb6f6f390ddca9",
+            "source_revision_id": "sha256:b1f9baf88e0031ea43aeff9a2d6b76f5ed49e5d67fae7b32b011b0e9baa69226",
+            "translation_revision_id": "sha256:47f158ab52ba205e40794e974e80f01bbf5b560da18defa58e562c223055702a"
+          },
+          "work_passage_id": "SiriciusEpMilan.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:eb643b1601e0400ae9ac7bba4db177a4dab2e06b9a468d959dcc13fdee7d7068",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:566e26d48602a21cb39221636ad48d298f9387ba82067c516afb6f6f390ddca9",
+            "source_revision_id": "sha256:b1f9baf88e0031ea43aeff9a2d6b76f5ed49e5d67fae7b32b011b0e9baa69226",
+            "translation_revision_id": "sha256:47f158ab52ba205e40794e974e80f01bbf5b560da18defa58e562c223055702a"
+          },
+          "work_passage_id": "SiriciusEpMilan.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:1596b8edf727e0de3463a0e22f74483784c21689e293a4c9f78c0ffa72ec2540",
+          "sha256:eb643b1601e0400ae9ac7bba4db177a4dab2e06b9a468d959dcc13fdee7d7068"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.63/siricius-milan-letter/index.html#p-4",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "fatigaverunt",
+            "before": "fatiga verunt",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "kind": "print_collation",
+            "work_location": "4"
+          }
+        ],
+        "citation_note": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-41a",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1169-1171열",
+        "edition_reference": {
+          "collection": "수신 서신",
+          "columns": "1169-1171",
+          "letter_csel": "extra Sirici",
+          "letter_maurist": "41a",
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1169-1171",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "siricius-milan-letter-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "page_key": "588",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1169-1170열",
+            "segment_id": "sha256:ec21752c1f760f60b25d33c333bd18198f356d7e2b747d14d558edf622825d27",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n588/mode/1up",
+            "text": "Et quidem multarum haeresum malignitatem ab apostolis nunc usque didicimus, et experti probavimus: sed numquam tales canes Ecclesiae mysterium latratibus fatigaverunt, quales isti nunc subito irrumpentes, doctrina perfidiae pullulata, hostes fidei, qui cujus sint discipuli, verborum fructibus prodiderunt. Namque cum alii haeretici singula sibi genera quaestionum male intelligendo proposuerint convellere atque concerpere de divinis institutionibus: isti non habentes vestem nuptialem, sauciant catholicos, novi ac veteris Testamenti, ut dixi, continentiam pervertentes, et",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n589/mode/1up",
+            "page_key": "589",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1171-1172열",
+            "segment_id": "sha256:f25fcb5b5e0698ed28e51abd81ec8ee9d2bb140a5bcc10401fd95489ab4c1f68",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n589/mode/1up",
+            "text": "spiritu diabolico interpretantes, illecebroso atque ficto sermone aliquot christianos coeperunt jam vastare, atque suae dementiae sociare, non intra se continentes nequitiae suae virus: verum electi eorum blasphemias suas conscriptione temeraria prodiderunt; et desperatae mentis furore conciti, passim in favorem gentilium publicaverunt.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1169-1171열",
+        "source_review_observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b1f9baf88e0031ea43aeff9a2d6b76f5ed49e5d67fae7b32b011b0e9baa69226",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Et quidem multarum haeresum malignitatem ab apostolis nunc usque didicimus, et experti probavimus: sed numquam tales canes Ecclesiae mysterium latratibus fatigaverunt, quales isti nunc subito irrumpentes, doctrina perfidiae pullulata, hostes fidei, qui cujus sint discipuli, verborum fructibus prodiderunt. Namque cum alii haeretici singula sibi genera quaestionum male intelligendo proposuerint convellere atque concerpere de divinis institutionibus: isti non habentes vestem nuptialem, sauciant catholicos, novi ac veteris Testamenti, ut dixi, continentiam pervertentes, et spiritu diabolico interpretantes, illecebroso atque ficto sermone aliquot christianos coeperunt jam vastare, atque suae dementiae sociare, non intra se continentes nequitiae suae virus: verum electi eorum blasphemias suas conscriptione temeraria prodiderunt; et desperatae mentis furore conciti, passim in favorem gentilium publicaverunt.",
+        "transcription_input_path": "data/siricius-milan-letter/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "1a0ff9772e4906533b6b7dab1df34ea0516b3d1f65fd73c6ad27e5aaec60c52e",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula Syricii papae ad Mediolanensem Ecclesiam, 4",
+        "work_passage_id": "SiriciusEpMilan.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "마 22:11-13 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:ec21752c1f760f60b25d33c333bd18198f356d7e2b747d14d558edf622825d27",
+              "sha256:f25fcb5b5e0698ed28e51abd81ec8ee9d2bb140a5bcc10401fd95489ab4c1f68"
+            ],
+            "text": "우리는 사도들 때부터 지금까지 여러 이단의 사악함을 배워 알았고 직접 겪어서도 확인했습니다. 그러나 지금 갑자기 쳐들어온 이 개들처럼 짖어 대며 교회의 신비를 괴롭힌 자들은 없었습니다. 불신의 가르침을 퍼뜨리는 이 신앙의 원수들은 자기들 말의 열매로 누구의 제자인지 드러냈습니다. 다른 이단자들은 하나님의 가르침 가운데 저마다 한 부류의 문제를 잘못 이해하여 그 부분을 허물고 찢어 놓으려 했습니다. 그런데 혼인 예복을 입지 않은 이들은 보편 교회의 신자들에게 상처를 입힙니다. 앞에서 말했듯이 신약과 구약의 내용을 뒤틀고 마귀의 영으로 풀이합니다. 귀를 솔깃하게 하는 거짓말로 벌써 몇몇 그리스도인을 무너뜨리고 자기들의 광기에 끌어들이기 시작했습니다. 그들은 자기들 안에만 악의 독기를 품고 있지 않았습니다. 그중에서도 뽑힌 자들이 함부로 글을 써서 자기들의 모독을 드러냈고 희망을 잃은 마음에서 치미는 광분에 떠밀려 이교도들의 환심을 사려고 사방에 퍼뜨렸습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b1f9baf88e0031ea43aeff9a2d6b76f5ed49e5d67fae7b32b011b0e9baa69226"
+        ],
+        "text": "우리는 사도들 때부터 지금까지 여러 이단의 사악함을 배워 알았고 직접 겪어서도 확인했습니다. 그러나 지금 갑자기 쳐들어온 이 개들처럼 짖어 대며 교회의 신비를 괴롭힌 자들은 없었습니다. 불신의 가르침을 퍼뜨리는 이 신앙의 원수들은 자기들 말의 열매로 누구의 제자인지 드러냈습니다. 다른 이단자들은 하나님의 가르침 가운데 저마다 한 부류의 문제를 잘못 이해하여 그 부분을 허물고 찢어 놓으려 했습니다. 그런데 혼인 예복을 입지 않은 이들은 보편 교회의 신자들에게 상처를 입힙니다. 앞에서 말했듯이 신약과 구약의 내용을 뒤틀고 마귀의 영으로 풀이합니다. 귀를 솔깃하게 하는 거짓말로 벌써 몇몇 그리스도인을 무너뜨리고 자기들의 광기에 끌어들이기 시작했습니다. 그들은 자기들 안에만 악의 독기를 품고 있지 않았습니다. 그중에서도 뽑힌 자들이 함부로 글을 써서 자기들의 모독을 드러냈고 희망을 잃은 마음에서 치미는 광분에 떠밀려 이교도들의 환심을 사려고 사방에 퍼뜨렸습니다.",
+        "translation_revision_id": "sha256:47f158ab52ba205e40794e974e80f01bbf5b560da18defa58e562c223055702a",
+        "work_passage_id": "SiriciusEpMilan.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "SiriciusEpMilan.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:a925e0bce435583bbb029be40af65b6d3adf4732a292c3ad0f05df20b4f8d122",
+        "part_links": [
+          [
+            "sha256:8661a2d4c7efd209c96a46856e1c098ce10f18bdfddf859bae74e69f7adf8797"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b9c7bf84356d6c6a2b46652433f26041dccd5d0f1c5ac39406b8d78d4fd55fc3"
+        ],
+        "translation_revision_ids": [
+          "sha256:20f5afd2f125fdab9549df5fff8744fbd3460d1eea55bf72cf598520e9e864fb"
+        ],
+        "work_passage_id": "SiriciusEpMilan.5"
+      },
+      "annotation_rights_id": "siricius-milan-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "로마의 시리키우스, 『시리키우스가 밀라노 교회에 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.63, https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:163eca615bcac46a87b39f3debd84a8a766c95c729f85e3800c1e544e89fd3d0",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:a925e0bce435583bbb029be40af65b6d3adf4732a292c3ad0f05df20b4f8d122",
+            "source_revision_id": "sha256:b9c7bf84356d6c6a2b46652433f26041dccd5d0f1c5ac39406b8d78d4fd55fc3",
+            "translation_revision_id": "sha256:20f5afd2f125fdab9549df5fff8744fbd3460d1eea55bf72cf598520e9e864fb"
+          },
+          "work_passage_id": "SiriciusEpMilan.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:db66e6daf821f0f9df872a06a6da0f6519b50ad1bbceba4f82597182a1a8e10b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:a925e0bce435583bbb029be40af65b6d3adf4732a292c3ad0f05df20b4f8d122",
+            "source_revision_id": "sha256:b9c7bf84356d6c6a2b46652433f26041dccd5d0f1c5ac39406b8d78d4fd55fc3",
+            "translation_revision_id": "sha256:20f5afd2f125fdab9549df5fff8744fbd3460d1eea55bf72cf598520e9e864fb"
+          },
+          "work_passage_id": "SiriciusEpMilan.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:163eca615bcac46a87b39f3debd84a8a766c95c729f85e3800c1e544e89fd3d0",
+          "sha256:db66e6daf821f0f9df872a06a6da0f6519b50ad1bbceba4f82597182a1a8e10b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.63/siricius-milan-letter/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-41a",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1169-1171열",
+        "edition_reference": {
+          "collection": "수신 서신",
+          "columns": "1169-1171",
+          "letter_csel": "extra Sirici",
+          "letter_maurist": "41a",
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1169-1171",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "siricius-milan-letter-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n589/mode/1up",
+            "page_key": "589",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1171-1172열",
+            "segment_id": "sha256:8661a2d4c7efd209c96a46856e1c098ce10f18bdfddf859bae74e69f7adf8797",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n589/mode/1up",
+            "text": "Eorum autem insania a fidelibus christianis, viris genere optimis, religione praeclaris, ad meam humilitatem subito per scripturam horrificam videtur esse perlata; ut sacerdotali judicio detecta, divinae legi contraria spiritali sententia deleatur. Nos sane nuptiarum vota non aspernanter accipimus, quibus velamine intersumus: sed virgines, quas nuptiae creant, Deo devotas majore honorificentia honoramus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1169-1171열",
+        "source_review_observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b9c7bf84356d6c6a2b46652433f26041dccd5d0f1c5ac39406b8d78d4fd55fc3",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Eorum autem insania a fidelibus christianis, viris genere optimis, religione praeclaris, ad meam humilitatem subito per scripturam horrificam videtur esse perlata; ut sacerdotali judicio detecta, divinae legi contraria spiritali sententia deleatur. Nos sane nuptiarum vota non aspernanter accipimus, quibus velamine intersumus: sed virgines, quas nuptiae creant, Deo devotas majore honorificentia honoramus.",
+        "transcription_input_path": "data/siricius-milan-letter/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "679341826431031cf85608874638ce69a9cf6051f01907536a7c1d89594bf1f5",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula Syricii papae ad Mediolanensem Ecclesiam, 5",
+        "work_passage_id": "SiriciusEpMilan.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:8661a2d4c7efd209c96a46856e1c098ce10f18bdfddf859bae74e69f7adf8797"
+            ],
+            "text": "그들의 광기는 어느 날 끔찍한 글을 통해 보잘것없는 내게 알려졌습니다. 신실한 그리스도인들이요 훌륭한 가문 출신으로 신앙이 뛰어난 이들이 이 글을 보내왔습니다. 하나님의 법에 어긋나는 그 광기를 사제들의 심리로 밝혀내고 영적인 판결로 없애 달라는 뜻이었습니다. 우리는 혼인 서약을 하찮게 여기지 않습니다. 혼인 때 신부에게 너울을 씌우는 예식에 우리도 참여합니다. 그러나 혼인으로 태어난 딸들이 하나님께 동정을 바치면 우리는 그들을 더욱 귀히 여깁니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b9c7bf84356d6c6a2b46652433f26041dccd5d0f1c5ac39406b8d78d4fd55fc3"
+        ],
+        "text": "그들의 광기는 어느 날 끔찍한 글을 통해 보잘것없는 내게 알려졌습니다. 신실한 그리스도인들이요 훌륭한 가문 출신으로 신앙이 뛰어난 이들이 이 글을 보내왔습니다. 하나님의 법에 어긋나는 그 광기를 사제들의 심리로 밝혀내고 영적인 판결로 없애 달라는 뜻이었습니다. 우리는 혼인 서약을 하찮게 여기지 않습니다. 혼인 때 신부에게 너울을 씌우는 예식에 우리도 참여합니다. 그러나 혼인으로 태어난 딸들이 하나님께 동정을 바치면 우리는 그들을 더욱 귀히 여깁니다.",
+        "translation_revision_id": "sha256:20f5afd2f125fdab9549df5fff8744fbd3460d1eea55bf72cf598520e9e864fb",
+        "work_passage_id": "SiriciusEpMilan.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "SiriciusEpMilan.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:63c40110b15a6095909a4b5a078965b7d91b8487a887ece2fedaabe4c3d99578",
+        "part_links": [
+          [
+            "sha256:f7b59aa0681363ef0467b160beedee0054b324ac14144d6f8d848ffa9fb005f0"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:02039f9246ccc76883b74dfc5dfb76afd32b1f0b121d8837518e48e59a3ebe93"
+        ],
+        "translation_revision_ids": [
+          "sha256:fed6ff0757da3a2cda8d251ccce40a966b9dd246d2f3da8ff3ce2bb960b331c0"
+        ],
+        "work_passage_id": "SiriciusEpMilan.6"
+      },
+      "annotation_rights_id": "siricius-milan-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "로마의 시리키우스, 『시리키우스가 밀라노 교회에 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.63, https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2f3dca3865260e48477d4cedcae67a7b55f9c1863d60367d281c520c80f4b7be",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:63c40110b15a6095909a4b5a078965b7d91b8487a887ece2fedaabe4c3d99578",
+            "source_revision_id": "sha256:02039f9246ccc76883b74dfc5dfb76afd32b1f0b121d8837518e48e59a3ebe93",
+            "translation_revision_id": "sha256:fed6ff0757da3a2cda8d251ccce40a966b9dd246d2f3da8ff3ce2bb960b331c0"
+          },
+          "work_passage_id": "SiriciusEpMilan.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:a52ad855baf88d0e585689e2eccd58fd84d1a7b08766dcbeb902d3f4fa4a9e9a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:63c40110b15a6095909a4b5a078965b7d91b8487a887ece2fedaabe4c3d99578",
+            "source_revision_id": "sha256:02039f9246ccc76883b74dfc5dfb76afd32b1f0b121d8837518e48e59a3ebe93",
+            "translation_revision_id": "sha256:fed6ff0757da3a2cda8d251ccce40a966b9dd246d2f3da8ff3ce2bb960b331c0"
+          },
+          "work_passage_id": "SiriciusEpMilan.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:2f3dca3865260e48477d4cedcae67a7b55f9c1863d60367d281c520c80f4b7be",
+          "sha256:a52ad855baf88d0e585689e2eccd58fd84d1a7b08766dcbeb902d3f4fa4a9e9a"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.63/siricius-milan-letter/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-41a",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1169-1171열",
+        "edition_reference": {
+          "collection": "수신 서신",
+          "columns": "1169-1171",
+          "letter_csel": "extra Sirici",
+          "letter_maurist": "41a",
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1169-1171",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. I, 8)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "siricius-milan-letter-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n589/mode/1up",
+            "page_key": "589",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1171-1172열",
+            "segment_id": "sha256:f7b59aa0681363ef0467b160beedee0054b324ac14144d6f8d848ffa9fb005f0",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n589/mode/1up",
+            "text": "Facto igitur presbyterio, constitit doctrinae nostrae, id est, christianae legi esse contrariam eorum sententiam. Unde Apostoli secuti praeceptum, quia aliter quam quod accepimus, annuntiabant, excommunicavimus. Omnium ergo nostrum tam presbyterorum et diaconorum, quam totius etiam cleri unam scitote fuisse sententiam, ut Jovinianus, Auxentius, Genialis, Germinator, Felix, Prontinus, Martianus, Januarius et Ingeniosus, qui incentores novae haeresis et blasphemiae inventi sunt, divina sententia et nostro judicio in perpetuum damnati extra Ecclesiam remanerent.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1169-1171열",
+        "source_review_observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:02039f9246ccc76883b74dfc5dfb76afd32b1f0b121d8837518e48e59a3ebe93",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Facto igitur presbyterio, constitit doctrinae nostrae, id est, christianae legi esse contrariam eorum sententiam. Unde Apostoli secuti praeceptum, quia aliter quam quod accepimus, annuntiabant, excommunicavimus. Omnium ergo nostrum tam presbyterorum et diaconorum, quam totius etiam cleri unam scitote fuisse sententiam, ut Jovinianus, Auxentius, Genialis, Germinator, Felix, Prontinus, Martianus, Januarius et Ingeniosus, qui incentores novae haeresis et blasphemiae inventi sunt, divina sententia et nostro judicio in perpetuum damnati extra Ecclesiam remanerent.",
+        "transcription_input_path": "data/siricius-milan-letter/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "3ea8e19f2f3ab77480b0904f8b2badb26feb4eb0da8dbfe755c82872c5140a2d",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula Syricii papae ad Mediolanensem Ecclesiam, 6",
+        "work_passage_id": "SiriciusEpMilan.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 1:8-9 참조. 미뉴판의 이 명단에는 프론티누스가 나오며 밀라노 공의회의 답장 14절에는 플로티누스가 나온다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:f7b59aa0681363ef0467b160beedee0054b324ac14144d6f8d848ffa9fb005f0"
+            ],
+            "text": "그리하여 장로회를 열었고 그들의 견해가 우리의 가르침 곧 그리스도인의 법에 어긋난다는 사실이 밝혀졌습니다. 그들이 우리가 받은 것과 다른 내용을 선포했으므로 우리는 사도의 명령을 따라 그들을 파문했습니다. 우리 모두 곧 장로들과 집사들과 성직자 전체가 한마음으로 내린 결정을 알아 두십시오. 새로운 이단과 신성 모독을 부추긴 자들로 드러난 요비니아누스, 아욱센티우스, 게니알리스, 게르미나토르, 펠릭스, 프론티누스, 마르티아누스, 야누아리우스, 인게니오수스는 하나님의 판결과 우리의 심판으로 영원히 정죄받아 교회 밖에 머물러야 합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:02039f9246ccc76883b74dfc5dfb76afd32b1f0b121d8837518e48e59a3ebe93"
+        ],
+        "text": "그리하여 장로회를 열었고 그들의 견해가 우리의 가르침 곧 그리스도인의 법에 어긋난다는 사실이 밝혀졌습니다. 그들이 우리가 받은 것과 다른 내용을 선포했으므로 우리는 사도의 명령을 따라 그들을 파문했습니다. 우리 모두 곧 장로들과 집사들과 성직자 전체가 한마음으로 내린 결정을 알아 두십시오. 새로운 이단과 신성 모독을 부추긴 자들로 드러난 요비니아누스, 아욱센티우스, 게니알리스, 게르미나토르, 펠릭스, 프론티누스, 마르티아누스, 야누아리우스, 인게니오수스는 하나님의 판결과 우리의 심판으로 영원히 정죄받아 교회 밖에 머물러야 합니다.",
+        "translation_revision_id": "sha256:fed6ff0757da3a2cda8d251ccce40a966b9dd246d2f3da8ff3ce2bb960b331c0",
+        "work_passage_id": "SiriciusEpMilan.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "SiriciusEpMilan.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:2db1df3ccac8260bf0b3c964c42e1e9b1a4c313ad832baaa4bdfa1bea8248128",
+        "part_links": [
+          [
+            "sha256:42badabd647843705933b2bc8cf69fff4c6a4c4a47708bb275b1159c415e98dd"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:0b467058b2a0b7c3ffb4feffc39ddeba70548098e3305685e38e80ac582b8ca6"
+        ],
+        "translation_revision_ids": [
+          "sha256:c7cd69e0d5b6eb6efc449d85024edb9788546c983ddd4441723273e08b7fdec8"
+        ],
+        "work_passage_id": "SiriciusEpMilan.7"
+      },
+      "annotation_rights_id": "siricius-milan-letter-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "로마의 시리키우스, 『시리키우스가 밀라노 교회에 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.63, https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.63/siricius-milan-letter/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:181d3f8b03c00a50d78d5f0b72f992a20e4604038235a0286bf55d3a9994028d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:2db1df3ccac8260bf0b3c964c42e1e9b1a4c313ad832baaa4bdfa1bea8248128",
+            "source_revision_id": "sha256:0b467058b2a0b7c3ffb4feffc39ddeba70548098e3305685e38e80ac582b8ca6",
+            "translation_revision_id": "sha256:c7cd69e0d5b6eb6efc449d85024edb9788546c983ddd4441723273e08b7fdec8"
+          },
+          "work_passage_id": "SiriciusEpMilan.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:011c8b274063885d01dd55ae9743b8d10ef1d814d3a8108989964fc7108d7e4a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:2db1df3ccac8260bf0b3c964c42e1e9b1a4c313ad832baaa4bdfa1bea8248128",
+            "source_revision_id": "sha256:0b467058b2a0b7c3ffb4feffc39ddeba70548098e3305685e38e80ac582b8ca6",
+            "translation_revision_id": "sha256:c7cd69e0d5b6eb6efc449d85024edb9788546c983ddd4441723273e08b7fdec8"
+          },
+          "work_passage_id": "SiriciusEpMilan.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:181d3f8b03c00a50d78d5f0b72f992a20e4604038235a0286bf55d3a9994028d",
+          "sha256:011c8b274063885d01dd55ae9743b8d10ef1d814d3a8108989964fc7108d7e4a"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.63/siricius-milan-letter/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-41a",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1169-1171열",
+        "edition_reference": {
+          "collection": "수신 서신",
+          "columns": "1169-1171",
+          "letter_csel": "extra Sirici",
+          "letter_maurist": "41a",
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1169-1171",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "siricius-milan-letter-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n589/mode/1up",
+            "page_key": "589",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1171-1172열",
+            "segment_id": "sha256:42badabd647843705933b2bc8cf69fff4c6a4c4a47708bb275b1159c415e98dd",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n589/mode/1up",
+            "text": "Quod custodituram sanctitatem vestram non ambigens, haec scripta direxi per fratres et presbyteros meos Crescentem, Leopardum, et Alexandrum, qui religiosum officium fidei spiritu possint adimplere ferventes.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1169-1171열",
+        "source_review_observation": "PL 16 (1880) 1169-1171열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:0b467058b2a0b7c3ffb4feffc39ddeba70548098e3305685e38e80ac582b8ca6",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "text": "Quod custodituram sanctitatem vestram non ambigens, haec scripta direxi per fratres et presbyteros meos Crescentem, Leopardum, et Alexandrum, qui religiosum officium fidei spiritu possint adimplere ferventes.",
+        "transcription_input_path": "data/siricius-milan-letter/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "79d20f788886e7df95c471b057dbe6175579744d051d4a1be9e0cc444e0b3927",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "7551e4daa7ec9f20bae6aec96690173df3aa03adf44c8340b7a67667fbdb1583",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+        "upstream_work_location": "Epistula Syricii papae ad Mediolanensem Ecclesiam, 7",
+        "work_passage_id": "SiriciusEpMilan.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "세 장로의 이름은 답장인 미뉴판 42번 13절에도 나온다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:42badabd647843705933b2bc8cf69fff4c6a4c4a47708bb275b1159c415e98dd"
+            ],
+            "text": "거룩하신 여러분이 이 결정을 지키리라 믿어 의심하지 않습니다. 그래서 내 형제요 장로인 크레스켄스와 레오파르두스와 알렉산데르 편에 이 글을 보냈습니다. 그들은 믿음의 영으로 뜨거워 이 경건한 직무를 다할 수 있을 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:0b467058b2a0b7c3ffb4feffc39ddeba70548098e3305685e38e80ac582b8ca6"
+        ],
+        "text": "거룩하신 여러분이 이 결정을 지키리라 믿어 의심하지 않습니다. 그래서 내 형제요 장로인 크레스켄스와 레오파르두스와 알렉산데르 편에 이 글을 보냈습니다. 그들은 믿음의 영으로 뜨거워 이 경건한 직무를 다할 수 있을 것입니다.",
+        "translation_revision_id": "sha256:c7cd69e0d5b6eb6efc449d85024edb9788546c983ddd4441723273e08b7fdec8",
+        "work_passage_id": "SiriciusEpMilan.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "SiriciusEpMilan.7"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/siricius-milan-letter/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.63",
+  "rights": {
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "siricius-milan-letter-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "siricius-milan-letter-pl16-wikisource": {
+      "attribution": "Siricius, Epistula Syricii papae ad Mediolanensem Ecclesiam. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1169-1171. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167414.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167414",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "구판 41a",
+      "PL 41a",
+      "시리키우스 서신",
+      "미뉴판 41a",
+      "마우리스트 41a",
+      "Sirici epistula",
+      "Epistula Syricii",
+      "CSEL 시리키우스 서신",
+      "CSEL 82/3 Sirici epistula",
+      "밀라노 교회에게 보낸 편지 41a",
+      "Letter to Church of Milan 41a"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "siricius-milan-letter-notes-cc-by-sa-4.0",
+    "author": "로마의 시리키우스",
+    "author_aliases": [
+      "로마의 시리키우스",
+      "시리키우스",
+      "시리치오",
+      "Siricius",
+      "Syricius"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "siricius-milan-letter",
+    "passages": 7,
+    "scope": "미뉴판 41번 뒤의 시리키우스 서신(구판 41a), CSEL 82/3, 296-301쪽. 1-7절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "시리키우스가 밀라노 교회에 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
