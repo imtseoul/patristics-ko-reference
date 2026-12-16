@@ -7,7 +7,7 @@ import {markedText,matchExcerpts} from './text-matches.mjs?v=149147752b85';
 import {parseScriptureQuery,scriptureReferenceLabel} from './scripture-search.mjs?v=c9426c091243';
 import {workInformationURL} from './work-information.mjs?v=08fe874cceb9';
 import {searchState,searchURL,searchReaderURL,workReference,pageSlice,plainExcerpt,useLabels,originLabels,speakerLabels,compositionLabels,resultCitation,resultCSV} from './archive-search-core.mjs?v=5cc1aa91b781';
-import {workShortcuts,relatedTopics,facetCounts,searchKind,appliedConditions} from './search-results.mjs?v=cb1f1ff76a0a';
+import {workShortcuts,relatedTopics,facetCounts,searchKind,appliedConditions} from './search-results.mjs?v=9bb30a377a57';
 
 const works=new Map(index.works.map(work=>[work.id,work]));
 const EXCERPT={ignoreMarks:true,caseSensitive:false,collapseWhitespace:true,before:48,after:96,limit:240};

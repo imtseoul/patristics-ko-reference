@@ -114166,5 +114166,44 @@
     ],
     "location": "2",
     "work_id": "ambrose-letter-13"
+  },
+  {
+    "corrections": [
+      {
+        "after": "justitia, quam",
+        "before": "justitia. quam",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n509/mode/1up",
+        "kind": "print_collation",
+        "work_location": "16"
+      }
+    ],
+    "location": "16",
+    "work_id": "symmachus-relatio-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "inviderent",
+        "before": "in viderent",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n512/mode/1up",
+        "kind": "print_collation",
+        "work_location": "15"
+      }
+    ],
+    "location": "15",
+    "work_id": "ambrose-letter-18"
+  },
+  {
+    "corrections": [
+      {
+        "after": "miratus",
+        "before": "miratatur",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n513/mode/1up",
+        "kind": "print_collation",
+        "work_location": "20"
+      }
+    ],
+    "location": "20",
+    "work_id": "ambrose-letter-18"
   }
 ]
