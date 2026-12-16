@@ -1,0 +1,2285 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:b63e714f356762bb37c3bfed4a5e7ad7a861ce1a6c87d6c064bd4c08d9befeee",
+        "part_links": [
+          [
+            "sha256:c2c0b06adedd68d2ef414f2511714308c702b07f35023249a009c720ba26e07d"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b17e0c5a7b11d65b07e5c6af87a74810246b5131ad42de770e77060b2f509bb4"
+        ],
+        "translation_revision_ids": [
+          "sha256:2e2213d0b03e5b30e62347ae283f109ee232feb91176c9af09bc805cbc636a02"
+        ],
+        "work_passage_id": "AmbEp24.1"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:9abf3f07606bca54ba64d7bdfb34afeff4283c9b5015ffc2119473a24c3e047d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:b63e714f356762bb37c3bfed4a5e7ad7a861ce1a6c87d6c064bd4c08d9befeee",
+            "source_revision_id": "sha256:b17e0c5a7b11d65b07e5c6af87a74810246b5131ad42de770e77060b2f509bb4",
+            "translation_revision_id": "sha256:2e2213d0b03e5b30e62347ae283f109ee232feb91176c9af09bc805cbc636a02"
+          },
+          "work_passage_id": "AmbEp24.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:52ede55c3a084172100bc262981130a7959030196e694e43f2a27792385ce042",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:b63e714f356762bb37c3bfed4a5e7ad7a861ce1a6c87d6c064bd4c08d9befeee",
+            "source_revision_id": "sha256:b17e0c5a7b11d65b07e5c6af87a74810246b5131ad42de770e77060b2f509bb4",
+            "translation_revision_id": "sha256:2e2213d0b03e5b30e62347ae283f109ee232feb91176c9af09bc805cbc636a02"
+          },
+          "work_passage_id": "AmbEp24.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:9abf3f07606bca54ba64d7bdfb34afeff4283c9b5015ffc2119473a24c3e047d",
+          "sha256:52ede55c3a084172100bc262981130a7959030196e694e43f2a27792385ce042"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "page_key": "543",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1079-1080열",
+            "segment_id": "sha256:c2c0b06adedd68d2ef414f2511714308c702b07f35023249a009c720ba26e07d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "text": "AMBROSIUS VALENTINIANO IMPERATORI. Etsi superioris legationis meae fides ita approbata sit tibi, ut ratio ejus a me non quaeratur, satis enim claruit eo ipso quod aliquot dies retentus sum intra Gallias, me volentia Maximo non recepisse, neque iis adstipulatum, quae ad voluntatem ejus magis, quam ad pacem propenderent: denique non commisisses secundam legationem, nisi primam probasses. Sed quia regredienti mihi decernendi secum imposuit necessitatem, ideo hac epistola expositionem legationis meae insinuandam putavi; ne cujusquam sermo veris prius vana intexeret, quam reditus meus integra, et sincerae veritatis expressa signaculo manifestaret.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b17e0c5a7b11d65b07e5c6af87a74810246b5131ad42de770e77060b2f509bb4",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "AMBROSIUS VALENTINIANO IMPERATORI. Etsi superioris legationis meae fides ita approbata sit tibi, ut ratio ejus a me non quaeratur, satis enim claruit eo ipso quod aliquot dies retentus sum intra Gallias, me volentia Maximo non recepisse, neque iis adstipulatum, quae ad voluntatem ejus magis, quam ad pacem propenderent: denique non commisisses secundam legationem, nisi primam probasses. Sed quia regredienti mihi decernendi secum imposuit necessitatem, ideo hac epistola expositionem legationis meae insinuandam putavi; ne cujusquam sermo veris prius vana intexeret, quam reditus meus integra, et sincerae veritatis expressa signaculo manifestaret.",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "e870d60633b88558525ec07b4e369c77d66fbe5cb5d5507b094864eb7a2afce2",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 1",
+        "work_passage_id": "AmbEp24.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "미뉴판 1079열과 팔러 편집본 207쪽의 1절이다. 라틴어 위키문헌에는 23절로 적혀 있다. 이 편지의 수신자는 발렌티니아누스 2세다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:c2c0b06adedd68d2ef414f2511714308c702b07f35023249a009c720ba26e07d"
+            ],
+            "text": "암브로시우스가 발렌티니아누스 황제 폐하께 올립니다. 제가 앞서 사절로 갔을 때 충실히 임무를 수행했다는 점을 폐하께서 인정하셨으므로 그 일에 관해서는 제게 따로 해명을 요구하지 않으십니다. 제가 갈리아에 여러 날 붙들려 있었다는 사실만으로도 제가 막시무스가 원하는 바를 받아들이지 않았고 평화보다는 그의 뜻을 이루는 쪽으로 기운 제안에 동의하지 않았음이 충분히 드러났습니다. 첫 번째 사행을 좋게 보지 않으셨다면 두 번째 사행을 제게 맡기지도 않으셨을 것입니다. 그런데 이번에는 제가 돌아오려 할 때 저는 그의 요구로 그와 논쟁을 벌여야 했습니다. 그래서 이 편지로 제 사행의 경위를 미리 아뢰어야겠다고 생각했습니다. 제가 돌아가 순전한 진실의 인장이 찍힌 온전한 사실을 밝히기도 전에 누가 말로 사실에 거짓을 섞어 넣는 일이 없게 하려는 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b17e0c5a7b11d65b07e5c6af87a74810246b5131ad42de770e77060b2f509bb4"
+        ],
+        "text": "암브로시우스가 발렌티니아누스 황제 폐하께 올립니다. 제가 앞서 사절로 갔을 때 충실히 임무를 수행했다는 점을 폐하께서 인정하셨으므로 그 일에 관해서는 제게 따로 해명을 요구하지 않으십니다. 제가 갈리아에 여러 날 붙들려 있었다는 사실만으로도 제가 막시무스가 원하는 바를 받아들이지 않았고 평화보다는 그의 뜻을 이루는 쪽으로 기운 제안에 동의하지 않았음이 충분히 드러났습니다. 첫 번째 사행을 좋게 보지 않으셨다면 두 번째 사행을 제게 맡기지도 않으셨을 것입니다. 그런데 이번에는 제가 돌아오려 할 때 저는 그의 요구로 그와 논쟁을 벌여야 했습니다. 그래서 이 편지로 제 사행의 경위를 미리 아뢰어야겠다고 생각했습니다. 제가 돌아가 순전한 진실의 인장이 찍힌 온전한 사실을 밝히기도 전에 누가 말로 사실에 거짓을 섞어 넣는 일이 없게 하려는 것입니다.",
+        "translation_revision_id": "sha256:2e2213d0b03e5b30e62347ae283f109ee232feb91176c9af09bc805cbc636a02",
+        "work_passage_id": "AmbEp24.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp24.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:2b7f11e144674e7b59b7f724d1ee57334c4880d279e37a17db86eb9bada65415",
+        "part_links": [
+          [
+            "sha256:2c9688318bb7c6a29723c3cd57fc3c907873bdd1e2115aab084edd5eb2d9b48f"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:a00690914cf0290a7e37c287a27bbeab982e348d018ccaf8ed244e476d94f05e"
+        ],
+        "translation_revision_ids": [
+          "sha256:02f22fb28ea1523d3b5ad2dfbc9ff247dfd2f0f733e1c5aeeebf5ee6ce6c4490"
+        ],
+        "work_passage_id": "AmbEp24.2"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7784736f498376dacb8bff91f2c3f782aa454afa4de20f302f42e08ca7650d4f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:2b7f11e144674e7b59b7f724d1ee57334c4880d279e37a17db86eb9bada65415",
+            "source_revision_id": "sha256:a00690914cf0290a7e37c287a27bbeab982e348d018ccaf8ed244e476d94f05e",
+            "translation_revision_id": "sha256:02f22fb28ea1523d3b5ad2dfbc9ff247dfd2f0f733e1c5aeeebf5ee6ce6c4490"
+          },
+          "work_passage_id": "AmbEp24.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:219e135a568b8a72ceb74d29ab7462f02afb04f230c615231f0041a8010435ef",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:2b7f11e144674e7b59b7f724d1ee57334c4880d279e37a17db86eb9bada65415",
+            "source_revision_id": "sha256:a00690914cf0290a7e37c287a27bbeab982e348d018ccaf8ed244e476d94f05e",
+            "translation_revision_id": "sha256:02f22fb28ea1523d3b5ad2dfbc9ff247dfd2f0f733e1c5aeeebf5ee6ce6c4490"
+          },
+          "work_passage_id": "AmbEp24.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:7784736f498376dacb8bff91f2c3f782aa454afa4de20f302f42e08ca7650d4f",
+          "sha256:219e135a568b8a72ceb74d29ab7462f02afb04f230c615231f0041a8010435ef"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "page_key": "543",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1079-1080열",
+            "segment_id": "sha256:2c9688318bb7c6a29723c3cd57fc3c907873bdd1e2115aab084edd5eb2d9b48f",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "text": "Cum pervenissem Treviros, postridie processi ad palatium. Egressus est ad me vir Gallicanus, praepositus cubiculi, eunuchus regius. Poposci adeundi copiam, quaesivit num rescriptum haberem clementiae tuae. Respondi habere. Retulit non posse me, nisi in consistorio videri. Dixi non esse hunc morem sacerdotalem, certe esse aliqua de quibus serio deberem cum suo principe confabulari. Quid plura? Consuluit eum, sed eadem referenda credidit; ut liqueret etiam priora ex illius arbitrio deprompta. Dixi tamen alienum id quidem a nostro munere, sed me recepto officio non defuturum; gratam mihi esse humilitatem in tuo praesertim, et quod verum est, fraternae pietatis negotio.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:a00690914cf0290a7e37c287a27bbeab982e348d018ccaf8ed244e476d94f05e",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Cum pervenissem Treviros, postridie processi ad palatium. Egressus est ad me vir Gallicanus, praepositus cubiculi, eunuchus regius. Poposci adeundi copiam, quaesivit num rescriptum haberem clementiae tuae. Respondi habere. Retulit non posse me, nisi in consistorio videri. Dixi non esse hunc morem sacerdotalem, certe esse aliqua de quibus serio deberem cum suo principe confabulari. Quid plura? Consuluit eum, sed eadem referenda credidit; ut liqueret etiam priora ex illius arbitrio deprompta. Dixi tamen alienum id quidem a nostro munere, sed me recepto officio non defuturum; gratam mihi esse humilitatem in tuo praesertim, et quod verum est, fraternae pietatis negotio.",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "0d859d14d753a7bcce98239cf06dcae9d3cc3aab7a76fc3ebb00ee6a4aff952b",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 2",
+        "work_passage_id": "AmbEp24.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "트리어는 라틴어로 트레베리라고 한다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2c9688318bb7c6a29723c3cd57fc3c907873bdd1e2115aab084edd5eb2d9b48f"
+            ],
+            "text": "트리어에 도착한 이튿날 저는 궁전으로 갔습니다. 갈리아 출신으로 황제의 침실을 맡은 궁정 내시가 제게 나왔습니다. 제가 알현을 청하자 그는 자비로우신 폐하의 친서를 가지고 있는지 물었습니다. 저는 있다고 대답했습니다. 그는 황제의 자문 회의 자리에서만 저를 만날 수 있다고 답을 가져왔습니다. 저는 사제에게는 그런 관례가 없으며 그의 군주와 따로 진지하게 이야기할 일이 있다고 말했습니다. 길게 말할 것이 있겠습니까? 그는 황제에게 여쭙고 나서도 같은 대답을 가져와야겠다고 여겼습니다. 처음 한 말도 황제의 뜻에서 나왔음이 분명했습니다. 그래도 저는 그 자리가 우리 직분에 어울리지는 않지만 맡은 임무를 저버리지는 않겠다고 했습니다. 특히 폐하의 일이고 실로 형제에 대한 사랑이 걸린 일이니 제 몸을 낮추는 것도 기쁘다고 했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:a00690914cf0290a7e37c287a27bbeab982e348d018ccaf8ed244e476d94f05e"
+        ],
+        "text": "트리어에 도착한 이튿날 저는 궁전으로 갔습니다. 갈리아 출신으로 황제의 침실을 맡은 궁정 내시가 제게 나왔습니다. 제가 알현을 청하자 그는 자비로우신 폐하의 친서를 가지고 있는지 물었습니다. 저는 있다고 대답했습니다. 그는 황제의 자문 회의 자리에서만 저를 만날 수 있다고 답을 가져왔습니다. 저는 사제에게는 그런 관례가 없으며 그의 군주와 따로 진지하게 이야기할 일이 있다고 말했습니다. 길게 말할 것이 있겠습니까? 그는 황제에게 여쭙고 나서도 같은 대답을 가져와야겠다고 여겼습니다. 처음 한 말도 황제의 뜻에서 나왔음이 분명했습니다. 그래도 저는 그 자리가 우리 직분에 어울리지는 않지만 맡은 임무를 저버리지는 않겠다고 했습니다. 특히 폐하의 일이고 실로 형제에 대한 사랑이 걸린 일이니 제 몸을 낮추는 것도 기쁘다고 했습니다.",
+        "translation_revision_id": "sha256:02f22fb28ea1523d3b5ad2dfbc9ff247dfd2f0f733e1c5aeeebf5ee6ce6c4490",
+        "work_passage_id": "AmbEp24.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp24.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:730425f3ca83db87d6ec8a56fd9fa81cfc3dcc09fdd425dfd0694a59385867f9",
+        "part_links": [
+          [
+            "sha256:51c82fb3232c90b5bedf6181ba31121fc899ff6f507d20fdeac7c3f5e5cfc8de"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:78ac9e5b6fa0effa2c6101eebbca17d287d0f3a4e063b317a1be9bfdcff14bb3"
+        ],
+        "translation_revision_ids": [
+          "sha256:580519362c8caa35a99f7c8ff4ae5f2825d049a13ccd0ad71bbd76e2a21b62a5"
+        ],
+        "work_passage_id": "AmbEp24.3"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:42e5be62b85ae04860a3c04f0a417286a50622a19fc9554c5333ac623c97fd43",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:730425f3ca83db87d6ec8a56fd9fa81cfc3dcc09fdd425dfd0694a59385867f9",
+            "source_revision_id": "sha256:78ac9e5b6fa0effa2c6101eebbca17d287d0f3a4e063b317a1be9bfdcff14bb3",
+            "translation_revision_id": "sha256:580519362c8caa35a99f7c8ff4ae5f2825d049a13ccd0ad71bbd76e2a21b62a5"
+          },
+          "work_passage_id": "AmbEp24.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0a43b60846289210c3c34acc60172e5ad38c8af9fa45751714b8ee1ab91fdc1f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:730425f3ca83db87d6ec8a56fd9fa81cfc3dcc09fdd425dfd0694a59385867f9",
+            "source_revision_id": "sha256:78ac9e5b6fa0effa2c6101eebbca17d287d0f3a4e063b317a1be9bfdcff14bb3",
+            "translation_revision_id": "sha256:580519362c8caa35a99f7c8ff4ae5f2825d049a13ccd0ad71bbd76e2a21b62a5"
+          },
+          "work_passage_id": "AmbEp24.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:42e5be62b85ae04860a3c04f0a417286a50622a19fc9554c5333ac623c97fd43",
+          "sha256:0a43b60846289210c3c34acc60172e5ad38c8af9fa45751714b8ee1ab91fdc1f"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "page_key": "543",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1079-1080열",
+            "segment_id": "sha256:51c82fb3232c90b5bedf6181ba31121fc899ff6f507d20fdeac7c3f5e5cfc8de",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "text": "Ubi sedit in consistorio, ingressus sum, assurrexit ut osculum daret. Ego inter consistorianos steti. Hortari coeperunt alii, ut ascenderem: vocare ille. Respondi ego: Quid oscularis eum, quem non agnoveris? Si enim me agnovisses, non hoc loco videres. Commotus es, inquit, episcope. Non, inquam, injuria, sed verecundia, quod alieno consisto loco. Et prima, inquit, legatione ingressus es consistorium. Nec illud, inquam, mei erroris fuit: vocantis, non ingredientis vitium est. Cur, inquit, ingressus es? Quia, inquam, tunc ut inferiori pacem petebam, nunc ut aequali. Cujus, inquit, beneficio aequali? Respondi: Omnipotentis Dei, qui Valentiniano regnum, quod dederat, reservavit.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:78ac9e5b6fa0effa2c6101eebbca17d287d0f3a4e063b317a1be9bfdcff14bb3",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Ubi sedit in consistorio, ingressus sum, assurrexit ut osculum daret. Ego inter consistorianos steti. Hortari coeperunt alii, ut ascenderem: vocare ille. Respondi ego: Quid oscularis eum, quem non agnoveris? Si enim me agnovisses, non hoc loco videres. Commotus es, inquit, episcope. Non, inquam, injuria, sed verecundia, quod alieno consisto loco. Et prima, inquit, legatione ingressus es consistorium. Nec illud, inquam, mei erroris fuit: vocantis, non ingredientis vitium est. Cur, inquit, ingressus es? Quia, inquam, tunc ut inferiori pacem petebam, nunc ut aequali. Cujus, inquit, beneficio aequali? Respondi: Omnipotentis Dei, qui Valentiniano regnum, quod dederat, reservavit.",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "bd3ea8798cdae88a8978eb825816474a53aa95daa5c6df0f1a751a5a44f5c2be",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 3",
+        "work_passage_id": "AmbEp24.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "이하 대화에서 상대는 막시무스다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:51c82fb3232c90b5bedf6181ba31121fc899ff6f507d20fdeac7c3f5e5cfc8de"
+            ],
+            "text": "그가 자문 회의에 자리를 잡자 제가 들어갔습니다. 그가 일어나 입을 맞추려 했습니다. 저는 자문관들 사이에 멈춰 섰습니다. 다른 사람들은 제게 올라가라고 권하고 그도 저를 불렀습니다. 제가 대답했습니다. “저를 인정하지도 않으시면서 왜 입을 맞추려 하십니까? 저를 인정하셨다면 이런 자리에서 만나지는 않으셨을 것입니다.” “감독, 화가 났군요.” 그가 말했습니다. “모욕을 당해서 화가 난 것이 아니라 제게 어울리지 않는 자리에 서 있어 송구스러울 뿐입니다.” “첫 사행 때도 자문 회의에 들어왔잖습니까?” “그때도 제 잘못은 아니었습니다. 잘못은 불러들인 쪽에 있지 들어온 쪽에 있지 않습니다.” “그런데 왜 들어왔습니까?” “그때는 아랫사람을 위해 평화를 청했으나 지금은 대등한 분을 위해 청하기 때문입니다.” “누구 덕에 대등해졌습니까?” 제가 대답했습니다. “전능하신 하나님 덕분입니다. 하나님께서 발렌티니아누스에게 주신 제국을 그에게 지켜 주셨습니다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:78ac9e5b6fa0effa2c6101eebbca17d287d0f3a4e063b317a1be9bfdcff14bb3"
+        ],
+        "text": "그가 자문 회의에 자리를 잡자 제가 들어갔습니다. 그가 일어나 입을 맞추려 했습니다. 저는 자문관들 사이에 멈춰 섰습니다. 다른 사람들은 제게 올라가라고 권하고 그도 저를 불렀습니다. 제가 대답했습니다. “저를 인정하지도 않으시면서 왜 입을 맞추려 하십니까? 저를 인정하셨다면 이런 자리에서 만나지는 않으셨을 것입니다.” “감독, 화가 났군요.” 그가 말했습니다. “모욕을 당해서 화가 난 것이 아니라 제게 어울리지 않는 자리에 서 있어 송구스러울 뿐입니다.” “첫 사행 때도 자문 회의에 들어왔잖습니까?” “그때도 제 잘못은 아니었습니다. 잘못은 불러들인 쪽에 있지 들어온 쪽에 있지 않습니다.” “그런데 왜 들어왔습니까?” “그때는 아랫사람을 위해 평화를 청했으나 지금은 대등한 분을 위해 청하기 때문입니다.” “누구 덕에 대등해졌습니까?” 제가 대답했습니다. “전능하신 하나님 덕분입니다. 하나님께서 발렌티니아누스에게 주신 제국을 그에게 지켜 주셨습니다.”",
+        "translation_revision_id": "sha256:580519362c8caa35a99f7c8ff4ae5f2825d049a13ccd0ad71bbd76e2a21b62a5",
+        "work_passage_id": "AmbEp24.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp24.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1f626cf1e37357f96708ed686ec49227f50afc713438723db412bf9ea69040af",
+        "part_links": [
+          [
+            "sha256:fde8e319fc6f25e30d9125848027309bc6bba3d30c33b45c9b0055b2ca62ab15"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b5686f76d370e69a2824194c07a16da3ee4271769581065e6e58e6da183512e5"
+        ],
+        "translation_revision_ids": [
+          "sha256:33b0bde042ef254914990571da9ebe243c1ac2502f9d21cde96c308edde21814"
+        ],
+        "work_passage_id": "AmbEp24.4"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:1db04ba5b2c92c7b67fea8b8d57f6a43a0359b9bc4e3ab7bf8fa2bfcf681d38e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1f626cf1e37357f96708ed686ec49227f50afc713438723db412bf9ea69040af",
+            "source_revision_id": "sha256:b5686f76d370e69a2824194c07a16da3ee4271769581065e6e58e6da183512e5",
+            "translation_revision_id": "sha256:33b0bde042ef254914990571da9ebe243c1ac2502f9d21cde96c308edde21814"
+          },
+          "work_passage_id": "AmbEp24.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7d3a475c191f92f49b48a581aaffd81d06c5cba8168b69e830a922577a9d48e7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1f626cf1e37357f96708ed686ec49227f50afc713438723db412bf9ea69040af",
+            "source_revision_id": "sha256:b5686f76d370e69a2824194c07a16da3ee4271769581065e6e58e6da183512e5",
+            "translation_revision_id": "sha256:33b0bde042ef254914990571da9ebe243c1ac2502f9d21cde96c308edde21814"
+          },
+          "work_passage_id": "AmbEp24.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:1db04ba5b2c92c7b67fea8b8d57f6a43a0359b9bc4e3ab7bf8fa2bfcf681d38e",
+          "sha256:7d3a475c191f92f49b48a581aaffd81d06c5cba8168b69e830a922577a9d48e7"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "page_key": "543",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1079-1080열",
+            "segment_id": "sha256:fde8e319fc6f25e30d9125848027309bc6bba3d30c33b45c9b0055b2ca62ab15",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "text": "Ad postremum erupit dicens: Quoniam me lusistis tu et ille Bauto, qui sibi regnum sub specie pueri vindicare voluit, qui etiam barbaros mihi immisit: quasi ego non habeam, quos possim adducere; cum mihi tot millia barbarorum militent, et annonas a me accipiant. Quod si ego tunc temporis quando venisti, non fuissem retentus, quis mihi obstitisset et virtuti meae?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b5686f76d370e69a2824194c07a16da3ee4271769581065e6e58e6da183512e5",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Ad postremum erupit dicens: Quoniam me lusistis tu et ille Bauto, qui sibi regnum sub specie pueri vindicare voluit, qui etiam barbaros mihi immisit: quasi ego non habeam, quos possim adducere; cum mihi tot millia barbarorum militent, et annonas a me accipiant. Quod si ego tunc temporis quando venisti, non fuissem retentus, quis mihi obstitisset et virtuti meae?",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "6297d08f25e8d6d4ac73050fa618559e79e9fb82a35f23305a258a6ec542f69c",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 4",
+        "work_passage_id": "AmbEp24.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:fde8e319fc6f25e30d9125848027309bc6bba3d30c33b45c9b0055b2ca62ab15"
+            ],
+            "text": "마침내 그는 참지 못하고 쏘아붙였습니다. “당신과 그 바우토가 나를 농락했기 때문이오. 바우토는 어린아이를 앞세워 제국을 제 것으로 만들려고 했고 이민족들까지 나에게 들이밀었소. 마치 내게는 끌어올 병력이 없기라도 한 듯이 말이오. 수천 명이나 되는 이민족 병사들이 내 밑에서 복무하고 내게서 양식을 받고 있소. 당신이 왔을 때 내가 발목을 잡히지 않았다면 누가 나를 가로막고 내 무력을 당해 냈겠소?”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b5686f76d370e69a2824194c07a16da3ee4271769581065e6e58e6da183512e5"
+        ],
+        "text": "마침내 그는 참지 못하고 쏘아붙였습니다. “당신과 그 바우토가 나를 농락했기 때문이오. 바우토는 어린아이를 앞세워 제국을 제 것으로 만들려고 했고 이민족들까지 나에게 들이밀었소. 마치 내게는 끌어올 병력이 없기라도 한 듯이 말이오. 수천 명이나 되는 이민족 병사들이 내 밑에서 복무하고 내게서 양식을 받고 있소. 당신이 왔을 때 내가 발목을 잡히지 않았다면 누가 나를 가로막고 내 무력을 당해 냈겠소?”",
+        "translation_revision_id": "sha256:33b0bde042ef254914990571da9ebe243c1ac2502f9d21cde96c308edde21814",
+        "work_passage_id": "AmbEp24.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp24.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:92e5d780e6a068dd9dfdecc221c9ef520331046016ced99054c0b4b06996b3c2",
+        "part_links": [
+          [
+            "sha256:d892ebd3701345a5033de85673751764ec9cc41e9834b3d3c205bf116bd2e36d"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:742c94efc80156828836ebd620ab730000431b67e26c3a112a174ae22cd9b127"
+        ],
+        "translation_revision_ids": [
+          "sha256:1a765f0c36973032d0264e3887cb240f98fb8a9d1284bb3388cf21d7cbd8c8f2"
+        ],
+        "work_passage_id": "AmbEp24.5"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:52ba6489c242a1cfa2f87b46b416f797990e853218f779652331dc9aba0655f7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:92e5d780e6a068dd9dfdecc221c9ef520331046016ced99054c0b4b06996b3c2",
+            "source_revision_id": "sha256:742c94efc80156828836ebd620ab730000431b67e26c3a112a174ae22cd9b127",
+            "translation_revision_id": "sha256:1a765f0c36973032d0264e3887cb240f98fb8a9d1284bb3388cf21d7cbd8c8f2"
+          },
+          "work_passage_id": "AmbEp24.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:babde85da6e6263bbf93bc2c5e6646e22734f679ffe80e372e2b5fc0bd1777d2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:92e5d780e6a068dd9dfdecc221c9ef520331046016ced99054c0b4b06996b3c2",
+            "source_revision_id": "sha256:742c94efc80156828836ebd620ab730000431b67e26c3a112a174ae22cd9b127",
+            "translation_revision_id": "sha256:1a765f0c36973032d0264e3887cb240f98fb8a9d1284bb3388cf21d7cbd8c8f2"
+          },
+          "work_passage_id": "AmbEp24.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:52ba6489c242a1cfa2f87b46b416f797990e853218f779652331dc9aba0655f7",
+          "sha256:babde85da6e6263bbf93bc2c5e6646e22734f679ffe80e372e2b5fc0bd1777d2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Esai. I, 17)",
+            "(Ps. LXVII, 6)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "page_key": "543",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1079-1080열",
+            "segment_id": "sha256:d892ebd3701345a5033de85673751764ec9cc41e9834b3d3c205bf116bd2e36d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "text": "Ad haec ego leniter: Non opus est, inquam, ut commovearis, cum causa nulla sit commotionis: sed patienter audias, quae referantur istis. Propterea et ego veni, quia prima legatione, dum mihi credis, per me deceptum te esse asserebas. Gloriosum mihi est et hoc pro salute pupilli imperatoris. Quos enim episcopi magis, quam pupillos debemus tueri? Scriptum est enim: Judicate pupillo, et justificate viduam, et eripite injuriam accipientem; et alibi: Judices viduarum, et patres orphanorum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:742c94efc80156828836ebd620ab730000431b67e26c3a112a174ae22cd9b127",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Ad haec ego leniter: Non opus est, inquam, ut commovearis, cum causa nulla sit commotionis: sed patienter audias, quae referantur istis. Propterea et ego veni, quia prima legatione, dum mihi credis, per me deceptum te esse asserebas. Gloriosum mihi est et hoc pro salute pupilli imperatoris. Quos enim episcopi magis, quam pupillos debemus tueri? Scriptum est enim: Judicate pupillo, et justificate viduam, et eripite injuriam accipientem; et alibi: Judices viduarum, et patres orphanorum.",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "f3938ec51d89c79f23612dc824db5ce2290c60abb3468319e0a3ac6a25cfa701",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 5",
+        "work_passage_id": "AmbEp24.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "사 1:17 및 시 68:5 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:d892ebd3701345a5033de85673751764ec9cc41e9834b3d3c205bf116bd2e36d"
+            ],
+            "text": "저는 이 말에 부드럽게 대답했습니다. “화내실 까닭이 없으니 노여움을 푸시고 이 말씀에 제가 드릴 답을 참을성 있게 들어 주십시오. 첫 사행 때 저를 믿었다가 저한테 속았다고 하셨지요. 저도 그래서 왔습니다. 아버지를 잃은 어린 황제의 안전을 위한 일이라면 그런 말마저 제게는 영광입니다. 우리 감독들이 고아보다 앞서 누구를 보호해야 하겠습니까? 성경에 ‘고아의 송사를 심리하고 과부의 권리를 찾아 주며 억울한 일을 당하는 이를 구해 주어라’라고 적혀 있습니다. 다른 곳에서는 ‘과부들의 재판관이며 고아들의 아버지들’이라고도 했습니다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:742c94efc80156828836ebd620ab730000431b67e26c3a112a174ae22cd9b127"
+        ],
+        "text": "저는 이 말에 부드럽게 대답했습니다. “화내실 까닭이 없으니 노여움을 푸시고 이 말씀에 제가 드릴 답을 참을성 있게 들어 주십시오. 첫 사행 때 저를 믿었다가 저한테 속았다고 하셨지요. 저도 그래서 왔습니다. 아버지를 잃은 어린 황제의 안전을 위한 일이라면 그런 말마저 제게는 영광입니다. 우리 감독들이 고아보다 앞서 누구를 보호해야 하겠습니까? 성경에 ‘고아의 송사를 심리하고 과부의 권리를 찾아 주며 억울한 일을 당하는 이를 구해 주어라’라고 적혀 있습니다. 다른 곳에서는 ‘과부들의 재판관이며 고아들의 아버지들’이라고도 했습니다.”",
+        "translation_revision_id": "sha256:1a765f0c36973032d0264e3887cb240f98fb8a9d1284bb3388cf21d7cbd8c8f2",
+        "work_passage_id": "AmbEp24.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp24.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:7869080c84b67b4eb6960741c0d746431f204bc6a67267ffb4111d374b131acf",
+        "part_links": [
+          [
+            "sha256:7b62e7fccba747971c6e9ebd5744da0513c91c2c017455ea6e1168fbc2364098",
+            "sha256:d62f58ffbc7f618c149717988c165060c912e19008655b0174c63a4d72e5998a"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b0779a3f7309383fb0c936b7fbfbdd05d91de6752379ae5773cdd93d742bd4f9"
+        ],
+        "translation_revision_ids": [
+          "sha256:dba62c5cbb03203ef070e51881bd5d3d30cdf45ad0d893bf820a8101fa2b7458"
+        ],
+        "work_passage_id": "AmbEp24.6"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:889a5910b569d6e0c98bfba8dc5dabfb09186876f1880e21728fcda04622fd0a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:7869080c84b67b4eb6960741c0d746431f204bc6a67267ffb4111d374b131acf",
+            "source_revision_id": "sha256:b0779a3f7309383fb0c936b7fbfbdd05d91de6752379ae5773cdd93d742bd4f9",
+            "translation_revision_id": "sha256:dba62c5cbb03203ef070e51881bd5d3d30cdf45ad0d893bf820a8101fa2b7458"
+          },
+          "work_passage_id": "AmbEp24.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:192fc46a7a22d9c16e8d95231b6b34e37900d9d229a9bcce2a823f188a5f4e4a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:7869080c84b67b4eb6960741c0d746431f204bc6a67267ffb4111d374b131acf",
+            "source_revision_id": "sha256:b0779a3f7309383fb0c936b7fbfbdd05d91de6752379ae5773cdd93d742bd4f9",
+            "translation_revision_id": "sha256:dba62c5cbb03203ef070e51881bd5d3d30cdf45ad0d893bf820a8101fa2b7458"
+          },
+          "work_passage_id": "AmbEp24.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:889a5910b569d6e0c98bfba8dc5dabfb09186876f1880e21728fcda04622fd0a",
+          "sha256:192fc46a7a22d9c16e8d95231b6b34e37900d9d229a9bcce2a823f188a5f4e4a"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "page_key": "543",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1079-1080열",
+            "segment_id": "sha256:7b62e7fccba747971c6e9ebd5744da0513c91c2c017455ea6e1168fbc2364098",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n543/mode/1up",
+            "text": "Tamen non exprobrabo beneficium meum Valentiniano. Ut verum eloquar, ubi ego tuis legionibus obstiti, queminus influeres in Italiam? Quibus rupibus? qua acie? quibus numeris? An vero corpore meo clausi tibi Alpes? Utinam hoc meum esset! objectionem non timerem, non vererer",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "page_key": "544",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1081-1082열",
+            "segment_id": "sha256:d62f58ffbc7f618c149717988c165060c912e19008655b0174c63a4d72e5998a",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "text": "criminationes tuas. Quibus promissis lusi te, ut paci acquiesceres? Nonne intra Gallias juxta urbem Moguntiacum comes Victor occurrit mihi, quem direxisti, ut pacem rogaret? In quo ergo te fefellit Valentinianus, qui prius pacem a te rogatus est, quam postularet? In quo te fefellit Bauto, qui devotionem imperatori exhibuit suo? An quia principem suum non prodidit?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b0779a3f7309383fb0c936b7fbfbdd05d91de6752379ae5773cdd93d742bd4f9",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Tamen non exprobrabo beneficium meum Valentiniano. Ut verum eloquar, ubi ego tuis legionibus obstiti, queminus influeres in Italiam? Quibus rupibus? qua acie? quibus numeris? An vero corpore meo clausi tibi Alpes? Utinam hoc meum esset! objectionem non timerem, non vererer criminationes tuas. Quibus promissis lusi te, ut paci acquiesceres? Nonne intra Gallias juxta urbem Moguntiacum comes Victor occurrit mihi, quem direxisti, ut pacem rogaret? In quo ergo te fefellit Valentinianus, qui prius pacem a te rogatus est, quam postularet? In quo te fefellit Bauto, qui devotionem imperatori exhibuit suo? An quia principem suum non prodidit?",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "d745ad1e58f18a4fea31d91a70e152ac37bc522dc0a4869cdfdd8311706fe9f7",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 6",
+        "work_passage_id": "AmbEp24.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "모군티아쿰은 오늘날 독일의 마인츠다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:7b62e7fccba747971c6e9ebd5744da0513c91c2c017455ea6e1168fbc2364098",
+              "sha256:d62f58ffbc7f618c149717988c165060c912e19008655b0174c63a4d72e5998a"
+            ],
+            "text": "“그렇다고 제가 발렌티니아누스에게 생색을 내지는 않겠습니다. 솔직히 말씀드려 제가 어디에서 폐하의 군단을 막아 이탈리아로 밀려들지 못하게 했습니까? 어느 바위산에서 무슨 전열을 갖추고 얼마의 병력으로 막았습니까? 혹시 제가 몸으로 알프스를 가로막았습니까? 제가 그럴 수 있었다면 얼마나 좋았겠습니까! 그랬더라면 항의도 두렵지 않고 폐하의 비난도 무섭지 않았을 것입니다. 제가 무슨 약속으로 폐하를 속여 평화에 동의하게 했습니까? 폐하께서 평화를 청하라고 보내신 빅토르 백작이 갈리아의 모군티아쿰성 근처에서 저를 만나지 않았습니까? 발렌티니아누스는 평화를 요청하기도 전에 폐하에게서 먼저 요청을 받았는데 무슨 일로 폐하를 속였다는 말씀입니까? 자기 황제에게 충성을 다한 바우토가 무슨 일로 폐하를 속였습니까? 자기 군주를 배반하지 않아서입니까?”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b0779a3f7309383fb0c936b7fbfbdd05d91de6752379ae5773cdd93d742bd4f9"
+        ],
+        "text": "“그렇다고 제가 발렌티니아누스에게 생색을 내지는 않겠습니다. 솔직히 말씀드려 제가 어디에서 폐하의 군단을 막아 이탈리아로 밀려들지 못하게 했습니까? 어느 바위산에서 무슨 전열을 갖추고 얼마의 병력으로 막았습니까? 혹시 제가 몸으로 알프스를 가로막았습니까? 제가 그럴 수 있었다면 얼마나 좋았겠습니까! 그랬더라면 항의도 두렵지 않고 폐하의 비난도 무섭지 않았을 것입니다. 제가 무슨 약속으로 폐하를 속여 평화에 동의하게 했습니까? 폐하께서 평화를 청하라고 보내신 빅토르 백작이 갈리아의 모군티아쿰성 근처에서 저를 만나지 않았습니까? 발렌티니아누스는 평화를 요청하기도 전에 폐하에게서 먼저 요청을 받았는데 무슨 일로 폐하를 속였다는 말씀입니까? 자기 황제에게 충성을 다한 바우토가 무슨 일로 폐하를 속였습니까? 자기 군주를 배반하지 않아서입니까?”",
+        "translation_revision_id": "sha256:dba62c5cbb03203ef070e51881bd5d3d30cdf45ad0d893bf820a8101fa2b7458",
+        "work_passage_id": "AmbEp24.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp24.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:46035739f72c7f2d4e75bce3418d45053a65b4365be701440d0f436bca1d5081",
+        "part_links": [
+          [
+            "sha256:85a9ba707f762dd676bbf88f2c134f5b1e4d6bce5f4998493ce1980e7fb0c035"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:65a73ccecff8a88c93f10577c2ae721809f0c545798e6eaf5e999d69c85ce193"
+        ],
+        "translation_revision_ids": [
+          "sha256:e06d16c8272ec4c2c8aaacba6ffbc8fcbc91159d2f2adbb4fdd67c08d2a00b8a"
+        ],
+        "work_passage_id": "AmbEp24.7"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f5f66768d2d026b1197cc602fee48c9b002b6f7c2838fd566a099da7431be516",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:46035739f72c7f2d4e75bce3418d45053a65b4365be701440d0f436bca1d5081",
+            "source_revision_id": "sha256:65a73ccecff8a88c93f10577c2ae721809f0c545798e6eaf5e999d69c85ce193",
+            "translation_revision_id": "sha256:e06d16c8272ec4c2c8aaacba6ffbc8fcbc91159d2f2adbb4fdd67c08d2a00b8a"
+          },
+          "work_passage_id": "AmbEp24.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:bca7aac795501f066ee95b7fad5941ee5218d6d69fee3e617d4609c9fb72d909",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:46035739f72c7f2d4e75bce3418d45053a65b4365be701440d0f436bca1d5081",
+            "source_revision_id": "sha256:65a73ccecff8a88c93f10577c2ae721809f0c545798e6eaf5e999d69c85ce193",
+            "translation_revision_id": "sha256:e06d16c8272ec4c2c8aaacba6ffbc8fcbc91159d2f2adbb4fdd67c08d2a00b8a"
+          },
+          "work_passage_id": "AmbEp24.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:f5f66768d2d026b1197cc602fee48c9b002b6f7c2838fd566a099da7431be516",
+          "sha256:bca7aac795501f066ee95b7fad5941ee5218d6d69fee3e617d4609c9fb72d909"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "page_key": "544",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1081-1082열",
+            "segment_id": "sha256:85a9ba707f762dd676bbf88f2c134f5b1e4d6bce5f4998493ce1980e7fb0c035",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "text": "In quo ego te circumscripsi? Qui ubi primum veni, cum diceres quod Valentinianus ad te quasi filius ad patrem venire deberet; responderim non esse aequum, ut aspero hiemis tempore puer cum matre vidua penetraret Alpes: sine matre autem tanto itineri dubiis rebus committeretur? De pace nobis legationem commissam, non de adventu ejus promissionem: spondere nos id non potuisse certum est, quod mandatum non erat: me certe nihil spopondisse, adeo ut diceres: Exspectemus quid Victor responsi referat. Illum autem liquet, me retento, pervenisse Mediolanum; negatumque ei, quod postulabat. De pace tantum conspirare studia, non de adventu imperatoris, quem moveri non oporteret. Praesens eram, ubi Victor rediit. Quomodo ergo revocavi Valentinianum? Legati iterum missi ad Gallias, qui ejus adventum negarent, apud Valentiam Gallorum me repererunt: milites utriusque partis, qui custodirent juga montium, offendi revertens. Quos ego tuos revocavi exercitus? quas de Italia reflexi aquilas? quos immisit barbaros Bauto comes?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:65a73ccecff8a88c93f10577c2ae721809f0c545798e6eaf5e999d69c85ce193",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "In quo ego te circumscripsi? Qui ubi primum veni, cum diceres quod Valentinianus ad te quasi filius ad patrem venire deberet; responderim non esse aequum, ut aspero hiemis tempore puer cum matre vidua penetraret Alpes: sine matre autem tanto itineri dubiis rebus committeretur? De pace nobis legationem commissam, non de adventu ejus promissionem: spondere nos id non potuisse certum est, quod mandatum non erat: me certe nihil spopondisse, adeo ut diceres: Exspectemus quid Victor responsi referat. Illum autem liquet, me retento, pervenisse Mediolanum; negatumque ei, quod postulabat. De pace tantum conspirare studia, non de adventu imperatoris, quem moveri non oporteret. Praesens eram, ubi Victor rediit. Quomodo ergo revocavi Valentinianum? Legati iterum missi ad Gallias, qui ejus adventum negarent, apud Valentiam Gallorum me repererunt: milites utriusque partis, qui custodirent juga montium, offendi revertens. Quos ego tuos revocavi exercitus? quas de Italia reflexi aquilas? quos immisit barbaros Bauto comes?",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5e56ded97e2938604dafffa17ba02a0eadb81fa48894967cda32fb3166b11118",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 7",
+        "work_passage_id": "AmbEp24.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:85a9ba707f762dd676bbf88f2c134f5b1e4d6bce5f4998493ce1980e7fb0c035"
+            ],
+            "text": "“저는 무슨 일로 폐하를 속였습니까? 제가 처음 왔을 때 폐하께서는 아들이 아버지에게 오듯이 발렌티니아누스가 폐하께 와야 한다고 하셨습니다. 제가 뭐라고 대답했습니까? 한겨울 추위에 어린아이가 홀어머니와 함께 알프스를 뚫고 오는 것은 무리이고 정세도 불안한데 어머니 없이 그 먼 길을 어떻게 떠나보내겠느냐고 했습니다. 우리가 위임받은 사명은 평화에 관한 교섭이지 그분이 오시겠다는 약속이 아니었습니다. 위임받지 않은 일을 보증할 수 없었음은 분명합니다. 저는 확실히 아무 약속도 하지 않았습니다. 그러니 폐하께서도 ‘빅토르가 무슨 답을 가져오는지 기다려 봅시다’라고 하셨지요. 제가 붙들려 있는 동안 빅토르가 밀라노에 가서 요구를 거절당한 사실은 명백합니다. 양측의 뜻은 평화에 관해서만 일치했습니다. 자리를 뜨셔서는 안 될 황제의 방문에 대해서는 뜻이 달랐습니다. 빅토르가 돌아왔을 때 저는 그 자리에 있었습니다. 그러니 제가 어떻게 발렌티니아누스를 도로 불러들였겠습니까? 그분이 오지 않으신다는 답을 가지고 다시 갈리아로 파견된 사절들은 갈리아의 발렌티아에서 저를 만났습니다. 돌아오는 길에 저는 양측 병사들이 산마루를 지키는 광경을 보았습니다. 제가 폐하의 어느 군대를 돌려보냈습니까? 이탈리아에서 어느 군단의 독수리 깃발을 돌려세웠습니까? 바우토 백작이 어느 이민족을 들여보냈습니까?”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:65a73ccecff8a88c93f10577c2ae721809f0c545798e6eaf5e999d69c85ce193"
+        ],
+        "text": "“저는 무슨 일로 폐하를 속였습니까? 제가 처음 왔을 때 폐하께서는 아들이 아버지에게 오듯이 발렌티니아누스가 폐하께 와야 한다고 하셨습니다. 제가 뭐라고 대답했습니까? 한겨울 추위에 어린아이가 홀어머니와 함께 알프스를 뚫고 오는 것은 무리이고 정세도 불안한데 어머니 없이 그 먼 길을 어떻게 떠나보내겠느냐고 했습니다. 우리가 위임받은 사명은 평화에 관한 교섭이지 그분이 오시겠다는 약속이 아니었습니다. 위임받지 않은 일을 보증할 수 없었음은 분명합니다. 저는 확실히 아무 약속도 하지 않았습니다. 그러니 폐하께서도 ‘빅토르가 무슨 답을 가져오는지 기다려 봅시다’라고 하셨지요. 제가 붙들려 있는 동안 빅토르가 밀라노에 가서 요구를 거절당한 사실은 명백합니다. 양측의 뜻은 평화에 관해서만 일치했습니다. 자리를 뜨셔서는 안 될 황제의 방문에 대해서는 뜻이 달랐습니다. 빅토르가 돌아왔을 때 저는 그 자리에 있었습니다. 그러니 제가 어떻게 발렌티니아누스를 도로 불러들였겠습니까? 그분이 오지 않으신다는 답을 가지고 다시 갈리아로 파견된 사절들은 갈리아의 발렌티아에서 저를 만났습니다. 돌아오는 길에 저는 양측 병사들이 산마루를 지키는 광경을 보았습니다. 제가 폐하의 어느 군대를 돌려보냈습니까? 이탈리아에서 어느 군단의 독수리 깃발을 돌려세웠습니까? 바우토 백작이 어느 이민족을 들여보냈습니까?”",
+        "translation_revision_id": "sha256:e06d16c8272ec4c2c8aaacba6ffbc8fcbc91159d2f2adbb4fdd67c08d2a00b8a",
+        "work_passage_id": "AmbEp24.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp24.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:7c739827e6ec30609536b938bc9ca76e2e5bbd421639a2c55fde22a0a7bed0f0",
+        "part_links": [
+          [
+            "sha256:f5bb48af91e8af411ef5119fb63b8b555d0a8693193ab610f63af95c0b25e197"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:d603fd993bb4850c4445d25dde12454ab945b10d81b081048541f2d4045901b0"
+        ],
+        "translation_revision_ids": [
+          "sha256:b4df15c67918487387b8e1c476884c9017ae932002e272c15c3ad9a49140b999"
+        ],
+        "work_passage_id": "AmbEp24.8"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:59b15faace057321bf09a254060e0ef23d194c9c5e030ec0e194b7a422f66e98",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:7c739827e6ec30609536b938bc9ca76e2e5bbd421639a2c55fde22a0a7bed0f0",
+            "source_revision_id": "sha256:d603fd993bb4850c4445d25dde12454ab945b10d81b081048541f2d4045901b0",
+            "translation_revision_id": "sha256:b4df15c67918487387b8e1c476884c9017ae932002e272c15c3ad9a49140b999"
+          },
+          "work_passage_id": "AmbEp24.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e333533d9fbb06033d252d7ed126d2aebe600844df609f285c7e92e408aa284c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:7c739827e6ec30609536b938bc9ca76e2e5bbd421639a2c55fde22a0a7bed0f0",
+            "source_revision_id": "sha256:d603fd993bb4850c4445d25dde12454ab945b10d81b081048541f2d4045901b0",
+            "translation_revision_id": "sha256:b4df15c67918487387b8e1c476884c9017ae932002e272c15c3ad9a49140b999"
+          },
+          "work_passage_id": "AmbEp24.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:59b15faace057321bf09a254060e0ef23d194c9c5e030ec0e194b7a422f66e98",
+          "sha256:e333533d9fbb06033d252d7ed126d2aebe600844df609f285c7e92e408aa284c"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "page_key": "544",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1081-1082열",
+            "segment_id": "sha256:f5bb48af91e8af411ef5119fb63b8b555d0a8693193ab610f63af95c0b25e197",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "text": "Et quid mirum si hoc Bauto fecisset, Transrhenanus genere; cum tu miniteris imperio Romano barbarorum auxilia, et turmas translimitanas, quibus commeatus provincialium tributa solvebant? Vide autem quid intersit inter tuas minitationes, et Valentiniani augusti pueri mansuetudinem. Tu flagitabas quod barbarorum stipatus agminibus Italiae te infunderes: Valentinianus Hunnos atque Alanos appropinquantes Galliae per Alemanniae terras reflexit. Quid habet invidiae, si Bauto barbaros cum barbaris fecit decernere? Quoniam dum tu militem Romanum occupas, dum is adversum se utrinque praetendit, in medio Romani imperii sinu Juthungi populabantur Rhetias; et ideo adversus Juthungum Hunnus accitus est. Idem tamen quia de finitimo proterebat Alemanniam, et jam de vicinia mali urgebat Gallias; coactus est triumphos suos deserere, ne tu timeres. Confer utriusque factum. Tu fecisti incursari Rhetias, Valentinianus suo tibi auro pacem redemit.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:d603fd993bb4850c4445d25dde12454ab945b10d81b081048541f2d4045901b0",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Et quid mirum si hoc Bauto fecisset, Transrhenanus genere; cum tu miniteris imperio Romano barbarorum auxilia, et turmas translimitanas, quibus commeatus provincialium tributa solvebant? Vide autem quid intersit inter tuas minitationes, et Valentiniani augusti pueri mansuetudinem. Tu flagitabas quod barbarorum stipatus agminibus Italiae te infunderes: Valentinianus Hunnos atque Alanos appropinquantes Galliae per Alemanniae terras reflexit. Quid habet invidiae, si Bauto barbaros cum barbaris fecit decernere? Quoniam dum tu militem Romanum occupas, dum is adversum se utrinque praetendit, in medio Romani imperii sinu Juthungi populabantur Rhetias; et ideo adversus Juthungum Hunnus accitus est. Idem tamen quia de finitimo proterebat Alemanniam, et jam de vicinia mali urgebat Gallias; coactus est triumphos suos deserere, ne tu timeres. Confer utriusque factum. Tu fecisti incursari Rhetias, Valentinianus suo tibi auro pacem redemit.",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "f70a4fee2e986bed6f31ad60a040aad7ca29e45188c818449b199936c8812720",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 8",
+        "work_passage_id": "AmbEp24.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:f5bb48af91e8af411ef5119fb63b8b555d0a8693193ab610f63af95c0b25e197"
+            ],
+            "text": "“바우토가 정말 그렇게 했다 하더라도 라인강 건너 출신이니 무슨 놀랄 일이겠습니까? 폐하께서는 이민족 지원군과 국경 너머의 기병대를 끌어오겠다고 로마 제국을 위협하고 계십니다. 그들의 보급품은 속주민들이 낸 세금으로 댔습니다. 폐하의 위협과 어린 발렌티니아누스 아우구스투스의 온유함이 얼마나 다른지 보십시오. 폐하께서는 이민족 부대에 에워싸여 이탈리아로 밀고 들어가겠다고 큰소리치셨습니다. 발렌티니아누스는 알레만니족의 땅을 지나 갈리아로 다가오던 훈족과 알란족을 돌려보냈습니다. 바우토가 이민족을 시켜 다른 이민족과 싸우게 했다면 무엇이 그리 못마땅하십니까? 폐하께서 로마의 병력을 붙들어 놓아 로마 군대가 양쪽으로 나뉘어 서로 대치하는 사이 유퉁기족이 로마 제국 한복판에서 라이티아 지방을 약탈하고 있었습니다. 그래서 유퉁기족에 맞서도록 훈족을 불러들였습니다. 그런데 훈족이 국경 너머에서 알레만니족의 땅을 짓밟고 이제는 갈리아 코앞까지 위험이 닥치자 폐하께서 두려워하지 않으시도록 훈족에게 승리를 포기하고 물러나게 했습니다. 두 분의 행동을 비교해 보십시오. 폐하께서는 라이티아가 침략을 당하게 하셨고 발렌티니아누스는 자기 금을 내어 폐하를 위한 평화를 사셨습니다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:d603fd993bb4850c4445d25dde12454ab945b10d81b081048541f2d4045901b0"
+        ],
+        "text": "“바우토가 정말 그렇게 했다 하더라도 라인강 건너 출신이니 무슨 놀랄 일이겠습니까? 폐하께서는 이민족 지원군과 국경 너머의 기병대를 끌어오겠다고 로마 제국을 위협하고 계십니다. 그들의 보급품은 속주민들이 낸 세금으로 댔습니다. 폐하의 위협과 어린 발렌티니아누스 아우구스투스의 온유함이 얼마나 다른지 보십시오. 폐하께서는 이민족 부대에 에워싸여 이탈리아로 밀고 들어가겠다고 큰소리치셨습니다. 발렌티니아누스는 알레만니족의 땅을 지나 갈리아로 다가오던 훈족과 알란족을 돌려보냈습니다. 바우토가 이민족을 시켜 다른 이민족과 싸우게 했다면 무엇이 그리 못마땅하십니까? 폐하께서 로마의 병력을 붙들어 놓아 로마 군대가 양쪽으로 나뉘어 서로 대치하는 사이 유퉁기족이 로마 제국 한복판에서 라이티아 지방을 약탈하고 있었습니다. 그래서 유퉁기족에 맞서도록 훈족을 불러들였습니다. 그런데 훈족이 국경 너머에서 알레만니족의 땅을 짓밟고 이제는 갈리아 코앞까지 위험이 닥치자 폐하께서 두려워하지 않으시도록 훈족에게 승리를 포기하고 물러나게 했습니다. 두 분의 행동을 비교해 보십시오. 폐하께서는 라이티아가 침략을 당하게 하셨고 발렌티니아누스는 자기 금을 내어 폐하를 위한 평화를 사셨습니다.”",
+        "translation_revision_id": "sha256:b4df15c67918487387b8e1c476884c9017ae932002e272c15c3ad9a49140b999",
+        "work_passage_id": "AmbEp24.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp24.8"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:b76721e6d5a8379e94292e4c0e6ca6210fa8ceca05d0a592c3c6c0dc8ef2d27b",
+        "part_links": [
+          [
+            "sha256:b4a13f1808d9e90ee48f195aa041ab7d3c7645101908aa327b8f364914072537"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:1cbfe16c4b8b584d050fa1bef014ac6a058220acb17e2181fde3a1ea77c6217a"
+        ],
+        "translation_revision_ids": [
+          "sha256:443b66a66baeb43569e8e939a326df8749c2742ec7acd5eec2e709d570940385"
+        ],
+        "work_passage_id": "AmbEp24.9"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 9, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-9",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-9",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c8d2dc4e04cac3c2740cffc8cd1b93d77cf78b4afeef344ce53c60a8eed4ee07",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:b76721e6d5a8379e94292e4c0e6ca6210fa8ceca05d0a592c3c6c0dc8ef2d27b",
+            "source_revision_id": "sha256:1cbfe16c4b8b584d050fa1bef014ac6a058220acb17e2181fde3a1ea77c6217a",
+            "translation_revision_id": "sha256:443b66a66baeb43569e8e939a326df8749c2742ec7acd5eec2e709d570940385"
+          },
+          "work_passage_id": "AmbEp24.9"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e46ab70e095894e661046b5b291ac8d880b0d8ae8dd9a42336c4d74b6408d3af",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:b76721e6d5a8379e94292e4c0e6ca6210fa8ceca05d0a592c3c6c0dc8ef2d27b",
+            "source_revision_id": "sha256:1cbfe16c4b8b584d050fa1bef014ac6a058220acb17e2181fde3a1ea77c6217a",
+            "translation_revision_id": "sha256:443b66a66baeb43569e8e939a326df8749c2742ec7acd5eec2e709d570940385"
+          },
+          "work_passage_id": "AmbEp24.9"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:c8d2dc4e04cac3c2740cffc8cd1b93d77cf78b4afeef344ce53c60a8eed4ee07",
+          "sha256:e46ab70e095894e661046b5b291ac8d880b0d8ae8dd9a42336c4d74b6408d3af"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-9",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 9
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "page_key": "544",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1081-1082열",
+            "segment_id": "sha256:b4a13f1808d9e90ee48f195aa041ab7d3c7645101908aa327b8f364914072537",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "text": "Aspice illum quoque, qui tibi ad dexteram assistit, quem Valentinianus, cum posset suum dolorem ulcisci, honoratum ad te redire fecit. Tenebat eum in suis terris, atque in ipso nuntio necis fraternae frenavit impetus: nec tibi vicem etsi non parilis dignitatis, ejusdem tamen necessitudinis retulit. Confer ergo, te judice, utriusque factum. Ille tibi fratrem tuum viventem remisit, tu illi vel mortuum redde. Quid illi reliquias germani abnegas, qui tibi adversum se auxilia non negavit?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:1cbfe16c4b8b584d050fa1bef014ac6a058220acb17e2181fde3a1ea77c6217a",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Aspice illum quoque, qui tibi ad dexteram assistit, quem Valentinianus, cum posset suum dolorem ulcisci, honoratum ad te redire fecit. Tenebat eum in suis terris, atque in ipso nuntio necis fraternae frenavit impetus: nec tibi vicem etsi non parilis dignitatis, ejusdem tamen necessitudinis retulit. Confer ergo, te judice, utriusque factum. Ille tibi fratrem tuum viventem remisit, tu illi vel mortuum redde. Quid illi reliquias germani abnegas, qui tibi adversum se auxilia non negavit?",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "14fda378a9b0d1d35640270eed0be41d4ea7f708b6c166ff25d54553bb869f89",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 9",
+        "work_passage_id": "AmbEp24.9"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "발렌티니아누스가 잃은 형은 그라티아누스 황제다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b4a13f1808d9e90ee48f195aa041ab7d3c7645101908aa327b8f364914072537"
+            ],
+            "text": "“폐하 오른쪽에 서 있는 분도 보십시오. 발렌티니아누스는 자신의 아픔을 되갚아 줄 수도 있었으나 그분을 예우하여 폐하께 돌려보냈습니다. 자기 영토 안에 그분을 붙잡아 두고 있었지만 형이 살해되었다는 소식을 들은 바로 그 순간에도 격한 마음을 억눌렀습니다. 지위야 같지 않아도 똑같이 형제지간인데 폐하께 똑같이 갚지 않았습니다. 그러니 두 분의 행동을 비교해 직접 판단해 보십시오. 그분은 폐하의 형제를 산 채로 돌려보내셨으니 폐하께서도 적어도 그분의 형을 죽은 몸으로라도 돌려주십시오. 그분은 자신에게 맞설 지원군마저 폐하께 거절하지 않으셨는데 왜 그분께 친형의 유해를 내주지 않으십니까?”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:1cbfe16c4b8b584d050fa1bef014ac6a058220acb17e2181fde3a1ea77c6217a"
+        ],
+        "text": "“폐하 오른쪽에 서 있는 분도 보십시오. 발렌티니아누스는 자신의 아픔을 되갚아 줄 수도 있었으나 그분을 예우하여 폐하께 돌려보냈습니다. 자기 영토 안에 그분을 붙잡아 두고 있었지만 형이 살해되었다는 소식을 들은 바로 그 순간에도 격한 마음을 억눌렀습니다. 지위야 같지 않아도 똑같이 형제지간인데 폐하께 똑같이 갚지 않았습니다. 그러니 두 분의 행동을 비교해 직접 판단해 보십시오. 그분은 폐하의 형제를 산 채로 돌려보내셨으니 폐하께서도 적어도 그분의 형을 죽은 몸으로라도 돌려주십시오. 그분은 자신에게 맞설 지원군마저 폐하께 거절하지 않으셨는데 왜 그분께 친형의 유해를 내주지 않으십니까?”",
+        "translation_revision_id": "sha256:443b66a66baeb43569e8e939a326df8749c2742ec7acd5eec2e709d570940385",
+        "work_passage_id": "AmbEp24.9"
+      },
+      "work_location": "9",
+      "work_passage_id": "AmbEp24.9"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:33bb32cd406f4b9a03d151bd1aa9ff5277e23e9d8a104226277e357d03ca0f39",
+        "part_links": [
+          [
+            "sha256:be447a33d76dd7a1315577af4135e666a63b67f02a126e80446684cf86c73228"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:6d01f748be4fd231e34b39148016d8ca0c20171bc933b84216d24004e7c3f677"
+        ],
+        "translation_revision_ids": [
+          "sha256:576da6495d49f3dd27e88e52404273048840be68f38c91312c94ad94aaf34f2c"
+        ],
+        "work_passage_id": "AmbEp24.10"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 10, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-10",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-10",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7088a9099ca2e470e2ec63ed7d57d9a53e74918d224a063de53c60579f74e1f6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:33bb32cd406f4b9a03d151bd1aa9ff5277e23e9d8a104226277e357d03ca0f39",
+            "source_revision_id": "sha256:6d01f748be4fd231e34b39148016d8ca0c20171bc933b84216d24004e7c3f677",
+            "translation_revision_id": "sha256:576da6495d49f3dd27e88e52404273048840be68f38c91312c94ad94aaf34f2c"
+          },
+          "work_passage_id": "AmbEp24.10"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e31fd72e053e3c38bd8c08eb7515c6f114c718af3e76196b433e74aba8e0af6f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:33bb32cd406f4b9a03d151bd1aa9ff5277e23e9d8a104226277e357d03ca0f39",
+            "source_revision_id": "sha256:6d01f748be4fd231e34b39148016d8ca0c20171bc933b84216d24004e7c3f677",
+            "translation_revision_id": "sha256:576da6495d49f3dd27e88e52404273048840be68f38c91312c94ad94aaf34f2c"
+          },
+          "work_passage_id": "AmbEp24.10"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:7088a9099ca2e470e2ec63ed7d57d9a53e74918d224a063de53c60579f74e1f6",
+          "sha256:e31fd72e053e3c38bd8c08eb7515c6f114c718af3e76196b433e74aba8e0af6f"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-10",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 10
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "page_key": "544",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1081-1082열",
+            "segment_id": "sha256:be447a33d76dd7a1315577af4135e666a63b67f02a126e80446684cf86c73228",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "text": "Sed vereris ne exuviarum reditu renovetur militibus dolor; hoc enim allegas. Quem viventem deseruerunt, eum defendent peremptum? Quid eum mortuum times, quem occidisti, cum posses servare? Hostem, inquis, meum peremi. Non ille tuus hostis, sed tu illius. Ille jam non sentit defensionem, tu causam considera. Si quis adversum te hodie imperium in his partibus usurpandum putet, quaero utrum te hostem illius dicas, an illum tibi? Nisi fallor, usurpator bellum infert, imperator jus suum tuetur. Ergo quem non debueras occidere, ejus reliquias negas? Habeat Valentinianus imperator vel fratris exuvias pacis tuae obsides. Et quomodo allegabas quod eum non mandaveris occidi, quem prohibes sepeliri? Poterit igitur credi quod ei non invideris vitam, cui etiam sepulturam invides?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:6d01f748be4fd231e34b39148016d8ca0c20171bc933b84216d24004e7c3f677",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Sed vereris ne exuviarum reditu renovetur militibus dolor; hoc enim allegas. Quem viventem deseruerunt, eum defendent peremptum? Quid eum mortuum times, quem occidisti, cum posses servare? Hostem, inquis, meum peremi. Non ille tuus hostis, sed tu illius. Ille jam non sentit defensionem, tu causam considera. Si quis adversum te hodie imperium in his partibus usurpandum putet, quaero utrum te hostem illius dicas, an illum tibi? Nisi fallor, usurpator bellum infert, imperator jus suum tuetur. Ergo quem non debueras occidere, ejus reliquias negas? Habeat Valentinianus imperator vel fratris exuvias pacis tuae obsides. Et quomodo allegabas quod eum non mandaveris occidi, quem prohibes sepeliri? Poterit igitur credi quod ei non invideris vitam, cui etiam sepulturam invides?",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "fe7fb5470991f7c967b0552032b5e3cecadaeb9522657b1370eb758dafc79dca",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 10",
+        "work_passage_id": "AmbEp24.10"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:be447a33d76dd7a1315577af4135e666a63b67f02a126e80446684cf86c73228"
+            ],
+            "text": "“유해가 돌아오면 병사들의 슬픔이 되살아날까 두렵다고 하시지요. 그것이 폐하께서 내세우시는 이유입니다. 살아 있을 때 저버린 분을 죽은 뒤에 지켜 주겠습니까? 살려 주실 수도 있었는데 죽이시고는 왜 죽은 그분이 두려우십니까? ‘내 적을 없앴소’라고 하시는군요. 그분이 폐하의 적이었던 것이 아니라 폐하께서 그분의 적이셨습니다. 이제 그분은 누가 변호해도 느끼실 수 없습니다. 폐하께서 사정을 헤아려 보십시오. 오늘 누군가가 이 일대에서 폐하께 맞서 제위를 빼앗으려 한다면 폐하 자신이 그의 적이라고 하시겠습니까, 그가 폐하의 적이라고 하시겠습니까? 제가 잘못 알고 있지 않다면 전쟁을 일으키는 쪽은 제위를 찬탈하려는 쪽이고 황제는 자기 권리를 지키는 쪽입니다. 죽여서는 안 될 분이었는데 유해까지 거절하십니까? 발렌티니아누스 황제께서 적어도 형의 유해라도 받아 폐하께서 평화를 지키시리라는 보증으로 삼게 하십시오. 장례를 치르지도 못하게 하시면서 어떻게 그분을 죽이라고 명령하지 않으셨다고 주장하셨습니까? 그분에게 장례마저 허락하지 않으시면서 살아 계시기를 바라셨다는 말을 어떻게 믿을 수 있겠습니까?”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:6d01f748be4fd231e34b39148016d8ca0c20171bc933b84216d24004e7c3f677"
+        ],
+        "text": "“유해가 돌아오면 병사들의 슬픔이 되살아날까 두렵다고 하시지요. 그것이 폐하께서 내세우시는 이유입니다. 살아 있을 때 저버린 분을 죽은 뒤에 지켜 주겠습니까? 살려 주실 수도 있었는데 죽이시고는 왜 죽은 그분이 두려우십니까? ‘내 적을 없앴소’라고 하시는군요. 그분이 폐하의 적이었던 것이 아니라 폐하께서 그분의 적이셨습니다. 이제 그분은 누가 변호해도 느끼실 수 없습니다. 폐하께서 사정을 헤아려 보십시오. 오늘 누군가가 이 일대에서 폐하께 맞서 제위를 빼앗으려 한다면 폐하 자신이 그의 적이라고 하시겠습니까, 그가 폐하의 적이라고 하시겠습니까? 제가 잘못 알고 있지 않다면 전쟁을 일으키는 쪽은 제위를 찬탈하려는 쪽이고 황제는 자기 권리를 지키는 쪽입니다. 죽여서는 안 될 분이었는데 유해까지 거절하십니까? 발렌티니아누스 황제께서 적어도 형의 유해라도 받아 폐하께서 평화를 지키시리라는 보증으로 삼게 하십시오. 장례를 치르지도 못하게 하시면서 어떻게 그분을 죽이라고 명령하지 않으셨다고 주장하셨습니까? 그분에게 장례마저 허락하지 않으시면서 살아 계시기를 바라셨다는 말을 어떻게 믿을 수 있겠습니까?”",
+        "translation_revision_id": "sha256:576da6495d49f3dd27e88e52404273048840be68f38c91312c94ad94aaf34f2c",
+        "work_passage_id": "AmbEp24.10"
+      },
+      "work_location": "10",
+      "work_passage_id": "AmbEp24.10"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c01e5be08e490762531b649139d8bda9f45c34c82aa9c92ef2195d2af923e4a5",
+        "part_links": [
+          [
+            "sha256:3cddf1a12d625307655679327368cd5c4bc54e80f832b84a42f61ce9ebd2d199",
+            "sha256:358f1a10e054d0aeebd5db8f51bb4d8d1f31fa9793fa0b81d5df39fcc8bd229b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:2f99783978bb6b6c7c3004509a2607ec450bffaf90278bf1afbe1d555ba733f0"
+        ],
+        "translation_revision_ids": [
+          "sha256:9905ae5fa88888ea1a7378b9ad106b897f165198b64f998ee04b81e4d3aea50b"
+        ],
+        "work_passage_id": "AmbEp24.11"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 11, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-11",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-11",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:50ef2f9baf725e6bc65f65576998609fdc6ce959094fbe217705f9181e73d2fa",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c01e5be08e490762531b649139d8bda9f45c34c82aa9c92ef2195d2af923e4a5",
+            "source_revision_id": "sha256:2f99783978bb6b6c7c3004509a2607ec450bffaf90278bf1afbe1d555ba733f0",
+            "translation_revision_id": "sha256:9905ae5fa88888ea1a7378b9ad106b897f165198b64f998ee04b81e4d3aea50b"
+          },
+          "work_passage_id": "AmbEp24.11"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5d5afd7f285d040ea180b3d7197f8b493631480bfee8bb7ce21c36d0d28118bc",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c01e5be08e490762531b649139d8bda9f45c34c82aa9c92ef2195d2af923e4a5",
+            "source_revision_id": "sha256:2f99783978bb6b6c7c3004509a2607ec450bffaf90278bf1afbe1d555ba733f0",
+            "translation_revision_id": "sha256:9905ae5fa88888ea1a7378b9ad106b897f165198b64f998ee04b81e4d3aea50b"
+          },
+          "work_passage_id": "AmbEp24.11"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:50ef2f9baf725e6bc65f65576998609fdc6ce959094fbe217705f9181e73d2fa",
+          "sha256:5d5afd7f285d040ea180b3d7197f8b493631480bfee8bb7ce21c36d0d28118bc"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-11",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 11
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "page_key": "544",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1081-1082열",
+            "segment_id": "sha256:3cddf1a12d625307655679327368cd5c4bc54e80f832b84a42f61ce9ebd2d199",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n544/mode/1up",
+            "text": "Sed ad me revertar. Audio te queri quod se ad Theodosium imperatorem potius contulerint, qui sunt cum Valentiniano imperatore. Quid igitur futurum sperabas, cum tu refugientes eos ad poenam posceres, captos necares: Theodosius autem muneribus ditaret, donaret honoribus? Quos, inquit, occidi? Respondi ei, Vallionem. At quem virum? qualem bellatorem? Haeccine fuit justa causa exitii, quod imperatori suo fidem servavit? Non ego, inquit, eum jussi occidi. Respondi: Hoc audivimus,",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n545/mode/1up",
+            "page_key": "545",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1083-1084열",
+            "segment_id": "sha256:358f1a10e054d0aeebd5db8f51bb4d8d1f31fa9793fa0b81d5df39fcc8bd229b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n545/mode/1up",
+            "text": "quod occidi jussus sit. Sed, inquit, si ipse sibi vim non intulisset, jusseram eum deduci Cabillonum, et ibi vivum exuri. Respondi: Ergo propterea et illud creditum est, quod eum occideris. Quis autem sibi parcendum putaret, cum occisus sit bellator strenuus, miles fidelis, comes utilis? Ita tum discessi, ut se tractaturum diceret.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:2f99783978bb6b6c7c3004509a2607ec450bffaf90278bf1afbe1d555ba733f0",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Sed ad me revertar. Audio te queri quod se ad Theodosium imperatorem potius contulerint, qui sunt cum Valentiniano imperatore. Quid igitur futurum sperabas, cum tu refugientes eos ad poenam posceres, captos necares: Theodosius autem muneribus ditaret, donaret honoribus? Quos, inquit, occidi? Respondi ei, Vallionem. At quem virum? qualem bellatorem? Haeccine fuit justa causa exitii, quod imperatori suo fidem servavit? Non ego, inquit, eum jussi occidi. Respondi: Hoc audivimus, quod occidi jussus sit. Sed, inquit, si ipse sibi vim non intulisset, jusseram eum deduci Cabillonum, et ibi vivum exuri. Respondi: Ergo propterea et illud creditum est, quod eum occideris. Quis autem sibi parcendum putaret, cum occisus sit bellator strenuus, miles fidelis, comes utilis? Ita tum discessi, ut se tractaturum diceret.",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "1f54655e55b1730faaba1bd236d55e4776cee0bc44ddfaad8b5c997fdd105048",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 11",
+        "work_passage_id": "AmbEp24.11"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:3cddf1a12d625307655679327368cd5c4bc54e80f832b84a42f61ce9ebd2d199",
+              "sha256:358f1a10e054d0aeebd5db8f51bb4d8d1f31fa9793fa0b81d5df39fcc8bd229b"
+            ],
+            "text": "“이제 제 이야기로 돌아가겠습니다. 발렌티니아누스 황제 곁에 있던 이들이 폐하보다 테오도시우스 황제에게로 갔다고 불평하신다지요. 달아나면 벌을 주겠다고 신병을 요구하고 붙잡으면 죽이시는데 테오도시우스는 선물로 그들을 부유하게 하고 영예로운 관직을 내리셨으니 어떤 일이 일어나리라 기대하셨습니까?” 그가 말했습니다. “내가 누구를 죽였소?” 제가 답했습니다. “발리오를 죽이셨습니다. 그가 어떤 인물이었습니까? 얼마나 뛰어난 장수였습니까? 자기 황제에게 충성했다는 것이 죽어 마땅한 이유입니까?” “나는 그를 죽이라고 명한 적이 없소.” 제가 말했습니다. “저희는 그를 죽이라는 명령이 내렸다고 들었습니다.” 그가 말했습니다. “그가 제 목숨을 끊지 않았더라면 카빌로눔으로 끌고 가 거기서 산 채로 불태우라고 명령해 두었소.” 제가 대답했습니다. “바로 그 때문에 폐하께서 그를 죽이셨다는 말도 사람들이 믿었습니다. 용맹한 장수요 충직한 군인이며 유능한 백작이 죽임을 당했는데 누가 자기 목숨은 살려 주리라 생각했겠습니까?” 그가 생각해 보겠다고 하여 저는 그 자리에서 물러났습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:2f99783978bb6b6c7c3004509a2607ec450bffaf90278bf1afbe1d555ba733f0"
+        ],
+        "text": "“이제 제 이야기로 돌아가겠습니다. 발렌티니아누스 황제 곁에 있던 이들이 폐하보다 테오도시우스 황제에게로 갔다고 불평하신다지요. 달아나면 벌을 주겠다고 신병을 요구하고 붙잡으면 죽이시는데 테오도시우스는 선물로 그들을 부유하게 하고 영예로운 관직을 내리셨으니 어떤 일이 일어나리라 기대하셨습니까?” 그가 말했습니다. “내가 누구를 죽였소?” 제가 답했습니다. “발리오를 죽이셨습니다. 그가 어떤 인물이었습니까? 얼마나 뛰어난 장수였습니까? 자기 황제에게 충성했다는 것이 죽어 마땅한 이유입니까?” “나는 그를 죽이라고 명한 적이 없소.” 제가 말했습니다. “저희는 그를 죽이라는 명령이 내렸다고 들었습니다.” 그가 말했습니다. “그가 제 목숨을 끊지 않았더라면 카빌로눔으로 끌고 가 거기서 산 채로 불태우라고 명령해 두었소.” 제가 대답했습니다. “바로 그 때문에 폐하께서 그를 죽이셨다는 말도 사람들이 믿었습니다. 용맹한 장수요 충직한 군인이며 유능한 백작이 죽임을 당했는데 누가 자기 목숨은 살려 주리라 생각했겠습니까?” 그가 생각해 보겠다고 하여 저는 그 자리에서 물러났습니다.",
+        "translation_revision_id": "sha256:9905ae5fa88888ea1a7378b9ad106b897f165198b64f998ee04b81e4d3aea50b",
+        "work_passage_id": "AmbEp24.11"
+      },
+      "work_location": "11",
+      "work_passage_id": "AmbEp24.11"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:b87a3111eb9b0d95c19ad4bf14df6e20c6ff1b5147d5017dad0fc7b75cf38808",
+        "part_links": [
+          [
+            "sha256:3645d0ff2614991fb46d51a0d93b2726e8048c5615ab7e138041c2d431dcd662"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:d3a73afb1dea3b3b1f71fd7eba9a5d39b12b48eb3d4fa21e30489edd18dffab2"
+        ],
+        "translation_revision_ids": [
+          "sha256:3a19a30e6c3668de9636e334288762687121eb1b4c12296f1a48ad53a1c825d9"
+        ],
+        "work_passage_id": "AmbEp24.12"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 12, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-12",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-12",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:6b2578493cb906ddfba1a73f0b1a5875a21b5f9da2775174c5b2df279566b77f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:b87a3111eb9b0d95c19ad4bf14df6e20c6ff1b5147d5017dad0fc7b75cf38808",
+            "source_revision_id": "sha256:d3a73afb1dea3b3b1f71fd7eba9a5d39b12b48eb3d4fa21e30489edd18dffab2",
+            "translation_revision_id": "sha256:3a19a30e6c3668de9636e334288762687121eb1b4c12296f1a48ad53a1c825d9"
+          },
+          "work_passage_id": "AmbEp24.12"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:66e9132ef70c7779009ea622e3be576acc92c0af6c7bb0e796368d4ca63e63b8",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:b87a3111eb9b0d95c19ad4bf14df6e20c6ff1b5147d5017dad0fc7b75cf38808",
+            "source_revision_id": "sha256:d3a73afb1dea3b3b1f71fd7eba9a5d39b12b48eb3d4fa21e30489edd18dffab2",
+            "translation_revision_id": "sha256:3a19a30e6c3668de9636e334288762687121eb1b4c12296f1a48ad53a1c825d9"
+          },
+          "work_passage_id": "AmbEp24.12"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:6b2578493cb906ddfba1a73f0b1a5875a21b5f9da2775174c5b2df279566b77f",
+          "sha256:66e9132ef70c7779009ea622e3be576acc92c0af6c7bb0e796368d4ca63e63b8"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-12",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 12
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n545/mode/1up",
+            "page_key": "545",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1083-1084열",
+            "segment_id": "sha256:3645d0ff2614991fb46d51a0d93b2726e8048c5615ab7e138041c2d431dcd662",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n545/mode/1up",
+            "text": "Postea cum videret me abstinere ab episcopis, qui communicabant ei, vel qui aliquos, devios licet a fide, ad necem petebant; commotus eis jussit me sine mora regredi. Ego vero libenter, etsi me plerique insidias evasurum non crederent, ingressus sum iter, hoc solo dolore percitus, quod Hyginum episcopum senem in exsilium duci comperi, cui nihil jam nisi extremus superesset spiritus. Cum de eo convenirem comites ejus, ne sine veste, sine plumario paterentur extrudi senem, extrusus ipse sum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:d3a73afb1dea3b3b1f71fd7eba9a5d39b12b48eb3d4fa21e30489edd18dffab2",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Postea cum videret me abstinere ab episcopis, qui communicabant ei, vel qui aliquos, devios licet a fide, ad necem petebant; commotus eis jussit me sine mora regredi. Ego vero libenter, etsi me plerique insidias evasurum non crederent, ingressus sum iter, hoc solo dolore percitus, quod Hyginum episcopum senem in exsilium duci comperi, cui nihil jam nisi extremus superesset spiritus. Cum de eo convenirem comites ejus, ne sine veste, sine plumario paterentur extrudi senem, extrusus ipse sum.",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b998545e1df8635fa406daa91fa6402485265e8e594c5c61fcea402afb948744",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 12",
+        "work_passage_id": "AmbEp24.12"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "암브로시우스는 이단 혐의로 고발을 당한 이들에게 사형을 요구한 감독들과 교제하기를 거절했다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:3645d0ff2614991fb46d51a0d93b2726e8048c5615ab7e138041c2d431dcd662"
+            ],
+            "text": "나중에 저는 그와 교제하는 감독들, 또는 신앙에서 벗어난 이들을 사형에 처해 달라고 요구하는 감독들과 교제를 삼갔습니다. 그들이 신앙을 떠났다 해도 말입니다. 그가 이를 보고 그들 때문에 마음이 상해 저더러 지체 없이 돌아가라고 명했습니다. 많은 이가 제가 매복을 피하지 못하리라고 생각했지만 저는 기꺼이 길을 나섰습니다. 오직 한 가지 일로 마음이 아팠습니다. 연로한 히기누스 감독이 이제 숨이 끊어지기 직전인데도 유배지로 끌려간다는 사실을 알게 된 것입니다. 그 노인을 옷도 깃털 요도 없이 내쫓게 두지 말아 달라고 막시무스의 백작들에게 호소했더니 저 자신이 쫓겨났습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:d3a73afb1dea3b3b1f71fd7eba9a5d39b12b48eb3d4fa21e30489edd18dffab2"
+        ],
+        "text": "나중에 저는 그와 교제하는 감독들, 또는 신앙에서 벗어난 이들을 사형에 처해 달라고 요구하는 감독들과 교제를 삼갔습니다. 그들이 신앙을 떠났다 해도 말입니다. 그가 이를 보고 그들 때문에 마음이 상해 저더러 지체 없이 돌아가라고 명했습니다. 많은 이가 제가 매복을 피하지 못하리라고 생각했지만 저는 기꺼이 길을 나섰습니다. 오직 한 가지 일로 마음이 아팠습니다. 연로한 히기누스 감독이 이제 숨이 끊어지기 직전인데도 유배지로 끌려간다는 사실을 알게 된 것입니다. 그 노인을 옷도 깃털 요도 없이 내쫓게 두지 말아 달라고 막시무스의 백작들에게 호소했더니 저 자신이 쫓겨났습니다.",
+        "translation_revision_id": "sha256:3a19a30e6c3668de9636e334288762687121eb1b4c12296f1a48ad53a1c825d9",
+        "work_passage_id": "AmbEp24.12"
+      },
+      "work_location": "12",
+      "work_passage_id": "AmbEp24.12"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c2e6d19b83898e7b8564c0e59a6a7e4f7c72d9fd54e52fbfebc021bedaaffa30",
+        "part_links": [
+          [
+            "sha256:0cf9e2c00077c2790eac35f2b4edeff816a10da7c130acbaa727a6bbc0b5f68b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ca10c3a308705f11aff96d34209a3238791460d7f17d4437d4cc587d8cb53c28"
+        ],
+        "translation_revision_ids": [
+          "sha256:696fa1830124a3ff92263f01a170dfc11f5baa5f7203cbe62836abb040e8042b"
+        ],
+        "work_passage_id": "AmbEp24.13"
+      },
+      "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 24번 · 발렌티니아누스 황제에게 보낸 편지』 자체 단락 13, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-13",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-24/index.html#p-13",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:42a3b507c5c61349344aa5cdc38a89af8b06101f2b61e6b86cd36d6b8287414d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c2e6d19b83898e7b8564c0e59a6a7e4f7c72d9fd54e52fbfebc021bedaaffa30",
+            "source_revision_id": "sha256:ca10c3a308705f11aff96d34209a3238791460d7f17d4437d4cc587d8cb53c28",
+            "translation_revision_id": "sha256:696fa1830124a3ff92263f01a170dfc11f5baa5f7203cbe62836abb040e8042b"
+          },
+          "work_passage_id": "AmbEp24.13"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:68836bf4df23ed6123223c7f904c23adc7efb12f01767848ad1888fcf658f2d3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c2e6d19b83898e7b8564c0e59a6a7e4f7c72d9fd54e52fbfebc021bedaaffa30",
+            "source_revision_id": "sha256:ca10c3a308705f11aff96d34209a3238791460d7f17d4437d4cc587d8cb53c28",
+            "translation_revision_id": "sha256:696fa1830124a3ff92263f01a170dfc11f5baa5f7203cbe62836abb040e8042b"
+          },
+          "work_passage_id": "AmbEp24.13"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:42a3b507c5c61349344aa5cdc38a89af8b06101f2b61e6b86cd36d6b8287414d",
+          "sha256:68836bf4df23ed6123223c7f904c23adc7efb12f01767848ad1888fcf658f2d3"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-24/index.html#p-13",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-24",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1079-1083열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1079-1083",
+          "letter_csel": 30,
+          "letter_maurist": 24,
+          "section": 13
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1079-1083",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-24-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n545/mode/1up",
+            "page_key": "545",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1083-1084열",
+            "segment_id": "sha256:0cf9e2c00077c2790eac35f2b4edeff816a10da7c130acbaa727a6bbc0b5f68b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n545/mode/1up",
+            "text": "Haec est expositio legationis meae. Vale, Imperator; et esto tutior adversus hominem pacis involucro bellum tegentem.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1079-1083열",
+        "source_review_observation": "PL 16 (1880) 1079-1083열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:ca10c3a308705f11aff96d34209a3238791460d7f17d4437d4cc587d8cb53c28",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Haec est expositio legationis meae. Vale, Imperator; et esto tutior adversus hominem pacis involucro bellum tegentem.",
+        "transcription_input_path": "data/ambrose-letter-24/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "22c6a28e799ae0a4275d0fffa7bd02122eca80ccee811233a64779b04c2d50e1",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 24, 13",
+        "work_passage_id": "AmbEp24.13"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:0cf9e2c00077c2790eac35f2b4edeff816a10da7c130acbaa727a6bbc0b5f68b"
+            ],
+            "text": "이상으로 제가 사절로 다녀온 경위를 아뢰었습니다. 황제 폐하, 평안하십시오. 평화라는 덮개로 전쟁을 가리는 자를 더욱 조심하십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ca10c3a308705f11aff96d34209a3238791460d7f17d4437d4cc587d8cb53c28"
+        ],
+        "text": "이상으로 제가 사절로 다녀온 경위를 아뢰었습니다. 황제 폐하, 평안하십시오. 평화라는 덮개로 전쟁을 가리는 자를 더욱 조심하십시오.",
+        "translation_revision_id": "sha256:696fa1830124a3ff92263f01a170dfc11f5baa5f7203cbe62836abb040e8042b",
+        "work_passage_id": "AmbEp24.13"
+      },
+      "work_location": "13",
+      "work_passage_id": "AmbEp24.13"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-24/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.58",
+  "rights": {
+    "ambrose-letter-24-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-24-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 24. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1079-1083. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167411.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 24",
+      "PL 24번",
+      "PL 서신 24",
+      "PL 서신 24번",
+      "PL 16 서신 24",
+      "PL 16 서신 24번",
+      "마우리스트 24",
+      "마우리스트 24번",
+      "마우리스트 서신 24",
+      "마우리스트 서신 24번",
+      "구판 24",
+      "구판 24번",
+      "구판 서신 24",
+      "구판 서신 24번",
+      "미뉴판 24",
+      "미뉴판 24번",
+      "서신 24",
+      "서신 24번",
+      "서간 24",
+      "서간 24번",
+      "Epistula 24",
+      "Epistula 24번",
+      "Letter 24",
+      "Letter 24번",
+      "CSEL 30",
+      "CSEL 30번",
+      "CSEL 서신 30",
+      "CSEL 서신 30번",
+      "CSEL 82/1 30",
+      "CSEL 82/1 30번",
+      "CSEL 82/1 서신 30",
+      "CSEL 82/1 서신 30번",
+      "발렌티니아누스 황제에게 보낸 편지 24",
+      "Letter to Valentinian 24"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-24-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-24",
+    "passages": 13,
+    "scope": "미뉴판 24번, CSEL 정규 서신 30번. 1-13절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 24번 · 발렌티니아누스 황제에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

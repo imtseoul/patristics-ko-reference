@@ -1,0 +1,3501 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:85d51fb14600d349e299a74a0437d6ba66c9dd8d66e8a87b822f576f2a6b4400",
+        "part_links": [
+          [
+            "sha256:dcc46a503ae6443585b683b4ca2e935cad1cd5651a0ed931beb2a935c09664b6"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:d15ce4481c961729b95cd1e6fa3fe90564b8967cf7addcef560c9f607f18f7bd"
+        ],
+        "translation_revision_ids": [
+          "sha256:43c4f3511973155603c61283974509b59c185095b2c5596d0d2c71d9fa92db7e"
+        ],
+        "work_passage_id": "AmbEp26.1"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d8ae4db4b07a35bd597f06c49ab102739fb2220a0e3b4dda5a8eba1463b400e2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:85d51fb14600d349e299a74a0437d6ba66c9dd8d66e8a87b822f576f2a6b4400",
+            "source_revision_id": "sha256:d15ce4481c961729b95cd1e6fa3fe90564b8967cf7addcef560c9f607f18f7bd",
+            "translation_revision_id": "sha256:43c4f3511973155603c61283974509b59c185095b2c5596d0d2c71d9fa92db7e"
+          },
+          "work_passage_id": "AmbEp26.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c3f4dfb2097d935347a418902f5b259e76955775914d022564e3289e78f2064d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:85d51fb14600d349e299a74a0437d6ba66c9dd8d66e8a87b822f576f2a6b4400",
+            "source_revision_id": "sha256:d15ce4481c961729b95cd1e6fa3fe90564b8967cf7addcef560c9f607f18f7bd",
+            "translation_revision_id": "sha256:43c4f3511973155603c61283974509b59c185095b2c5596d0d2c71d9fa92db7e"
+          },
+          "work_passage_id": "AmbEp26.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d8ae4db4b07a35bd597f06c49ab102739fb2220a0e3b4dda5a8eba1463b400e2",
+          "sha256:c3f4dfb2097d935347a418902f5b259e76955775914d022564e3289e78f2064d"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n546/mode/1up",
+            "page_key": "546",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1085-1086열",
+            "segment_id": "sha256:dcc46a503ae6443585b683b4ca2e935cad1cd5651a0ed931beb2a935c09664b6",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n546/mode/1up",
+            "text": "AMBROSIUS IRENAEO. Etsi jam superiore epistola hanc, quam proposuisti, quaestiunculam absolverim; tamen aliquid plenius requirenti tibi, ut filio, afferre atque exsculpere non supersederim.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:d15ce4481c961729b95cd1e6fa3fe90564b8967cf7addcef560c9f607f18f7bd",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "AMBROSIUS IRENAEO. Etsi jam superiore epistola hanc, quam proposuisti, quaestiunculam absolverim; tamen aliquid plenius requirenti tibi, ut filio, afferre atque exsculpere non supersederim.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "f545fa8207725b9dfce3081b13ab4802ee456e78f32c134ed6d9111f0ec3bf2c",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 1",
+        "work_passage_id": "AmbEp26.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "미뉴판의 수신자 표기는 이레나이우스다. 앞 편지에 대한 언급과 서신 25번의 주제 때문에 스투디우스를 수신자로 보는 견해도 있다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:dcc46a503ae6443585b683b4ca2e935cad1cd5651a0ed931beb2a935c09664b6"
+            ],
+            "text": "암브로시우스가 이레나이우스에게. 그대가 제기한 작은 물음은 앞 편지에서 이미 풀어 드렸습니다. 그래도 그대가 좀 더 자세히 알고 싶어 하니 내 아들에게 하듯이 기꺼이 더 깊이 파고들어 얼마간 더 말씀드리겠습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:d15ce4481c961729b95cd1e6fa3fe90564b8967cf7addcef560c9f607f18f7bd"
+        ],
+        "text": "암브로시우스가 이레나이우스에게. 그대가 제기한 작은 물음은 앞 편지에서 이미 풀어 드렸습니다. 그래도 그대가 좀 더 자세히 알고 싶어 하니 내 아들에게 하듯이 기꺼이 더 깊이 파고들어 얼마간 더 말씀드리겠습니다.",
+        "translation_revision_id": "sha256:43c4f3511973155603c61283974509b59c185095b2c5596d0d2c71d9fa92db7e",
+        "work_passage_id": "AmbEp26.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp26.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:3b793508e4b2103b60f60071303d450d9c3c3919ba27abc7ca569546a4d6e3b8",
+        "part_links": [
+          [
+            "sha256:d5f0fe812beca66a9dea953046c1176e859c7ce44d5d2d89705bcf17c108c1ef"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b526e59c886450738cd3e2710e2cc752636bf36c0a6e2913b6fd8d06d31cff05"
+        ],
+        "translation_revision_ids": [
+          "sha256:3fe43ef4662fe83e975bfd641cba71526760e8937bb6d78e3eb93a17f861a06a"
+        ],
+        "work_passage_id": "AmbEp26.2"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3b2807199aed05b129cd20e03ed6d5403c781d6e30bcc38d03b18187ce36512e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:3b793508e4b2103b60f60071303d450d9c3c3919ba27abc7ca569546a4d6e3b8",
+            "source_revision_id": "sha256:b526e59c886450738cd3e2710e2cc752636bf36c0a6e2913b6fd8d06d31cff05",
+            "translation_revision_id": "sha256:3fe43ef4662fe83e975bfd641cba71526760e8937bb6d78e3eb93a17f861a06a"
+          },
+          "work_passage_id": "AmbEp26.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7e43e775eb2256d39a6cb4741c9c9fa8a7b360ce76cdccdf595ff595f0aa30f1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:3b793508e4b2103b60f60071303d450d9c3c3919ba27abc7ca569546a4d6e3b8",
+            "source_revision_id": "sha256:b526e59c886450738cd3e2710e2cc752636bf36c0a6e2913b6fd8d06d31cff05",
+            "translation_revision_id": "sha256:3fe43ef4662fe83e975bfd641cba71526760e8937bb6d78e3eb93a17f861a06a"
+          },
+          "work_passage_id": "AmbEp26.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3b2807199aed05b129cd20e03ed6d5403c781d6e30bcc38d03b18187ce36512e",
+          "sha256:7e43e775eb2256d39a6cb4741c9c9fa8a7b360ce76cdccdf595ff595f0aa30f1"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Joan. VIII, 11)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n546/mode/1up",
+            "page_key": "546",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1085-1086열",
+            "segment_id": "sha256:d5f0fe812beca66a9dea953046c1176e859c7ce44d5d2d89705bcf17c108c1ef",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n546/mode/1up",
+            "text": "Ac semper quidem decantata quaestio, et celebris absolutio fuit mulieris ejus, quae in libro Evangelii, quod secundum Joannem scribitur, adulterii rea oblata est Christo. Id enim Judaeorum commentata est tergiversatio; ut si contra Legem absolveretur, contra Legem prolata Domini Jesu sententia teneretur: si autem damnata esset ex Lege, vacare Christi videretur gratia.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b526e59c886450738cd3e2710e2cc752636bf36c0a6e2913b6fd8d06d31cff05",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Ac semper quidem decantata quaestio, et celebris absolutio fuit mulieris ejus, quae in libro Evangelii, quod secundum Joannem scribitur, adulterii rea oblata est Christo. Id enim Judaeorum commentata est tergiversatio; ut si contra Legem absolveretur, contra Legem prolata Domini Jesu sententia teneretur: si autem damnata esset ex Lege, vacare Christi videretur gratia.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "f01b8900776d1e92321ec22cb60b31202b80f3e37f5d928189715b7ce45612e9",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 2",
+        "work_passage_id": "AmbEp26.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요 8:3-11 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:d5f0fe812beca66a9dea953046c1176e859c7ce44d5d2d89705bcf17c108c1ef"
+            ],
+            "text": "요한복음이라고 하는 책에 간음 혐의로 그리스도께 끌려온 여자가 풀려난 유명한 이야기가 있습니다. 이 문제는 언제나 사람들의 입에 오르내렸습니다. 유대인들은 교묘하게 궁리를 했습니다. 율법을 어기고 여자를 풀어 주시면 주 예수께서 율법을 거슬러 판결을 내리셨다는 증거를 잡고, 율법에 따라 유죄를 선고하시면 그리스도의 은혜가 헛것으로 보이게 하려는 속셈이었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b526e59c886450738cd3e2710e2cc752636bf36c0a6e2913b6fd8d06d31cff05"
+        ],
+        "text": "요한복음이라고 하는 책에 간음 혐의로 그리스도께 끌려온 여자가 풀려난 유명한 이야기가 있습니다. 이 문제는 언제나 사람들의 입에 오르내렸습니다. 유대인들은 교묘하게 궁리를 했습니다. 율법을 어기고 여자를 풀어 주시면 주 예수께서 율법을 거슬러 판결을 내리셨다는 증거를 잡고, 율법에 따라 유죄를 선고하시면 그리스도의 은혜가 헛것으로 보이게 하려는 속셈이었습니다.",
+        "translation_revision_id": "sha256:3fe43ef4662fe83e975bfd641cba71526760e8937bb6d78e3eb93a17f861a06a",
+        "work_passage_id": "AmbEp26.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp26.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:85817847a80d5b5084eb14dcc6a54f9c9e0ef693a4055532e5dc5f08e5df3109",
+        "part_links": [
+          [
+            "sha256:6ce47f9067f55efcc99f684fbc74ac65c1ce0d8cb75e8d277e8704c3baa9398d",
+            "sha256:25194eecba13177c4ee43cbc91a938ea1ddd6042ed4761c9aa31704499138a4b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:2736558c9f46581399961664b5a14cf306b339c0863883deb7bdfbb124485503"
+        ],
+        "translation_revision_ids": [
+          "sha256:ea77e313f010eb1b3f811f364c5d217cd052edbc81830ed0df296d09e6766810"
+        ],
+        "work_passage_id": "AmbEp26.3"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2182c243f6e9cdd61e95c6cd358878c3a3b9ab68b3dd74f9c6d23c99c9d3bb64",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:85817847a80d5b5084eb14dcc6a54f9c9e0ef693a4055532e5dc5f08e5df3109",
+            "source_revision_id": "sha256:2736558c9f46581399961664b5a14cf306b339c0863883deb7bdfbb124485503",
+            "translation_revision_id": "sha256:ea77e313f010eb1b3f811f364c5d217cd052edbc81830ed0df296d09e6766810"
+          },
+          "work_passage_id": "AmbEp26.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5d99e852c6ac6a6dde5dc0a140318ffc7e66cd869931395db1aeeca0beb23a08",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:85817847a80d5b5084eb14dcc6a54f9c9e0ef693a4055532e5dc5f08e5df3109",
+            "source_revision_id": "sha256:2736558c9f46581399961664b5a14cf306b339c0863883deb7bdfbb124485503",
+            "translation_revision_id": "sha256:ea77e313f010eb1b3f811f364c5d217cd052edbc81830ed0df296d09e6766810"
+          },
+          "work_passage_id": "AmbEp26.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:2182c243f6e9cdd61e95c6cd358878c3a3b9ab68b3dd74f9c6d23c99c9d3bb64",
+          "sha256:5d99e852c6ac6a6dde5dc0a140318ffc7e66cd869931395db1aeeca0beb23a08"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n546/mode/1up",
+            "page_key": "546",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1085-1086열",
+            "segment_id": "sha256:6ce47f9067f55efcc99f684fbc74ac65c1ce0d8cb75e8d277e8704c3baa9398d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n546/mode/1up",
+            "text": "Sed vehementior facta est, posteaquam episcopi reos criminum gravissimorum in publicis judiciis accusare, alii et urgere usque ad gladium supremamque mortem, alii accusationes hujusmodi et cruentos sacerdotum triumphos probare coeperunt. Quid enim aliud isti dicunt, quam dicebant Judaei reos criminum legibus esse publicis puniendos; et ideo accusari eos etiam a sacerdotibus in publicis judiciis oportuisse, quos asserunt secundum leges oportuisse puniri? Eadem causa est, sed numerus minor, hoc est, non dispar judicii quaestio, sed poenae dispar invidia. Unam Christus",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:25194eecba13177c4ee43cbc91a938ea1ddd6042ed4761c9aa31704499138a4b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "puniri ex Lege non passus est, isti minorem numerum asserunt esse punitum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:2736558c9f46581399961664b5a14cf306b339c0863883deb7bdfbb124485503",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Sed vehementior facta est, posteaquam episcopi reos criminum gravissimorum in publicis judiciis accusare, alii et urgere usque ad gladium supremamque mortem, alii accusationes hujusmodi et cruentos sacerdotum triumphos probare coeperunt. Quid enim aliud isti dicunt, quam dicebant Judaei reos criminum legibus esse publicis puniendos; et ideo accusari eos etiam a sacerdotibus in publicis judiciis oportuisse, quos asserunt secundum leges oportuisse puniri? Eadem causa est, sed numerus minor, hoc est, non dispar judicii quaestio, sed poenae dispar invidia. Unam Christus puniri ex Lege non passus est, isti minorem numerum asserunt esse punitum.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "00c389f670e8276ee46033325c2e3820ba752969c5cae496e51d647c9e737b95",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 3",
+        "work_passage_id": "AmbEp26.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6ce47f9067f55efcc99f684fbc74ac65c1ce0d8cb75e8d277e8704c3baa9398d",
+              "sha256:25194eecba13177c4ee43cbc91a938ea1ddd6042ed4761c9aa31704499138a4b"
+            ],
+            "text": "그런데 감독들이 중죄를 범한 이들을 세속 법정에 고발하기 시작하면서 이 논쟁은 더 격렬해졌습니다. 어떤 감독들은 끝까지 밀어붙여 마침내 칼로 처형하게까지 했고 다른 감독들은 이런 고발과 사제들의 피 묻은 승리를 옳다고 인정했습니다. 죄를 범한 이들은 국법에 따라 벌을 받아야 한다고 유대인들이 말했는데 이들도 달리 무슨 말을 합니까? 법에 따라 벌을 받아야 마땅하다고 주장하는 만큼 사제들도 그들을 세속 법정에 고발해야 했다고 말합니다. 사안은 같고 수만 적습니다. 곧 재판에서 다툴 문제는 다르지 않으나 형벌을 두고 받는 비난에는 차이가 있습니다. 그리스도께서는 한 여자도 율법에 따라 처벌받게 내버려 두지 않으셨는데 이들은 처벌받은 수가 적다고 주장합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:2736558c9f46581399961664b5a14cf306b339c0863883deb7bdfbb124485503"
+        ],
+        "text": "그런데 감독들이 중죄를 범한 이들을 세속 법정에 고발하기 시작하면서 이 논쟁은 더 격렬해졌습니다. 어떤 감독들은 끝까지 밀어붙여 마침내 칼로 처형하게까지 했고 다른 감독들은 이런 고발과 사제들의 피 묻은 승리를 옳다고 인정했습니다. 죄를 범한 이들은 국법에 따라 벌을 받아야 한다고 유대인들이 말했는데 이들도 달리 무슨 말을 합니까? 법에 따라 벌을 받아야 마땅하다고 주장하는 만큼 사제들도 그들을 세속 법정에 고발해야 했다고 말합니다. 사안은 같고 수만 적습니다. 곧 재판에서 다툴 문제는 다르지 않으나 형벌을 두고 받는 비난에는 차이가 있습니다. 그리스도께서는 한 여자도 율법에 따라 처벌받게 내버려 두지 않으셨는데 이들은 처벌받은 수가 적다고 주장합니다.",
+        "translation_revision_id": "sha256:ea77e313f010eb1b3f811f364c5d217cd052edbc81830ed0df296d09e6766810",
+        "work_passage_id": "AmbEp26.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp26.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:702efa41fba594ab07a94a34eeca9c2575eafc09c8b70f71759f5358d06bc17a",
+        "part_links": [
+          [
+            "sha256:b4793a7837beb3dd679bfb63706bf0659008078b556d2ff582629ed04e008a85"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:e964d1bf2baa45a273c654dc3880cc09993035072d1e3a6df933388081ae2399"
+        ],
+        "translation_revision_ids": [
+          "sha256:9fe3c4b9a4033ba494392cbc6d6145f142442c6d9a143a061d8fdf2ec6136287"
+        ],
+        "work_passage_id": "AmbEp26.4"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f0a7baebd6afa1fabc8097421aa4d2b076ff4d514f9569fe0944510050952a43",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:702efa41fba594ab07a94a34eeca9c2575eafc09c8b70f71759f5358d06bc17a",
+            "source_revision_id": "sha256:e964d1bf2baa45a273c654dc3880cc09993035072d1e3a6df933388081ae2399",
+            "translation_revision_id": "sha256:9fe3c4b9a4033ba494392cbc6d6145f142442c6d9a143a061d8fdf2ec6136287"
+          },
+          "work_passage_id": "AmbEp26.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:55f9d7e4a4e6bbe21dd14ec2f9da91644aaa58b467f5363ace60b3d3e09c2cfa",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:702efa41fba594ab07a94a34eeca9c2575eafc09c8b70f71759f5358d06bc17a",
+            "source_revision_id": "sha256:e964d1bf2baa45a273c654dc3880cc09993035072d1e3a6df933388081ae2399",
+            "translation_revision_id": "sha256:9fe3c4b9a4033ba494392cbc6d6145f142442c6d9a143a061d8fdf2ec6136287"
+          },
+          "work_passage_id": "AmbEp26.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:f0a7baebd6afa1fabc8097421aa4d2b076ff4d514f9569fe0944510050952a43",
+          "sha256:55f9d7e4a4e6bbe21dd14ec2f9da91644aaa58b467f5363ace60b3d3e09c2cfa"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Joan. X, 30)",
+            "(Joan. VII, 16)",
+            "(Joan. VIII, 20)",
+            "(Luc. XXI, 2)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:b4793a7837beb3dd679bfb63706bf0659008078b556d2ff582629ed04e008a85",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "At quo loci hoc judicat Christus? Nam plerumque secundum qualitates locorum in quibus docebat famulos suos, disputationes suas formare dignatus est, ut in porticu Salomonis, hoc est, sapientis, deambulans loquebatur: Ego et Pater unum sumus; ut in templo Dei dicebat: Mea doctrina non est mea, sed ejus qui me misit. Hoc quoque judicium in templo positus exercet, sicut scriptum est in posterioribus; sic enim habes: Haec verba locutus est Jesus in gazophylacio, docens in templo; et nemo apprehendit eum. Quid est gazophylacium? Collatio fidelium, sumptus pauperum, requies egenorum, juxta quod sedens Christus, ut habes secundum Lucam, duo aera mulieris viduae divitum muneribus censuit praeferenda, divino videlicet testimonio praeferens opimae praemiis largitatis sedulae liberalitatis affectum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:e964d1bf2baa45a273c654dc3880cc09993035072d1e3a6df933388081ae2399",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "At quo loci hoc judicat Christus? Nam plerumque secundum qualitates locorum in quibus docebat famulos suos, disputationes suas formare dignatus est, ut in porticu Salomonis, hoc est, sapientis, deambulans loquebatur: Ego et Pater unum sumus; ut in templo Dei dicebat: Mea doctrina non est mea, sed ejus qui me misit. Hoc quoque judicium in templo positus exercet, sicut scriptum est in posterioribus; sic enim habes: Haec verba locutus est Jesus in gazophylacio, docens in templo; et nemo apprehendit eum. Quid est gazophylacium? Collatio fidelium, sumptus pauperum, requies egenorum, juxta quod sedens Christus, ut habes secundum Lucam, duo aera mulieris viduae divitum muneribus censuit praeferenda, divino videlicet testimonio praeferens opimae praemiis largitatis sedulae liberalitatis affectum.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "8cc5875d53afe7b906e033bddfb98aea1e2d7f196ad39d6c5eb1884529453e34",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 4",
+        "work_passage_id": "AmbEp26.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요 10:23-30 및 요 7:16, 요 8:20, 눅 21:1-4 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b4793a7837beb3dd679bfb63706bf0659008078b556d2ff582629ed04e008a85"
+            ],
+            "text": "그리스도께서는 어디에서 이 판결을 내리십니까? 주님은 종들을 가르치실 때 그곳의 특성에 맞추어 말씀을 펼치시곤 했습니다. 솔로몬 곧 지혜로운 이의 주랑을 거니시며 “나와 아버지는 하나다”라고 하셨고 하나님의 성전에서 “내 가르침은 내 것이 아니라 나를 보내신 분의 것이다”라고 하셨습니다. 이 재판도 성전에서 하십니다. 뒤에 이렇게 기록되어 있습니다. “예수께서 성전에서 가르치시며 헌금함 곁에서 이 말씀을 하셨다. 아무도 그분을 붙잡지 않았다.” 헌금함이란 무엇입니까? 신자들이 예물을 모으는 곳이고 가난한 이들이 살아갈 밑천이며 궁핍한 이들의 안식처입니다. 누가복음에 따르면 그리스도께서 그 곁에 앉아 과부가 바친 동전 두 닢을 부자들의 예물보다 귀하게 여겨야 한다고 판단하셨습니다. 아낌없이 정성을 쏟는 마음을 풍성한 기부로 얻는 보상보다 앞세워야 한다고 하나님께서 친히 증언하신 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:e964d1bf2baa45a273c654dc3880cc09993035072d1e3a6df933388081ae2399"
+        ],
+        "text": "그리스도께서는 어디에서 이 판결을 내리십니까? 주님은 종들을 가르치실 때 그곳의 특성에 맞추어 말씀을 펼치시곤 했습니다. 솔로몬 곧 지혜로운 이의 주랑을 거니시며 “나와 아버지는 하나다”라고 하셨고 하나님의 성전에서 “내 가르침은 내 것이 아니라 나를 보내신 분의 것이다”라고 하셨습니다. 이 재판도 성전에서 하십니다. 뒤에 이렇게 기록되어 있습니다. “예수께서 성전에서 가르치시며 헌금함 곁에서 이 말씀을 하셨다. 아무도 그분을 붙잡지 않았다.” 헌금함이란 무엇입니까? 신자들이 예물을 모으는 곳이고 가난한 이들이 살아갈 밑천이며 궁핍한 이들의 안식처입니다. 누가복음에 따르면 그리스도께서 그 곁에 앉아 과부가 바친 동전 두 닢을 부자들의 예물보다 귀하게 여겨야 한다고 판단하셨습니다. 아낌없이 정성을 쏟는 마음을 풍성한 기부로 얻는 보상보다 앞세워야 한다고 하나님께서 친히 증언하신 것입니다.",
+        "translation_revision_id": "sha256:9fe3c4b9a4033ba494392cbc6d6145f142442c6d9a143a061d8fdf2ec6136287",
+        "work_passage_id": "AmbEp26.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp26.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:18812bbb87e7455fc974e706eab4100d8f9e3884af5185ff8998a00fe5c5a8b1",
+        "part_links": [
+          [
+            "sha256:8794f38dad7150b0a1536f71023d6d0763b9e335470f93420c9933bb7f89cd2c"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:c3dbf01a14d72de7b9e8f5f4ae8f023cc649ba423aeb0ba08eeb6ea28252aca8"
+        ],
+        "translation_revision_ids": [
+          "sha256:fb913041af6fb1d4b8c0df9e213d157db8d312a46112e6f77c2c8dbd1bc904c4"
+        ],
+        "work_passage_id": "AmbEp26.5"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:cbe59cfee31315823a196d85a660fa3874a932f4064279fe5e12624e00475860",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:18812bbb87e7455fc974e706eab4100d8f9e3884af5185ff8998a00fe5c5a8b1",
+            "source_revision_id": "sha256:c3dbf01a14d72de7b9e8f5f4ae8f023cc649ba423aeb0ba08eeb6ea28252aca8",
+            "translation_revision_id": "sha256:fb913041af6fb1d4b8c0df9e213d157db8d312a46112e6f77c2c8dbd1bc904c4"
+          },
+          "work_passage_id": "AmbEp26.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:23b4d34ca3e5d1d2e90365387022311add8acf6dcc61e0642ec2b5e6b54daae3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:18812bbb87e7455fc974e706eab4100d8f9e3884af5185ff8998a00fe5c5a8b1",
+            "source_revision_id": "sha256:c3dbf01a14d72de7b9e8f5f4ae8f023cc649ba423aeb0ba08eeb6ea28252aca8",
+            "translation_revision_id": "sha256:fb913041af6fb1d4b8c0df9e213d157db8d312a46112e6f77c2c8dbd1bc904c4"
+          },
+          "work_passage_id": "AmbEp26.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:cbe59cfee31315823a196d85a660fa3874a932f4064279fe5e12624e00475860",
+          "sha256:23b4d34ca3e5d1d2e90365387022311add8acf6dcc61e0642ec2b5e6b54daae3"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Luc. X, 35)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:8794f38dad7150b0a1536f71023d6d0763b9e335470f93420c9933bb7f89cd2c",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "Qui tale habebat judicium, videamus quid ipse juxta gazophylacium positus conferebat; non enim otiose viduam praetulit duo aera mittentem. Pretiosa ista paupertas est fidei opulenta mysterio. Ista sunt duo aera quae Samaritanus ille Evangelicus ad ejus curanda vulnera, qui incidit in latrones, stabulario dereliquit. Ergo et ista specie vidua, in typo Ecclesiae, hoc gazophylacio sacro conferendum putavit, quo pauperum sanarentur vulnera, peregrinorum jejunia sedarentur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:c3dbf01a14d72de7b9e8f5f4ae8f023cc649ba423aeb0ba08eeb6ea28252aca8",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Qui tale habebat judicium, videamus quid ipse juxta gazophylacium positus conferebat; non enim otiose viduam praetulit duo aera mittentem. Pretiosa ista paupertas est fidei opulenta mysterio. Ista sunt duo aera quae Samaritanus ille Evangelicus ad ejus curanda vulnera, qui incidit in latrones, stabulario dereliquit. Ergo et ista specie vidua, in typo Ecclesiae, hoc gazophylacio sacro conferendum putavit, quo pauperum sanarentur vulnera, peregrinorum jejunia sedarentur.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "a138165fdafe337c26232df6d1e3a38353ff1674f1fc94ed5879d027f136ccc8",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 5",
+        "work_passage_id": "AmbEp26.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "눅 10:30-35 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:8794f38dad7150b0a1536f71023d6d0763b9e335470f93420c9933bb7f89cd2c"
+            ],
+            "text": "이렇게 판단하신 그분이 헌금함 곁에서 직접 무엇을 내놓으셨는지 살펴봅시다. 동전 두 닢을 넣은 과부를 더 귀하게 여기신 데는 까닭이 있습니다. 이 가난은 믿음의 신비로 풍요로운 귀한 가난입니다. 이 두 닢은 복음서의 사마리아인이 강도 만난 이의 상처를 치료하라고 여관 주인에게 맡긴 그 두 닢입니다. 그러므로 겉으로는 과부요 예표로는 교회인 이 여자도 가난한 이들의 상처를 고치고 나그네들의 허기를 달래 줄 것을 이 거룩한 헌금함에 넣어야겠다고 생각했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:c3dbf01a14d72de7b9e8f5f4ae8f023cc649ba423aeb0ba08eeb6ea28252aca8"
+        ],
+        "text": "이렇게 판단하신 그분이 헌금함 곁에서 직접 무엇을 내놓으셨는지 살펴봅시다. 동전 두 닢을 넣은 과부를 더 귀하게 여기신 데는 까닭이 있습니다. 이 가난은 믿음의 신비로 풍요로운 귀한 가난입니다. 이 두 닢은 복음서의 사마리아인이 강도 만난 이의 상처를 치료하라고 여관 주인에게 맡긴 그 두 닢입니다. 그러므로 겉으로는 과부요 예표로는 교회인 이 여자도 가난한 이들의 상처를 고치고 나그네들의 허기를 달래 줄 것을 이 거룩한 헌금함에 넣어야겠다고 생각했습니다.",
+        "translation_revision_id": "sha256:fb913041af6fb1d4b8c0df9e213d157db8d312a46112e6f77c2c8dbd1bc904c4",
+        "work_passage_id": "AmbEp26.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp26.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:66d0fd30f8b1a1d33080d808741f40ff28190cf88cc845d5ee553f75657d56cc",
+        "part_links": [
+          [
+            "sha256:ba62cc28702f526b3eece6f27d5210c78cff54565d1685a62ebde7082f0ae8ce"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:4627facbae1d31bb09177549f677dd78270b529aa6c52ad1fdaf9704284daf81"
+        ],
+        "translation_revision_ids": [
+          "sha256:b7fd8249d42d682fce56bad9947947aa27cad50323f5ead4be4d3ee1308ca5df"
+        ],
+        "work_passage_id": "AmbEp26.6"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:88313a7994ec633fbbe1c091ff49589dc37cf31ef240c8f7119698c47d0d052c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:66d0fd30f8b1a1d33080d808741f40ff28190cf88cc845d5ee553f75657d56cc",
+            "source_revision_id": "sha256:4627facbae1d31bb09177549f677dd78270b529aa6c52ad1fdaf9704284daf81",
+            "translation_revision_id": "sha256:b7fd8249d42d682fce56bad9947947aa27cad50323f5ead4be4d3ee1308ca5df"
+          },
+          "work_passage_id": "AmbEp26.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:595fe1ef00fd680a9505f193cfa0268ac9c780b8d19a9e6a9ada9bb620dae05b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:66d0fd30f8b1a1d33080d808741f40ff28190cf88cc845d5ee553f75657d56cc",
+            "source_revision_id": "sha256:4627facbae1d31bb09177549f677dd78270b529aa6c52ad1fdaf9704284daf81",
+            "translation_revision_id": "sha256:b7fd8249d42d682fce56bad9947947aa27cad50323f5ead4be4d3ee1308ca5df"
+          },
+          "work_passage_id": "AmbEp26.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:88313a7994ec633fbbe1c091ff49589dc37cf31ef240c8f7119698c47d0d052c",
+          "sha256:595fe1ef00fd680a9505f193cfa0268ac9c780b8d19a9e6a9ada9bb620dae05b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Psal. XI, 6)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:ba62cc28702f526b3eece6f27d5210c78cff54565d1685a62ebde7082f0ae8ce",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "Unde et nunc quid Christus conferat, spiritaliter te oportet expendere; dividebat enim populis argentum igne examinatum eloquiorum coelestium, et imaginis regiae pecuniam populorum annumerabat affectibus. Nemo plus misit, quam qui totum donavit. Satiabat esurientes, replebat inopes, illuminabat caecos, redimebat captivos, paralyticos erigebat, mortuos resuscitabat, et quod est amplius, conferebat absolutiones reorum, peccata donabat. Haec sunt duo aera, quae misit Ecclesia posteaquam accepit a Christo. Quid enim sunt duo aera, nisi pretium novi et veteris Testamenti? Pretium Scripturae fides nostra est; nam quod legitur, pro intelligentis aestimatur arbitrio. Remissio igitur peccatorum utriusque pretium Testamenti est, quae per agnum in typo annuntiata est, in veritate completa per Christum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:4627facbae1d31bb09177549f677dd78270b529aa6c52ad1fdaf9704284daf81",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Unde et nunc quid Christus conferat, spiritaliter te oportet expendere; dividebat enim populis argentum igne examinatum eloquiorum coelestium, et imaginis regiae pecuniam populorum annumerabat affectibus. Nemo plus misit, quam qui totum donavit. Satiabat esurientes, replebat inopes, illuminabat caecos, redimebat captivos, paralyticos erigebat, mortuos resuscitabat, et quod est amplius, conferebat absolutiones reorum, peccata donabat. Haec sunt duo aera, quae misit Ecclesia posteaquam accepit a Christo. Quid enim sunt duo aera, nisi pretium novi et veteris Testamenti? Pretium Scripturae fides nostra est; nam quod legitur, pro intelligentis aestimatur arbitrio. Remissio igitur peccatorum utriusque pretium Testamenti est, quae per agnum in typo annuntiata est, in veritate completa per Christum.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "6aaf9efb279aa6427b40792498c9167d454956678812b189159282c492817272",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 6",
+        "work_passage_id": "AmbEp26.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "시 12:6 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:ba62cc28702f526b3eece6f27d5210c78cff54565d1685a62ebde7082f0ae8ce"
+            ],
+            "text": "그렇다면 지금 그리스도께서 무엇을 내놓으시는지도 그대가 영적으로 헤아려 보아야 합니다. 그분은 불에 달구어 순도를 가린 은과 같은 하늘의 말씀을 백성에게 나누어 주셨고 왕의 형상이 새겨진 돈을 세어 백성의 마음에 건네셨습니다. 전부를 내주신 분보다 더 많이 넣은 이는 없습니다. 그분은 굶주린 이들을 배불리 먹이시고 가난한 이들의 필요를 채우시며 눈먼 이들에게 빛을 주셨습니다. 포로들을 속량하시고 중풍병자들을 일으키시며 죽은 이들을 살리셨습니다. 더 나아가 죄인들을 풀어 주시고 죄를 용서하셨습니다. 교회가 그리스도께 받아서 넣은 두 닢이 바로 이것입니다. 두 닢이란 신약과 구약의 값이 아니고 무엇이겠습니까? 성경의 값은 우리의 믿음입니다. 읽은 말씀의 가치는 그 뜻을 깨닫는 이의 판단에 따라 매겨지기 때문입니다. 그러므로 두 언약의 값은 죄 사함입니다. 어린양을 통해 예표로 선포된 죄 사함이 그리스도를 통해 실제로 이루어졌습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:4627facbae1d31bb09177549f677dd78270b529aa6c52ad1fdaf9704284daf81"
+        ],
+        "text": "그렇다면 지금 그리스도께서 무엇을 내놓으시는지도 그대가 영적으로 헤아려 보아야 합니다. 그분은 불에 달구어 순도를 가린 은과 같은 하늘의 말씀을 백성에게 나누어 주셨고 왕의 형상이 새겨진 돈을 세어 백성의 마음에 건네셨습니다. 전부를 내주신 분보다 더 많이 넣은 이는 없습니다. 그분은 굶주린 이들을 배불리 먹이시고 가난한 이들의 필요를 채우시며 눈먼 이들에게 빛을 주셨습니다. 포로들을 속량하시고 중풍병자들을 일으키시며 죽은 이들을 살리셨습니다. 더 나아가 죄인들을 풀어 주시고 죄를 용서하셨습니다. 교회가 그리스도께 받아서 넣은 두 닢이 바로 이것입니다. 두 닢이란 신약과 구약의 값이 아니고 무엇이겠습니까? 성경의 값은 우리의 믿음입니다. 읽은 말씀의 가치는 그 뜻을 깨닫는 이의 판단에 따라 매겨지기 때문입니다. 그러므로 두 언약의 값은 죄 사함입니다. 어린양을 통해 예표로 선포된 죄 사함이 그리스도를 통해 실제로 이루어졌습니다.",
+        "translation_revision_id": "sha256:b7fd8249d42d682fce56bad9947947aa27cad50323f5ead4be4d3ee1308ca5df",
+        "work_passage_id": "AmbEp26.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp26.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:0e54bae99f6b2e514fb3c891a6b2cd146914e5bc8520be23f083ab1ddad6b754",
+        "part_links": [
+          [
+            "sha256:b4172d02ab14830e6464f890c72957d7f19517b8c3eda68dde0263756a3e36b9"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:38ded1c8dfdb98eff823687767e7f0f00616720285a8bd73a3bb623675af3952"
+        ],
+        "translation_revision_ids": [
+          "sha256:11e82de098e31828006df05625fdacd6668ffca97082f60cccb42c8c8958f1d4"
+        ],
+        "work_passage_id": "AmbEp26.7"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:806386f190beb2073ece047eb28802e4f3636d3ac9662618e8fae46e67dd5399",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:0e54bae99f6b2e514fb3c891a6b2cd146914e5bc8520be23f083ab1ddad6b754",
+            "source_revision_id": "sha256:38ded1c8dfdb98eff823687767e7f0f00616720285a8bd73a3bb623675af3952",
+            "translation_revision_id": "sha256:11e82de098e31828006df05625fdacd6668ffca97082f60cccb42c8c8958f1d4"
+          },
+          "work_passage_id": "AmbEp26.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2befaadb4183397e6c7c1d264a382da153db88ee3538cf1c88a4e888c350728a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:0e54bae99f6b2e514fb3c891a6b2cd146914e5bc8520be23f083ab1ddad6b754",
+            "source_revision_id": "sha256:38ded1c8dfdb98eff823687767e7f0f00616720285a8bd73a3bb623675af3952",
+            "translation_revision_id": "sha256:11e82de098e31828006df05625fdacd6668ffca97082f60cccb42c8c8958f1d4"
+          },
+          "work_passage_id": "AmbEp26.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:806386f190beb2073ece047eb28802e4f3636d3ac9662618e8fae46e67dd5399",
+          "sha256:2befaadb4183397e6c7c1d264a382da153db88ee3538cf1c88a4e888c350728a"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Exod. XII, 3)",
+            "(Levit. XII, 2)",
+            "(Luc. XXIV, 7)",
+            "(Matth. III, 11)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:b4172d02ab14830e6464f890c72957d7f19517b8c3eda68dde0263756a3e36b9",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "Ideo habes neque septem dierum purgationem sine trium dierum esse purgatione. Septem dierum purgatio secundum Legem, quae in specie praesentis sabbati spiritale sabbatum annuntiavit: trium dierum purgatio secundum gratiam, quae Evangelii testificatione signatur; quia tertio die Dominus resurrexit. Ubi poena praescribitur, debet esse poenitentia peccatorum: ubi remissio donatur, gratia est. Praecedit poenitentia, sequitur gratia. Neque poenitentia ergo sine gratia, neque gratia sine poenitentia; debet enim poenitentia prius damnare peccatum, ut gratia possit abolere. Ideo typum Legis accipiens Joannes baptizavit in poenitentiam, Christus ad gratiam.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:38ded1c8dfdb98eff823687767e7f0f00616720285a8bd73a3bb623675af3952",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Ideo habes neque septem dierum purgationem sine trium dierum esse purgatione. Septem dierum purgatio secundum Legem, quae in specie praesentis sabbati spiritale sabbatum annuntiavit: trium dierum purgatio secundum gratiam, quae Evangelii testificatione signatur; quia tertio die Dominus resurrexit. Ubi poena praescribitur, debet esse poenitentia peccatorum: ubi remissio donatur, gratia est. Praecedit poenitentia, sequitur gratia. Neque poenitentia ergo sine gratia, neque gratia sine poenitentia; debet enim poenitentia prius damnare peccatum, ut gratia possit abolere. Ideo typum Legis accipiens Joannes baptizavit in poenitentiam, Christus ad gratiam.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b9d569c125ee446564c29f9241a22b36fde9b0c949a28b7044b9687a014eee59",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 7",
+        "work_passage_id": "AmbEp26.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "민 19:12 및 마 3:11 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b4172d02ab14830e6464f890c72957d7f19517b8c3eda68dde0263756a3e36b9"
+            ],
+            "text": "그렇기 때문에 셋째 날의 정결 의식 없이는 일곱째 날의 정결 의식도 있을 수 없다고 기록되어 있습니다. 일곱째 날의 정결 의식은 율법에 따릅니다. 율법은 지금 우리가 지키는 안식일의 모습으로 영적인 안식일을 예고했습니다. 셋째 날의 정결 의식은 은혜에 따릅니다. 주님께서 사흘째 되는 날 부활하셨다는 복음의 증언이 이 은혜의 표지입니다. 형벌을 규정한 곳에서는 죄를 회개해야 합니다. 용서를 베푸는 곳에는 은혜가 있습니다. 회개가 앞서고 은혜가 뒤따릅니다. 그러니 은혜 없는 회개도 회개 없는 은혜도 없습니다. 회개가 먼저 죄를 단죄해야 은혜가 죄를 지울 수 있기 때문입니다. 그래서 요한은 율법의 예표를 이어받아 회개에 이르도록 세례를 주었고 그리스도께서는 은혜에 이르도록 세례를 주셨습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:38ded1c8dfdb98eff823687767e7f0f00616720285a8bd73a3bb623675af3952"
+        ],
+        "text": "그렇기 때문에 셋째 날의 정결 의식 없이는 일곱째 날의 정결 의식도 있을 수 없다고 기록되어 있습니다. 일곱째 날의 정결 의식은 율법에 따릅니다. 율법은 지금 우리가 지키는 안식일의 모습으로 영적인 안식일을 예고했습니다. 셋째 날의 정결 의식은 은혜에 따릅니다. 주님께서 사흘째 되는 날 부활하셨다는 복음의 증언이 이 은혜의 표지입니다. 형벌을 규정한 곳에서는 죄를 회개해야 합니다. 용서를 베푸는 곳에는 은혜가 있습니다. 회개가 앞서고 은혜가 뒤따릅니다. 그러니 은혜 없는 회개도 회개 없는 은혜도 없습니다. 회개가 먼저 죄를 단죄해야 은혜가 죄를 지울 수 있기 때문입니다. 그래서 요한은 율법의 예표를 이어받아 회개에 이르도록 세례를 주었고 그리스도께서는 은혜에 이르도록 세례를 주셨습니다.",
+        "translation_revision_id": "sha256:11e82de098e31828006df05625fdacd6668ffca97082f60cccb42c8c8958f1d4",
+        "work_passage_id": "AmbEp26.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp26.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:d7400f007f09f9ae0d18a6085c3c119590a37cc69129898f2d6af0f91cf935a2",
+        "part_links": [
+          [
+            "sha256:b0dfc734ef7961e2bf2089f7391b1d8ccffd2fe1b0e59a8396b6eba49050ca3b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:4a774fcd5aa50ac8648ead3e6cbf950061669b2488fe19984a595b2989e12c75"
+        ],
+        "translation_revision_ids": [
+          "sha256:b4199cf3fe0906586ac505859b67c9e705d3deab6b12f5873adddd40b7c0ffe2"
+        ],
+        "work_passage_id": "AmbEp26.8"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e05dd9d74139c5375eb3d4e04ebc7ac2af6e726cf280825e7f3eb50e59b81a5d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:d7400f007f09f9ae0d18a6085c3c119590a37cc69129898f2d6af0f91cf935a2",
+            "source_revision_id": "sha256:4a774fcd5aa50ac8648ead3e6cbf950061669b2488fe19984a595b2989e12c75",
+            "translation_revision_id": "sha256:b4199cf3fe0906586ac505859b67c9e705d3deab6b12f5873adddd40b7c0ffe2"
+          },
+          "work_passage_id": "AmbEp26.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:6d1dede67cc72742d2c01f0761981c8a28d4c44e5273087f3f210afea05efe1f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:d7400f007f09f9ae0d18a6085c3c119590a37cc69129898f2d6af0f91cf935a2",
+            "source_revision_id": "sha256:4a774fcd5aa50ac8648ead3e6cbf950061669b2488fe19984a595b2989e12c75",
+            "translation_revision_id": "sha256:b4199cf3fe0906586ac505859b67c9e705d3deab6b12f5873adddd40b7c0ffe2"
+          },
+          "work_passage_id": "AmbEp26.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:e05dd9d74139c5375eb3d4e04ebc7ac2af6e726cf280825e7f3eb50e59b81a5d",
+          "sha256:6d1dede67cc72742d2c01f0761981c8a28d4c44e5273087f3f210afea05efe1f"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Eccl. XI, 2)",
+            "(Ose. III, 1)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:b0dfc734ef7961e2bf2089f7391b1d8ccffd2fe1b0e59a8396b6eba49050ca3b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "Septimus ergo dies Legis mysterium signat, octavus resurrectionis, sicut habes in Ecclesiaste: Da partem illis septem, et illis octo. Nam et in propheta Osee legisti dictum ad eum: Conduc tibi fornicariam quindecim denariis; eo quod gemino aere veteris et novi Testamenti, hoc est, integro fidei pretio, mulier illa vago quodam et meretricio gentium convenarum comitatu fulta conducitur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:4a774fcd5aa50ac8648ead3e6cbf950061669b2488fe19984a595b2989e12c75",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Septimus ergo dies Legis mysterium signat, octavus resurrectionis, sicut habes in Ecclesiaste: Da partem illis septem, et illis octo. Nam et in propheta Osee legisti dictum ad eum: Conduc tibi fornicariam quindecim denariis; eo quod gemino aere veteris et novi Testamenti, hoc est, integro fidei pretio, mulier illa vago quodam et meretricio gentium convenarum comitatu fulta conducitur.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "01a4810beb1136b22de452e8c417069ed253e480deddc61841b3201610bbf0ab",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 8",
+        "work_passage_id": "AmbEp26.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "전 11:2 및 호 3:2 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b0dfc734ef7961e2bf2089f7391b1d8ccffd2fe1b0e59a8396b6eba49050ca3b"
+            ],
+            "text": "그러므로 일곱째 날은 율법의 신비를, 여덟째 날은 부활의 신비를 나타냅니다. 전도서에도 “일곱에게도 몫을 주고 여덟에게도 주어라”라고 적혀 있습니다. 그대는 호세아 예언서에서도 하나님께서 예언자에게 하신 말씀을 읽었습니다. “너를 위해 열다섯 데나리온에 창녀를 고용하여라.” 여러 민족에서 모여든 떠돌이 무리와 어울려 몸을 팔며 살아가던 그 여자를 구약과 신약이라는 두 닢의 돈, 곧 믿음의 온전한 값을 치르고 얻기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:4a774fcd5aa50ac8648ead3e6cbf950061669b2488fe19984a595b2989e12c75"
+        ],
+        "text": "그러므로 일곱째 날은 율법의 신비를, 여덟째 날은 부활의 신비를 나타냅니다. 전도서에도 “일곱에게도 몫을 주고 여덟에게도 주어라”라고 적혀 있습니다. 그대는 호세아 예언서에서도 하나님께서 예언자에게 하신 말씀을 읽었습니다. “너를 위해 열다섯 데나리온에 창녀를 고용하여라.” 여러 민족에서 모여든 떠돌이 무리와 어울려 몸을 팔며 살아가던 그 여자를 구약과 신약이라는 두 닢의 돈, 곧 믿음의 온전한 값을 치르고 얻기 때문입니다.",
+        "translation_revision_id": "sha256:b4199cf3fe0906586ac505859b67c9e705d3deab6b12f5873adddd40b7c0ffe2",
+        "work_passage_id": "AmbEp26.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp26.8"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:427808d00715dc2cce1547bf3fe91ccefbb3b6e9ec694311529f5444dd4fee28",
+        "part_links": [
+          [
+            "sha256:03a25abc4f9575b237f3f251b87a7496d6022131bc48f9e3f6f8355d378f1013"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:dd0519a0c1ab84ae00fdce0fd05e10f4300eea425b56da3c17025e9797338be4"
+        ],
+        "translation_revision_ids": [
+          "sha256:1e70bf51c121d61589b79db270accac4ac0d011ce5b92202bf00618d8c339aec"
+        ],
+        "work_passage_id": "AmbEp26.9"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 9, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-9",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-9",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:24a3d3aa20df309c17e8ded18a70d58c408e60a9698d4be313d874c2b40120d6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:427808d00715dc2cce1547bf3fe91ccefbb3b6e9ec694311529f5444dd4fee28",
+            "source_revision_id": "sha256:dd0519a0c1ab84ae00fdce0fd05e10f4300eea425b56da3c17025e9797338be4",
+            "translation_revision_id": "sha256:1e70bf51c121d61589b79db270accac4ac0d011ce5b92202bf00618d8c339aec"
+          },
+          "work_passage_id": "AmbEp26.9"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:efd430506970c1e8ce7f552e2ed8199d6e8b93acef3757f217bee5461b570415",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:427808d00715dc2cce1547bf3fe91ccefbb3b6e9ec694311529f5444dd4fee28",
+            "source_revision_id": "sha256:dd0519a0c1ab84ae00fdce0fd05e10f4300eea425b56da3c17025e9797338be4",
+            "translation_revision_id": "sha256:1e70bf51c121d61589b79db270accac4ac0d011ce5b92202bf00618d8c339aec"
+          },
+          "work_passage_id": "AmbEp26.9"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:24a3d3aa20df309c17e8ded18a70d58c408e60a9698d4be313d874c2b40120d6",
+          "sha256:efd430506970c1e8ce7f552e2ed8199d6e8b93acef3757f217bee5461b570415"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-9",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 9
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Ibid., 2)",
+            "(Matth. V, 17)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:03a25abc4f9575b237f3f251b87a7496d6022131bc48f9e3f6f8355d378f1013",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "Et conduxi, inquit, eam gomor hordei, et semigomor, et nevel vini. Per hordeum significat quia imperfectos vocaret ad fidem, ut perfectos redderet: per gomor intelligitur plena mensura, per semigomor semiplena mensura. Plena mensura in Evangelio est, semiplena in Lege, cujus plenitudo novum est Testamentum. Siquidem ipse Dominus ait: Non veni Legem solvere, sed implere.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:dd0519a0c1ab84ae00fdce0fd05e10f4300eea425b56da3c17025e9797338be4",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Et conduxi, inquit, eam gomor hordei, et semigomor, et nevel vini. Per hordeum significat quia imperfectos vocaret ad fidem, ut perfectos redderet: per gomor intelligitur plena mensura, per semigomor semiplena mensura. Plena mensura in Evangelio est, semiplena in Lege, cujus plenitudo novum est Testamentum. Siquidem ipse Dominus ait: Non veni Legem solvere, sed implere.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "37008436611c7e1c869f66af5b32b1958ac953a45de33cccf86e47b621669eae",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 9",
+        "work_passage_id": "AmbEp26.9"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "마 5:17 참조. 호세아의 보리와 포도주는 그리스어 성경의 본문을 따른다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:03a25abc4f9575b237f3f251b87a7496d6022131bc48f9e3f6f8355d378f1013"
+            ],
+            "text": "그는 “나는 보리 한 고멜과 반 고멜과 포도주 한 부대에 그 여자를 얻었다”라고 말합니다. 보리는 온전하지 못한 이들을 믿음으로 불러 온전하게 하시리라는 뜻입니다. 한 고멜은 가득 찬 분량이고 반 고멜은 절반만 찬 분량입니다. 가득 찬 분량은 복음에 있고 절반만 찬 분량은 율법에 있습니다. 율법을 가득 채우는 것이 신약입니다. 주님께서 친히 “나는 율법을 폐하러 온 것이 아니라 완성하러 왔다”라고 말씀하셨습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:dd0519a0c1ab84ae00fdce0fd05e10f4300eea425b56da3c17025e9797338be4"
+        ],
+        "text": "그는 “나는 보리 한 고멜과 반 고멜과 포도주 한 부대에 그 여자를 얻었다”라고 말합니다. 보리는 온전하지 못한 이들을 믿음으로 불러 온전하게 하시리라는 뜻입니다. 한 고멜은 가득 찬 분량이고 반 고멜은 절반만 찬 분량입니다. 가득 찬 분량은 복음에 있고 절반만 찬 분량은 율법에 있습니다. 율법을 가득 채우는 것이 신약입니다. 주님께서 친히 “나는 율법을 폐하러 온 것이 아니라 완성하러 왔다”라고 말씀하셨습니다.",
+        "translation_revision_id": "sha256:1e70bf51c121d61589b79db270accac4ac0d011ce5b92202bf00618d8c339aec",
+        "work_passage_id": "AmbEp26.9"
+      },
+      "work_location": "9",
+      "work_passage_id": "AmbEp26.9"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:994a14252dcdeff77a7f0c25f9511e5cb51916289f950cb1ea2b8a83dbff1c67",
+        "part_links": [
+          [
+            "sha256:9805cd27a6141f3b1514ff0eb2200f2274f6a907aed735add331cdc103babcb1"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:5f912202abf2726f29ff412d86a1ce178c28d5906eec0d59435df5198f0cc007"
+        ],
+        "translation_revision_ids": [
+          "sha256:da533b040621409815780601ce648d3ccf2296e59e31ead82c67f99dd0e3955d"
+        ],
+        "work_passage_id": "AmbEp26.10"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 10, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-10",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-10",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e27e1c7d9b3022c3c93d8e558b6f12282e4519356caa89014cbfa995db25c131",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:994a14252dcdeff77a7f0c25f9511e5cb51916289f950cb1ea2b8a83dbff1c67",
+            "source_revision_id": "sha256:5f912202abf2726f29ff412d86a1ce178c28d5906eec0d59435df5198f0cc007",
+            "translation_revision_id": "sha256:da533b040621409815780601ce648d3ccf2296e59e31ead82c67f99dd0e3955d"
+          },
+          "work_passage_id": "AmbEp26.10"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2d729674942df45564986a83df6734ea82b58e6fa0e5ffa2cefd46525b641d18",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:994a14252dcdeff77a7f0c25f9511e5cb51916289f950cb1ea2b8a83dbff1c67",
+            "source_revision_id": "sha256:5f912202abf2726f29ff412d86a1ce178c28d5906eec0d59435df5198f0cc007",
+            "translation_revision_id": "sha256:da533b040621409815780601ce648d3ccf2296e59e31ead82c67f99dd0e3955d"
+          },
+          "work_passage_id": "AmbEp26.10"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:e27e1c7d9b3022c3c93d8e558b6f12282e4519356caa89014cbfa995db25c131",
+          "sha256:2d729674942df45564986a83df6734ea82b58e6fa0e5ffa2cefd46525b641d18"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-10",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "justitiae,",
+            "before": "justitiae,,",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "kind": "print_collation",
+            "work_location": "10"
+          }
+        ],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 10
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Esai. XXXVIII, 8)",
+            "(Malac. IV, 2)",
+            "(Galat. I, 18)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:9805cd27a6141f3b1514ff0eb2200f2274f6a907aed735add331cdc103babcb1",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "Nec otiose quindecim anabathmorum psalmos Davidicos legimus, et quindecim gradibus ascendisse solem, cum Ezechias justus rex vitae hujus acciperet commeatum. Significabatur enim esse venturus sol justitiae, qui gradus quindecim veteris et novi Testamenti illuminaturus esset praesentiae suae lumine, quibus nostra fides ad vitam ascendit aeternam. Unde et hoc quod hodie in Apostolo lectum est, mysticum reor; eo quod quindecim diebus apud Petrum manserit: videtur enim mihi quod apostolis sanctis Scripturae divinae interpretationem sermone secum vario conferentibus pleni luminis refulserit claritudo, ignorantiae umbra decesserit. Sed jam veniamus ad mulieris hujus adulterae absolutionem.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:5f912202abf2726f29ff412d86a1ce178c28d5906eec0d59435df5198f0cc007",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Nec otiose quindecim anabathmorum psalmos Davidicos legimus, et quindecim gradibus ascendisse solem, cum Ezechias justus rex vitae hujus acciperet commeatum. Significabatur enim esse venturus sol justitiae, qui gradus quindecim veteris et novi Testamenti illuminaturus esset praesentiae suae lumine, quibus nostra fides ad vitam ascendit aeternam. Unde et hoc quod hodie in Apostolo lectum est, mysticum reor; eo quod quindecim diebus apud Petrum manserit: videtur enim mihi quod apostolis sanctis Scripturae divinae interpretationem sermone secum vario conferentibus pleni luminis refulserit claritudo, ignorantiae umbra decesserit. Sed jam veniamus ad mulieris hujus adulterae absolutionem.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "2a10b96b47ea9628ed325d3a6fe111019e8ddddc6d98f0506f60b7373a960f2f",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 10",
+        "work_passage_id": "AmbEp26.10"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "시 120-134편 및 사 38:8, 갈 1:18 참조. 이사야서의 해 그림자는 열 계단을 물러간다. 이 편지는 열다섯 계단으로 서술한다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:9805cd27a6141f3b1514ff0eb2200f2274f6a907aed735add331cdc103babcb1"
+            ],
+            "text": "우리가 다윗의 시편에서 올라가는 노래 열다섯 편을 읽고 의로운 왕 히스기야가 이 세상에서 더 살도록 허락받았을 때 해가 열다섯 계단을 올라갔다고 읽는 데에도 까닭이 있습니다. 장차 의의 해가 와서 친히 비추는 빛으로 구약과 신약의 열다섯 계단을 밝히시리라는 뜻이었습니다. 우리의 믿음은 그 계단을 밟고 영생으로 올라갑니다. 그래서 나는 오늘 사도의 글에서 읽은 말씀에도 신비가 담겨 있다고 생각합니다. 바울이 베드로의 집에서 열닷새를 머물렀다는 말씀입니다. 거룩한 사도들이 성경을 어떻게 풀이할지 서로 여러 가지 이야기를 나눌 때 충만한 빛이 환히 비치고 무지의 그림자가 물러간 듯합니다. 이제 간음한 이 여자가 풀려난 일로 돌아갑시다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:5f912202abf2726f29ff412d86a1ce178c28d5906eec0d59435df5198f0cc007"
+        ],
+        "text": "우리가 다윗의 시편에서 올라가는 노래 열다섯 편을 읽고 의로운 왕 히스기야가 이 세상에서 더 살도록 허락받았을 때 해가 열다섯 계단을 올라갔다고 읽는 데에도 까닭이 있습니다. 장차 의의 해가 와서 친히 비추는 빛으로 구약과 신약의 열다섯 계단을 밝히시리라는 뜻이었습니다. 우리의 믿음은 그 계단을 밟고 영생으로 올라갑니다. 그래서 나는 오늘 사도의 글에서 읽은 말씀에도 신비가 담겨 있다고 생각합니다. 바울이 베드로의 집에서 열닷새를 머물렀다는 말씀입니다. 거룩한 사도들이 성경을 어떻게 풀이할지 서로 여러 가지 이야기를 나눌 때 충만한 빛이 환히 비치고 무지의 그림자가 물러간 듯합니다. 이제 간음한 이 여자가 풀려난 일로 돌아갑시다.",
+        "translation_revision_id": "sha256:da533b040621409815780601ce648d3ccf2296e59e31ead82c67f99dd0e3955d",
+        "work_passage_id": "AmbEp26.10"
+      },
+      "work_location": "10",
+      "work_passage_id": "AmbEp26.10"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:9cbc3aa7cca07be5a88d3c59173dbcc116136ff0543df3500c640f5f1bfd93ae",
+        "part_links": [
+          [
+            "sha256:c2d9f71c7bbb773e1a5772a6bdb88f8d8ad291e3e8318e1657133abb2c6d970d",
+            "sha256:ea16e4d7f3ca72b5669f01140d26e5da479a8df95a45c04b5cd367565c685ef5"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:63c3ec683a55c23b5dd95d64761a9f3893c4aeebfa5768ba8f247e88a6b3fed7"
+        ],
+        "translation_revision_ids": [
+          "sha256:70e320ab1e56fc5c08d59e7b51b99aa0797929c1ca9cb1377b5b0576f91d52af"
+        ],
+        "work_passage_id": "AmbEp26.11"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 11, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-11",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-11",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5cd3dbf4c343e633798260b0240c26a839ddaa47f3b93e4938b626223930b0a6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:9cbc3aa7cca07be5a88d3c59173dbcc116136ff0543df3500c640f5f1bfd93ae",
+            "source_revision_id": "sha256:63c3ec683a55c23b5dd95d64761a9f3893c4aeebfa5768ba8f247e88a6b3fed7",
+            "translation_revision_id": "sha256:70e320ab1e56fc5c08d59e7b51b99aa0797929c1ca9cb1377b5b0576f91d52af"
+          },
+          "work_passage_id": "AmbEp26.11"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:05751465bf5c5a323c2088f7be0a9223cdcf3d3d88a2d6ff8c22a5090890bbc7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:9cbc3aa7cca07be5a88d3c59173dbcc116136ff0543df3500c640f5f1bfd93ae",
+            "source_revision_id": "sha256:63c3ec683a55c23b5dd95d64761a9f3893c4aeebfa5768ba8f247e88a6b3fed7",
+            "translation_revision_id": "sha256:70e320ab1e56fc5c08d59e7b51b99aa0797929c1ca9cb1377b5b0576f91d52af"
+          },
+          "work_passage_id": "AmbEp26.11"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:5cd3dbf4c343e633798260b0240c26a839ddaa47f3b93e4938b626223930b0a6",
+          "sha256:05751465bf5c5a323c2088f7be0a9223cdcf3d3d88a2d6ff8c22a5090890bbc7"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-11",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "rea, et",
+            "before": "rea. et",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "kind": "print_collation",
+            "work_location": "11"
+          }
+        ],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 11
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Joan. VIII, 3 et seq,)",
+            "(Joan. VIII, 15)",
+            "(Levit. XX, 10)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "page_key": "547",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1087-1088열",
+            "segment_id": "sha256:c2d9f71c7bbb773e1a5772a6bdb88f8d8ad291e3e8318e1657133abb2c6d970d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n547/mode/1up",
+            "text": "Oblata erat a Scribis et Pharisaeis Domino Jesu adulterii rea, et hac oblata fraude, ut si eam absolveret, Legem solvere videretur: sin vero damnaret, propositum sui mutaret adventus; quia peccata omnium remissurus advenit. Denique supra ait: Ego non judico",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:ea16e4d7f3ca72b5669f01140d26e5da479a8df95a45c04b5cd367565c685ef5",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "quemquam. Offerentes ergo eam, dixerunt: Hanc mulierem invenimus publice maechantem. Scriptum est enim in lege Moysis omnem maecham lapidari. Tu vero quid dicis de ea?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:63c3ec683a55c23b5dd95d64761a9f3893c4aeebfa5768ba8f247e88a6b3fed7",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Oblata erat a Scribis et Pharisaeis Domino Jesu adulterii rea, et hac oblata fraude, ut si eam absolveret, Legem solvere videretur: sin vero damnaret, propositum sui mutaret adventus; quia peccata omnium remissurus advenit. Denique supra ait: Ego non judico quemquam. Offerentes ergo eam, dixerunt: Hanc mulierem invenimus publice maechantem. Scriptum est enim in lege Moysis omnem maecham lapidari. Tu vero quid dicis de ea?",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "ae9ca07f5f1998f6d657b0c288b0da889b1027efffe50af8dd0d873ac225c794",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 11",
+        "work_passage_id": "AmbEp26.11"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:c2d9f71c7bbb773e1a5772a6bdb88f8d8ad291e3e8318e1657133abb2c6d970d",
+              "sha256:ea16e4d7f3ca72b5669f01140d26e5da479a8df95a45c04b5cd367565c685ef5"
+            ],
+            "text": "서기관들과 바리새인들이 간음 혐의를 받는 여자를 주 예수께 데려왔습니다. 그 여자를 내세워 올무를 놓은 것입니다. 예수께서 여자를 풀어 주시면 율법을 폐하시는 것처럼 보이고 유죄를 선고하시면 모든 사람의 죄를 용서하러 오신 본래 뜻을 바꾸시는 셈이기 때문입니다. 주님께서는 앞에서 “나는 아무도 심판하지 않는다”라고 말씀하셨습니다. 그들은 여자를 데려와 이렇게 말했습니다. “우리는 이 여자가 버젓이 간음하는 현장을 보았습니다. 모세의 율법에는 간음한 여자는 누구나 돌로 치라고 기록되어 있습니다. 그런데 선생님께서는 이 여자를 두고 뭐라고 하시겠습니까?”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:63c3ec683a55c23b5dd95d64761a9f3893c4aeebfa5768ba8f247e88a6b3fed7"
+        ],
+        "text": "서기관들과 바리새인들이 간음 혐의를 받는 여자를 주 예수께 데려왔습니다. 그 여자를 내세워 올무를 놓은 것입니다. 예수께서 여자를 풀어 주시면 율법을 폐하시는 것처럼 보이고 유죄를 선고하시면 모든 사람의 죄를 용서하러 오신 본래 뜻을 바꾸시는 셈이기 때문입니다. 주님께서는 앞에서 “나는 아무도 심판하지 않는다”라고 말씀하셨습니다. 그들은 여자를 데려와 이렇게 말했습니다. “우리는 이 여자가 버젓이 간음하는 현장을 보았습니다. 모세의 율법에는 간음한 여자는 누구나 돌로 치라고 기록되어 있습니다. 그런데 선생님께서는 이 여자를 두고 뭐라고 하시겠습니까?”",
+        "translation_revision_id": "sha256:70e320ab1e56fc5c08d59e7b51b99aa0797929c1ca9cb1377b5b0576f91d52af",
+        "work_passage_id": "AmbEp26.11"
+      },
+      "work_location": "11",
+      "work_passage_id": "AmbEp26.11"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:5a857f7f61695862e1bc94d4bd6417d813aed1006654666a728ba185bbb12232",
+        "part_links": [
+          [
+            "sha256:6ef9de25291dd7f26c778fd10104d4e51e04feddba09d471aa462ddf44779433"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:a049915b555cfe56bfcb729527abad7f9cb6b06b74cedb6eddc0ffd48b13783e"
+        ],
+        "translation_revision_ids": [
+          "sha256:453f19019ccb912511135280ca87ac5fb3118a0e6cb7f31b44ef7e1e75020232"
+        ],
+        "work_passage_id": "AmbEp26.12"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 12, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-12",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-12",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:698ebcb17762a642ac227afd1e46def83557de979b7c3a360c217c9468e3f6f1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:5a857f7f61695862e1bc94d4bd6417d813aed1006654666a728ba185bbb12232",
+            "source_revision_id": "sha256:a049915b555cfe56bfcb729527abad7f9cb6b06b74cedb6eddc0ffd48b13783e",
+            "translation_revision_id": "sha256:453f19019ccb912511135280ca87ac5fb3118a0e6cb7f31b44ef7e1e75020232"
+          },
+          "work_passage_id": "AmbEp26.12"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f0fb8f1eac6e9741d384a407b34701f834141141063ea69a98952e56ba694c5f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:5a857f7f61695862e1bc94d4bd6417d813aed1006654666a728ba185bbb12232",
+            "source_revision_id": "sha256:a049915b555cfe56bfcb729527abad7f9cb6b06b74cedb6eddc0ffd48b13783e",
+            "translation_revision_id": "sha256:453f19019ccb912511135280ca87ac5fb3118a0e6cb7f31b44ef7e1e75020232"
+          },
+          "work_passage_id": "AmbEp26.12"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:698ebcb17762a642ac227afd1e46def83557de979b7c3a360c217c9468e3f6f1",
+          "sha256:f0fb8f1eac6e9741d384a407b34701f834141141063ea69a98952e56ba694c5f"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-12",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 12
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:6ef9de25291dd7f26c778fd10104d4e51e04feddba09d471aa462ddf44779433",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Quae cum dicerent, Jesus inclinato capite, digito scribebat in terra. Et cum exspectarent, ut audirent eum, erigens caput dixit: Qui sine peccato est, prior lapidet eam. Quid tam divinum, quam ista sententia; ut is peccata puniat, qui exsors ipse peccati sit? Quomodo enim feras alieni ultorem, et proprii criminis defensorem? Nonne se magis ipse condemnat, qui in alio damnat, quod ipse committit?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:a049915b555cfe56bfcb729527abad7f9cb6b06b74cedb6eddc0ffd48b13783e",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Quae cum dicerent, Jesus inclinato capite, digito scribebat in terra. Et cum exspectarent, ut audirent eum, erigens caput dixit: Qui sine peccato est, prior lapidet eam. Quid tam divinum, quam ista sententia; ut is peccata puniat, qui exsors ipse peccati sit? Quomodo enim feras alieni ultorem, et proprii criminis defensorem? Nonne se magis ipse condemnat, qui in alio damnat, quod ipse committit?",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "2d7aab4e83bc922762676c054da2b1f827771a43f0451e88e8fb68cd45371df4",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 12",
+        "work_passage_id": "AmbEp26.12"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요 8:6-7 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6ef9de25291dd7f26c778fd10104d4e51e04feddba09d471aa462ddf44779433"
+            ],
+            "text": "그들이 이렇게 말하는 동안 예수께서는 고개를 숙이고 손가락으로 땅에 글을 쓰셨습니다. 그들이 예수의 말씀을 들으려고 기다리자 예수께서 고개를 들고 말씀하셨습니다. “죄 없는 이가 먼저 이 여자에게 돌을 던져라.” 자기 자신이 죄와 무관해야 남의 죄를 벌할 수 있다는 이 판결만큼 신적인 말씀이 또 어디 있겠습니까? 남의 죄는 응징하면서 자기 죄는 변호한다면 어떻게 용납할 수 있겠습니까? 자기도 저지르는 일을 남이 했다고 단죄하면 도리어 자신을 단죄하는 셈이 아닙니까?"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:a049915b555cfe56bfcb729527abad7f9cb6b06b74cedb6eddc0ffd48b13783e"
+        ],
+        "text": "그들이 이렇게 말하는 동안 예수께서는 고개를 숙이고 손가락으로 땅에 글을 쓰셨습니다. 그들이 예수의 말씀을 들으려고 기다리자 예수께서 고개를 들고 말씀하셨습니다. “죄 없는 이가 먼저 이 여자에게 돌을 던져라.” 자기 자신이 죄와 무관해야 남의 죄를 벌할 수 있다는 이 판결만큼 신적인 말씀이 또 어디 있겠습니까? 남의 죄는 응징하면서 자기 죄는 변호한다면 어떻게 용납할 수 있겠습니까? 자기도 저지르는 일을 남이 했다고 단죄하면 도리어 자신을 단죄하는 셈이 아닙니까?",
+        "translation_revision_id": "sha256:453f19019ccb912511135280ca87ac5fb3118a0e6cb7f31b44ef7e1e75020232",
+        "work_passage_id": "AmbEp26.12"
+      },
+      "work_location": "12",
+      "work_passage_id": "AmbEp26.12"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:a47ff3d3062e8896630322946589257f688bb52df2d783f57e8423f031f201b3",
+        "part_links": [
+          [
+            "sha256:dc652c818be046800c7d37ec7d505f7dc4794e2363698ea8d99786849e611d44"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:fdf3387b0b2fb166ec41de866c995534dded15615218affb0951ad1de2304251"
+        ],
+        "translation_revision_ids": [
+          "sha256:8577a0b96e598574c3d3ff3fd435ee63e3f779314211321b3dd65b7031f4aa90"
+        ],
+        "work_passage_id": "AmbEp26.13"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 13, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-13",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-13",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5877a5b3bf338a1761efd97d390e8056143854a115251ff5d40a669c336cff20",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:a47ff3d3062e8896630322946589257f688bb52df2d783f57e8423f031f201b3",
+            "source_revision_id": "sha256:fdf3387b0b2fb166ec41de866c995534dded15615218affb0951ad1de2304251",
+            "translation_revision_id": "sha256:8577a0b96e598574c3d3ff3fd435ee63e3f779314211321b3dd65b7031f4aa90"
+          },
+          "work_passage_id": "AmbEp26.13"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:8fc4f06d4f19a2830445914f23718302ed1d228296ecd4fee4c31edd42799b6b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:a47ff3d3062e8896630322946589257f688bb52df2d783f57e8423f031f201b3",
+            "source_revision_id": "sha256:fdf3387b0b2fb166ec41de866c995534dded15615218affb0951ad1de2304251",
+            "translation_revision_id": "sha256:8577a0b96e598574c3d3ff3fd435ee63e3f779314211321b3dd65b7031f4aa90"
+          },
+          "work_passage_id": "AmbEp26.13"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:5877a5b3bf338a1761efd97d390e8056143854a115251ff5d40a669c336cff20",
+          "sha256:8fc4f06d4f19a2830445914f23718302ed1d228296ecd4fee4c31edd42799b6b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-13",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 13
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Matth. VII, 3)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:dc652c818be046800c7d37ec7d505f7dc4794e2363698ea8d99786849e611d44",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Hoc autem dixit, et scribebat in terra. Quid? Utique dicens: Festucam, quae in oculo est fratris tui, vides: trabem autem, quae in oculo tuo est, non vides. Libido enim velut festuca est, cito accenditur, propere consumitur: sacrilegium perfidiae, quo Judaei negabant propriae salutis auctorem, sceleris magnitudinem personabat.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:fdf3387b0b2fb166ec41de866c995534dded15615218affb0951ad1de2304251",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Hoc autem dixit, et scribebat in terra. Quid? Utique dicens: Festucam, quae in oculo est fratris tui, vides: trabem autem, quae in oculo tuo est, non vides. Libido enim velut festuca est, cito accenditur, propere consumitur: sacrilegium perfidiae, quo Judaei negabant propriae salutis auctorem, sceleris magnitudinem personabat.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "80233d9ee7036d78d4562677ca483d0f0ef592d7d71b841e5b84c18748d4a0bc",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 13",
+        "work_passage_id": "AmbEp26.13"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "마 7:3 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:dc652c818be046800c7d37ec7d505f7dc4794e2363698ea8d99786849e611d44"
+            ],
+            "text": "예수께서는 이렇게 말씀하시고 땅에 글을 쓰셨습니다. 무슨 글이었겠습니까? 바로 이런 뜻이었을 것입니다. “네 형제의 눈에 있는 티는 보면서 네 눈에 있는 들보는 보지 못하는구나.” 정욕은 지푸라기처럼 금세 불붙고 이내 타 버립니다. 그러나 유대인들이 자기들을 구원하시는 분을 부인한 불신의 모독은 그 죄가 얼마나 큰지 여실히 드러냈습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:fdf3387b0b2fb166ec41de866c995534dded15615218affb0951ad1de2304251"
+        ],
+        "text": "예수께서는 이렇게 말씀하시고 땅에 글을 쓰셨습니다. 무슨 글이었겠습니까? 바로 이런 뜻이었을 것입니다. “네 형제의 눈에 있는 티는 보면서 네 눈에 있는 들보는 보지 못하는구나.” 정욕은 지푸라기처럼 금세 불붙고 이내 타 버립니다. 그러나 유대인들이 자기들을 구원하시는 분을 부인한 불신의 모독은 그 죄가 얼마나 큰지 여실히 드러냈습니다.",
+        "translation_revision_id": "sha256:8577a0b96e598574c3d3ff3fd435ee63e3f779314211321b3dd65b7031f4aa90",
+        "work_passage_id": "AmbEp26.13"
+      },
+      "work_location": "13",
+      "work_passage_id": "AmbEp26.13"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:ada2c647a040497484378f851fd0f8ab2e0370e1c50b707dd33c4c8823dbe179",
+        "part_links": [
+          [
+            "sha256:c095693d03cc8d47ead06949b4b861a2745e317f1d009dcef96c361e9d82730b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:717d73666ecdff501de56c40cf1f6dec45813cc20976f174916d24419bc5260c"
+        ],
+        "translation_revision_ids": [
+          "sha256:4be617b46eb2105bb1a5d18a475ae9d1be219f6420b075e71c6f44098b2d1a9d"
+        ],
+        "work_passage_id": "AmbEp26.14"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 14, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-14",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-14",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:71b8210ac61d2b2a5d288c496dad3ebef20c146c1549c8b1ab3b8972b3c86ae3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:ada2c647a040497484378f851fd0f8ab2e0370e1c50b707dd33c4c8823dbe179",
+            "source_revision_id": "sha256:717d73666ecdff501de56c40cf1f6dec45813cc20976f174916d24419bc5260c",
+            "translation_revision_id": "sha256:4be617b46eb2105bb1a5d18a475ae9d1be219f6420b075e71c6f44098b2d1a9d"
+          },
+          "work_passage_id": "AmbEp26.14"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3e3924bc05a8634fb7d78f6de35edba32e0b01d03d8e38524f094cfec2187af2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:ada2c647a040497484378f851fd0f8ab2e0370e1c50b707dd33c4c8823dbe179",
+            "source_revision_id": "sha256:717d73666ecdff501de56c40cf1f6dec45813cc20976f174916d24419bc5260c",
+            "translation_revision_id": "sha256:4be617b46eb2105bb1a5d18a475ae9d1be219f6420b075e71c6f44098b2d1a9d"
+          },
+          "work_passage_id": "AmbEp26.14"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:71b8210ac61d2b2a5d288c496dad3ebef20c146c1549c8b1ab3b8972b3c86ae3",
+          "sha256:3e3924bc05a8634fb7d78f6de35edba32e0b01d03d8e38524f094cfec2187af2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-14",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 14
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Exod. XXXI, 18)",
+            "(Jerem. XVII, 13)",
+            "(Luc. X, 20)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:c095693d03cc8d47ead06949b4b861a2745e317f1d009dcef96c361e9d82730b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Scribebat autem in terra digito, quo Legem scripserat. Peccatores in terra scribuntur, justi in coelo, sicut habes dictum ad discipulos: Gaudete quia nomina vestra scripta sunt in coelis. Secundo autem scripsit, ut gemino Testamento Judaeos scias esse damnatos.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:717d73666ecdff501de56c40cf1f6dec45813cc20976f174916d24419bc5260c",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Scribebat autem in terra digito, quo Legem scripserat. Peccatores in terra scribuntur, justi in coelo, sicut habes dictum ad discipulos: Gaudete quia nomina vestra scripta sunt in coelis. Secundo autem scripsit, ut gemino Testamento Judaeos scias esse damnatos.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b7eef2832eb43f002a8a80dcd824fa66ad354dba8654e6ff9da0d59411ea3814",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 14",
+        "work_passage_id": "AmbEp26.14"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "출 31:18 및 눅 10:20 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:c095693d03cc8d47ead06949b4b861a2745e317f1d009dcef96c361e9d82730b"
+            ],
+            "text": "그분은 율법을 쓰신 바로 그 손가락으로 땅에 글을 쓰셨습니다. 죄인들의 이름은 땅에, 의인들의 이름은 하늘에 적힙니다. 제자들에게 “너희 이름이 하늘에 기록되어 있음을 기뻐하여라”라고 하신 말씀이 있습니다. 주님께서 두 번째로 글을 쓰신 까닭은 두 언약이 모두 유대인들에게 유죄를 선고했음을 그대가 알게 하시려는 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:717d73666ecdff501de56c40cf1f6dec45813cc20976f174916d24419bc5260c"
+        ],
+        "text": "그분은 율법을 쓰신 바로 그 손가락으로 땅에 글을 쓰셨습니다. 죄인들의 이름은 땅에, 의인들의 이름은 하늘에 적힙니다. 제자들에게 “너희 이름이 하늘에 기록되어 있음을 기뻐하여라”라고 하신 말씀이 있습니다. 주님께서 두 번째로 글을 쓰신 까닭은 두 언약이 모두 유대인들에게 유죄를 선고했음을 그대가 알게 하시려는 것입니다.",
+        "translation_revision_id": "sha256:4be617b46eb2105bb1a5d18a475ae9d1be219f6420b075e71c6f44098b2d1a9d",
+        "work_passage_id": "AmbEp26.14"
+      },
+      "work_location": "14",
+      "work_passage_id": "AmbEp26.14"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:378d4b6b90d43ca0fc58dc707ccab802106d503bfea3a31401b40aa68a0182b7",
+        "part_links": [
+          [
+            "sha256:1834ffd048300a518d18d8edf437815c8a06a3a33662645a53daaff786bbc6ca"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:6e3c05482146ff3976af986c48b60e0e9ca0c10f377d994d317875c5fccba774"
+        ],
+        "translation_revision_ids": [
+          "sha256:509eb7ecc64e44a79b3ef6e22bb52e55ea9523bb04403d3c053a11ff1016bd01"
+        ],
+        "work_passage_id": "AmbEp26.15"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 15, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-15",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-15",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:419e06a3a708465eba6f7dce966d086aafd5245418b9f577db3544f41613c8e2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:378d4b6b90d43ca0fc58dc707ccab802106d503bfea3a31401b40aa68a0182b7",
+            "source_revision_id": "sha256:6e3c05482146ff3976af986c48b60e0e9ca0c10f377d994d317875c5fccba774",
+            "translation_revision_id": "sha256:509eb7ecc64e44a79b3ef6e22bb52e55ea9523bb04403d3c053a11ff1016bd01"
+          },
+          "work_passage_id": "AmbEp26.15"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0caa9a7ecdcf90e744f6dab21eba9a38e14fc93e3d633a2b7b5fa07ce4c3c94f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:378d4b6b90d43ca0fc58dc707ccab802106d503bfea3a31401b40aa68a0182b7",
+            "source_revision_id": "sha256:6e3c05482146ff3976af986c48b60e0e9ca0c10f377d994d317875c5fccba774",
+            "translation_revision_id": "sha256:509eb7ecc64e44a79b3ef6e22bb52e55ea9523bb04403d3c053a11ff1016bd01"
+          },
+          "work_passage_id": "AmbEp26.15"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:419e06a3a708465eba6f7dce966d086aafd5245418b9f577db3544f41613c8e2",
+          "sha256:0caa9a7ecdcf90e744f6dab21eba9a38e14fc93e3d633a2b7b5fa07ce4c3c94f"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-15",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 15
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Joan. VIII, 6)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:1834ffd048300a518d18d8edf437815c8a06a3a33662645a53daaff786bbc6ca",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Audientes autem hoc verbum, exierunt foras unus post unum, incipientes a senioribus, et sedebant cogitantes de se. Et remansit solus Jesus, et mulier in medio stans. Bene ait quod exierunt foras, qui nolebant esse cum Christo. Foris littera est, intus mysteria. Sequebantur enim divinarum lectionum quaedam velut arborum folia, non fructum; qui vivebant in umbra Legis, et solem justitiae videre non poterant.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:6e3c05482146ff3976af986c48b60e0e9ca0c10f377d994d317875c5fccba774",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Audientes autem hoc verbum, exierunt foras unus post unum, incipientes a senioribus, et sedebant cogitantes de se. Et remansit solus Jesus, et mulier in medio stans. Bene ait quod exierunt foras, qui nolebant esse cum Christo. Foris littera est, intus mysteria. Sequebantur enim divinarum lectionum quaedam velut arborum folia, non fructum; qui vivebant in umbra Legis, et solem justitiae videre non poterant.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "eaf1d210319e54ac66e6a42023f78d7c6cb245d989dad7dad645bbc33f3acc41",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 15",
+        "work_passage_id": "AmbEp26.15"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:1834ffd048300a518d18d8edf437815c8a06a3a33662645a53daaff786bbc6ca"
+            ],
+            "text": "그들은 이 말씀을 듣고 나이 많은 이들부터 하나씩 밖으로 나가 앉아 자기 자신을 돌아보았습니다. 예수만 남으셨고 여자는 가운데 서 있었습니다. 그리스도와 함께 있기를 원치 않는 이들이 밖으로 나갔다는 표현은 참으로 적절합니다. 밖에는 글자가 있고 안에는 신비가 있습니다. 그들은 성경을 읽으면서 나뭇잎과 같은 것만 좇고 열매는 좇지 않았습니다. 율법의 그늘에 살면서 의의 해를 볼 수 없었던 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:6e3c05482146ff3976af986c48b60e0e9ca0c10f377d994d317875c5fccba774"
+        ],
+        "text": "그들은 이 말씀을 듣고 나이 많은 이들부터 하나씩 밖으로 나가 앉아 자기 자신을 돌아보았습니다. 예수만 남으셨고 여자는 가운데 서 있었습니다. 그리스도와 함께 있기를 원치 않는 이들이 밖으로 나갔다는 표현은 참으로 적절합니다. 밖에는 글자가 있고 안에는 신비가 있습니다. 그들은 성경을 읽으면서 나뭇잎과 같은 것만 좇고 열매는 좇지 않았습니다. 율법의 그늘에 살면서 의의 해를 볼 수 없었던 것입니다.",
+        "translation_revision_id": "sha256:509eb7ecc64e44a79b3ef6e22bb52e55ea9523bb04403d3c053a11ff1016bd01",
+        "work_passage_id": "AmbEp26.15"
+      },
+      "work_location": "15",
+      "work_passage_id": "AmbEp26.15"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1e981fe752eaf98e14551e494dca0e1912f70b5d39f73c87dd7a86714729ecc8",
+        "part_links": [
+          [
+            "sha256:6ed79f20967b4594fcc2ff75cff1eeb2863e0d37230ef76b65c09dde98af46d8"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:544895125e5c3b2583395d33a29384a2e76624e88accbb33d9a2eca99c43fbee"
+        ],
+        "translation_revision_ids": [
+          "sha256:63c16bc4b61de39aa97e2470fc957e0f58c085190c5e472f7aceacac2d30df68"
+        ],
+        "work_passage_id": "AmbEp26.16"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 16, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-16",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-16",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:a1ea691c41b4ccd18b9b5590accce6528645884b6ec2bdc11ad42eb6f4c908c1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1e981fe752eaf98e14551e494dca0e1912f70b5d39f73c87dd7a86714729ecc8",
+            "source_revision_id": "sha256:544895125e5c3b2583395d33a29384a2e76624e88accbb33d9a2eca99c43fbee",
+            "translation_revision_id": "sha256:63c16bc4b61de39aa97e2470fc957e0f58c085190c5e472f7aceacac2d30df68"
+          },
+          "work_passage_id": "AmbEp26.16"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:6b2e6f5bc9f4083b5450373d616d1151f850eae7772bf0709c85d90e17f94c56",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1e981fe752eaf98e14551e494dca0e1912f70b5d39f73c87dd7a86714729ecc8",
+            "source_revision_id": "sha256:544895125e5c3b2583395d33a29384a2e76624e88accbb33d9a2eca99c43fbee",
+            "translation_revision_id": "sha256:63c16bc4b61de39aa97e2470fc957e0f58c085190c5e472f7aceacac2d30df68"
+          },
+          "work_passage_id": "AmbEp26.16"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:a1ea691c41b4ccd18b9b5590accce6528645884b6ec2bdc11ad42eb6f4c908c1",
+          "sha256:6b2e6f5bc9f4083b5450373d616d1151f850eae7772bf0709c85d90e17f94c56"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-16",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 16
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Esai. LXIII, 8)",
+            "(Joan. I, 29)",
+            "(Joan., XVI, 32)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:6ed79f20967b4594fcc2ff75cff1eeb2863e0d37230ef76b65c09dde98af46d8",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Denique discedentibus illis, remansit solus Jesus, et mulier in medio stans. Donaturus peccatum, solus remanet Jesus, sicut ipse ait: Ecce venit hora, et jam venit, ut dispergamini unusquisque in sua, et me solum relinquatis; non enim legatus, neque nuntius, sed ipse Dominus salvum fecit populum suum. Solus remanet; quia non potest hoc cuiquam hominum cum Christo esse commune, ut peccata condonet. Solius hoc munus est Christi, qui tulit peccatum mundi. Meruit et mulier absolvi, quae recedentibus Judaeis, remansit sola cum Jesu.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:544895125e5c3b2583395d33a29384a2e76624e88accbb33d9a2eca99c43fbee",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Denique discedentibus illis, remansit solus Jesus, et mulier in medio stans. Donaturus peccatum, solus remanet Jesus, sicut ipse ait: Ecce venit hora, et jam venit, ut dispergamini unusquisque in sua, et me solum relinquatis; non enim legatus, neque nuntius, sed ipse Dominus salvum fecit populum suum. Solus remanet; quia non potest hoc cuiquam hominum cum Christo esse commune, ut peccata condonet. Solius hoc munus est Christi, qui tulit peccatum mundi. Meruit et mulier absolvi, quae recedentibus Judaeis, remansit sola cum Jesu.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "389c3f17e0c5c72c1a962e22bfe1a2584d1b67a0c7aab5db965dbd7da4534bde",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 16",
+        "work_passage_id": "AmbEp26.16"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요 16:32 및 요 1:29 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6ed79f20967b4594fcc2ff75cff1eeb2863e0d37230ef76b65c09dde98af46d8"
+            ],
+            "text": "마침내 그들이 떠나자 예수만 남으셨고 여자는 가운데 서 있었습니다. 죄를 용서하시려고 예수만 남으십니다. 그분이 친히 말씀하셨습니다. “보라, 너희가 저마다 제 갈 곳으로 흩어지고 나만 홀로 남겨 둘 때가 온다. 이미 왔다.” 사절이나 전령이 자기 백성을 구한 것이 아니라 주님께서 친히 구원하셨습니다. 그분만 남으시는 까닭은 사람 가운데 누구도 죄를 용서하는 권한을 그리스도와 나누어 가질 수 없기 때문입니다. 세상의 죄를 지고 가신 그리스도께만 속하는 일입니다. 유대인들이 물러간 뒤 혼자 예수와 함께 남았던 그 여자도 풀려날 은혜를 입었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:544895125e5c3b2583395d33a29384a2e76624e88accbb33d9a2eca99c43fbee"
+        ],
+        "text": "마침내 그들이 떠나자 예수만 남으셨고 여자는 가운데 서 있었습니다. 죄를 용서하시려고 예수만 남으십니다. 그분이 친히 말씀하셨습니다. “보라, 너희가 저마다 제 갈 곳으로 흩어지고 나만 홀로 남겨 둘 때가 온다. 이미 왔다.” 사절이나 전령이 자기 백성을 구한 것이 아니라 주님께서 친히 구원하셨습니다. 그분만 남으시는 까닭은 사람 가운데 누구도 죄를 용서하는 권한을 그리스도와 나누어 가질 수 없기 때문입니다. 세상의 죄를 지고 가신 그리스도께만 속하는 일입니다. 유대인들이 물러간 뒤 혼자 예수와 함께 남았던 그 여자도 풀려날 은혜를 입었습니다.",
+        "translation_revision_id": "sha256:63c16bc4b61de39aa97e2470fc957e0f58c085190c5e472f7aceacac2d30df68",
+        "work_passage_id": "AmbEp26.16"
+      },
+      "work_location": "16",
+      "work_passage_id": "AmbEp26.16"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:4b8438bd59a8a8bc9001b152661ab9f03d90ed618bb744066c27440ec0188533",
+        "part_links": [
+          [
+            "sha256:9859c86873053939ab61c7070057f5fdf377bdd5e73055c652e2ada69e5125f0"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9ca223ccc9e9e3183ab2cd565ca03365e80e613a8199be1bdaf7667920c3439f"
+        ],
+        "translation_revision_ids": [
+          "sha256:6a0134b93f9e665f9a332312ef365a8e7e2ee0e83fc232a8c0f48ce4a9ddbac2"
+        ],
+        "work_passage_id": "AmbEp26.17"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 17, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-17",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-17",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c0e5e3b83d23d47204ab9fbc4ff91729c6c7e6bf4bed641da7b0802b78465e12",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:4b8438bd59a8a8bc9001b152661ab9f03d90ed618bb744066c27440ec0188533",
+            "source_revision_id": "sha256:9ca223ccc9e9e3183ab2cd565ca03365e80e613a8199be1bdaf7667920c3439f",
+            "translation_revision_id": "sha256:6a0134b93f9e665f9a332312ef365a8e7e2ee0e83fc232a8c0f48ce4a9ddbac2"
+          },
+          "work_passage_id": "AmbEp26.17"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:31f9ed8aebe116cffe2a8c14d133e47886cbbdc8599ed558c7dcda85e31dc530",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:4b8438bd59a8a8bc9001b152661ab9f03d90ed618bb744066c27440ec0188533",
+            "source_revision_id": "sha256:9ca223ccc9e9e3183ab2cd565ca03365e80e613a8199be1bdaf7667920c3439f",
+            "translation_revision_id": "sha256:6a0134b93f9e665f9a332312ef365a8e7e2ee0e83fc232a8c0f48ce4a9ddbac2"
+          },
+          "work_passage_id": "AmbEp26.17"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:c0e5e3b83d23d47204ab9fbc4ff91729c6c7e6bf4bed641da7b0802b78465e12",
+          "sha256:31f9ed8aebe116cffe2a8c14d133e47886cbbdc8599ed558c7dcda85e31dc530"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-17",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 17
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Joan. VIII, 10, 11)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:9859c86873053939ab61c7070057f5fdf377bdd5e73055c652e2ada69e5125f0",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Elevans autem caput Jesus dixit mulieri: Ubi sunt, qui te accusabant? Nemo te lapidavit? Et illa respondit: Nemo, Domine. Et ait ad illam Jesus: Nec ego te damnabo; vade, et amodo vide ne pecces. Vide, lector, divina mysteria, et clementiam Christi. Cum accusatur mulier, caput Christus inclinat: elevat autem, ubi deficit accusator; ita nullum damnari vult, absolvi omnes.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9ca223ccc9e9e3183ab2cd565ca03365e80e613a8199be1bdaf7667920c3439f",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Elevans autem caput Jesus dixit mulieri: Ubi sunt, qui te accusabant? Nemo te lapidavit? Et illa respondit: Nemo, Domine. Et ait ad illam Jesus: Nec ego te damnabo; vade, et amodo vide ne pecces. Vide, lector, divina mysteria, et clementiam Christi. Cum accusatur mulier, caput Christus inclinat: elevat autem, ubi deficit accusator; ita nullum damnari vult, absolvi omnes.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5b2216c5edd4eb13ed07ca6b015f2b2116f82ca96d34935d1c05bf287f3f4de9",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 17",
+        "work_passage_id": "AmbEp26.17"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:9859c86873053939ab61c7070057f5fdf377bdd5e73055c652e2ada69e5125f0"
+            ],
+            "text": "예수께서 고개를 들어 여자에게 물으셨습니다. “너를 고발하던 자들은 어디 있느냐? 아무도 너에게 돌을 던지지 않았느냐?” 여자가 대답했습니다. “주님, 아무도 없습니다.” 예수께서 말씀하셨습니다. “나도 너에게 유죄를 선고하지 않겠다. 가거라. 이제부터는 죄를 짓지 않도록 조심하여라.” 독자여, 하나님의 신비와 그리스도의 자비를 보십시오. 여자가 고발당할 때 그리스도께서는 고개를 숙이시고 고발하던 이가 사라지자 고개를 드십니다. 이처럼 그분은 누구도 단죄받지 않고 모두 풀려나기를 바라십니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9ca223ccc9e9e3183ab2cd565ca03365e80e613a8199be1bdaf7667920c3439f"
+        ],
+        "text": "예수께서 고개를 들어 여자에게 물으셨습니다. “너를 고발하던 자들은 어디 있느냐? 아무도 너에게 돌을 던지지 않았느냐?” 여자가 대답했습니다. “주님, 아무도 없습니다.” 예수께서 말씀하셨습니다. “나도 너에게 유죄를 선고하지 않겠다. 가거라. 이제부터는 죄를 짓지 않도록 조심하여라.” 독자여, 하나님의 신비와 그리스도의 자비를 보십시오. 여자가 고발당할 때 그리스도께서는 고개를 숙이시고 고발하던 이가 사라지자 고개를 드십니다. 이처럼 그분은 누구도 단죄받지 않고 모두 풀려나기를 바라십니다.",
+        "translation_revision_id": "sha256:6a0134b93f9e665f9a332312ef365a8e7e2ee0e83fc232a8c0f48ce4a9ddbac2",
+        "work_passage_id": "AmbEp26.17"
+      },
+      "work_location": "17",
+      "work_passage_id": "AmbEp26.17"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:ee0ba80fd43cdf86b23aadc6d552f4e8d596930c9877c45d86299d6780485fa2",
+        "part_links": [
+          [
+            "sha256:58b9fa6dbca1d3242c29ea4646b6a9e95f4fa20f50a60df496bf49d3cd131f9d"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:2fc4015e9ada4ce0c6d5ddef87bcc5074455d4bb58fbffe9685850a3110b38b6"
+        ],
+        "translation_revision_ids": [
+          "sha256:29fb1f21d05cbc9b8812c8b6b90a5daacae9b27fa4670b7328977d2a4bf82484"
+        ],
+        "work_passage_id": "AmbEp26.18"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 18, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-18",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-18",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:80ad6f8b357301f4b3fb37983c43e84aef6e61ad43b058759bf46a161d31222f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:ee0ba80fd43cdf86b23aadc6d552f4e8d596930c9877c45d86299d6780485fa2",
+            "source_revision_id": "sha256:2fc4015e9ada4ce0c6d5ddef87bcc5074455d4bb58fbffe9685850a3110b38b6",
+            "translation_revision_id": "sha256:29fb1f21d05cbc9b8812c8b6b90a5daacae9b27fa4670b7328977d2a4bf82484"
+          },
+          "work_passage_id": "AmbEp26.18"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:94790419dcca440a02097f234496825e2b8c8386c835016397c6ccc8273ef800",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:ee0ba80fd43cdf86b23aadc6d552f4e8d596930c9877c45d86299d6780485fa2",
+            "source_revision_id": "sha256:2fc4015e9ada4ce0c6d5ddef87bcc5074455d4bb58fbffe9685850a3110b38b6",
+            "translation_revision_id": "sha256:29fb1f21d05cbc9b8812c8b6b90a5daacae9b27fa4670b7328977d2a4bf82484"
+          },
+          "work_passage_id": "AmbEp26.18"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:80ad6f8b357301f4b3fb37983c43e84aef6e61ad43b058759bf46a161d31222f",
+          "sha256:94790419dcca440a02097f234496825e2b8c8386c835016397c6ccc8273ef800"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-18",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 18
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Matth. XX, 23)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:58b9fa6dbca1d3242c29ea4646b6a9e95f4fa20f50a60df496bf49d3cd131f9d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Breviter autem omnes haereticorum interimit quaestiones, dicendo: Nemo te lapidavit? qui dicunt Christum diem nescire judicii, vel qui ait: Sedere autem ad dexteram meam vel ad sinistram, non est meum dare vobis; ecce et hic ait: Nemo te lapidavit? Quomodo utique interrogat, quod videbat? Sed interrogat nobis, ut cognosceremus non esse lapidatam. Est etiam humani affectus haec consuetudo, ut interrogemus saepissime, quod videmus. Et ideo mulier respondit: Nemo, Domine; hoc est dicere: Quis potest lapidare, quam ipse non damnas? Quis potest alium sub tali sententiae conditione punire?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:2fc4015e9ada4ce0c6d5ddef87bcc5074455d4bb58fbffe9685850a3110b38b6",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Breviter autem omnes haereticorum interimit quaestiones, dicendo: Nemo te lapidavit? qui dicunt Christum diem nescire judicii, vel qui ait: Sedere autem ad dexteram meam vel ad sinistram, non est meum dare vobis; ecce et hic ait: Nemo te lapidavit? Quomodo utique interrogat, quod videbat? Sed interrogat nobis, ut cognosceremus non esse lapidatam. Est etiam humani affectus haec consuetudo, ut interrogemus saepissime, quod videmus. Et ideo mulier respondit: Nemo, Domine; hoc est dicere: Quis potest lapidare, quam ipse non damnas? Quis potest alium sub tali sententiae conditione punire?",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "cd54790dda5c2b437f277ccf351e3c9e42c33376b56b963d450f90b1d4de6bb3",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 18",
+        "work_passage_id": "AmbEp26.18"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "마 24:36 및 마 20:23 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:58b9fa6dbca1d3242c29ea4646b6a9e95f4fa20f50a60df496bf49d3cd131f9d"
+            ],
+            "text": "“아무도 너에게 돌을 던지지 않았느냐?”라는 짧은 말씀으로 그분은 이단자들이 제기하는 온갖 문제를 물리치십니다. 그들은 그리스도께서 심판의 날을 모르신다고 하거나 그분이 “내 오른쪽이나 왼쪽에 앉는 것은 내가 너희에게 줄 일이 아니다”라고 하신 말씀을 내세웁니다. 보십시오. 여기서도 그분은 “아무도 너에게 돌을 던지지 않았느냐?”라고 물으십니다. 직접 보신 일을 어찌 물으십니까? 우리를 위해 물으신 것입니다. 우리가 이 여자가 돌에 맞지 않았음을 알게 하시려는 것입니다. 우리도 눈으로 보면서 묻는 일이 아주 잦습니다. 사람의 심정이 원래 그렇습니다. 그래서 여자는 “주님, 아무도 없습니다”라고 답했습니다. “주님께서 친히 단죄하지 않으시는 여자를 누가 돌로 칠 수 있겠습니까? 판결에 이런 조건이 붙었는데 누가 남을 벌할 수 있겠습니까?”라는 뜻입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:2fc4015e9ada4ce0c6d5ddef87bcc5074455d4bb58fbffe9685850a3110b38b6"
+        ],
+        "text": "“아무도 너에게 돌을 던지지 않았느냐?”라는 짧은 말씀으로 그분은 이단자들이 제기하는 온갖 문제를 물리치십니다. 그들은 그리스도께서 심판의 날을 모르신다고 하거나 그분이 “내 오른쪽이나 왼쪽에 앉는 것은 내가 너희에게 줄 일이 아니다”라고 하신 말씀을 내세웁니다. 보십시오. 여기서도 그분은 “아무도 너에게 돌을 던지지 않았느냐?”라고 물으십니다. 직접 보신 일을 어찌 물으십니까? 우리를 위해 물으신 것입니다. 우리가 이 여자가 돌에 맞지 않았음을 알게 하시려는 것입니다. 우리도 눈으로 보면서 묻는 일이 아주 잦습니다. 사람의 심정이 원래 그렇습니다. 그래서 여자는 “주님, 아무도 없습니다”라고 답했습니다. “주님께서 친히 단죄하지 않으시는 여자를 누가 돌로 칠 수 있겠습니까? 판결에 이런 조건이 붙었는데 누가 남을 벌할 수 있겠습니까?”라는 뜻입니다.",
+        "translation_revision_id": "sha256:29fb1f21d05cbc9b8812c8b6b90a5daacae9b27fa4670b7328977d2a4bf82484",
+        "work_passage_id": "AmbEp26.18"
+      },
+      "work_location": "18",
+      "work_passage_id": "AmbEp26.18"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:043c58d4d359f8b9a7b80c2e3e4294cbebe350e2dd9a74afd1dcd813f90a295e",
+        "part_links": [
+          [
+            "sha256:2baaac0f19e581cbce1c9ba31b8ba0366868423e31fe88fbe0596ced5ec4566a"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:3e00343760df8b595f8102f43248412a174ec3e76574e064fcee1c5c17be12c9"
+        ],
+        "translation_revision_ids": [
+          "sha256:5b659f11a1dbe083910f3f2a431a005e12192c8109596798ab29293fd12b3f39"
+        ],
+        "work_passage_id": "AmbEp26.19"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 19, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-19",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-19",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:1e4a6ac95f57da07031ae1c573d5895b31c5744af81e3287fe99975afa9fa6ba",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:043c58d4d359f8b9a7b80c2e3e4294cbebe350e2dd9a74afd1dcd813f90a295e",
+            "source_revision_id": "sha256:3e00343760df8b595f8102f43248412a174ec3e76574e064fcee1c5c17be12c9",
+            "translation_revision_id": "sha256:5b659f11a1dbe083910f3f2a431a005e12192c8109596798ab29293fd12b3f39"
+          },
+          "work_passage_id": "AmbEp26.19"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:70a3015041d67ff0bc29683b23143e9818c36526da9e65a95552ec44e7590f9c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:043c58d4d359f8b9a7b80c2e3e4294cbebe350e2dd9a74afd1dcd813f90a295e",
+            "source_revision_id": "sha256:3e00343760df8b595f8102f43248412a174ec3e76574e064fcee1c5c17be12c9",
+            "translation_revision_id": "sha256:5b659f11a1dbe083910f3f2a431a005e12192c8109596798ab29293fd12b3f39"
+          },
+          "work_passage_id": "AmbEp26.19"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:1e4a6ac95f57da07031ae1c573d5895b31c5744af81e3287fe99975afa9fa6ba",
+          "sha256:70a3015041d67ff0bc29683b23143e9818c36526da9e65a95552ec44e7590f9c"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-19",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 19
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:2baaac0f19e581cbce1c9ba31b8ba0366868423e31fe88fbe0596ced5ec4566a",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Cui respondit Dominus: Nec ego te damnabo. Adverte quomodo propriam sententiam temperavit; ut Judaei de absolutione mulieris calumniari nihil possent, sed in se magis calumniam retorquerent, si queri vellent: dimittitur enim mulier, non absolvitur: quia deerat accusator, non quia innocentia probabatur. Quid ergo quererentur, qui priores a persecutione criminis et ab exsecutione supplicii destiterunt?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:3e00343760df8b595f8102f43248412a174ec3e76574e064fcee1c5c17be12c9",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Cui respondit Dominus: Nec ego te damnabo. Adverte quomodo propriam sententiam temperavit; ut Judaei de absolutione mulieris calumniari nihil possent, sed in se magis calumniam retorquerent, si queri vellent: dimittitur enim mulier, non absolvitur: quia deerat accusator, non quia innocentia probabatur. Quid ergo quererentur, qui priores a persecutione criminis et ab exsecutione supplicii destiterunt?",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "170c147b1593faf1aa8cb33e63917e79bb42346b5a983833433110cd1a9d7931",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 19",
+        "work_passage_id": "AmbEp26.19"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2baaac0f19e581cbce1c9ba31b8ba0366868423e31fe88fbe0596ced5ec4566a"
+            ],
+            "text": "주님께서 여자에게 대답하셨습니다. “나도 너에게 유죄를 선고하지 않겠다.” 그분이 자신의 판결을 어떻게 조절하셨는지 눈여겨보십시오. 유대인들은 여자를 풀어 주셨다고 트집을 잡을 수 없었습니다. 불평하려 들면 그 비난이 오히려 자신들에게 돌아오게 하셨습니다. 여자를 보내 주셨을 뿐 무죄라고 판결하신 것은 아닙니다. 고발자가 없었기 때문이지 결백이 입증되었기 때문이 아닙니다. 그들 자신이 먼저 죄를 추궁하고 형벌을 집행하는 일을 그만두었는데 무슨 불평을 하겠습니까?"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:3e00343760df8b595f8102f43248412a174ec3e76574e064fcee1c5c17be12c9"
+        ],
+        "text": "주님께서 여자에게 대답하셨습니다. “나도 너에게 유죄를 선고하지 않겠다.” 그분이 자신의 판결을 어떻게 조절하셨는지 눈여겨보십시오. 유대인들은 여자를 풀어 주셨다고 트집을 잡을 수 없었습니다. 불평하려 들면 그 비난이 오히려 자신들에게 돌아오게 하셨습니다. 여자를 보내 주셨을 뿐 무죄라고 판결하신 것은 아닙니다. 고발자가 없었기 때문이지 결백이 입증되었기 때문이 아닙니다. 그들 자신이 먼저 죄를 추궁하고 형벌을 집행하는 일을 그만두었는데 무슨 불평을 하겠습니까?",
+        "translation_revision_id": "sha256:5b659f11a1dbe083910f3f2a431a005e12192c8109596798ab29293fd12b3f39",
+        "work_passage_id": "AmbEp26.19"
+      },
+      "work_location": "19",
+      "work_passage_id": "AmbEp26.19"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:076c9cd44aa9ea0485bc11438f251a505b23aa674da480b02d6f56aee1660b7b",
+        "part_links": [
+          [
+            "sha256:a33e5ef3b57bc27692b8b156e9661ded7df31a881d2ab336e5d2e4cb918e8258"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:3aeb046b4b1ee8807d15b35da1b37976aa20f67fca3ac6247cbc7017cf25968b"
+        ],
+        "translation_revision_ids": [
+          "sha256:8b556405e3d312da83340a03d77e01e0811df7cd417cb97858818ac4e2efcfbc"
+        ],
+        "work_passage_id": "AmbEp26.20"
+      },
+      "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 26번 · 이레나이우스에게 보낸 편지』 자체 단락 20, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.58, https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-20",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.58/ambrose-letter-26/index.html#p-20",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:32aed59961d4a6c36fcf3dd137d801b64a937f5790ea46121a702451a375796d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:076c9cd44aa9ea0485bc11438f251a505b23aa674da480b02d6f56aee1660b7b",
+            "source_revision_id": "sha256:3aeb046b4b1ee8807d15b35da1b37976aa20f67fca3ac6247cbc7017cf25968b",
+            "translation_revision_id": "sha256:8b556405e3d312da83340a03d77e01e0811df7cd417cb97858818ac4e2efcfbc"
+          },
+          "work_passage_id": "AmbEp26.20"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d8fced28b8b2747bde79c01ff877fd3a4885938498be97da473d72a932917f00",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:076c9cd44aa9ea0485bc11438f251a505b23aa674da480b02d6f56aee1660b7b",
+            "source_revision_id": "sha256:3aeb046b4b1ee8807d15b35da1b37976aa20f67fca3ac6247cbc7017cf25968b",
+            "translation_revision_id": "sha256:8b556405e3d312da83340a03d77e01e0811df7cd417cb97858818ac4e2efcfbc"
+          },
+          "work_passage_id": "AmbEp26.20"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:32aed59961d4a6c36fcf3dd137d801b64a937f5790ea46121a702451a375796d",
+          "sha256:d8fced28b8b2747bde79c01ff877fd3a4885938498be97da473d72a932917f00"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.58/ambrose-letter-26/index.html#p-20",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-26",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1086-1090열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1086-1090",
+          "letter_csel": 68,
+          "letter_maurist": 26,
+          "section": 20
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1086-1090",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-26-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "page_key": "548",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1089-1090열",
+            "segment_id": "sha256:a33e5ef3b57bc27692b8b156e9661ded7df31a881d2ab336e5d2e4cb918e8258",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n548/mode/1up",
+            "text": "Addidit autem deviae: Vade, et amodo vide ne pecces. Emendavit ream, non crimen absolvit. Etenim severiore sententia culpa damnatur, si unusquisque crimen suum oderit, et in se incipiat condemnare delictum. Etenim cum reus occiditur, persona magis, quam culpa punitur: ubi vero culpa deponitur, absolutio personae est poena peccati. Quid est ergo: Vade, et amodo vide ne pecces? hoc est: Ex quo te Christus redemit, corrigat gratia, quam poena non emendaret, sed plecteret. Vale, fili, et nos dilige, ut filius; quia nos te, ut parentes, diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1086-1090열",
+        "source_review_observation": "PL 16 (1880) 1086-1090열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:3aeb046b4b1ee8807d15b35da1b37976aa20f67fca3ac6247cbc7017cf25968b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "text": "Addidit autem deviae: Vade, et amodo vide ne pecces. Emendavit ream, non crimen absolvit. Etenim severiore sententia culpa damnatur, si unusquisque crimen suum oderit, et in se incipiat condemnare delictum. Etenim cum reus occiditur, persona magis, quam culpa punitur: ubi vero culpa deponitur, absolutio personae est poena peccati. Quid est ergo: Vade, et amodo vide ne pecces? hoc est: Ex quo te Christus redemit, corrigat gratia, quam poena non emendaret, sed plecteret. Vale, fili, et nos dilige, ut filius; quia nos te, ut parentes, diligimus.",
+        "transcription_input_path": "data/ambrose-letter-26/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "91623d336d34c7cf0861fa9050010d1829a32c1492f9e6fb5fba5a1fd037df5c",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3f50dea5b6bb057eb8846da9cfca91d1bb93dfd24e31a02868dba0d46ad2548b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+        "upstream_work_location": "Epistula 26, 20",
+        "work_passage_id": "AmbEp26.20"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요 8:11 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:a33e5ef3b57bc27692b8b156e9661ded7df31a881d2ab336e5d2e4cb918e8258"
+            ],
+            "text": "그분은 길을 벗어난 여자에게 한마디 더 하셨습니다. “가거라. 이제부터는 죄를 짓지 않도록 조심하여라.” 잘못을 저지른 여자를 바로잡으셨지 그 잘못을 옳다고 하신 것이 아닙니다. 각자가 자기 죄를 미워하고 자기 안에서 그 잘못을 단죄하기 시작하면 죄는 한층 엄한 판결을 받습니다. 죄인이 처형되면 죄보다는 사람에게 벌이 돌아갑니다. 그러나 죄를 버리면 사람을 풀어 주는 일이 곧 죄에 대한 형벌이 됩니다. 그렇다면 “가거라. 이제부터는 죄를 짓지 않도록 조심하여라”라는 말씀은 무슨 뜻입니까? “이제 그리스도가 너를 속량했으니 은혜가 너를 바로잡게 하여라. 형벌은 너를 벌할 뿐 바로잡을 수는 없었을 것이다”라는 뜻입니다. 내 아들이여, 평안하십시오. 아들답게 우리를 사랑해 주십시오. 우리도 부모의 마음으로 그대를 사랑합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:3aeb046b4b1ee8807d15b35da1b37976aa20f67fca3ac6247cbc7017cf25968b"
+        ],
+        "text": "그분은 길을 벗어난 여자에게 한마디 더 하셨습니다. “가거라. 이제부터는 죄를 짓지 않도록 조심하여라.” 잘못을 저지른 여자를 바로잡으셨지 그 잘못을 옳다고 하신 것이 아닙니다. 각자가 자기 죄를 미워하고 자기 안에서 그 잘못을 단죄하기 시작하면 죄는 한층 엄한 판결을 받습니다. 죄인이 처형되면 죄보다는 사람에게 벌이 돌아갑니다. 그러나 죄를 버리면 사람을 풀어 주는 일이 곧 죄에 대한 형벌이 됩니다. 그렇다면 “가거라. 이제부터는 죄를 짓지 않도록 조심하여라”라는 말씀은 무슨 뜻입니까? “이제 그리스도가 너를 속량했으니 은혜가 너를 바로잡게 하여라. 형벌은 너를 벌할 뿐 바로잡을 수는 없었을 것이다”라는 뜻입니다. 내 아들이여, 평안하십시오. 아들답게 우리를 사랑해 주십시오. 우리도 부모의 마음으로 그대를 사랑합니다.",
+        "translation_revision_id": "sha256:8b556405e3d312da83340a03d77e01e0811df7cd417cb97858818ac4e2efcfbc",
+        "work_passage_id": "AmbEp26.20"
+      },
+      "work_location": "20",
+      "work_passage_id": "AmbEp26.20"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-26/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.58",
+  "rights": {
+    "ambrose-letter-26-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-26-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 26. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1086-1090. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167411.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167411",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 26",
+      "PL 26번",
+      "PL 서신 26",
+      "PL 서신 26번",
+      "PL 16 서신 26",
+      "PL 16 서신 26번",
+      "마우리스트 26",
+      "마우리스트 26번",
+      "마우리스트 서신 26",
+      "마우리스트 서신 26번",
+      "구판 26",
+      "구판 26번",
+      "구판 서신 26",
+      "구판 서신 26번",
+      "미뉴판 26",
+      "미뉴판 26번",
+      "서신 26",
+      "서신 26번",
+      "서간 26",
+      "서간 26번",
+      "Epistula 26",
+      "Epistula 26번",
+      "Letter 26",
+      "Letter 26번",
+      "CSEL 68",
+      "CSEL 68번",
+      "CSEL 서신 68",
+      "CSEL 서신 68번",
+      "CSEL 82/2 68",
+      "CSEL 82/2 68번",
+      "CSEL 82/2 서신 68",
+      "CSEL 82/2 서신 68번",
+      "이레나이우스에게 보낸 편지 26",
+      "Letter to Irenaeus 26"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-26-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-26",
+    "passages": 20,
+    "scope": "미뉴판 26번, CSEL 정규 서신 68번. 1-20절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 26번 · 이레나이우스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
