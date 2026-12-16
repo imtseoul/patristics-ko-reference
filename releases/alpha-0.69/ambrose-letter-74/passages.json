@@ -1,0 +1,1838 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:ea420920e98e955cf4244be603a0fe17a22f4f9d0f9a30686c41e0ec8d1c1a79",
+        "part_links": [
+          [
+            "sha256:c0634d75e72fddc25329230cce05cdaaa2744b924a9379c421c89cb8555b1db4",
+            "sha256:9ede46ded3571e6778206cdb47ecd4cb7451617d8e3f86e2875c24a036db4fc7"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:83110b5c2ee3180d6605e12fbaac4938ca35bbc5f9c339fd5a3600d7a0cfe864"
+        ],
+        "translation_revision_ids": [
+          "sha256:146c92fc604669393f46723a5a5505b99ef2411d8710205eb93dd938254a6de8"
+        ],
+        "work_passage_id": "AmbEp74.1"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e9f0760591a676a1e10a188143f09abeefd124314ede01bfc69fa80d0c5f14ca",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:ea420920e98e955cf4244be603a0fe17a22f4f9d0f9a30686c41e0ec8d1c1a79",
+            "source_revision_id": "sha256:83110b5c2ee3180d6605e12fbaac4938ca35bbc5f9c339fd5a3600d7a0cfe864",
+            "translation_revision_id": "sha256:146c92fc604669393f46723a5a5505b99ef2411d8710205eb93dd938254a6de8"
+          },
+          "work_passage_id": "AmbEp74.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f66518bf414031911119e13cde9ab201aef63744d49166b9be22756b4d6af123",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:ea420920e98e955cf4244be603a0fe17a22f4f9d0f9a30686c41e0ec8d1c1a79",
+            "source_revision_id": "sha256:83110b5c2ee3180d6605e12fbaac4938ca35bbc5f9c339fd5a3600d7a0cfe864",
+            "translation_revision_id": "sha256:146c92fc604669393f46723a5a5505b99ef2411d8710205eb93dd938254a6de8"
+          },
+          "work_passage_id": "AmbEp74.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:e9f0760591a676a1e10a188143f09abeefd124314ede01bfc69fa80d0c5f14ca",
+          "sha256:f66518bf414031911119e13cde9ab201aef63744d49166b9be22756b4d6af123"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-1",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "justificemur",
+            "before": "justi ficemur",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n657/mode/1up",
+            "kind": "print_collation",
+            "work_location": "1"
+          }
+        ],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Gal. III, 24)",
+            "(Num. XV, 35)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n657/mode/1up",
+            "page_key": "657",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1307-1308열",
+            "segment_id": "sha256:c0634d75e72fddc25329230cce05cdaaa2744b924a9379c421c89cb8555b1db4",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n657/mode/1up",
+            "text": "AMBROSIUS IRENAEO. Audisti, fili, hodie lectum in Apostolo quia Lex paedagogus noster fuit in Christo, ut ex fide justificemur. Quo uno absolutas arbitror quaestiones, quae plerosque movere consuerunt. Sunt enim qui dicant: Cum Legem Deus Moysi dederit, quid causae est ut pleraque in Lege sint, quae per Evangelium jam vacuata videntur? Et quomodo unus utriusque conditor Testamenti, cum id quod licebat in Lege, per Evangelium coeperit non licere; ut est circumcisio corporalis, quae licet etiam tunc signo data sit, ut circumcisionis spiritalis veritas teneretur; tamen qua ratione vel in ipso signo fuit? Cur ista diversitas aestimatur,",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "page_key": "658",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1309-1310열",
+            "segment_id": "sha256:9ede46ded3571e6778206cdb47ecd4cb7451617d8e3f86e2875c24a036db4fc7",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "text": "ut tunc circumcidi pietas crederetur, nunc impietas judicetur? Deinde sabbati diem feriatum esse debere observabatur ex Lege; ita ut si quis onus aliquod lignorum portasset, mortis fieret reus: nunc autem diem ipsum et oneribus subeundis, et negotiis obeundis sine poena advertimus deputari. Et pleraque praecepta sunt Legis, quae praesenti tempore cessare videntur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:83110b5c2ee3180d6605e12fbaac4938ca35bbc5f9c339fd5a3600d7a0cfe864",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "AMBROSIUS IRENAEO. Audisti, fili, hodie lectum in Apostolo quia Lex paedagogus noster fuit in Christo, ut ex fide justificemur. Quo uno absolutas arbitror quaestiones, quae plerosque movere consuerunt. Sunt enim qui dicant: Cum Legem Deus Moysi dederit, quid causae est ut pleraque in Lege sint, quae per Evangelium jam vacuata videntur? Et quomodo unus utriusque conditor Testamenti, cum id quod licebat in Lege, per Evangelium coeperit non licere; ut est circumcisio corporalis, quae licet etiam tunc signo data sit, ut circumcisionis spiritalis veritas teneretur; tamen qua ratione vel in ipso signo fuit? Cur ista diversitas aestimatur, ut tunc circumcidi pietas crederetur, nunc impietas judicetur? Deinde sabbati diem feriatum esse debere observabatur ex Lege; ita ut si quis onus aliquod lignorum portasset, mortis fieret reus: nunc autem diem ipsum et oneribus subeundis, et negotiis obeundis sine poena advertimus deputari. Et pleraque praecepta sunt Legis, quae praesenti tempore cessare videntur.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "e18e923504413fe119e27dae43d596d269ae570bcbe6a89022f3834d0c9820bb",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 1",
+        "work_passage_id": "AmbEp74.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 3:24 및 민 15:32-36 참조. 미뉴판 1308열 각주 32는 다음 편지의 도입부에 근거해 클레멘티아누스도 수신자 후보로 든다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:c0634d75e72fddc25329230cce05cdaaa2744b924a9379c421c89cb8555b1db4",
+              "sha256:9ede46ded3571e6778206cdb47ecd4cb7451617d8e3f86e2875c24a036db4fc7"
+            ],
+            "text": "암브로시우스가 이레나이우스에게. 아들이여, 오늘 사도의 글을 읽을 때 그대는 율법이 그리스도 안에서 우리의 가정교사가 되어 우리가 믿음으로 의롭다 하심을 받게 했다는 말씀을 들었습니다. 나는 이 한마디로 많은 사람을 괴롭히던 물음들이 풀렸다고 생각합니다. 어떤 이들은 이렇게 말합니다. “하나님께서 모세에게 율법을 주셨는데 어찌하여 율법의 많은 규정이 복음으로 이제 효력을 잃은 듯합니까? 율법에서 허용되던 일이 복음으로 금지되기 시작했다면 어떻게 두 계약을 세우신 분이 한 분이십니까? 육체의 할례가 그런 경우입니다. 그때도 영적 할례의 참뜻을 지키도록 표로 주셨다지만 왜 하필 할례를 표로 삼으셨습니까? 그때는 할례를 받는 것이 경건이라더니 지금은 불경이라 판단하는 까닭이 무엇입니까? 또 율법에 따라 안식일을 쉬는 날로 지켜 나무를 한 짐이라도 나르면 사형에 해당했습니다. 지금은 바로 그날에 짐을 지고 일을 해도 벌을 받지 않습니다. 이 밖에도 율법의 많은 계명이 오늘날에는 사라진 듯합니다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:83110b5c2ee3180d6605e12fbaac4938ca35bbc5f9c339fd5a3600d7a0cfe864"
+        ],
+        "text": "암브로시우스가 이레나이우스에게. 아들이여, 오늘 사도의 글을 읽을 때 그대는 율법이 그리스도 안에서 우리의 가정교사가 되어 우리가 믿음으로 의롭다 하심을 받게 했다는 말씀을 들었습니다. 나는 이 한마디로 많은 사람을 괴롭히던 물음들이 풀렸다고 생각합니다. 어떤 이들은 이렇게 말합니다. “하나님께서 모세에게 율법을 주셨는데 어찌하여 율법의 많은 규정이 복음으로 이제 효력을 잃은 듯합니까? 율법에서 허용되던 일이 복음으로 금지되기 시작했다면 어떻게 두 계약을 세우신 분이 한 분이십니까? 육체의 할례가 그런 경우입니다. 그때도 영적 할례의 참뜻을 지키도록 표로 주셨다지만 왜 하필 할례를 표로 삼으셨습니까? 그때는 할례를 받는 것이 경건이라더니 지금은 불경이라 판단하는 까닭이 무엇입니까? 또 율법에 따라 안식일을 쉬는 날로 지켜 나무를 한 짐이라도 나르면 사형에 해당했습니다. 지금은 바로 그날에 짐을 지고 일을 해도 벌을 받지 않습니다. 이 밖에도 율법의 많은 계명이 오늘날에는 사라진 듯합니다.”",
+        "translation_revision_id": "sha256:146c92fc604669393f46723a5a5505b99ef2411d8710205eb93dd938254a6de8",
+        "work_passage_id": "AmbEp74.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp74.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:4b3baba7a2a0297d4468aeb1fd2c21b61d0496c8b23d05e257d7f0402917b025",
+        "part_links": [
+          [
+            "sha256:4eb154a33fb7e80e10103b51d5404d24f4c6d6b34a99027895b71e1b06fd9ef2"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9b28eafc60cc4e08858f85c5ce66851a51cbeb41b2479b3b1f80d3c9e9b0e14b"
+        ],
+        "translation_revision_ids": [
+          "sha256:b321467a240f630a976278c88d702f8a475461628e83c9db45c40682f89d5f24"
+        ],
+        "work_passage_id": "AmbEp74.2"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:1dc5816d4272c92b1ae4acdf84c14b8ae7a986a00b1f7357dd704e32001eced5",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:4b3baba7a2a0297d4468aeb1fd2c21b61d0496c8b23d05e257d7f0402917b025",
+            "source_revision_id": "sha256:9b28eafc60cc4e08858f85c5ce66851a51cbeb41b2479b3b1f80d3c9e9b0e14b",
+            "translation_revision_id": "sha256:b321467a240f630a976278c88d702f8a475461628e83c9db45c40682f89d5f24"
+          },
+          "work_passage_id": "AmbEp74.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0e797f38b70593cfbe9a30f57d01ba49ed79f8db683e94e8381d3faea84c7c59",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:4b3baba7a2a0297d4468aeb1fd2c21b61d0496c8b23d05e257d7f0402917b025",
+            "source_revision_id": "sha256:9b28eafc60cc4e08858f85c5ce66851a51cbeb41b2479b3b1f80d3c9e9b0e14b",
+            "translation_revision_id": "sha256:b321467a240f630a976278c88d702f8a475461628e83c9db45c40682f89d5f24"
+          },
+          "work_passage_id": "AmbEp74.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:1dc5816d4272c92b1ae4acdf84c14b8ae7a986a00b1f7357dd704e32001eced5",
+          "sha256:0e797f38b70593cfbe9a30f57d01ba49ed79f8db683e94e8381d3faea84c7c59"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-2",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "Paedagogus",
+            "before": "Paedadogus",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "kind": "print_collation",
+            "work_location": "2"
+          }
+        ],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. III, 24)",
+            "(Ezech. XX, 25)",
+            "(Matth. V, 17)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "page_key": "658",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1309-1310열",
+            "segment_id": "sha256:4eb154a33fb7e80e10103b51d5404d24f4c6d6b34a99027895b71e1b06fd9ef2",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "text": "Quid ergo causae sit consideremus; non enim otiose dixit Apostolus quia Lex paedagogus noster fuit in Christo. Paedagogus cujus est, maturioris, an adolescentis? Utique aut adolescentis, aut pueri, hoc est, aetatis infirmae. Paedagogus enim, sicut etiam interpretatio Latina habet, doctor est pueri: qui utique imperfectae aetati non potest perfecta adhibere praecepta, quae sustinere non queat. Denique per prophetam Deus Legis ait: Dabo vobis praecepta non bona, hoc est, non perfecta; quod enim bonum, utique perfectum. Idem autem Deus Evangelio perfectiora servavit; siquidem ait: Non veni Legem solvere, sed implere.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9b28eafc60cc4e08858f85c5ce66851a51cbeb41b2479b3b1f80d3c9e9b0e14b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Quid ergo causae sit consideremus; non enim otiose dixit Apostolus quia Lex paedagogus noster fuit in Christo. Paedagogus cujus est, maturioris, an adolescentis? Utique aut adolescentis, aut pueri, hoc est, aetatis infirmae. Paedagogus enim, sicut etiam interpretatio Latina habet, doctor est pueri: qui utique imperfectae aetati non potest perfecta adhibere praecepta, quae sustinere non queat. Denique per prophetam Deus Legis ait: Dabo vobis praecepta non bona, hoc est, non perfecta; quod enim bonum, utique perfectum. Idem autem Deus Evangelio perfectiora servavit; siquidem ait: Non veni Legem solvere, sed implere.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5b0401f77a8715e43f15375aab325a7f6059168b8520a27e361ec6c8de6a5d03",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 2",
+        "work_passage_id": "AmbEp74.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "겔 20:25 및 마 5:17 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:4eb154a33fb7e80e10103b51d5404d24f4c6d6b34a99027895b71e1b06fd9ef2"
+            ],
+            "text": "그 까닭을 살펴봅시다. 사도가 율법이 그리스도 안에서 우리의 가정교사였다고 말한 데는 이유가 있습니다. 가정교사가 필요한 사람은 다 자란 어른입니까, 젊은이입니까? 당연히 젊은이나 어린아이 곧 아직 연약한 나이에 있는 사람입니다. 그리스어 파이다고고스는 라틴어로 풀이해도 아이를 가르치는 사람입니다. 아직 다 자라지 않은 아이에게 감당할 수도 없는 완전한 가르침을 줄 수는 없습니다. 율법을 주신 하나님께서는 예언자를 통해 “내가 너희에게 좋지 않은 규정들을 주겠다”라고 하십니다. 곧 완전하지 않은 규정들이라는 뜻입니다. 좋은 것은 마땅히 완전하기 때문입니다. 그 하나님께서 더욱 완전한 가르침은 복음을 위해 남겨 두셨습니다. “나는 율법을 폐하러 온 것이 아니라 완성하러 왔다”라고 말씀하셨습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9b28eafc60cc4e08858f85c5ce66851a51cbeb41b2479b3b1f80d3c9e9b0e14b"
+        ],
+        "text": "그 까닭을 살펴봅시다. 사도가 율법이 그리스도 안에서 우리의 가정교사였다고 말한 데는 이유가 있습니다. 가정교사가 필요한 사람은 다 자란 어른입니까, 젊은이입니까? 당연히 젊은이나 어린아이 곧 아직 연약한 나이에 있는 사람입니다. 그리스어 파이다고고스는 라틴어로 풀이해도 아이를 가르치는 사람입니다. 아직 다 자라지 않은 아이에게 감당할 수도 없는 완전한 가르침을 줄 수는 없습니다. 율법을 주신 하나님께서는 예언자를 통해 “내가 너희에게 좋지 않은 규정들을 주겠다”라고 하십니다. 곧 완전하지 않은 규정들이라는 뜻입니다. 좋은 것은 마땅히 완전하기 때문입니다. 그 하나님께서 더욱 완전한 가르침은 복음을 위해 남겨 두셨습니다. “나는 율법을 폐하러 온 것이 아니라 완성하러 왔다”라고 말씀하셨습니다.",
+        "translation_revision_id": "sha256:b321467a240f630a976278c88d702f8a475461628e83c9db45c40682f89d5f24",
+        "work_passage_id": "AmbEp74.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp74.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:e0a325991e670b11ebd0e73f981de8120a8fbda547a4924482478c7039d8b68c",
+        "part_links": [
+          [
+            "sha256:09a725320387a308bae0830a6b4e5d2fb70a543d8e5b845a4935c74566d6e960"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:4f396f577b286ed6d3c1416ab734575dcc14237b721c6464483c5a19b4c3ed81"
+        ],
+        "translation_revision_ids": [
+          "sha256:7d1634c5e7a3d0e0371b85bb46cf1e8dcc4b1253e74825861ce96d70114ebda2"
+        ],
+        "work_passage_id": "AmbEp74.3"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:136368f91e3906f203dc05e3d4abf8217a030d65bcfdd4feeec83ddb18c67502",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:e0a325991e670b11ebd0e73f981de8120a8fbda547a4924482478c7039d8b68c",
+            "source_revision_id": "sha256:4f396f577b286ed6d3c1416ab734575dcc14237b721c6464483c5a19b4c3ed81",
+            "translation_revision_id": "sha256:7d1634c5e7a3d0e0371b85bb46cf1e8dcc4b1253e74825861ce96d70114ebda2"
+          },
+          "work_passage_id": "AmbEp74.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:43ff7f24347453a57343e19bfed432972796df92eb91cb118e23c77c1bf61d07",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:e0a325991e670b11ebd0e73f981de8120a8fbda547a4924482478c7039d8b68c",
+            "source_revision_id": "sha256:4f396f577b286ed6d3c1416ab734575dcc14237b721c6464483c5a19b4c3ed81",
+            "translation_revision_id": "sha256:7d1634c5e7a3d0e0371b85bb46cf1e8dcc4b1253e74825861ce96d70114ebda2"
+          },
+          "work_passage_id": "AmbEp74.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:136368f91e3906f203dc05e3d4abf8217a030d65bcfdd4feeec83ddb18c67502",
+          "sha256:43ff7f24347453a57343e19bfed432972796df92eb91cb118e23c77c1bf61d07"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "page_key": "658",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1309-1310열",
+            "segment_id": "sha256:09a725320387a308bae0830a6b4e5d2fb70a543d8e5b845a4935c74566d6e960",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "text": "Quae igitur istius causa distantiae, nisi humana varietas? Sciebat durae cervicis populum Judaeorum, lapsu mobilem, humilem, perfidiae promptiorem, qui aure audiret et non audiret, oculis videret, et non videret, lubrico quodam infantiae levem et immemorem praeceptorum; et ideo Legem tamquam paedagogum mobili plebis ingenio et menti adhibuit infirmae, ipsaque Legis praecepta moderatus, aliud legi voluit, aliud intelligi; ut insipiens saltem quod legeret, custodiret, et a praescripto litterae non recederet: sapiens intelligeret divinae mentis sententiam, quam littera non resonaret: imprudens servaret Legis imperium, prudens mysterium. Ideo Lex severitatem gladii habet tamquam paedagogus baculum; ut imperfectae plebis infirmitatem poenae saltem denuntiatione deterreat: Evangelium autem indulgentiam habet, quo peccata donantur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:4f396f577b286ed6d3c1416ab734575dcc14237b721c6464483c5a19b4c3ed81",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Quae igitur istius causa distantiae, nisi humana varietas? Sciebat durae cervicis populum Judaeorum, lapsu mobilem, humilem, perfidiae promptiorem, qui aure audiret et non audiret, oculis videret, et non videret, lubrico quodam infantiae levem et immemorem praeceptorum; et ideo Legem tamquam paedagogum mobili plebis ingenio et menti adhibuit infirmae, ipsaque Legis praecepta moderatus, aliud legi voluit, aliud intelligi; ut insipiens saltem quod legeret, custodiret, et a praescripto litterae non recederet: sapiens intelligeret divinae mentis sententiam, quam littera non resonaret: imprudens servaret Legis imperium, prudens mysterium. Ideo Lex severitatem gladii habet tamquam paedagogus baculum; ut imperfectae plebis infirmitatem poenae saltem denuntiatione deterreat: Evangelium autem indulgentiam habet, quo peccata donantur.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5c34ad0f1d5b5b610b299abcfc8d7f1b60bc3c01fa0504405fff64e3ea480589",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 3",
+        "work_passage_id": "AmbEp74.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "유다인에 관한 평가는 두 계약을 구분하는 암브로시우스의 논쟁적 해석이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:09a725320387a308bae0830a6b4e5d2fb70a543d8e5b845a4935c74566d6e960"
+            ],
+            "text": "이 차이가 생긴 까닭은 사람이 한결같지 않기 때문이 아니겠습니까? 하나님께서는 유다 백성이 목이 곧고 쉽게 넘어지며 비천하고 믿음을 저버리기 쉽다는 것을 아셨습니다. 귀로 들어도 듣지 못하고 눈으로 보아도 보지 못하며 어린아이처럼 잘 미끄러져 이리저리 흔들리고 계명을 잊었습니다. 그래서 변덕스럽고 마음이 약한 백성에게 율법을 가정교사로 붙여 주셨습니다. 율법의 규정 자체도 알맞게 조절하셔서 글로 읽는 내용과 그 속에서 깨달을 뜻을 달리하셨습니다. 어리석은 사람이라도 읽은 것만큼은 지키며 글에 적힌 규정에서 벗어나지 않고 지혜로운 사람은 글에 드러나지 않은 하나님의 뜻을 깨닫게 하셨습니다. 분별이 없는 사람은 율법의 명령을 지키고 분별 있는 사람은 그 신비를 지키게 하셨습니다. 그래서 가정교사가 매를 지니듯 율법에는 칼의 엄격함이 있습니다. 아직 다 자라지 않은 연약한 백성에게 형벌을 경고해서라도 겁을 주어 막으려는 것입니다. 복음에는 죄를 용서해 주는 자비가 있습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:4f396f577b286ed6d3c1416ab734575dcc14237b721c6464483c5a19b4c3ed81"
+        ],
+        "text": "이 차이가 생긴 까닭은 사람이 한결같지 않기 때문이 아니겠습니까? 하나님께서는 유다 백성이 목이 곧고 쉽게 넘어지며 비천하고 믿음을 저버리기 쉽다는 것을 아셨습니다. 귀로 들어도 듣지 못하고 눈으로 보아도 보지 못하며 어린아이처럼 잘 미끄러져 이리저리 흔들리고 계명을 잊었습니다. 그래서 변덕스럽고 마음이 약한 백성에게 율법을 가정교사로 붙여 주셨습니다. 율법의 규정 자체도 알맞게 조절하셔서 글로 읽는 내용과 그 속에서 깨달을 뜻을 달리하셨습니다. 어리석은 사람이라도 읽은 것만큼은 지키며 글에 적힌 규정에서 벗어나지 않고 지혜로운 사람은 글에 드러나지 않은 하나님의 뜻을 깨닫게 하셨습니다. 분별이 없는 사람은 율법의 명령을 지키고 분별 있는 사람은 그 신비를 지키게 하셨습니다. 그래서 가정교사가 매를 지니듯 율법에는 칼의 엄격함이 있습니다. 아직 다 자라지 않은 연약한 백성에게 형벌을 경고해서라도 겁을 주어 막으려는 것입니다. 복음에는 죄를 용서해 주는 자비가 있습니다.",
+        "translation_revision_id": "sha256:7d1634c5e7a3d0e0371b85bb46cf1e8dcc4b1253e74825861ce96d70114ebda2",
+        "work_passage_id": "AmbEp74.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp74.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:d2dbd477132ae28ee2bb150c0a71bdb4535401555a97d2ab659115aec333287c",
+        "part_links": [
+          [
+            "sha256:52af47929f47c052713ba295e3e05cdeaa48f13e64ed82378408fa8035bc6f42"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:5f667f4628a9703c35eae649bb9920eec8d0bd2d4e0962ff0197768a0746f5c9"
+        ],
+        "translation_revision_ids": [
+          "sha256:06cc02e6c61018fd1f5bd065eedf265037006fed5f5729d10ff53426add59c5f"
+        ],
+        "work_passage_id": "AmbEp74.4"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:595426d8e9dba408252ded51eada7ce32742368452cc683bdbcb5e247a25bbaf",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:d2dbd477132ae28ee2bb150c0a71bdb4535401555a97d2ab659115aec333287c",
+            "source_revision_id": "sha256:5f667f4628a9703c35eae649bb9920eec8d0bd2d4e0962ff0197768a0746f5c9",
+            "translation_revision_id": "sha256:06cc02e6c61018fd1f5bd065eedf265037006fed5f5729d10ff53426add59c5f"
+          },
+          "work_passage_id": "AmbEp74.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:35b17bf06f4a2ef09bd9ea95907962cf60b0a84b5ac76a4f899c03a5572230c5",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:d2dbd477132ae28ee2bb150c0a71bdb4535401555a97d2ab659115aec333287c",
+            "source_revision_id": "sha256:5f667f4628a9703c35eae649bb9920eec8d0bd2d4e0962ff0197768a0746f5c9",
+            "translation_revision_id": "sha256:06cc02e6c61018fd1f5bd065eedf265037006fed5f5729d10ff53426add59c5f"
+          },
+          "work_passage_id": "AmbEp74.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:595426d8e9dba408252ded51eada7ce32742368452cc683bdbcb5e247a25bbaf",
+          "sha256:35b17bf06f4a2ef09bd9ea95907962cf60b0a84b5ac76a4f899c03a5572230c5"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(II Cor. III, 6)",
+            "(Matth. V, 30)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "page_key": "658",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1309-1310열",
+            "segment_id": "sha256:52af47929f47c052713ba295e3e05cdeaa48f13e64ed82378408fa8035bc6f42",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "text": "Jure ergo ait Paulus, quia littera occidit, spiritus autem vivificat. Littera igitur circumcidit exiguam corporis portionem: spiritus intelligens circumcisionem totius animae corporisque custodit; ut, superfluis amputatis (quid enim tam superfluum, quam avaritiae vitia, libidinisque peccata, quae natura non habuit, culpa quaesivit), castimonia teneatur, frugalitas diligatur. Signum igitur circumcisio corporalis: veritas autem circumcisio spiritalis est: illa membrum amputat, ista peccatum. Nihil imperfectum in homine natura generavit, nec tamquam superfluum jubebatur auferri: sed ut adverterent, qui partem sui corporis amputabant, multo magis amputanda peccata, recidendos eos, qui delicta suadeant, etiamsi quadam unitate corporis connecterentur, sicut habes scriptum: Si dextera manus tua scandalizat te, abscinde eam, et projice abs te; expedit enim tibi ut pereat unum membrorum tuorum, quam totum corpus tuum eat in gehennam. Ergo sicut pueris, ita Judaeis mandata sunt non plena praecepta, sed ex parte, et velut unam membri sui partem mundam servare praecepti sunt, qui totum corpus suum mundum servare non poterant.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:5f667f4628a9703c35eae649bb9920eec8d0bd2d4e0962ff0197768a0746f5c9",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Jure ergo ait Paulus, quia littera occidit, spiritus autem vivificat. Littera igitur circumcidit exiguam corporis portionem: spiritus intelligens circumcisionem totius animae corporisque custodit; ut, superfluis amputatis (quid enim tam superfluum, quam avaritiae vitia, libidinisque peccata, quae natura non habuit, culpa quaesivit), castimonia teneatur, frugalitas diligatur. Signum igitur circumcisio corporalis: veritas autem circumcisio spiritalis est: illa membrum amputat, ista peccatum. Nihil imperfectum in homine natura generavit, nec tamquam superfluum jubebatur auferri: sed ut adverterent, qui partem sui corporis amputabant, multo magis amputanda peccata, recidendos eos, qui delicta suadeant, etiamsi quadam unitate corporis connecterentur, sicut habes scriptum: Si dextera manus tua scandalizat te, abscinde eam, et projice abs te; expedit enim tibi ut pereat unum membrorum tuorum, quam totum corpus tuum eat in gehennam. Ergo sicut pueris, ita Judaeis mandata sunt non plena praecepta, sed ex parte, et velut unam membri sui partem mundam servare praecepti sunt, qui totum corpus suum mundum servare non poterant.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "3a90bb8fc03621f68595907072a802287516348bcec99afa2c163a8156a6f150",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 4",
+        "work_passage_id": "AmbEp74.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고후 3:6 및 마 5:30 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:52af47929f47c052713ba295e3e05cdeaa48f13e64ed82378408fa8035bc6f42"
+            ],
+            "text": "그러니 바울이 “문자는 죽이지만 영은 살립니다”라고 한 말은 옳습니다. 문자는 몸의 작은 부분에 할례를 베풉니다. 뜻을 깨닫는 영은 영혼과 몸 전체의 할례를 지킵니다. 쓸데없는 것들을 잘라 내어 순결을 지키고 검소함을 사랑하게 합니다. 탐욕의 악습과 정욕의 죄만큼 쓸데없는 것이 어디 있습니까? 본성에는 없던 것을 잘못을 저질러 끌어들였습니다. 그러므로 몸의 할례가 표라면 영적 할례는 그 실체입니다. 하나는 지체를 잘라 내고 다른 하나는 죄를 잘라 냅니다. 본성은 사람에게 불완전한 것을 하나도 낳지 않았으며 쓸데없는 부분이라서 없애라고 하신 것도 아닙니다. 자기 몸의 일부를 잘라 내는 사람들이 죄야말로 더욱 잘라 내야 하고 죄를 부추기는 이들은 한 몸처럼 이어져 있어도 끊어 내야 한다는 사실을 깨닫게 하려 하셨습니다. 성경에 이렇게 기록되어 있습니다. “네 오른손이 너를 걸려 넘어지게 하면 잘라서 내던져라. 네 온몸이 지옥에 들어가는 것보다 지체 하나를 잃는 편이 네게 낫다.” 그러므로 유다인들에게는 어린아이들에게 하듯 계명의 일부만 명하셨습니다. 온몸을 깨끗이 지킬 수 없는 이들에게 지체 한 부분만이라도 깨끗이 지키라고 명하신 셈입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:5f667f4628a9703c35eae649bb9920eec8d0bd2d4e0962ff0197768a0746f5c9"
+        ],
+        "text": "그러니 바울이 “문자는 죽이지만 영은 살립니다”라고 한 말은 옳습니다. 문자는 몸의 작은 부분에 할례를 베풉니다. 뜻을 깨닫는 영은 영혼과 몸 전체의 할례를 지킵니다. 쓸데없는 것들을 잘라 내어 순결을 지키고 검소함을 사랑하게 합니다. 탐욕의 악습과 정욕의 죄만큼 쓸데없는 것이 어디 있습니까? 본성에는 없던 것을 잘못을 저질러 끌어들였습니다. 그러므로 몸의 할례가 표라면 영적 할례는 그 실체입니다. 하나는 지체를 잘라 내고 다른 하나는 죄를 잘라 냅니다. 본성은 사람에게 불완전한 것을 하나도 낳지 않았으며 쓸데없는 부분이라서 없애라고 하신 것도 아닙니다. 자기 몸의 일부를 잘라 내는 사람들이 죄야말로 더욱 잘라 내야 하고 죄를 부추기는 이들은 한 몸처럼 이어져 있어도 끊어 내야 한다는 사실을 깨닫게 하려 하셨습니다. 성경에 이렇게 기록되어 있습니다. “네 오른손이 너를 걸려 넘어지게 하면 잘라서 내던져라. 네 온몸이 지옥에 들어가는 것보다 지체 하나를 잃는 편이 네게 낫다.” 그러므로 유다인들에게는 어린아이들에게 하듯 계명의 일부만 명하셨습니다. 온몸을 깨끗이 지킬 수 없는 이들에게 지체 한 부분만이라도 깨끗이 지키라고 명하신 셈입니다.",
+        "translation_revision_id": "sha256:06cc02e6c61018fd1f5bd065eedf265037006fed5f5729d10ff53426add59c5f",
+        "work_passage_id": "AmbEp74.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp74.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c5e6de44d2652010ac9b35c97edfb2e4e8704698c5eed591a6d542ea954aecf4",
+        "part_links": [
+          [
+            "sha256:8150b31abc832ade5e1cccb15fab519929856f451239a32e90957bbd834eb64b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:0884bd0c0c79b1429acb5e2dd34dc9a6175fe084645c70066d75b443485cb0aa"
+        ],
+        "translation_revision_ids": [
+          "sha256:97812fc51340a1f05062a9090d80aee0252af1b5b64be19d0f2f1ca5f569e5df"
+        ],
+        "work_passage_id": "AmbEp74.5"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5fac5d68eff3c8b849c0a3e1d74dabed9ef913f729467453ddfa83d2581301f7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c5e6de44d2652010ac9b35c97edfb2e4e8704698c5eed591a6d542ea954aecf4",
+            "source_revision_id": "sha256:0884bd0c0c79b1429acb5e2dd34dc9a6175fe084645c70066d75b443485cb0aa",
+            "translation_revision_id": "sha256:97812fc51340a1f05062a9090d80aee0252af1b5b64be19d0f2f1ca5f569e5df"
+          },
+          "work_passage_id": "AmbEp74.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:47a323afb6d2ecd7e18f7fceaa4321bbf77915392cd03c46e1bcd5c11d992ae5",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c5e6de44d2652010ac9b35c97edfb2e4e8704698c5eed591a6d542ea954aecf4",
+            "source_revision_id": "sha256:0884bd0c0c79b1429acb5e2dd34dc9a6175fe084645c70066d75b443485cb0aa",
+            "translation_revision_id": "sha256:97812fc51340a1f05062a9090d80aee0252af1b5b64be19d0f2f1ca5f569e5df"
+          },
+          "work_passage_id": "AmbEp74.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:5fac5d68eff3c8b849c0a3e1d74dabed9ef913f729467453ddfa83d2581301f7",
+          "sha256:47a323afb6d2ecd7e18f7fceaa4321bbf77915392cd03c46e1bcd5c11d992ae5"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Exod. XXXI, 15)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "page_key": "658",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1309-1310열",
+            "segment_id": "sha256:8150b31abc832ade5e1cccb15fab519929856f451239a32e90957bbd834eb64b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "text": "Sabbati quoque ferias uno die in hebdomada celebrare jussi sunt, ut nulli oneri subderentur, qui mundanis operibus absoluti utinam sic abiissent; ut in illud perpetuum futurorum sabbatum saeculorum nulla secum gravium veherent onera delictorum. Sed quia lubricum populum Deus noverat, partem infirmioribus diei unius observatione praescripsit, plenitudinem fortioribus reservavit: Synagoga diem observat, Ecclesia immortalitatem. In Lege igitur portio, in Evangelio perfectio est.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:0884bd0c0c79b1429acb5e2dd34dc9a6175fe084645c70066d75b443485cb0aa",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Sabbati quoque ferias uno die in hebdomada celebrare jussi sunt, ut nulli oneri subderentur, qui mundanis operibus absoluti utinam sic abiissent; ut in illud perpetuum futurorum sabbatum saeculorum nulla secum gravium veherent onera delictorum. Sed quia lubricum populum Deus noverat, partem infirmioribus diei unius observatione praescripsit, plenitudinem fortioribus reservavit: Synagoga diem observat, Ecclesia immortalitatem. In Lege igitur portio, in Evangelio perfectio est.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "19a2c51d4f45c0598ce68e4f75ad3fa903b662e93132413cb492c15d93e796fb",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 5",
+        "work_passage_id": "AmbEp74.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "출 31:15 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:8150b31abc832ade5e1cccb15fab519929856f451239a32e90957bbd834eb64b"
+            ],
+            "text": "또 일주일에 하루는 안식일로 지켜 아무 짐도 지지 말라고 하셨습니다. 그들이 세상일에서 풀려나 그렇게 이 세상을 떠나 장차 올 세상의 영원한 안식일에 무거운 죄의 짐을 하나도 지고 가지 않았더라면 얼마나 좋았겠습니까! 하나님께서는 백성이 쉽게 미끄러질 것을 아셨기에 약한 사람들에게는 하루를 지키도록 일부를 정해 주시고 더 강한 사람들에게는 온전한 것을 남겨 두셨습니다. 회당은 하루를 지키고 교회는 죽지 않는 생명을 지킵니다. 이처럼 율법에는 일부가 있고 복음에는 완성이 있습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:0884bd0c0c79b1429acb5e2dd34dc9a6175fe084645c70066d75b443485cb0aa"
+        ],
+        "text": "또 일주일에 하루는 안식일로 지켜 아무 짐도 지지 말라고 하셨습니다. 그들이 세상일에서 풀려나 그렇게 이 세상을 떠나 장차 올 세상의 영원한 안식일에 무거운 죄의 짐을 하나도 지고 가지 않았더라면 얼마나 좋았겠습니까! 하나님께서는 백성이 쉽게 미끄러질 것을 아셨기에 약한 사람들에게는 하루를 지키도록 일부를 정해 주시고 더 강한 사람들에게는 온전한 것을 남겨 두셨습니다. 회당은 하루를 지키고 교회는 죽지 않는 생명을 지킵니다. 이처럼 율법에는 일부가 있고 복음에는 완성이 있습니다.",
+        "translation_revision_id": "sha256:97812fc51340a1f05062a9090d80aee0252af1b5b64be19d0f2f1ca5f569e5df",
+        "work_passage_id": "AmbEp74.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp74.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:17c4c2b865cb937352c236e14ec9b3392852fbdfeb180862cedaf38fa747475f",
+        "part_links": [
+          [
+            "sha256:2d792e41cd9706b5600802c4d08e7b15ce36c46bf857e753f0a0dc241a392750"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:4ad6af9951ac552f0104d9a8381032c3ddfca124ebace8e0e85cf8a807becb1b"
+        ],
+        "translation_revision_ids": [
+          "sha256:37f86aa882c5c553fe2dc2e96afb5abc2ff7fb962ea6b9b49a5a3e674b266d37"
+        ],
+        "work_passage_id": "AmbEp74.6"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:34823ed2f57ff89914ee81ed02d595df9010bcc8542d573831f066ad50c56314",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:17c4c2b865cb937352c236e14ec9b3392852fbdfeb180862cedaf38fa747475f",
+            "source_revision_id": "sha256:4ad6af9951ac552f0104d9a8381032c3ddfca124ebace8e0e85cf8a807becb1b",
+            "translation_revision_id": "sha256:37f86aa882c5c553fe2dc2e96afb5abc2ff7fb962ea6b9b49a5a3e674b266d37"
+          },
+          "work_passage_id": "AmbEp74.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d1df7870b0223d6dd41e2daaeb0ed8973505b27c95b29d32360def8e6da0b639",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:17c4c2b865cb937352c236e14ec9b3392852fbdfeb180862cedaf38fa747475f",
+            "source_revision_id": "sha256:4ad6af9951ac552f0104d9a8381032c3ddfca124ebace8e0e85cf8a807becb1b",
+            "translation_revision_id": "sha256:37f86aa882c5c553fe2dc2e96afb5abc2ff7fb962ea6b9b49a5a3e674b266d37"
+          },
+          "work_passage_id": "AmbEp74.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:34823ed2f57ff89914ee81ed02d595df9010bcc8542d573831f066ad50c56314",
+          "sha256:d1df7870b0223d6dd41e2daaeb0ed8973505b27c95b29d32360def8e6da0b639"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Num. XV, 33)",
+            "(Joan. VIII, 11)",
+            "(I Cor. III, 12 et seq.)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "page_key": "658",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1309-1310열",
+            "segment_id": "sha256:2d792e41cd9706b5600802c4d08e7b15ce36c46bf857e753f0a0dc241a392750",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "text": "Populus Judaeorum ligna portare prohibetur, hoc est, illa quae consumuntur incendio. Umbram tenet, qui solem refugit. Tibi sol justitiae umbram impedimento esse non passus, apertum gratiae suae lumen infundens ait: Vade, et amodo vide ne pecces. Tibi aeterni illius solis imitator ait: Si quis autem superaedificaverit super fundamentum aurum, argentum, lapides pretiosos, ligna, fenum, stipulam; uniuscujusque opus manifestum erit. Dies enim Domini manifestabit, quoniam in igne revelabitur. Et uniuscujusque opus quale sit, ignis probabit. Et ideo illud superaedificemus supra Christum (Christus enim nostrum est fundamentum) quod non exuratur, sed melioretur. Aurum melioratur igne, melioratur argentum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:4ad6af9951ac552f0104d9a8381032c3ddfca124ebace8e0e85cf8a807becb1b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Populus Judaeorum ligna portare prohibetur, hoc est, illa quae consumuntur incendio. Umbram tenet, qui solem refugit. Tibi sol justitiae umbram impedimento esse non passus, apertum gratiae suae lumen infundens ait: Vade, et amodo vide ne pecces. Tibi aeterni illius solis imitator ait: Si quis autem superaedificaverit super fundamentum aurum, argentum, lapides pretiosos, ligna, fenum, stipulam; uniuscujusque opus manifestum erit. Dies enim Domini manifestabit, quoniam in igne revelabitur. Et uniuscujusque opus quale sit, ignis probabit. Et ideo illud superaedificemus supra Christum (Christus enim nostrum est fundamentum) quod non exuratur, sed melioretur. Aurum melioratur igne, melioratur argentum.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "06bb788bac129d2851ae47895bd7e251bf54b898547a35a75b437e085c8321e8",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 6",
+        "work_passage_id": "AmbEp74.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요 8:11 및 고전 3:12-13 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2d792e41cd9706b5600802c4d08e7b15ce36c46bf857e753f0a0dc241a392750"
+            ],
+            "text": "유다 백성은 나무 곧 불에 타 없어질 것을 나르지 못하게 하셨습니다. 해를 피하는 사람은 그림자를 붙듭니다. 의의 태양은 그대에게 그림자가 걸림돌이 되지 않게 하시고 은혜의 빛을 환히 비추며 말씀하십니다. “가거라. 이제부터는 죄를 짓지 않도록 조심하여라.” 그 영원한 태양을 본받은 사도도 그대에게 말합니다. “누가 이 기초 위에 금이나 은이나 보석이나 나무나 풀이나 짚으로 집을 지으면 저마다 한 일이 드러날 것입니다. 주님의 날이 불 속에서 드러나 그 일을 밝혀 줄 것입니다. 불이 저마다 한 일이 어떠한지 시험할 것입니다.” 그러니 그리스도 위에 불에 타 없어지지 않고 더욱 좋아지는 것으로 집을 지읍시다. 그리스도께서 우리의 기초이시기 때문입니다. 금은 불을 만나 더 좋아지고 은도 더 좋아집니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:4ad6af9951ac552f0104d9a8381032c3ddfca124ebace8e0e85cf8a807becb1b"
+        ],
+        "text": "유다 백성은 나무 곧 불에 타 없어질 것을 나르지 못하게 하셨습니다. 해를 피하는 사람은 그림자를 붙듭니다. 의의 태양은 그대에게 그림자가 걸림돌이 되지 않게 하시고 은혜의 빛을 환히 비추며 말씀하십니다. “가거라. 이제부터는 죄를 짓지 않도록 조심하여라.” 그 영원한 태양을 본받은 사도도 그대에게 말합니다. “누가 이 기초 위에 금이나 은이나 보석이나 나무나 풀이나 짚으로 집을 지으면 저마다 한 일이 드러날 것입니다. 주님의 날이 불 속에서 드러나 그 일을 밝혀 줄 것입니다. 불이 저마다 한 일이 어떠한지 시험할 것입니다.” 그러니 그리스도 위에 불에 타 없어지지 않고 더욱 좋아지는 것으로 집을 지읍시다. 그리스도께서 우리의 기초이시기 때문입니다. 금은 불을 만나 더 좋아지고 은도 더 좋아집니다.",
+        "translation_revision_id": "sha256:37f86aa882c5c553fe2dc2e96afb5abc2ff7fb962ea6b9b49a5a3e674b266d37",
+        "work_passage_id": "AmbEp74.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp74.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:3f97835d0f7e8dcef8b5c8cb7e234b85e02f03ea4cde926b44fc2c9db3eb4be3",
+        "part_links": [
+          [
+            "sha256:a671a347484d54eacd355e285cad685f006a16b216b2896c7ccc1f4490b8bbe0",
+            "sha256:4e0c204977969059d9473fa7122be664ac90ebd73cf8c61fc155b01869dc5803"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9a01d9c2488641374c790453f0cee40de60b12211949670833256d3b4d1e0b6f"
+        ],
+        "translation_revision_ids": [
+          "sha256:b3db349cbb5ef93af8c10243de9658c2378041d4ca42dfa6f4a4e0bf49829c51"
+        ],
+        "work_passage_id": "AmbEp74.7"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:ebcce5132856ab0877ca4cba5f66a872e8664a8235381e01aae31222d120d3c4",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:3f97835d0f7e8dcef8b5c8cb7e234b85e02f03ea4cde926b44fc2c9db3eb4be3",
+            "source_revision_id": "sha256:9a01d9c2488641374c790453f0cee40de60b12211949670833256d3b4d1e0b6f",
+            "translation_revision_id": "sha256:b3db349cbb5ef93af8c10243de9658c2378041d4ca42dfa6f4a4e0bf49829c51"
+          },
+          "work_passage_id": "AmbEp74.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:89cf6f700df529e452adb907cc4c4878fc8ea1c03aafe345cf408e456b55cc0b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:3f97835d0f7e8dcef8b5c8cb7e234b85e02f03ea4cde926b44fc2c9db3eb4be3",
+            "source_revision_id": "sha256:9a01d9c2488641374c790453f0cee40de60b12211949670833256d3b4d1e0b6f",
+            "translation_revision_id": "sha256:b3db349cbb5ef93af8c10243de9658c2378041d4ca42dfa6f4a4e0bf49829c51"
+          },
+          "work_passage_id": "AmbEp74.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:ebcce5132856ab0877ca4cba5f66a872e8664a8235381e01aae31222d120d3c4",
+          "sha256:89cf6f700df529e452adb907cc4c4878fc8ea1c03aafe345cf408e456b55cc0b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Prov. XXVII)",
+            "(Psal. XI, 7)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "page_key": "658",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1309-1310열",
+            "segment_id": "sha256:a671a347484d54eacd355e285cad685f006a16b216b2896c7ccc1f4490b8bbe0",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+            "text": "Audisti aurum et argentum, putas hoc materiale, congregare desideras: sed ludis operam. Hoc aurum et argentum onus habet, fructum non habet. Onus quaerentis est sumptus haeredis. Hoc aurum sicut lignum exuritur, non perpetuatur: hoc argentum in die illo detrimentum vitae tuae, non lucrum afferet. Aliud aurum, aliud argentum a te quaeritur, hoc est, sensus bonus, verbum optimum, de quibus dicit Deus quia dat vasa aurea et argentea. Haec sunt munera Dei:",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "page_key": "659",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1311-1312열",
+            "segment_id": "sha256:4e0c204977969059d9473fa7122be664ac90ebd73cf8c61fc155b01869dc5803",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "text": "Eloquia Domini, eloquia casta: argentum igne examinatum, probatum terrae, purgatum septuplo. Gratia sensus tui, nitor casti sermonis exigitur: splendor fidei, non tinnitus argenti. Hoc manet, illud perit: hoc mercedem habet, et migrat nobiscum; illud detrimentum habet, quod hic relinquitur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9a01d9c2488641374c790453f0cee40de60b12211949670833256d3b4d1e0b6f",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Audisti aurum et argentum, putas hoc materiale, congregare desideras: sed ludis operam. Hoc aurum et argentum onus habet, fructum non habet. Onus quaerentis est sumptus haeredis. Hoc aurum sicut lignum exuritur, non perpetuatur: hoc argentum in die illo detrimentum vitae tuae, non lucrum afferet. Aliud aurum, aliud argentum a te quaeritur, hoc est, sensus bonus, verbum optimum, de quibus dicit Deus quia dat vasa aurea et argentea. Haec sunt munera Dei: Eloquia Domini, eloquia casta: argentum igne examinatum, probatum terrae, purgatum septuplo. Gratia sensus tui, nitor casti sermonis exigitur: splendor fidei, non tinnitus argenti. Hoc manet, illud perit: hoc mercedem habet, et migrat nobiscum; illud detrimentum habet, quod hic relinquitur.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "19966ff2e2f74ac0b243c9927564fd928d6e3f2c337b9e8ba50ad7e6849c1f89",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 7",
+        "work_passage_id": "AmbEp74.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "시 12:6 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:a671a347484d54eacd355e285cad685f006a16b216b2896c7ccc1f4490b8bbe0",
+              "sha256:4e0c204977969059d9473fa7122be664ac90ebd73cf8c61fc155b01869dc5803"
+            ],
+            "text": "그대는 금과 은이라는 말을 듣고 눈에 보이는 금은으로 여겨 그것을 모으고 싶어 합니다. 헛수고입니다. 이런 금과 은은 짐만 되고 열매가 없습니다. 벌어들이는 사람에게는 짐이요 상속인에게는 쓸 돈입니다. 이 금은 나무처럼 타 버려 영원히 가지 못합니다. 이 은은 그날에 그대의 생명에 손해를 끼칠 뿐 유익을 주지 못합니다. 그대에게 요구하시는 금과 은은 따로 있습니다. 좋은 생각과 더없이 훌륭한 말입니다. 하나님께서 금그릇과 은그릇을 주신다고 하실 때 그것을 두고 말씀하십니다. 이것이 하나님의 선물입니다. “주님의 말씀은 순결한 말씀, 흙도가니에 넣어 불로 달구고 일곱 번 정련한 은이다.” 그대에게 바라시는 것은 생각의 아름다움과 순결한 말의 광채입니다. 은전이 짤랑대는 소리 대신 믿음의 빛을 바라십니다. 이 빛은 남고 저 은은 사라집니다. 이 빛에는 보상이 따르며 우리가 떠날 때 같이 갑니다. 여기 두고 가야 할 저 은은 손해를 끼칩니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9a01d9c2488641374c790453f0cee40de60b12211949670833256d3b4d1e0b6f"
+        ],
+        "text": "그대는 금과 은이라는 말을 듣고 눈에 보이는 금은으로 여겨 그것을 모으고 싶어 합니다. 헛수고입니다. 이런 금과 은은 짐만 되고 열매가 없습니다. 벌어들이는 사람에게는 짐이요 상속인에게는 쓸 돈입니다. 이 금은 나무처럼 타 버려 영원히 가지 못합니다. 이 은은 그날에 그대의 생명에 손해를 끼칠 뿐 유익을 주지 못합니다. 그대에게 요구하시는 금과 은은 따로 있습니다. 좋은 생각과 더없이 훌륭한 말입니다. 하나님께서 금그릇과 은그릇을 주신다고 하실 때 그것을 두고 말씀하십니다. 이것이 하나님의 선물입니다. “주님의 말씀은 순결한 말씀, 흙도가니에 넣어 불로 달구고 일곱 번 정련한 은이다.” 그대에게 바라시는 것은 생각의 아름다움과 순결한 말의 광채입니다. 은전이 짤랑대는 소리 대신 믿음의 빛을 바라십니다. 이 빛은 남고 저 은은 사라집니다. 이 빛에는 보상이 따르며 우리가 떠날 때 같이 갑니다. 여기 두고 가야 할 저 은은 손해를 끼칩니다.",
+        "translation_revision_id": "sha256:b3db349cbb5ef93af8c10243de9658c2378041d4ca42dfa6f4a4e0bf49829c51",
+        "work_passage_id": "AmbEp74.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp74.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:4e384297d900dced417a440ee746ba3c30e4a626be09ec6c4b275c4ebfe9e9cb",
+        "part_links": [
+          [
+            "sha256:3382395599248d10aaa0b4e9e3a741433ae5e5a13df35c92037447cac1e52080"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:04ad67f87c380d6522c38487e32429332540ac4b3f4807b0d3a3522bdfa9df4b"
+        ],
+        "translation_revision_ids": [
+          "sha256:d5fcdbcb588efd2e17f573fac7c206db47da743b0cb582fe8f718346fb49fc7d"
+        ],
+        "work_passage_id": "AmbEp74.8"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:b990be49c0f69f81ba4f107aa1a9519ebbf509557207e4ae78430f151516055f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:4e384297d900dced417a440ee746ba3c30e4a626be09ec6c4b275c4ebfe9e9cb",
+            "source_revision_id": "sha256:04ad67f87c380d6522c38487e32429332540ac4b3f4807b0d3a3522bdfa9df4b",
+            "translation_revision_id": "sha256:d5fcdbcb588efd2e17f573fac7c206db47da743b0cb582fe8f718346fb49fc7d"
+          },
+          "work_passage_id": "AmbEp74.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2be73a002e2dc0210dbc540ed119a7bfd07d366e7cdbac928e8374d98babdbdf",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:4e384297d900dced417a440ee746ba3c30e4a626be09ec6c4b275c4ebfe9e9cb",
+            "source_revision_id": "sha256:04ad67f87c380d6522c38487e32429332540ac4b3f4807b0d3a3522bdfa9df4b",
+            "translation_revision_id": "sha256:d5fcdbcb588efd2e17f573fac7c206db47da743b0cb582fe8f718346fb49fc7d"
+          },
+          "work_passage_id": "AmbEp74.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:b990be49c0f69f81ba4f107aa1a9519ebbf509557207e4ae78430f151516055f",
+          "sha256:2be73a002e2dc0210dbc540ed119a7bfd07d366e7cdbac928e8374d98babdbdf"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Cor. III, 14)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "page_key": "659",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1311-1312열",
+            "segment_id": "sha256:3382395599248d10aaa0b4e9e3a741433ae5e5a13df35c92037447cac1e52080",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "text": "Si quis divitum putat quod illud argentum repositum et reconditum ei suffragari possit ad vitam, onus inane portat, quod judicii ignis absumat. Hic relinquite ligna vestra, divites, ut onus vestrum futuro incendio incrementa non addat. Si erogaveris, minuetur onus: et quod remanserit, onus non erit. Noli, avare, recondere; ne fias nudo quidem nomine Christianus, opere Judaeus: cum adverteris onera tua tibi esse supplicio. Dictum est enim tibi non per umbram, sed in sole: Si cujus opus manserit, mercedem accipiet: si cujus arserit, detrimentum patietur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:04ad67f87c380d6522c38487e32429332540ac4b3f4807b0d3a3522bdfa9df4b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Si quis divitum putat quod illud argentum repositum et reconditum ei suffragari possit ad vitam, onus inane portat, quod judicii ignis absumat. Hic relinquite ligna vestra, divites, ut onus vestrum futuro incendio incrementa non addat. Si erogaveris, minuetur onus: et quod remanserit, onus non erit. Noli, avare, recondere; ne fias nudo quidem nomine Christianus, opere Judaeus: cum adverteris onera tua tibi esse supplicio. Dictum est enim tibi non per umbram, sed in sole: Si cujus opus manserit, mercedem accipiet: si cujus arserit, detrimentum patietur.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "f0204a1e0fa670558ec1894c1dd9f57488e2cf42a6015b44b22b02d136486389",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 8",
+        "work_passage_id": "AmbEp74.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고전 3:14-15 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:3382395599248d10aaa0b4e9e3a741433ae5e5a13df35c92037447cac1e52080"
+            ],
+            "text": "부자 가운데 쌓아 두고 감추어 둔 은이 생명을 얻는 데 도움이 되리라 생각하는 이가 있다면 그는 심판의 불에 타 없어질 헛된 짐을 지고 있습니다. 부자들이여, 여러분의 나무를 여기에 두고 가십시오. 여러분의 짐이 장차 닥칠 불길에 땔감을 보태지 않게 하십시오. 그대가 나누어 주면 짐은 줄고 남은 것마저 짐이 되지 않을 것입니다. 탐욕스러운 이여, 감추어 두지 마십시오. 그대의 짐이 자신에게 형벌이 되는 것을 보고서야 이름만 그리스도인이고 행실로는 유다인이었음을 깨닫는 일이 없도록 하십시오. 그대는 그림자 속이 아니라 환한 햇빛 아래서 이 말씀을 들었습니다. “누구든지 자기가 한 일이 남아 있으면 보상을 받고 타 버리면 손해를 입을 것입니다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:04ad67f87c380d6522c38487e32429332540ac4b3f4807b0d3a3522bdfa9df4b"
+        ],
+        "text": "부자 가운데 쌓아 두고 감추어 둔 은이 생명을 얻는 데 도움이 되리라 생각하는 이가 있다면 그는 심판의 불에 타 없어질 헛된 짐을 지고 있습니다. 부자들이여, 여러분의 나무를 여기에 두고 가십시오. 여러분의 짐이 장차 닥칠 불길에 땔감을 보태지 않게 하십시오. 그대가 나누어 주면 짐은 줄고 남은 것마저 짐이 되지 않을 것입니다. 탐욕스러운 이여, 감추어 두지 마십시오. 그대의 짐이 자신에게 형벌이 되는 것을 보고서야 이름만 그리스도인이고 행실로는 유다인이었음을 깨닫는 일이 없도록 하십시오. 그대는 그림자 속이 아니라 환한 햇빛 아래서 이 말씀을 들었습니다. “누구든지 자기가 한 일이 남아 있으면 보상을 받고 타 버리면 손해를 입을 것입니다.”",
+        "translation_revision_id": "sha256:d5fcdbcb588efd2e17f573fac7c206db47da743b0cb582fe8f718346fb49fc7d",
+        "work_passage_id": "AmbEp74.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp74.8"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:e31b104138a8768eca6e5fd2240c9cab4127eeb292fa6caaa36ed47ce4e81f34",
+        "part_links": [
+          [
+            "sha256:71218f8fda144d9b7fcb0a20578d3b7e9e14da5fff04498c40655fb5695ef476"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ce28095615715538bf7fdd709ef8d0c68869e76e1d0d2e28dc37eb0d759bf14a"
+        ],
+        "translation_revision_ids": [
+          "sha256:1f64045a4692603fc9d3684259c36ea223eaae9a4df0e3fe181146c0ae6be080"
+        ],
+        "work_passage_id": "AmbEp74.9"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 9, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-9",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-9",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3ac4c304f2e5e65ad2d5bde48102eb6d95c18748e062b4fd9a9920783e082ebe",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:e31b104138a8768eca6e5fd2240c9cab4127eeb292fa6caaa36ed47ce4e81f34",
+            "source_revision_id": "sha256:ce28095615715538bf7fdd709ef8d0c68869e76e1d0d2e28dc37eb0d759bf14a",
+            "translation_revision_id": "sha256:1f64045a4692603fc9d3684259c36ea223eaae9a4df0e3fe181146c0ae6be080"
+          },
+          "work_passage_id": "AmbEp74.9"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0b34bef225d6130e78f26f9e3aeb4f9c467543717be08f2faf9c8bedc98ad242",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:e31b104138a8768eca6e5fd2240c9cab4127eeb292fa6caaa36ed47ce4e81f34",
+            "source_revision_id": "sha256:ce28095615715538bf7fdd709ef8d0c68869e76e1d0d2e28dc37eb0d759bf14a",
+            "translation_revision_id": "sha256:1f64045a4692603fc9d3684259c36ea223eaae9a4df0e3fe181146c0ae6be080"
+          },
+          "work_passage_id": "AmbEp74.9"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3ac4c304f2e5e65ad2d5bde48102eb6d95c18748e062b4fd9a9920783e082ebe",
+          "sha256:0b34bef225d6130e78f26f9e3aeb4f9c467543717be08f2faf9c8bedc98ad242"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-9",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 9
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Esai. XXXII, 20)",
+            "(Deut. XXV, 4)",
+            "(Luc. XIX, 33)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "page_key": "659",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1311-1312열",
+            "segment_id": "sha256:71218f8fda144d9b7fcb0a20578d3b7e9e14da5fff04498c40655fb5695ef476",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "text": "Et ideo tamquam perfectus eruditus in Lege, confirmatus in Evangelio, utriusque fidem suscipe Testamenti: Beatus enim qui seminat super omnem aquam, ubi bos et asinus calcat, sicut hodie lectum est, hoc est, qui seminat super populos, qui sequuntur Testamenti utriusque doctrinam; bos est ille aratorius, Legis jugum portans, de quo lex dicit: Bovi trituranti os non alligabis; qui habet scripturarum cornua divinarum. Pullum autem asinae Dominus in Evangelio in figura populi gentilis ascendit.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:ce28095615715538bf7fdd709ef8d0c68869e76e1d0d2e28dc37eb0d759bf14a",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Et ideo tamquam perfectus eruditus in Lege, confirmatus in Evangelio, utriusque fidem suscipe Testamenti: Beatus enim qui seminat super omnem aquam, ubi bos et asinus calcat, sicut hodie lectum est, hoc est, qui seminat super populos, qui sequuntur Testamenti utriusque doctrinam; bos est ille aratorius, Legis jugum portans, de quo lex dicit: Bovi trituranti os non alligabis; qui habet scripturarum cornua divinarum. Pullum autem asinae Dominus in Evangelio in figura populi gentilis ascendit.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "c74c212f0356619e602aea44c060be8e26271afd0d9431b9d875bb72cf750a4a",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 9",
+        "work_passage_id": "AmbEp74.9"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "사 32:20 및 신 25:4, 눅 19:33-35 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:71218f8fda144d9b7fcb0a20578d3b7e9e14da5fff04498c40655fb5695ef476"
+            ],
+            "text": "그러니 율법으로 가르침을 받고 복음으로 굳세어져 다 자란 사람답게 두 계약의 믿음을 받아들이십시오. 오늘 읽은 대로 “소와 나귀가 밟고 다니는 곳, 모든 물가에 씨를 뿌리는 사람은 복이 있습니다.” 곧 두 계약의 가르침을 따르는 백성들 사이에 씨를 뿌리는 사람입니다. 소는 율법의 멍에를 메고 밭을 갑니다. 율법은 이 소를 두고 “곡식을 떠는 소에게 망을 씌우지 마라”라고 합니다. 이 소에게는 거룩한 성경의 뿔이 있습니다. 복음에서 주님이 타신 나귀 새끼는 이방 백성을 상징합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ce28095615715538bf7fdd709ef8d0c68869e76e1d0d2e28dc37eb0d759bf14a"
+        ],
+        "text": "그러니 율법으로 가르침을 받고 복음으로 굳세어져 다 자란 사람답게 두 계약의 믿음을 받아들이십시오. 오늘 읽은 대로 “소와 나귀가 밟고 다니는 곳, 모든 물가에 씨를 뿌리는 사람은 복이 있습니다.” 곧 두 계약의 가르침을 따르는 백성들 사이에 씨를 뿌리는 사람입니다. 소는 율법의 멍에를 메고 밭을 갑니다. 율법은 이 소를 두고 “곡식을 떠는 소에게 망을 씌우지 마라”라고 합니다. 이 소에게는 거룩한 성경의 뿔이 있습니다. 복음에서 주님이 타신 나귀 새끼는 이방 백성을 상징합니다.",
+        "translation_revision_id": "sha256:1f64045a4692603fc9d3684259c36ea223eaae9a4df0e3fe181146c0ae6be080",
+        "work_passage_id": "AmbEp74.9"
+      },
+      "work_location": "9",
+      "work_passage_id": "AmbEp74.9"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:eeea48db964058b1f33f83490244d7eb51ab7ba84446b9ea95da23cfc2b2180e",
+        "part_links": [
+          [
+            "sha256:2eacfcc0d3214e31c1067e3ba04b7028cb36c98d61d4d269033ff9b5569469f2"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:6d7b930ca435526d645794bc1229b2b7c1548d636e4a354e072a40bf0f791190"
+        ],
+        "translation_revision_ids": [
+          "sha256:58c4af7b01cbebab4d5439426fa89c6a7b6368dba258654e07f068f6ca061b89"
+        ],
+        "work_passage_id": "AmbEp74.10"
+      },
+      "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 74번 · 이레나이우스에게 보낸 편지』 자체 단락 10, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-10",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-74/index.html#p-10",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:84530e1d8e09ecd39d8020134ebc3d191be5463dd1ea65698c713c52a5f1ed7b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:eeea48db964058b1f33f83490244d7eb51ab7ba84446b9ea95da23cfc2b2180e",
+            "source_revision_id": "sha256:6d7b930ca435526d645794bc1229b2b7c1548d636e4a354e072a40bf0f791190",
+            "translation_revision_id": "sha256:58c4af7b01cbebab4d5439426fa89c6a7b6368dba258654e07f068f6ca061b89"
+          },
+          "work_passage_id": "AmbEp74.10"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:474a86dec351d88de92109316546f2df03e9c5e2adbda576380970feaafd9987",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:eeea48db964058b1f33f83490244d7eb51ab7ba84446b9ea95da23cfc2b2180e",
+            "source_revision_id": "sha256:6d7b930ca435526d645794bc1229b2b7c1548d636e4a354e072a40bf0f791190",
+            "translation_revision_id": "sha256:58c4af7b01cbebab4d5439426fa89c6a7b6368dba258654e07f068f6ca061b89"
+          },
+          "work_passage_id": "AmbEp74.10"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:84530e1d8e09ecd39d8020134ebc3d191be5463dd1ea65698c713c52a5f1ed7b",
+          "sha256:474a86dec351d88de92109316546f2df03e9c5e2adbda576380970feaafd9987"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-74/index.html#p-10",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-74",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1308-1311열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1308-1311",
+          "letter_csel": 64,
+          "letter_maurist": 74,
+          "section": 10
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1308-1311",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-74-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "page_key": "659",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1311-1312열",
+            "segment_id": "sha256:2eacfcc0d3214e31c1067e3ba04b7028cb36c98d61d4d269033ff9b5569469f2",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "text": "Puto autem quoniam dives est verbum Dei, quod etiam illud intelligere debeamus, quia bos habet cornua plena terroris, taurus ferociam habet, asinus mansuetudinem: quod bene ad praesentia derivatur, quia beatus qui et severitatem et mansuetudinem tenet; ut altero disciplina servetur, altero innocentia non opprimatur: nimia enim severitas extorquet plerumque terrore mendacium. Deus diligi maluit, quam timeri: Dominus autem charitatem exigit, servus timorem; cum perpetuus in homine terror esse non possit; quia scriptum est, sicut hodie lectum est: Ecce in timore vestro ipsi timebunt, quos timebatis. Vale, fili, et nos dilige; quia nos te diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1308-1311열",
+        "source_review_observation": "PL 16 (1880) 1308-1311열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:6d7b930ca435526d645794bc1229b2b7c1548d636e4a354e072a40bf0f791190",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Puto autem quoniam dives est verbum Dei, quod etiam illud intelligere debeamus, quia bos habet cornua plena terroris, taurus ferociam habet, asinus mansuetudinem: quod bene ad praesentia derivatur, quia beatus qui et severitatem et mansuetudinem tenet; ut altero disciplina servetur, altero innocentia non opprimatur: nimia enim severitas extorquet plerumque terrore mendacium. Deus diligi maluit, quam timeri: Dominus autem charitatem exigit, servus timorem; cum perpetuus in homine terror esse non possit; quia scriptum est, sicut hodie lectum est: Ecce in timore vestro ipsi timebunt, quos timebatis. Vale, fili, et nos dilige; quia nos te diligimus.",
+        "transcription_input_path": "data/ambrose-letter-74/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "529543b00cc93df699ae6bcdf7a1e2e92c276097a665e4b528c9f593b2d75353",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 74, 10",
+        "work_passage_id": "AmbEp74.10"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2eacfcc0d3214e31c1067e3ba04b7028cb36c98d61d4d269033ff9b5569469f2"
+            ],
+            "text": "하나님의 말씀은 풍성하므로 이런 뜻도 깨달아야 한다고 생각합니다. 소에게는 무서운 뿔이 있고 황소에게는 사나운 기세가 있으며 나귀에게는 온순함이 있습니다. 지금 하는 말에 잘 맞습니다. 엄격함과 온유함을 모두 지니는 사람은 복됩니다. 하나로는 규율을 지키고 다른 하나로는 죄 없는 사람이 억눌리지 않게 합니다. 지나치게 엄하면 겁을 주어 거짓말을 끌어내는 일이 흔합니다. 하나님께서는 사람들이 당신을 두려워하기보다 사랑하기를 바라셨습니다. 주님은 사랑을 요구하시고 종은 두려움을 요구합니다. 사람은 영원히 두려움에 사로잡혀 있을 수 없습니다. 오늘 읽은 대로 이렇게 기록되어 있습니다. “보라, 너희가 두려워하던 그들이 도리어 너희를 무서워하며 떨 것이다.” 아들이여, 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:6d7b930ca435526d645794bc1229b2b7c1548d636e4a354e072a40bf0f791190"
+        ],
+        "text": "하나님의 말씀은 풍성하므로 이런 뜻도 깨달아야 한다고 생각합니다. 소에게는 무서운 뿔이 있고 황소에게는 사나운 기세가 있으며 나귀에게는 온순함이 있습니다. 지금 하는 말에 잘 맞습니다. 엄격함과 온유함을 모두 지니는 사람은 복됩니다. 하나로는 규율을 지키고 다른 하나로는 죄 없는 사람이 억눌리지 않게 합니다. 지나치게 엄하면 겁을 주어 거짓말을 끌어내는 일이 흔합니다. 하나님께서는 사람들이 당신을 두려워하기보다 사랑하기를 바라셨습니다. 주님은 사랑을 요구하시고 종은 두려움을 요구합니다. 사람은 영원히 두려움에 사로잡혀 있을 수 없습니다. 오늘 읽은 대로 이렇게 기록되어 있습니다. “보라, 너희가 두려워하던 그들이 도리어 너희를 무서워하며 떨 것이다.” 아들이여, 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오.",
+        "translation_revision_id": "sha256:58c4af7b01cbebab4d5439426fa89c6a7b6368dba258654e07f068f6ca061b89",
+        "work_passage_id": "AmbEp74.10"
+      },
+      "work_location": "10",
+      "work_passage_id": "AmbEp74.10"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-74/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.69",
+  "rights": {
+    "ambrose-letter-74-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-74-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 74. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1308-1311. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167437.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 74",
+      "PL 74번",
+      "PL 서신 74",
+      "PL 서신 74번",
+      "PL 16 서신 74",
+      "PL 16 서신 74번",
+      "마우리스트 74",
+      "마우리스트 74번",
+      "마우리스트 서신 74",
+      "마우리스트 서신 74번",
+      "구판 74",
+      "구판 74번",
+      "구판 서신 74",
+      "구판 서신 74번",
+      "미뉴판 74",
+      "미뉴판 74번",
+      "서신 74",
+      "서신 74번",
+      "서간 74",
+      "서간 74번",
+      "Epistula 74",
+      "Epistula 74번",
+      "Letter 74",
+      "Letter 74번",
+      "CSEL 64",
+      "CSEL 64번",
+      "CSEL 서신 64",
+      "CSEL 서신 64번",
+      "CSEL 82/2 64",
+      "CSEL 82/2 64번",
+      "CSEL 82/2 서신 64",
+      "CSEL 82/2 서신 64번",
+      "이레나이우스에게 보낸 편지 74",
+      "Letter to Irenaeus 74"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-74-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-74",
+    "passages": 10,
+    "scope": "미뉴판 74번, CSEL 정규 서신 64번. 1-10절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 74번 · 이레나이우스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

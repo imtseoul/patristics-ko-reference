@@ -1,0 +1,1297 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:43fb477bf01347332bdbf860488af44ff46497507f3c57ec5f82ba9aeff9506c",
+        "part_links": [
+          [
+            "sha256:2b74610ddeb7f933c8bf02fcd4606bbded23445bd15ef1e8b0692833515dfac4"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:7f57d4ad14e5b11217ac99f5599d17d44bb3ffc2f33dbcbccbfe1ebe1f2063de"
+        ],
+        "translation_revision_ids": [
+          "sha256:0c53041ee630f5112abe4efdcecbc3cdf8dcacf6b16b259eb8c17733f7bf4a9b"
+        ],
+        "work_passage_id": "AmbEp75.1"
+      },
+      "annotation_rights_id": "ambrose-letter-75-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 75번 · 클레멘티아누스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2d099f579de9aca7f567503d694d053bbbdf357299fe8fae0a37cd8d681fedfc",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:43fb477bf01347332bdbf860488af44ff46497507f3c57ec5f82ba9aeff9506c",
+            "source_revision_id": "sha256:7f57d4ad14e5b11217ac99f5599d17d44bb3ffc2f33dbcbccbfe1ebe1f2063de",
+            "translation_revision_id": "sha256:0c53041ee630f5112abe4efdcecbc3cdf8dcacf6b16b259eb8c17733f7bf4a9b"
+          },
+          "work_passage_id": "AmbEp75.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:8562d1e19819ae0efe458a0d91cfc3361aa31d2c762cd9f184fe19a247083c3d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:43fb477bf01347332bdbf860488af44ff46497507f3c57ec5f82ba9aeff9506c",
+            "source_revision_id": "sha256:7f57d4ad14e5b11217ac99f5599d17d44bb3ffc2f33dbcbccbfe1ebe1f2063de",
+            "translation_revision_id": "sha256:0c53041ee630f5112abe4efdcecbc3cdf8dcacf6b16b259eb8c17733f7bf4a9b"
+          },
+          "work_passage_id": "AmbEp75.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:2d099f579de9aca7f567503d694d053bbbdf357299fe8fae0a37cd8d681fedfc",
+          "sha256:8562d1e19819ae0efe458a0d91cfc3361aa31d2c762cd9f184fe19a247083c3d"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-75/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-75",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1312-1314열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1312-1314",
+          "letter_csel": 65,
+          "letter_maurist": 75,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1312-1314",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-75-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "page_key": "659",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1311-1312열",
+            "segment_id": "sha256:2b74610ddeb7f933c8bf02fcd4606bbded23445bd15ef1e8b0692833515dfac4",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "text": "AMBROSIUS CLEMENTIANO. Etsi sciam quod nihil difficilius sit, quam de Apostoli lectione disserere; cum ipse Origenes longe minor sit in novo, quam in veteri Testamento: tamen quoniam superiori epistola visus tibi sum, cur pedagogus Lex diceretur, non absurde explicavisse; hodierno quoque sermone vim ipsam Apostolicae disputationis meditabor aperire.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1312-1314열",
+        "source_review_observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:7f57d4ad14e5b11217ac99f5599d17d44bb3ffc2f33dbcbccbfe1ebe1f2063de",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "AMBROSIUS CLEMENTIANO. Etsi sciam quod nihil difficilius sit, quam de Apostoli lectione disserere; cum ipse Origenes longe minor sit in novo, quam in veteri Testamento: tamen quoniam superiori epistola visus tibi sum, cur pedagogus Lex diceretur, non absurde explicavisse; hodierno quoque sermone vim ipsam Apostolicae disputationis meditabor aperire.",
+        "transcription_input_path": "data/ambrose-letter-75/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "20d9ab6b803bd15b0bd2976f9e1359899305f0d6ecf1a290bfcd09eec92aba47",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 75, 1",
+        "work_passage_id": "AmbEp75.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "미뉴판 1311열 각주 42에 따르면 일부 사본은 수신자를 이레나이우스로 적는다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2b74610ddeb7f933c8bf02fcd4606bbded23445bd15ef1e8b0692833515dfac4"
+            ],
+            "text": "암브로시우스가 클레멘티아누스에게. 사도의 글을 읽고 풀이하는 일만큼 어려운 일도 없음을 압니다. 오리게네스조차 신약을 해설할 때는 구약을 다룰 때의 솜씨에 훨씬 못 미칩니다. 그래도 지난 편지에서 왜 율법을 가정교사라 부르는지 내가 꽤 잘 설명했다고 그대가 여겼으니 오늘도 사도의 논증이 지닌 뜻을 밝혀 보겠습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:7f57d4ad14e5b11217ac99f5599d17d44bb3ffc2f33dbcbccbfe1ebe1f2063de"
+        ],
+        "text": "암브로시우스가 클레멘티아누스에게. 사도의 글을 읽고 풀이하는 일만큼 어려운 일도 없음을 압니다. 오리게네스조차 신약을 해설할 때는 구약을 다룰 때의 솜씨에 훨씬 못 미칩니다. 그래도 지난 편지에서 왜 율법을 가정교사라 부르는지 내가 꽤 잘 설명했다고 그대가 여겼으니 오늘도 사도의 논증이 지닌 뜻을 밝혀 보겠습니다.",
+        "translation_revision_id": "sha256:0c53041ee630f5112abe4efdcecbc3cdf8dcacf6b16b259eb8c17733f7bf4a9b",
+        "work_passage_id": "AmbEp75.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp75.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:2f088cf1f0041f35cdfb6bcc01f46bce0b908ec256ec0c8fdc540dea8583da9e",
+        "part_links": [
+          [
+            "sha256:aed1929cb8d0834a24ff9ad33aec82cca3e57c444bdfff9fd3926bb74c33a372"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:549cbab42170b4aee8cbe2e15780b2cb7b6bdf325b828d728cfafd34443af522"
+        ],
+        "translation_revision_ids": [
+          "sha256:4d02f1c127b3b321575fd89bfed7ca822d8834d432ff99e9264d6bd708b026dd"
+        ],
+        "work_passage_id": "AmbEp75.2"
+      },
+      "annotation_rights_id": "ambrose-letter-75-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 75번 · 클레멘티아누스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2286306989927a654dcc851a8be6c3fa682ce97357c00a0b6bc4d9aa07f7709e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:2f088cf1f0041f35cdfb6bcc01f46bce0b908ec256ec0c8fdc540dea8583da9e",
+            "source_revision_id": "sha256:549cbab42170b4aee8cbe2e15780b2cb7b6bdf325b828d728cfafd34443af522",
+            "translation_revision_id": "sha256:4d02f1c127b3b321575fd89bfed7ca822d8834d432ff99e9264d6bd708b026dd"
+          },
+          "work_passage_id": "AmbEp75.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c16f4cd04259847379db61cfbc6c3097a7f90cda94e66e724be2aeb74e7f0691",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:2f088cf1f0041f35cdfb6bcc01f46bce0b908ec256ec0c8fdc540dea8583da9e",
+            "source_revision_id": "sha256:549cbab42170b4aee8cbe2e15780b2cb7b6bdf325b828d728cfafd34443af522",
+            "translation_revision_id": "sha256:4d02f1c127b3b321575fd89bfed7ca822d8834d432ff99e9264d6bd708b026dd"
+          },
+          "work_passage_id": "AmbEp75.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:2286306989927a654dcc851a8be6c3fa682ce97357c00a0b6bc4d9aa07f7709e",
+          "sha256:c16f4cd04259847379db61cfbc6c3097a7f90cda94e66e724be2aeb74e7f0691"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-75/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-75",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1312-1314열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1312-1314",
+          "letter_csel": 65,
+          "letter_maurist": 75,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1312-1314",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. III, 10, 13)",
+            "(Ibid., 16)",
+            "(Ibid., 19)",
+            "(Ibid., 25)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-75-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "page_key": "659",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1311-1312열",
+            "segment_id": "sha256:aed1929cb8d0834a24ff9ad33aec82cca3e57c444bdfff9fd3926bb74c33a372",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "text": "Superiora enim lectionis ejus hoc habent, eo quod ex operibus Legis nemo justificetur, sed ex fide; Quoniam qui ex operibus Legis sunt, sub maledicto sunt..... Christus autem redemit nos de maledicto Legis, factus pro nobis maledictum. Non ex Lege igitur haereditas data est, sed ex repromissione. Etenim Abrahae dictae sunt repromissiones, et semini ejus..... quod est Christus. Lex itaque praevaricationum gratia posita est, donec veniret semen, cui repromissum est; et ideo conclusa sunt omnia sub peccato, ut repromissio ex fide Jesu Christi daretur credentibus..... Postquam autem venit fides, jam non sub Lege, hoc est, sub paedagogo sumus; et quia sumus filii Dei, et omnes sumus in Christo Jesu. Si autem omnes sumus in Christo Jesu, ergo Abrahae semen sumus, secundum promissionem haeredes. Haec est Apostolicae conclusio sententiae.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1312-1314열",
+        "source_review_observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:549cbab42170b4aee8cbe2e15780b2cb7b6bdf325b828d728cfafd34443af522",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Superiora enim lectionis ejus hoc habent, eo quod ex operibus Legis nemo justificetur, sed ex fide; Quoniam qui ex operibus Legis sunt, sub maledicto sunt..... Christus autem redemit nos de maledicto Legis, factus pro nobis maledictum. Non ex Lege igitur haereditas data est, sed ex repromissione. Etenim Abrahae dictae sunt repromissiones, et semini ejus..... quod est Christus. Lex itaque praevaricationum gratia posita est, donec veniret semen, cui repromissum est; et ideo conclusa sunt omnia sub peccato, ut repromissio ex fide Jesu Christi daretur credentibus..... Postquam autem venit fides, jam non sub Lege, hoc est, sub paedagogo sumus; et quia sumus filii Dei, et omnes sumus in Christo Jesu. Si autem omnes sumus in Christo Jesu, ergo Abrahae semen sumus, secundum promissionem haeredes. Haec est Apostolicae conclusio sententiae.",
+        "transcription_input_path": "data/ambrose-letter-75/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "02df867e693749510ffb9c2e338ae0982c427a6cdf15896d7e7c765ee97eaf60",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 75, 2",
+        "work_passage_id": "AmbEp75.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 3:10-29 참조. 미뉴판에 생략 부호가 있다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:aed1929cb8d0834a24ff9ad33aec82cca3e57c444bdfff9fd3926bb74c33a372"
+            ],
+            "text": "오늘 읽은 대목의 앞부분을 보면 율법의 행위로는 아무도 의롭다 하심을 받지 못하고 믿음으로 받습니다. “율법의 행위에 의지하는 사람들은 저주 아래 있습니다. … 그러나 그리스도께서는 우리를 위하여 저주가 되심으로써 율법의 저주에서 우리를 속량하셨습니다.” 그러므로 유산은 율법에서 오지 않고 약속으로 주어졌습니다. “아브라함과 그의 후손에게 약속하셨습니다. … 그 후손은 그리스도이십니다.” 그러니 율법은 약속을 받은 후손이 오실 때까지 범법 때문에 두신 것입니다. “모든 것이 죄 아래 갇혔습니다. 예수 그리스도를 믿는 믿음으로 약속하신 것을 믿는 이들에게 주시려는 것입니다. … 믿음이 온 뒤로는 우리가 더는 율법 곧 가정교사 아래 있지 않습니다.” 우리는 하나님의 자녀이며 모두 그리스도 예수 안에 있기 때문입니다. 우리가 모두 그리스도 예수 안에 있다면 우리는 아브라함의 후손이요 약속에 따른 상속인입니다. 이것이 사도가 내린 결론입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:549cbab42170b4aee8cbe2e15780b2cb7b6bdf325b828d728cfafd34443af522"
+        ],
+        "text": "오늘 읽은 대목의 앞부분을 보면 율법의 행위로는 아무도 의롭다 하심을 받지 못하고 믿음으로 받습니다. “율법의 행위에 의지하는 사람들은 저주 아래 있습니다. … 그러나 그리스도께서는 우리를 위하여 저주가 되심으로써 율법의 저주에서 우리를 속량하셨습니다.” 그러므로 유산은 율법에서 오지 않고 약속으로 주어졌습니다. “아브라함과 그의 후손에게 약속하셨습니다. … 그 후손은 그리스도이십니다.” 그러니 율법은 약속을 받은 후손이 오실 때까지 범법 때문에 두신 것입니다. “모든 것이 죄 아래 갇혔습니다. 예수 그리스도를 믿는 믿음으로 약속하신 것을 믿는 이들에게 주시려는 것입니다. … 믿음이 온 뒤로는 우리가 더는 율법 곧 가정교사 아래 있지 않습니다.” 우리는 하나님의 자녀이며 모두 그리스도 예수 안에 있기 때문입니다. 우리가 모두 그리스도 예수 안에 있다면 우리는 아브라함의 후손이요 약속에 따른 상속인입니다. 이것이 사도가 내린 결론입니다.",
+        "translation_revision_id": "sha256:4d02f1c127b3b321575fd89bfed7ca822d8834d432ff99e9264d6bd708b026dd",
+        "work_passage_id": "AmbEp75.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp75.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:54c4447604422628769c86729ff85d35624817b6830362248854f59777d7e47b",
+        "part_links": [
+          [
+            "sha256:6f7a682320a6acf9fb15ed4df1a605f1222e3d8e26ccb9483ef2d76e29d2f4db"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:8005a1e919dafa5596cb1e06c942c2d5a68b199ac7b07a24bc08ba56c3eefd7a"
+        ],
+        "translation_revision_ids": [
+          "sha256:5f0d1eab05689e3aebddf461b6447341cb0634b77570901693f005836aaad27c"
+        ],
+        "work_passage_id": "AmbEp75.3"
+      },
+      "annotation_rights_id": "ambrose-letter-75-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 75번 · 클레멘티아누스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3344eeca9623f6ed136f113694889c47d799a7ded4ed0e9508b709725c37597f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:54c4447604422628769c86729ff85d35624817b6830362248854f59777d7e47b",
+            "source_revision_id": "sha256:8005a1e919dafa5596cb1e06c942c2d5a68b199ac7b07a24bc08ba56c3eefd7a",
+            "translation_revision_id": "sha256:5f0d1eab05689e3aebddf461b6447341cb0634b77570901693f005836aaad27c"
+          },
+          "work_passage_id": "AmbEp75.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:96468e60d4a2f0db5a75029460fb1c944584f56f71d6335ad8bd728cdb234fa2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:54c4447604422628769c86729ff85d35624817b6830362248854f59777d7e47b",
+            "source_revision_id": "sha256:8005a1e919dafa5596cb1e06c942c2d5a68b199ac7b07a24bc08ba56c3eefd7a",
+            "translation_revision_id": "sha256:5f0d1eab05689e3aebddf461b6447341cb0634b77570901693f005836aaad27c"
+          },
+          "work_passage_id": "AmbEp75.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3344eeca9623f6ed136f113694889c47d799a7ded4ed0e9508b709725c37597f",
+          "sha256:96468e60d4a2f0db5a75029460fb1c944584f56f71d6335ad8bd728cdb234fa2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-75/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-75",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1312-1314열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1312-1314",
+          "letter_csel": 65,
+          "letter_maurist": 75,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1312-1314",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Hebr. IX, 17)",
+            "(Jerem. XII, 8)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-75-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "page_key": "659",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1311-1312열",
+            "segment_id": "sha256:6f7a682320a6acf9fb15ed4df1a605f1222e3d8e26ccb9483ef2d76e29d2f4db",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n659/mode/1up",
+            "text": "Sed occurrit adhuc ei, qui poterat etiam Judaeus dicere: Et ego haeres sum: quoniam sub Lege sum: Lex autem vetus dicitur Testamentum: ubi autem testamentum, ibi haereditas. Et licet ad Hebraeos ipse dixerit, quia testamentum non valet, nisi mors intercedat testatoris, id est, quoniam testamentum non valet quamdiu vivit testator, sed ejus morte firmatur; tamen quia in Hieremia Dominus locutus est de Judaeis, et ait: Facta est haereditas mihi sicut leo; haeredes eos negare noluit. Sed sunt haeredes sine re, sunt et cum re: et dicuntur haeredes testatore vivente, qui scripti sunt, sed sine re.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1312-1314열",
+        "source_review_observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:8005a1e919dafa5596cb1e06c942c2d5a68b199ac7b07a24bc08ba56c3eefd7a",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Sed occurrit adhuc ei, qui poterat etiam Judaeus dicere: Et ego haeres sum: quoniam sub Lege sum: Lex autem vetus dicitur Testamentum: ubi autem testamentum, ibi haereditas. Et licet ad Hebraeos ipse dixerit, quia testamentum non valet, nisi mors intercedat testatoris, id est, quoniam testamentum non valet quamdiu vivit testator, sed ejus morte firmatur; tamen quia in Hieremia Dominus locutus est de Judaeis, et ait: Facta est haereditas mihi sicut leo; haeredes eos negare noluit. Sed sunt haeredes sine re, sunt et cum re: et dicuntur haeredes testatore vivente, qui scripti sunt, sed sine re.",
+        "transcription_input_path": "data/ambrose-letter-75/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "46e75c0afa4b922de69126516b23c12a992017378dd96c937e6adb3cac886c04",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 75, 3",
+        "work_passage_id": "AmbEp75.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "히 9:16-17 및 렘 12:8 참조. 라틴어 testamentum에는 계약과 유언의 뜻이 있다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6f7a682320a6acf9fb15ed4df1a605f1222e3d8e26ccb9483ef2d76e29d2f4db"
+            ],
+            "text": "그래도 유다인이 이렇게 말할 수 있기에 사도는 그에게 미리 답합니다. “나도 상속인입니다. 내가 율법 아래 있기 때문입니다. 율법을 옛 계약 곧 옛 유언이라 부르는데 유언이 있는 곳에는 유산도 있습니다.” 사도 자신이 히브리인들에게 유언은 유언자의 죽음이 있어야 효력이 있다고 말한 바 있습니다. 곧 유언자가 살아 있는 동안에는 효력이 없다가 그가 죽으면 확정된다는 말입니다. 그래도 주님께서 예레미야를 통해 유다인들을 두고 “내 유산이 내게 사자처럼 되었다”라고 하셨으므로 사도는 그들이 상속인이라는 사실까지 부인하려 하지는 않았습니다. 그런데 상속인 가운데는 실제로 재산을 가진 이들도 있고 그렇지 못한 이들도 있습니다. 유언장에 이름이 올라 있으면 유언자가 살아 있을 때부터 상속인이라 불리지만 아직 재산은 없습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:8005a1e919dafa5596cb1e06c942c2d5a68b199ac7b07a24bc08ba56c3eefd7a"
+        ],
+        "text": "그래도 유다인이 이렇게 말할 수 있기에 사도는 그에게 미리 답합니다. “나도 상속인입니다. 내가 율법 아래 있기 때문입니다. 율법을 옛 계약 곧 옛 유언이라 부르는데 유언이 있는 곳에는 유산도 있습니다.” 사도 자신이 히브리인들에게 유언은 유언자의 죽음이 있어야 효력이 있다고 말한 바 있습니다. 곧 유언자가 살아 있는 동안에는 효력이 없다가 그가 죽으면 확정된다는 말입니다. 그래도 주님께서 예레미야를 통해 유다인들을 두고 “내 유산이 내게 사자처럼 되었다”라고 하셨으므로 사도는 그들이 상속인이라는 사실까지 부인하려 하지는 않았습니다. 그런데 상속인 가운데는 실제로 재산을 가진 이들도 있고 그렇지 못한 이들도 있습니다. 유언장에 이름이 올라 있으면 유언자가 살아 있을 때부터 상속인이라 불리지만 아직 재산은 없습니다.",
+        "translation_revision_id": "sha256:5f0d1eab05689e3aebddf461b6447341cb0634b77570901693f005836aaad27c",
+        "work_passage_id": "AmbEp75.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp75.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:8fd31e8b95a518b8c48cdc59ff8fc08841b1c4b8905e3817ce266033aa816e81",
+        "part_links": [
+          [
+            "sha256:5870477ef11fda10d0564eda9996bea6c598c8121a210503cd68ad424a353d02"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:5508d0481dd562bbff57b576d997fff02db7357a9db1639501a6da4f239f74be"
+        ],
+        "translation_revision_ids": [
+          "sha256:df2a663d58303b79c24219b8fea36eede257135a7da71ecca2e6cc260f6af7f6"
+        ],
+        "work_passage_id": "AmbEp75.4"
+      },
+      "annotation_rights_id": "ambrose-letter-75-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 75번 · 클레멘티아누스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f7584957316f046f841bc019a279af959e98f3dc23754b6e3bcc172c0e162f23",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:8fd31e8b95a518b8c48cdc59ff8fc08841b1c4b8905e3817ce266033aa816e81",
+            "source_revision_id": "sha256:5508d0481dd562bbff57b576d997fff02db7357a9db1639501a6da4f239f74be",
+            "translation_revision_id": "sha256:df2a663d58303b79c24219b8fea36eede257135a7da71ecca2e6cc260f6af7f6"
+          },
+          "work_passage_id": "AmbEp75.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e7453e935ace3cf4395424470c9c92b20f98b665e6987f27dba61728644da4ec",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:8fd31e8b95a518b8c48cdc59ff8fc08841b1c4b8905e3817ce266033aa816e81",
+            "source_revision_id": "sha256:5508d0481dd562bbff57b576d997fff02db7357a9db1639501a6da4f239f74be",
+            "translation_revision_id": "sha256:df2a663d58303b79c24219b8fea36eede257135a7da71ecca2e6cc260f6af7f6"
+          },
+          "work_passage_id": "AmbEp75.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:f7584957316f046f841bc019a279af959e98f3dc23754b6e3bcc172c0e162f23",
+          "sha256:e7453e935ace3cf4395424470c9c92b20f98b665e6987f27dba61728644da4ec"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-75/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-75",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1312-1314열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1312-1314",
+          "letter_csel": 65,
+          "letter_maurist": 75,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1312-1314",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. IV, 3)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-75-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n660/mode/1up",
+            "page_key": "660",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1313-1314열",
+            "segment_id": "sha256:5870477ef11fda10d0564eda9996bea6c598c8121a210503cd68ad424a353d02",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n660/mode/1up",
+            "text": "Sunt etiam haeredes parvuli, qui nihil differunt a servulo, quoniam sub curatoribus sunt et actoribus: Ita, inquit, et nos eramus Judaei sub elementis mundi hujus servientes. Postquam vero venit plenitudo temporis, et Christus advenit; jam non sumus servi, sed liberi, si credamus in Christum. Ergo dedit illis speciem haereditatis, possessionem negavit. Habent nomen haeredis, usum non habent; quia sicut parvuli haeredes nomen nudum haereditatis, non auctoritatem usurpant, jubendi jus et utendi non habent; quia plenitudinem suae aetatis exspectant, ut a curatoribus liberentur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1312-1314열",
+        "source_review_observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:5508d0481dd562bbff57b576d997fff02db7357a9db1639501a6da4f239f74be",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Sunt etiam haeredes parvuli, qui nihil differunt a servulo, quoniam sub curatoribus sunt et actoribus: Ita, inquit, et nos eramus Judaei sub elementis mundi hujus servientes. Postquam vero venit plenitudo temporis, et Christus advenit; jam non sumus servi, sed liberi, si credamus in Christum. Ergo dedit illis speciem haereditatis, possessionem negavit. Habent nomen haeredis, usum non habent; quia sicut parvuli haeredes nomen nudum haereditatis, non auctoritatem usurpant, jubendi jus et utendi non habent; quia plenitudinem suae aetatis exspectant, ut a curatoribus liberentur.",
+        "transcription_input_path": "data/ambrose-letter-75/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "3a8acc41006e6d9c261a2b445ffb6a05a5cab9e3a5229fe5e14482e8c94a82e7",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 75, 4",
+        "work_passage_id": "AmbEp75.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 4:1-7 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:5870477ef11fda10d0564eda9996bea6c598c8121a210503cd68ad424a353d02"
+            ],
+            "text": "또 어린 상속인들도 있습니다. 이들은 후견인과 관리인의 손에 있으므로 어린 종과 다를 바가 없습니다. 사도는 “이처럼 우리 유다인들도 이 세상의 초보적인 원리들 아래에서 종살이를 했습니다”라고 합니다. 그러나 때가 차서 그리스도께서 오신 이제 우리가 그리스도를 믿으면 더는 종이 아니며 자유인입니다. 그러니 사도는 그들에게 상속인의 외양은 인정하면서도 재산의 소유권은 인정하지 않았습니다. 그들에게는 상속인이라는 이름은 있어도 재산을 쓸 권한은 없습니다. 어린 상속인처럼 상속이라는 이름만 가질 뿐 권한을 행사하지 못하며 명령하거나 재산을 쓸 권리도 없습니다. 후견인의 손을 벗어날 만큼 나이가 차기를 기다리기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:5508d0481dd562bbff57b576d997fff02db7357a9db1639501a6da4f239f74be"
+        ],
+        "text": "또 어린 상속인들도 있습니다. 이들은 후견인과 관리인의 손에 있으므로 어린 종과 다를 바가 없습니다. 사도는 “이처럼 우리 유다인들도 이 세상의 초보적인 원리들 아래에서 종살이를 했습니다”라고 합니다. 그러나 때가 차서 그리스도께서 오신 이제 우리가 그리스도를 믿으면 더는 종이 아니며 자유인입니다. 그러니 사도는 그들에게 상속인의 외양은 인정하면서도 재산의 소유권은 인정하지 않았습니다. 그들에게는 상속인이라는 이름은 있어도 재산을 쓸 권한은 없습니다. 어린 상속인처럼 상속이라는 이름만 가질 뿐 권한을 행사하지 못하며 명령하거나 재산을 쓸 권리도 없습니다. 후견인의 손을 벗어날 만큼 나이가 차기를 기다리기 때문입니다.",
+        "translation_revision_id": "sha256:df2a663d58303b79c24219b8fea36eede257135a7da71ecca2e6cc260f6af7f6",
+        "work_passage_id": "AmbEp75.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp75.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:41bcdc23f6327ae6b16ec99256b8e0835488fcb6a96668b6c6be0f477600c4db",
+        "part_links": [
+          [
+            "sha256:83f7aad45406513bafe7cca3882b651aae8dfb17f5ffd1967aabb071f5e12292"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:51ce8b275bcd122cf99682baf8da7bd1551d4184dde96e19e089223c04ced2aa"
+        ],
+        "translation_revision_ids": [
+          "sha256:d0677cd302dbb5a5b52ec2c4a5c692d3a1afef12314ed7ca189f549e945dab87"
+        ],
+        "work_passage_id": "AmbEp75.5"
+      },
+      "annotation_rights_id": "ambrose-letter-75-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 75번 · 클레멘티아누스에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:15fb4ec24ec3105966c296d31efd10a14d1a722d94442bd47c7c6d3deb515024",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:41bcdc23f6327ae6b16ec99256b8e0835488fcb6a96668b6c6be0f477600c4db",
+            "source_revision_id": "sha256:51ce8b275bcd122cf99682baf8da7bd1551d4184dde96e19e089223c04ced2aa",
+            "translation_revision_id": "sha256:d0677cd302dbb5a5b52ec2c4a5c692d3a1afef12314ed7ca189f549e945dab87"
+          },
+          "work_passage_id": "AmbEp75.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:91be7364712da09bb9a9588b5dfc5b2538c6e3cd8146b81b7ccf15142f195479",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:41bcdc23f6327ae6b16ec99256b8e0835488fcb6a96668b6c6be0f477600c4db",
+            "source_revision_id": "sha256:51ce8b275bcd122cf99682baf8da7bd1551d4184dde96e19e089223c04ced2aa",
+            "translation_revision_id": "sha256:d0677cd302dbb5a5b52ec2c4a5c692d3a1afef12314ed7ca189f549e945dab87"
+          },
+          "work_passage_id": "AmbEp75.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:15fb4ec24ec3105966c296d31efd10a14d1a722d94442bd47c7c6d3deb515024",
+          "sha256:91be7364712da09bb9a9588b5dfc5b2538c6e3cd8146b81b7ccf15142f195479"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-75/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-75",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1312-1314열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1312-1314",
+          "letter_csel": 65,
+          "letter_maurist": 75,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1312-1314",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Matth. XXIII, 10)",
+            "(II Cor. III, 17)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-75-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n660/mode/1up",
+            "page_key": "660",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1313-1314열",
+            "segment_id": "sha256:83f7aad45406513bafe7cca3882b651aae8dfb17f5ffd1967aabb071f5e12292",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n660/mode/1up",
+            "text": "Sicut ergo parvuli, ita et Judaei sub paedagogo sunt. Lex paedagogus est: paedagogus ad magistrum ducit; magister noster solus est Christus: Nolite dicere vobis dominum et magistrum; quia dominus et magister vester unus est Christus. Paedagogus timetur, magister viam salutis ostendit. Timor ergo ad libertatem perducit, libertas ad fidem, fides ad charitatem: charitas acquirit adoptionem, adoptio haereditatem. Ergo ubi fides, ibi libertas; servus enim sub metu, liber ex fide. Ille sub littera, iste sub gratia: ille in servitute, iste in spiritu. Ubi autem spiritus Domini, ibi libertas. Si igitur ubi fides, ibi libertas; ubi libertas, ibi gratia; ubi gratia, ibi haereditas: Judaeus autem littera non spiritu in servitute est; qui non habet fidem, non habet spiritus libertatem. Ubi autem nulla libertas, nulla gratia; ubi nulla gratia, nulla adoptio; ubi nulla adoptio, nulla successio.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1312-1314열",
+        "source_review_observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:51ce8b275bcd122cf99682baf8da7bd1551d4184dde96e19e089223c04ced2aa",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Sicut ergo parvuli, ita et Judaei sub paedagogo sunt. Lex paedagogus est: paedagogus ad magistrum ducit; magister noster solus est Christus: Nolite dicere vobis dominum et magistrum; quia dominus et magister vester unus est Christus. Paedagogus timetur, magister viam salutis ostendit. Timor ergo ad libertatem perducit, libertas ad fidem, fides ad charitatem: charitas acquirit adoptionem, adoptio haereditatem. Ergo ubi fides, ibi libertas; servus enim sub metu, liber ex fide. Ille sub littera, iste sub gratia: ille in servitute, iste in spiritu. Ubi autem spiritus Domini, ibi libertas. Si igitur ubi fides, ibi libertas; ubi libertas, ibi gratia; ubi gratia, ibi haereditas: Judaeus autem littera non spiritu in servitute est; qui non habet fidem, non habet spiritus libertatem. Ubi autem nulla libertas, nulla gratia; ubi nulla gratia, nulla adoptio; ubi nulla adoptio, nulla successio.",
+        "transcription_input_path": "data/ambrose-letter-75/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "218c7f756769e728dc1c46a746891c891cea2b62c37e85145f55b4aad3614bbf",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 75, 5",
+        "work_passage_id": "AmbEp75.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "마 23:10 및 고후 3:17 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:83f7aad45406513bafe7cca3882b651aae8dfb17f5ffd1967aabb071f5e12292"
+            ],
+            "text": "유다인들도 어린아이처럼 가정교사 아래 있습니다. 율법이 가정교사입니다. 가정교사는 아이를 스승에게 데려갑니다. 우리의 스승은 그리스도 한 분뿐입니다. “누구도 여러분의 주님이요 스승이라 부르지 마십시오. 여러분의 주님이요 스승은 그리스도 한 분이십니다.” 사람들은 가정교사를 두려워하고 스승은 구원의 길을 보여 줍니다. 그러므로 두려움은 자유로, 자유는 믿음으로, 믿음은 사랑으로 이끕니다. 사랑으로 하나님의 자녀가 되고 자녀가 되면 유산을 얻습니다. 믿음이 있는 곳에 자유가 있습니다. 종은 두려움 아래 있고 자유인은 믿음으로 살기 때문입니다. 종은 문자 아래 있고 자유인은 은혜 아래 있습니다. 종은 예속되어 있고 자유인은 성령 안에 있습니다. 주님의 영이 계신 곳에는 자유가 있습니다. 그렇다면 믿음이 있는 곳에 자유가 있고 자유가 있는 곳에 은혜가 있으며 은혜가 있는 곳에 유산이 있습니다. 그런데 유다인은 영을 따르지 않고 문자를 따라 종살이를 합니다. 믿음이 없으면 영의 자유도 없습니다. 자유가 없으면 은혜도 없고 은혜가 없으면 자녀가 될 수도 없고 자녀가 되지 못하면 상속받을 수도 없습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:51ce8b275bcd122cf99682baf8da7bd1551d4184dde96e19e089223c04ced2aa"
+        ],
+        "text": "유다인들도 어린아이처럼 가정교사 아래 있습니다. 율법이 가정교사입니다. 가정교사는 아이를 스승에게 데려갑니다. 우리의 스승은 그리스도 한 분뿐입니다. “누구도 여러분의 주님이요 스승이라 부르지 마십시오. 여러분의 주님이요 스승은 그리스도 한 분이십니다.” 사람들은 가정교사를 두려워하고 스승은 구원의 길을 보여 줍니다. 그러므로 두려움은 자유로, 자유는 믿음으로, 믿음은 사랑으로 이끕니다. 사랑으로 하나님의 자녀가 되고 자녀가 되면 유산을 얻습니다. 믿음이 있는 곳에 자유가 있습니다. 종은 두려움 아래 있고 자유인은 믿음으로 살기 때문입니다. 종은 문자 아래 있고 자유인은 은혜 아래 있습니다. 종은 예속되어 있고 자유인은 성령 안에 있습니다. 주님의 영이 계신 곳에는 자유가 있습니다. 그렇다면 믿음이 있는 곳에 자유가 있고 자유가 있는 곳에 은혜가 있으며 은혜가 있는 곳에 유산이 있습니다. 그런데 유다인은 영을 따르지 않고 문자를 따라 종살이를 합니다. 믿음이 없으면 영의 자유도 없습니다. 자유가 없으면 은혜도 없고 은혜가 없으면 자녀가 될 수도 없고 자녀가 되지 못하면 상속받을 수도 없습니다.",
+        "translation_revision_id": "sha256:d0677cd302dbb5a5b52ec2c4a5c692d3a1afef12314ed7ca189f549e945dab87",
+        "work_passage_id": "AmbEp75.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp75.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:478fe3f8643b0e5c086a6cb33d80d75423696ca18dac0e8c23fa533ca673c5ec",
+        "part_links": [
+          [
+            "sha256:285dae40726a4b688096f45d4e41120a0f94143572520036db8a779920895653"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b279edbfbc33d4039f720e8251d0556a58a7c9abbb8c52461ba0488eeb702709"
+        ],
+        "translation_revision_ids": [
+          "sha256:1ff3f38282bb111ee3cf83264536b008180ffa09ba1293dfb2d072d1c3c04e66"
+        ],
+        "work_passage_id": "AmbEp75.6"
+      },
+      "annotation_rights_id": "ambrose-letter-75-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 75번 · 클레멘티아누스에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:859afc1280a1d03a8f98b758ef6a30d09e9bf573893c87ec302724c5849a6cda",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:478fe3f8643b0e5c086a6cb33d80d75423696ca18dac0e8c23fa533ca673c5ec",
+            "source_revision_id": "sha256:b279edbfbc33d4039f720e8251d0556a58a7c9abbb8c52461ba0488eeb702709",
+            "translation_revision_id": "sha256:1ff3f38282bb111ee3cf83264536b008180ffa09ba1293dfb2d072d1c3c04e66"
+          },
+          "work_passage_id": "AmbEp75.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:74bf594dcc15e237e4937ebad527fd84e8aa6cf5f8858af0e9a0dad7a3dcc371",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:478fe3f8643b0e5c086a6cb33d80d75423696ca18dac0e8c23fa533ca673c5ec",
+            "source_revision_id": "sha256:b279edbfbc33d4039f720e8251d0556a58a7c9abbb8c52461ba0488eeb702709",
+            "translation_revision_id": "sha256:1ff3f38282bb111ee3cf83264536b008180ffa09ba1293dfb2d072d1c3c04e66"
+          },
+          "work_passage_id": "AmbEp75.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:859afc1280a1d03a8f98b758ef6a30d09e9bf573893c87ec302724c5849a6cda",
+          "sha256:74bf594dcc15e237e4937ebad527fd84e8aa6cf5f8858af0e9a0dad7a3dcc371"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-75/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-75",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1312-1314열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1312-1314",
+          "letter_csel": 65,
+          "letter_maurist": 75,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1312-1314",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Matth. VI, 9)",
+            "(I Pet. I, 19)",
+            "(Esai. LIII, 7)",
+            "(Joan. I, 29)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-75-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n660/mode/1up",
+            "page_key": "660",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1313-1314열",
+            "segment_id": "sha256:285dae40726a4b688096f45d4e41120a0f94143572520036db8a779920895653",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n660/mode/1up",
+            "text": "Tamquam clausis ergo tabulis, cernit haereditatem, non possidet, auctoritatem non habet lectionis. Nam quomodo dicit: Pater noster, qui verum Dei Filium negat, per quem adoptivus acquiritur? Quomodo testamentum nuncupat, qui mortem testatoris negat? Quomodo libertatem usurpat, qui negat sanguinem, quo redemptus est? Hic enim est nostrae pretium libertatis, sicut Petrus dicit: Sanguine pretioso redempti estis, non agni utique, sed ejus qui mansuetudine et humilitate, tamquam agnus advenit, et totum mundum una sui corporis hostia liberavit, sicut ipse ait: Sicut agnus ductus sum ad immolandum. Unde et Joannes ait: Ecce agnus Dei, ecce qui tollit peccatum mundi.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1312-1314열",
+        "source_review_observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b279edbfbc33d4039f720e8251d0556a58a7c9abbb8c52461ba0488eeb702709",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Tamquam clausis ergo tabulis, cernit haereditatem, non possidet, auctoritatem non habet lectionis. Nam quomodo dicit: Pater noster, qui verum Dei Filium negat, per quem adoptivus acquiritur? Quomodo testamentum nuncupat, qui mortem testatoris negat? Quomodo libertatem usurpat, qui negat sanguinem, quo redemptus est? Hic enim est nostrae pretium libertatis, sicut Petrus dicit: Sanguine pretioso redempti estis, non agni utique, sed ejus qui mansuetudine et humilitate, tamquam agnus advenit, et totum mundum una sui corporis hostia liberavit, sicut ipse ait: Sicut agnus ductus sum ad immolandum. Unde et Joannes ait: Ecce agnus Dei, ecce qui tollit peccatum mundi.",
+        "transcription_input_path": "data/ambrose-letter-75/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "68a0356650baf0c56ef586829400d8771667061451ea0596e6184565ad474565",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 75, 6",
+        "work_passage_id": "AmbEp75.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "벧전 1:18-19 및 사 53:7, 요 1:29 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:285dae40726a4b688096f45d4e41120a0f94143572520036db8a779920895653"
+            ],
+            "text": "그러므로 그는 마치 유언장이 봉해진 것처럼 유산을 보면서도 소유하지 못하고 유언장을 읽을 권한도 없습니다. 하나님의 참아들을 통해 양자가 되는데 그 아들을 부인하면서 어떻게 “우리 아버지”라고 말합니까? 유언자의 죽음을 부인하면서 어떻게 유언을 입에 올립니까? 자기를 속량한 피를 부인하면서 어떻게 자유를 요구합니까? 이 피가 우리 자유를 위해 치른 값입니다. 베드로가 “여러분은 값진 피로 속량되었습니다”라고 말한 대로입니다. 양의 피가 아니라 어린양처럼 온유하고 겸손하게 오셔서 당신 몸을 단 한 번 제물로 바쳐 온 세상을 자유롭게 하신 분의 피입니다. 그분도 “나는 도살장으로 끌려가는 어린양 같았다”라고 말씀하십니다. 그래서 요한도 “보라, 하나님의 어린양이시다. 보라, 세상의 죄를 없애시는 분이다”라고 말합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b279edbfbc33d4039f720e8251d0556a58a7c9abbb8c52461ba0488eeb702709"
+        ],
+        "text": "그러므로 그는 마치 유언장이 봉해진 것처럼 유산을 보면서도 소유하지 못하고 유언장을 읽을 권한도 없습니다. 하나님의 참아들을 통해 양자가 되는데 그 아들을 부인하면서 어떻게 “우리 아버지”라고 말합니까? 유언자의 죽음을 부인하면서 어떻게 유언을 입에 올립니까? 자기를 속량한 피를 부인하면서 어떻게 자유를 요구합니까? 이 피가 우리 자유를 위해 치른 값입니다. 베드로가 “여러분은 값진 피로 속량되었습니다”라고 말한 대로입니다. 양의 피가 아니라 어린양처럼 온유하고 겸손하게 오셔서 당신 몸을 단 한 번 제물로 바쳐 온 세상을 자유롭게 하신 분의 피입니다. 그분도 “나는 도살장으로 끌려가는 어린양 같았다”라고 말씀하십니다. 그래서 요한도 “보라, 하나님의 어린양이시다. 보라, 세상의 죄를 없애시는 분이다”라고 말합니다.",
+        "translation_revision_id": "sha256:1ff3f38282bb111ee3cf83264536b008180ffa09ba1293dfb2d072d1c3c04e66",
+        "work_passage_id": "AmbEp75.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp75.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:87a251c397dbf4da10a08f6756bc243dcf6f8fcd000a9d34f6d667d8c1d3cd4e",
+        "part_links": [
+          [
+            "sha256:10aca9cc8dad4f52c1683c2dbe932711f18b3272b43c8c0e597b85729f2f719c"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:734a85b2b6b64769d1d3074729fc27d92162cba26e01886e2eea7fe82ff83227"
+        ],
+        "translation_revision_ids": [
+          "sha256:24d335127918ed988dfd8569c5589273b01fa880a9b45e5ae74cb40b9cca4f1b"
+        ],
+        "work_passage_id": "AmbEp75.7"
+      },
+      "annotation_rights_id": "ambrose-letter-75-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 75번 · 클레멘티아누스에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.69, https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.69/ambrose-letter-75/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:534b4088d45562b39354ae685ef4f98f7bc83eb596e3150338fd9d6d81ad4ddd",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:87a251c397dbf4da10a08f6756bc243dcf6f8fcd000a9d34f6d667d8c1d3cd4e",
+            "source_revision_id": "sha256:734a85b2b6b64769d1d3074729fc27d92162cba26e01886e2eea7fe82ff83227",
+            "translation_revision_id": "sha256:24d335127918ed988dfd8569c5589273b01fa880a9b45e5ae74cb40b9cca4f1b"
+          },
+          "work_passage_id": "AmbEp75.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:af8c3acd709677f5a4be782c6c3f652fc2298c61308f31c95073cf993c6f15bc",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:87a251c397dbf4da10a08f6756bc243dcf6f8fcd000a9d34f6d667d8c1d3cd4e",
+            "source_revision_id": "sha256:734a85b2b6b64769d1d3074729fc27d92162cba26e01886e2eea7fe82ff83227",
+            "translation_revision_id": "sha256:24d335127918ed988dfd8569c5589273b01fa880a9b45e5ae74cb40b9cca4f1b"
+          },
+          "work_passage_id": "AmbEp75.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:534b4088d45562b39354ae685ef4f98f7bc83eb596e3150338fd9d6d81ad4ddd",
+          "sha256:af8c3acd709677f5a4be782c6c3f652fc2298c61308f31c95073cf993c6f15bc"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.69/ambrose-letter-75/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-75",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1312-1314열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1312-1314",
+          "letter_csel": 65,
+          "letter_maurist": 75,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1312-1314",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. IV, 2)",
+            "(Ephes. IV, 13)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-75-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n660/mode/1up",
+            "page_key": "660",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1313-1314열",
+            "segment_id": "sha256:10aca9cc8dad4f52c1683c2dbe932711f18b3272b43c8c0e597b85729f2f719c",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n660/mode/1up",
+            "text": "Ergo Judaeus haeres in littera, non spiritu, tamquam parvulus est sub curatoribus et actoribus: christianus autem, qui plenitudinem temporis agnovit, qua Christus advenit factus ex muliere, factus sub Lege; ut omnes qui sub Lege erant, redimeret: christianus, inquam, per unitatem fidei, et agnitionem Filii Dei in virum perfectum, in mensuram aetatis exsurgit plenitudinis Christi. Vale, fili, et nos dilige; quia nos te diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1312-1314열",
+        "source_review_observation": "PL 16 (1880) 1312-1314열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:734a85b2b6b64769d1d3074729fc27d92162cba26e01886e2eea7fe82ff83227",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Ergo Judaeus haeres in littera, non spiritu, tamquam parvulus est sub curatoribus et actoribus: christianus autem, qui plenitudinem temporis agnovit, qua Christus advenit factus ex muliere, factus sub Lege; ut omnes qui sub Lege erant, redimeret: christianus, inquam, per unitatem fidei, et agnitionem Filii Dei in virum perfectum, in mensuram aetatis exsurgit plenitudinis Christi. Vale, fili, et nos dilige; quia nos te diligimus.",
+        "transcription_input_path": "data/ambrose-letter-75/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5d6f259cae624d27c3648f4266b398ed7f8190a3d733e83bfef0387762903966",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 75, 7",
+        "work_passage_id": "AmbEp75.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 4:4-5 및 엡 4:13 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:10aca9cc8dad4f52c1683c2dbe932711f18b3272b43c8c0e597b85729f2f719c"
+            ],
+            "text": "그러므로 유다인은 문자로는 상속인이지만 영으로는 그렇지 못하여 어린아이처럼 후견인과 관리인 아래 있습니다. 그리스도인은 때가 찼음을 압니다. 그때에 그리스도께서 여자에게서 나시고 율법 아래 나셔서 율법 아래 있던 모든 사람을 속량하러 오셨습니다. 내가 말하는 그리스도인은 믿음과 하나님의 아들을 아는 지식에서 하나가 되어 온전히 자란 어른, 그리스도의 충만함에 이르는 장성한 분량까지 자라납니다. 아들이여, 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:734a85b2b6b64769d1d3074729fc27d92162cba26e01886e2eea7fe82ff83227"
+        ],
+        "text": "그러므로 유다인은 문자로는 상속인이지만 영으로는 그렇지 못하여 어린아이처럼 후견인과 관리인 아래 있습니다. 그리스도인은 때가 찼음을 압니다. 그때에 그리스도께서 여자에게서 나시고 율법 아래 나셔서 율법 아래 있던 모든 사람을 속량하러 오셨습니다. 내가 말하는 그리스도인은 믿음과 하나님의 아들을 아는 지식에서 하나가 되어 온전히 자란 어른, 그리스도의 충만함에 이르는 장성한 분량까지 자라납니다. 아들이여, 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오.",
+        "translation_revision_id": "sha256:24d335127918ed988dfd8569c5589273b01fa880a9b45e5ae74cb40b9cca4f1b",
+        "work_passage_id": "AmbEp75.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp75.7"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-75/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.69",
+  "rights": {
+    "ambrose-letter-75-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-75-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 75. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1312-1314. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167437.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 75",
+      "PL 75번",
+      "PL 서신 75",
+      "PL 서신 75번",
+      "PL 16 서신 75",
+      "PL 16 서신 75번",
+      "마우리스트 75",
+      "마우리스트 75번",
+      "마우리스트 서신 75",
+      "마우리스트 서신 75번",
+      "구판 75",
+      "구판 75번",
+      "구판 서신 75",
+      "구판 서신 75번",
+      "미뉴판 75",
+      "미뉴판 75번",
+      "서신 75",
+      "서신 75번",
+      "서간 75",
+      "서간 75번",
+      "Epistula 75",
+      "Epistula 75번",
+      "Letter 75",
+      "Letter 75번",
+      "CSEL 65",
+      "CSEL 65번",
+      "CSEL 서신 65",
+      "CSEL 서신 65번",
+      "CSEL 82/2 65",
+      "CSEL 82/2 65번",
+      "CSEL 82/2 서신 65",
+      "CSEL 82/2 서신 65번",
+      "클레멘티아누스에게 보낸 편지 75",
+      "Letter to Clementianus 75"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-75-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-75",
+    "passages": 7,
+    "scope": "미뉴판 75번, CSEL 정규 서신 65번. 1-7절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 75번 · 클레멘티아누스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

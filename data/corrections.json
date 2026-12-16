@@ -115242,5 +115242,96 @@
     ],
     "location": "1",
     "work_id": "ambrose-letter-69"
+  },
+  {
+    "corrections": [
+      {
+        "after": "fructifera",
+        "before": "fruct fera",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n648/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7"
+      }
+    ],
+    "location": "7",
+    "work_id": "ambrose-letter-70"
+  },
+  {
+    "corrections": [
+      {
+        "after": "tollit,",
+        "before": "tollit,,",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n650/mode/1up",
+        "kind": "print_collation",
+        "work_location": "23"
+      }
+    ],
+    "location": "23",
+    "work_id": "ambrose-letter-70"
+  },
+  {
+    "corrections": [
+      {
+        "after": "laqueus",
+        "before": "Iaqueus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n657/mode/1up",
+        "kind": "print_collation",
+        "work_location": "8"
+      }
+    ],
+    "location": "8",
+    "work_id": "ambrose-letter-73"
+  },
+  {
+    "corrections": [
+      {
+        "after": "subditum. Subditus",
+        "before": "subditum Subditus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n657/mode/1up",
+        "kind": "print_collation",
+        "work_location": "10"
+      }
+    ],
+    "location": "10",
+    "work_id": "ambrose-letter-73"
+  },
+  {
+    "corrections": [
+      {
+        "after": "delevit.",
+        "before": "delevit..",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n657/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "ambrose-letter-73"
+  },
+  {
+    "corrections": [
+      {
+        "after": "justificemur",
+        "before": "justi ficemur",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n657/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "ambrose-letter-74"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Paedagogus",
+        "before": "Paedadogus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n658/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-74"
   }
 ]
