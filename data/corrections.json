@@ -114785,5 +114785,64 @@
     ],
     "location": "4",
     "work_id": "ambrose-letter-38"
+  },
+  {
+    "corrections": [
+      {
+        "after": "mansuetudinis",
+        "before": "mansuetndinis",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n584/mode/1up",
+        "kind": "print_collation",
+        "work_location": "4"
+      }
+    ],
+    "location": "4",
+    "work_id": "ambrose-letter-41"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Jesu: Qui in vinculis",
+        "before": "Jesu qui in vinculis",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n585/mode/1up",
+        "kind": "print_collation",
+        "work_location": "8"
+      }
+    ],
+    "location": "8",
+    "work_id": "ambrose-letter-41"
+  },
+  {
+    "corrections": [
+      {
+        "after": "pedem suum",
+        "before": "pedum suum",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n586/mode/1up",
+        "kind": "print_collation",
+        "work_location": "20"
+      },
+      {
+        "after": "cervices",
+        "before": "eervices",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n586/mode/1up",
+        "kind": "print_collation",
+        "work_location": "20"
+      }
+    ],
+    "location": "20",
+    "work_id": "ambrose-letter-41"
+  },
+  {
+    "corrections": [
+      {
+        "after": "eduxi",
+        "before": "e duxi",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n587/mode/1up",
+        "kind": "print_collation",
+        "work_location": "24"
+      }
+    ],
+    "location": "24",
+    "work_id": "ambrose-letter-41"
   }
 ]
