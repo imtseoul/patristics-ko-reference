@@ -113826,5 +113826,135 @@
     ],
     "location": "25.128",
     "work_id": "ambrose-de-officiis-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "quadringenta",
+        "before": "quadringinta",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n80/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1.2"
+      }
+    ],
+    "location": "1.2",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "mutat fecunditate.",
+        "before": "mutat fecunditate",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n81/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1.6"
+      }
+    ],
+    "location": "1.6",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "debitorem",
+        "before": "debitotorem",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n83/mode/1up",
+        "kind": "print_collation",
+        "work_location": "3.20"
+      }
+    ],
+    "location": "3.20",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Ferae ac",
+        "before": "Fere ac",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n87/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7.45"
+      }
+    ],
+    "location": "7.45",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Quomodo",
+        "before": "Quomodo?",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n88/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7.50"
+      }
+    ],
+    "location": "7.50",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "esurientibus",
+        "before": "es urientibus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n88/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7.51"
+      }
+    ],
+    "location": "7.51",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "calliditate",
+        "before": "ealliditate",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n91/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11.71"
+      }
+    ],
+    "location": "11.71",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "contulit",
+        "before": "contult",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n96/mode/1up",
+        "kind": "print_collation",
+        "work_location": "19.111"
+      }
+    ],
+    "location": "19.111",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "gratia. Defer",
+        "before": "gratia, Defer",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n99/mode/1up",
+        "kind": "print_collation",
+        "work_location": "22.128"
+      }
+    ],
+    "location": "22.128",
+    "work_id": "ambrose-de-officiis-3"
+  },
+  {
+    "corrections": [
+      {
+        "after": "ut aperiamus",
+        "before": "utaperiamus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n100/mode/1up",
+        "kind": "print_collation",
+        "work_location": "22.135"
+      }
+    ],
+    "location": "22.135",
+    "work_id": "ambrose-de-officiis-3"
   }
 ]

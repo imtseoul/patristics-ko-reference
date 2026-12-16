@@ -1,12 +1,12 @@
-import {createArchiveSearchClient} from './archive-search-client.mjs?v=593fc0c2e4bc';
+import {createArchiveSearchClient} from './archive-search-client.mjs?v=d97ad30d6c40';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
-export {archiveResults} from './archive-search-engine.mjs?v=e1706c7405fe';
+export {archiveResults} from './archive-search-engine.mjs?v=df565ea811d5';
 import index from './archive-search-index.mjs?v=1fbcbe54d13f';
 import {dataErrorMessage} from './packed-data.mjs?v=1a75398990a6';
 import {markedText,matchExcerpts} from './text-matches.mjs?v=149147752b85';
 import {parseScriptureQuery,scriptureReferenceLabel} from './scripture-search.mjs?v=c9426c091243';
 import {workInformationURL} from './work-information.mjs?v=08fe874cceb9';
-import {searchState,searchURL,searchReaderURL,workReference,pageSlice,plainExcerpt,useLabels,originLabels,speakerLabels,compositionLabels,resultCitation,resultCSV} from './archive-search-core.mjs?v=dc79bd103d00';
+import {searchState,searchURL,searchReaderURL,workReference,pageSlice,plainExcerpt,useLabels,originLabels,speakerLabels,compositionLabels,resultCitation,resultCSV} from './archive-search-core.mjs?v=d5cad39709a0';
 import {workShortcuts,relatedTopics,facetCounts,searchKind,appliedConditions} from './search-results.mjs?v=03da8af7837b';
 
 const works=new Map(index.works.map(work=>[work.id,work]));

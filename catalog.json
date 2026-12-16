@@ -2,9 +2,9 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "ambrose-de-officiis-2"
+    "ambrose-de-officiis-3"
   ],
-  "release_id": "alpha-0.50",
+  "release_id": "alpha-0.51",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -5908,6 +5908,49 @@
       ],
       "source_profile": "manual_print",
       "title": "직무론 2권",
+      "title_is_unambiguous": true,
+      "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+    },
+    {
+      "aliases": [
+        "직무론 3권",
+        "직무론 제3권",
+        "성직자의 의무 3권",
+        "성직자의 직무 3권",
+        "De officiis III",
+        "De officiis ministrorum III",
+        "Off. 3"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "ambrose-de-officiis-3-notes-cc-by-sa-4.0",
+      "author": "밀라노의 암브로시우스",
+      "author_aliases": [
+        "밀라노의 암브로시우스",
+        "암브로시우스",
+        "암브로시오",
+        "암브로시우스 밀라노",
+        "Ambrosius",
+        "Ambrose",
+        "Ambrose of Milan",
+        "Ambrosius Mediolanensis"
+      ],
+      "chapters": 22,
+      "citation_scheme": "chapters_sections",
+      "data_release_id": "alpha-0.51",
+      "edition_short_label": "Migne, PL 16 (1880)",
+      "fixed_html_path": "releases/alpha-0.51/ambrose-de-officiis-3/index.html",
+      "html_path": "works/ambrose-de-officiis-3/index.html",
+      "id": "ambrose-de-officiis-3",
+      "json_path": "releases/alpha-0.51/ambrose-de-officiis-3/passages.json",
+      "json_sha256": "023dde1d5cebf7398c8aba2457865a2c18e72d0a23d0865d60b2dfdd9f1dca17",
+      "jsonl_path": "releases/alpha-0.51/ambrose-de-officiis-3/passages.jsonl",
+      "passages": 139,
+      "scope": "전 3권 중 제3권 전문. 1-22장, 1-138절과 17장 101*절. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았다.",
+      "source_languages": [
+        "lat"
+      ],
+      "source_profile": "manual_print",
+      "title": "직무론 3권",
       "title_is_unambiguous": true,
       "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
     }
