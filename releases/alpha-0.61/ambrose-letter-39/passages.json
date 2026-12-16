@@ -1,0 +1,1467 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:f3d9a393f1b3c5547067162b62152e052e566f07b4a1fc23f495b09cae761526",
+        "part_links": [
+          [
+            "sha256:9556fc059b003bdcc0b4c10063111365beb96d91d2f0b7fa22ebd04e242d9d9a"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:f93418ea803eb87a79697b718b131c0767e109c6d33f5b40f2a1a9e5cb636cf8"
+        ],
+        "translation_revision_ids": [
+          "sha256:7f704b0c19fc5ad9d194fef9854fffcedb015d5a6fabceedffba28815905a348"
+        ],
+        "work_passage_id": "AmbEp39.1"
+      },
+      "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 39번 · 파우스티누스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.61, https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:ab5c4d48de888746c604c60e7124f882919436390d3ab96a632da7d7cd1a3e00",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:f3d9a393f1b3c5547067162b62152e052e566f07b4a1fc23f495b09cae761526",
+            "source_revision_id": "sha256:f93418ea803eb87a79697b718b131c0767e109c6d33f5b40f2a1a9e5cb636cf8",
+            "translation_revision_id": "sha256:7f704b0c19fc5ad9d194fef9854fffcedb015d5a6fabceedffba28815905a348"
+          },
+          "work_passage_id": "AmbEp39.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:927c36f93c1c4470d74236ca22d5e0db46290dddc9b47be7f597ded7bbcc61fb",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:f3d9a393f1b3c5547067162b62152e052e566f07b4a1fc23f495b09cae761526",
+            "source_revision_id": "sha256:f93418ea803eb87a79697b718b131c0767e109c6d33f5b40f2a1a9e5cb636cf8",
+            "translation_revision_id": "sha256:7f704b0c19fc5ad9d194fef9854fffcedb015d5a6fabceedffba28815905a348"
+          },
+          "work_passage_id": "AmbEp39.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:ab5c4d48de888746c604c60e7124f882919436390d3ab96a632da7d7cd1a3e00",
+          "sha256:927c36f93c1c4470d74236ca22d5e0db46290dddc9b47be7f597ded7bbcc61fb"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.61/ambrose-letter-39/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-39",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1145-1147열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1145-1147",
+          "letter_csel": 8,
+          "letter_maurist": 39,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1145-1147",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-39-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "page_key": "576",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1145-1146열",
+            "segment_id": "sha256:9556fc059b003bdcc0b4c10063111365beb96d91d2f0b7fa22ebd04e242d9d9a",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "text": "AMBROSIUS FAUSTINO salutem. Acerbo te doliturum dolore obitum germanae tuae non ignorabam; non tamen ut a nobis te ablegares, sed ut nobis te redderes: nam et si minus jucunda solatia moerentibus, tamen nonnumquam necessaria sunt. Tu autem abiisti in secreta montium, et inter ferarum diversaris spelaea, omni humanae conversationis usu abdicato, et quod gravius est, judicio tuo.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1145-1147열",
+        "source_review_observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:f93418ea803eb87a79697b718b131c0767e109c6d33f5b40f2a1a9e5cb636cf8",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "AMBROSIUS FAUSTINO salutem. Acerbo te doliturum dolore obitum germanae tuae non ignorabam; non tamen ut a nobis te ablegares, sed ut nobis te redderes: nam et si minus jucunda solatia moerentibus, tamen nonnumquam necessaria sunt. Tu autem abiisti in secreta montium, et inter ferarum diversaris spelaea, omni humanae conversationis usu abdicato, et quod gravius est, judicio tuo.",
+        "transcription_input_path": "data/ambrose-letter-39/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "9b8e76d0cf59a914e05706ed0bdfd21d119b9a041ba1de9c08081d1f0abf9aa9",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 39, 1",
+        "work_passage_id": "AmbEp39.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:9556fc059b003bdcc0b4c10063111365beb96d91d2f0b7fa22ebd04e242d9d9a"
+            ],
+            "text": "암브로시우스가 파우스티누스에게 문안합니다. 누이가 세상을 떠나 그대가 몹시 쓰라린 슬픔을 겪으리라는 것은 나도 알고 있었습니다. 그래도 그대가 우리에게서 멀리 떠나지는 않고 우리 곁으로 돌아오리라 생각했습니다. 슬픔에 잠긴 이들에게 위로의 말이 달갑지 않더라도 때로는 꼭 필요하기 때문입니다. 그런데 그대는 깊은 산으로 들어가 들짐승들이 사는 동굴 사이에 머물며 사람들과 어울리는 일을 모조리 끊었습니다. 더 마음 아픈 것은 그대가 스스로 그렇게 하기로 작정했다는 사실입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:f93418ea803eb87a79697b718b131c0767e109c6d33f5b40f2a1a9e5cb636cf8"
+        ],
+        "text": "암브로시우스가 파우스티누스에게 문안합니다. 누이가 세상을 떠나 그대가 몹시 쓰라린 슬픔을 겪으리라는 것은 나도 알고 있었습니다. 그래도 그대가 우리에게서 멀리 떠나지는 않고 우리 곁으로 돌아오리라 생각했습니다. 슬픔에 잠긴 이들에게 위로의 말이 달갑지 않더라도 때로는 꼭 필요하기 때문입니다. 그런데 그대는 깊은 산으로 들어가 들짐승들이 사는 동굴 사이에 머물며 사람들과 어울리는 일을 모조리 끊었습니다. 더 마음 아픈 것은 그대가 스스로 그렇게 하기로 작정했다는 사실입니다.",
+        "translation_revision_id": "sha256:7f704b0c19fc5ad9d194fef9854fffcedb015d5a6fabceedffba28815905a348",
+        "work_passage_id": "AmbEp39.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp39.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:0ce6087c03adc08447bfca877c82e782d9076d8a57b8d3cab943509751cd861c",
+        "part_links": [
+          [
+            "sha256:9385df6743ee43c35041f3816dbefa49b7c8b073da1bf745646c4759f8ffcd81"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:5df10a2ede9b36718d7bc70363884ae01f7a3e2cfd0a5d60c180e396728445a7"
+        ],
+        "translation_revision_ids": [
+          "sha256:c2547edd9100990959fce3759099a69a059275a109c6e1759114827d5fc40fbf"
+        ],
+        "work_passage_id": "AmbEp39.2"
+      },
+      "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 39번 · 파우스티누스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.61, https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:193ea185068c25622ad9333b84af79d7a88fe1d659d8e73386788855a6c422fc",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:0ce6087c03adc08447bfca877c82e782d9076d8a57b8d3cab943509751cd861c",
+            "source_revision_id": "sha256:5df10a2ede9b36718d7bc70363884ae01f7a3e2cfd0a5d60c180e396728445a7",
+            "translation_revision_id": "sha256:c2547edd9100990959fce3759099a69a059275a109c6e1759114827d5fc40fbf"
+          },
+          "work_passage_id": "AmbEp39.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:94a72f2db7ae5f8e72609409fe9c9579a1f94ba37096fcf0414df035dbaea4c3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:0ce6087c03adc08447bfca877c82e782d9076d8a57b8d3cab943509751cd861c",
+            "source_revision_id": "sha256:5df10a2ede9b36718d7bc70363884ae01f7a3e2cfd0a5d60c180e396728445a7",
+            "translation_revision_id": "sha256:c2547edd9100990959fce3759099a69a059275a109c6e1759114827d5fc40fbf"
+          },
+          "work_passage_id": "AmbEp39.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:193ea185068c25622ad9333b84af79d7a88fe1d659d8e73386788855a6c422fc",
+          "sha256:94a72f2db7ae5f8e72609409fe9c9579a1f94ba37096fcf0414df035dbaea4c3"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.61/ambrose-letter-39/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-39",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1145-1147열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1145-1147",
+          "letter_csel": 8,
+          "letter_maurist": 39,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1145-1147",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-39-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "page_key": "576",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1145-1146열",
+            "segment_id": "sha256:9385df6743ee43c35041f3816dbefa49b7c8b073da1bf745646c4759f8ffcd81",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "text": "Tantumne de te commeruit germana tua, ut propter quam excellere apud te debuit conditio humana, quae tam egregiam feminam tulit, propter eam apud te minoris praerogativae sit? Illa certe vita excedens, hoc se mulcebat solatio, quod te sibi superstitem derelinqueret, parentem nepotibus, praesulem parvulis, auxiliatorem destitutis: tu ita te et nepotibus et nobis abnegas, ut consolationis illius fructum non sentiamus. Illa te chara pignora vocant non ad dolendum, sed ad consolandum; ut cum te vident, matrem sibi non credant obiisse: in te eam recognoscant, in te ejus praesentiam teneant, in te vitam ejus sibi manere arbitrentur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1145-1147열",
+        "source_review_observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:5df10a2ede9b36718d7bc70363884ae01f7a3e2cfd0a5d60c180e396728445a7",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Tantumne de te commeruit germana tua, ut propter quam excellere apud te debuit conditio humana, quae tam egregiam feminam tulit, propter eam apud te minoris praerogativae sit? Illa certe vita excedens, hoc se mulcebat solatio, quod te sibi superstitem derelinqueret, parentem nepotibus, praesulem parvulis, auxiliatorem destitutis: tu ita te et nepotibus et nobis abnegas, ut consolationis illius fructum non sentiamus. Illa te chara pignora vocant non ad dolendum, sed ad consolandum; ut cum te vident, matrem sibi non credant obiisse: in te eam recognoscant, in te ejus praesentiam teneant, in te vitam ejus sibi manere arbitrentur.",
+        "transcription_input_path": "data/ambrose-letter-39/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "3292f444dec60beb5c0b35880f39fbbb5bf7d65b771e16ea0a16050603f522bb",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 39, 2",
+        "work_passage_id": "AmbEp39.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "파우스티누스의 누이가 남긴 자녀들을 가리킨다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:9385df6743ee43c35041f3816dbefa49b7c8b073da1bf745646c4759f8ffcd81"
+            ],
+            "text": "누이가 그대에게 그토록 잘못했습니까? 그토록 훌륭한 여인을 낳은 인류를 그대는 누이 덕분에 더욱 높이 여겨야 할 텐데 도리어 누이 때문에 사람을 덜 귀하게 여기다니요. 누이는 세상을 떠나면서도 그대가 자기보다 오래 살아 조카들에게 어버이가 되고 어린것들에게 보호자가 되며 의지할 곳 없는 아이들에게 힘이 되어 줄 것이라는 생각으로 위안을 삼았습니다. 그런데 그대가 조카들에게도 우리에게도 이토록 모습을 감추니 누이가 위안으로 삼은 일이 아무 결실도 맺지 못하고 있습니다. 저 사랑스러운 아이들이 그대를 부르고 있습니다. 슬퍼하라고 부르는 것이 아니라 위로해 달라고 부릅니다. 아이들이 그대를 보면 어머니가 자기들 곁을 떠나지 않았다고 여기도록, 그대에게서 어머니를 알아보고 그대 안에서 어머니를 곁에 모시며 그대 안에서 어머니가 자기들을 위해 여전히 살아 있다고 생각할 수 있도록 말입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:5df10a2ede9b36718d7bc70363884ae01f7a3e2cfd0a5d60c180e396728445a7"
+        ],
+        "text": "누이가 그대에게 그토록 잘못했습니까? 그토록 훌륭한 여인을 낳은 인류를 그대는 누이 덕분에 더욱 높이 여겨야 할 텐데 도리어 누이 때문에 사람을 덜 귀하게 여기다니요. 누이는 세상을 떠나면서도 그대가 자기보다 오래 살아 조카들에게 어버이가 되고 어린것들에게 보호자가 되며 의지할 곳 없는 아이들에게 힘이 되어 줄 것이라는 생각으로 위안을 삼았습니다. 그런데 그대가 조카들에게도 우리에게도 이토록 모습을 감추니 누이가 위안으로 삼은 일이 아무 결실도 맺지 못하고 있습니다. 저 사랑스러운 아이들이 그대를 부르고 있습니다. 슬퍼하라고 부르는 것이 아니라 위로해 달라고 부릅니다. 아이들이 그대를 보면 어머니가 자기들 곁을 떠나지 않았다고 여기도록, 그대에게서 어머니를 알아보고 그대 안에서 어머니를 곁에 모시며 그대 안에서 어머니가 자기들을 위해 여전히 살아 있다고 생각할 수 있도록 말입니다.",
+        "translation_revision_id": "sha256:c2547edd9100990959fce3759099a69a059275a109c6e1759114827d5fc40fbf",
+        "work_passage_id": "AmbEp39.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp39.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:98d839704c82b3eabfd5eedb3075c2572d44971966d34a0cb8852633953a2534",
+        "part_links": [
+          [
+            "sha256:9ce40e58968dc870e62f033f974a5ef08184b772882d15462a110e0499df81ac"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:891277e64afc6c1905ba6cc57ba093325e3d75492816837942bf7aed7b38db77"
+        ],
+        "translation_revision_ids": [
+          "sha256:3710185b7ba55975075dd43c1c47d5d360cbe6051bd90b893ca095687c7e5d4d"
+        ],
+        "work_passage_id": "AmbEp39.3"
+      },
+      "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 39번 · 파우스티누스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.61, https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:71dcec7be5c77c62025240127b7799b5df9610e9e8bf6d2bcd49f28df3597613",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:98d839704c82b3eabfd5eedb3075c2572d44971966d34a0cb8852633953a2534",
+            "source_revision_id": "sha256:891277e64afc6c1905ba6cc57ba093325e3d75492816837942bf7aed7b38db77",
+            "translation_revision_id": "sha256:3710185b7ba55975075dd43c1c47d5d360cbe6051bd90b893ca095687c7e5d4d"
+          },
+          "work_passage_id": "AmbEp39.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:25e3efcf4342f1bcf278aea4e556a0cea9f8b90a5ae0ec0ac7544b05135647ee",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:98d839704c82b3eabfd5eedb3075c2572d44971966d34a0cb8852633953a2534",
+            "source_revision_id": "sha256:891277e64afc6c1905ba6cc57ba093325e3d75492816837942bf7aed7b38db77",
+            "translation_revision_id": "sha256:3710185b7ba55975075dd43c1c47d5d360cbe6051bd90b893ca095687c7e5d4d"
+          },
+          "work_passage_id": "AmbEp39.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:71dcec7be5c77c62025240127b7799b5df9610e9e8bf6d2bcd49f28df3597613",
+          "sha256:25e3efcf4342f1bcf278aea4e556a0cea9f8b90a5ae0ec0ac7544b05135647ee"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.61/ambrose-letter-39/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-39",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1145-1147열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1145-1147",
+          "letter_csel": 8,
+          "letter_maurist": 39,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1145-1147",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-39-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "page_key": "576",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1145-1146열",
+            "segment_id": "sha256:9ce40e58968dc870e62f033f974a5ef08184b772882d15462a110e0499df81ac",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "text": "Sed doles quod dudum florentissima repente occiderit. Verum hoc nobis commune non solum cum hominibus, sed etiam cum civitatibus, terrisque ipsis est. Nempe de Bononiensi veniens urbe a tergo Claternam, ipsam Bononiam, Mutinam, Rhegium derelinquebas, in dextera erat Brixillum, a fronte occurrebat Placentia, veterem nobilitatem ipso adhuc nomine sonans, ad laevam Apennini inculta miseratus, et florentissimorum quondam populorum castella considerabas, atque affectu relegebas dolenti. Tot igitur semirutarum urbium cadavera, terrarumque sub eodem conspectu exposita funera non te admonent unius, sanctae licet et admirabilis feminae, decessionem consolabiliorem habendam; praesertim cum illa in perpetuum prostrata ac diruta sint: haec autem ad tempus quidem erepta nobis, meliorem illic vitam exigat?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1145-1147열",
+        "source_review_observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:891277e64afc6c1905ba6cc57ba093325e3d75492816837942bf7aed7b38db77",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Sed doles quod dudum florentissima repente occiderit. Verum hoc nobis commune non solum cum hominibus, sed etiam cum civitatibus, terrisque ipsis est. Nempe de Bononiensi veniens urbe a tergo Claternam, ipsam Bononiam, Mutinam, Rhegium derelinquebas, in dextera erat Brixillum, a fronte occurrebat Placentia, veterem nobilitatem ipso adhuc nomine sonans, ad laevam Apennini inculta miseratus, et florentissimorum quondam populorum castella considerabas, atque affectu relegebas dolenti. Tot igitur semirutarum urbium cadavera, terrarumque sub eodem conspectu exposita funera non te admonent unius, sanctae licet et admirabilis feminae, decessionem consolabiliorem habendam; praesertim cum illa in perpetuum prostrata ac diruta sint: haec autem ad tempus quidem erepta nobis, meliorem illic vitam exigat?",
+        "transcription_input_path": "data/ambrose-letter-39/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b50bb6e1074a45ea48a5815a98b816f0e803780847355a93ced51e393d33a300",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 39, 3",
+        "work_passage_id": "AmbEp39.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "보노니아는 오늘날 이탈리아의 볼로냐, 플라켄티아는 피아첸차다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:9ce40e58968dc870e62f033f974a5ef08184b772882d15462a110e0499df81ac"
+            ],
+            "text": "그대는 얼마 전까지도 한창 피어나던 누이가 갑자기 쓰러졌다며 슬퍼합니다. 그러나 그런 운명은 우리 인간만이 아니라 도시들과 땅 자체도 나누어 겪습니다. 그대가 보노니아에서 길을 떠날 때 클라테르나와 보노니아 자체와 무티나와 레기움을 등 뒤에 두고 왔지요. 오른쪽에는 브릭실룸이 있었고 앞에서는 그 이름만으로도 여전히 옛 명성을 울리는 플라켄티아가 그대를 맞았습니다. 왼쪽으로는 아펜니노산맥의 황폐한 땅을 안타까워하며 한때 크게 번성했던 민족들의 성채를 바라보고 아픈 마음으로 하나하나 다시 짚어 보셨습니다. 반쯤 무너진 그토록 많은 도시의 주검과 한눈에 펼쳐진 땅들의 장례 행렬을 보고도 한 여인의 죽음에 대해서는, 비록 거룩하고 놀라운 여인이었더라도 조금 더 위안을 얻을 수 있으리라는 생각이 들지 않으십니까? 더구나 저 도시와 땅들은 영영 쓰러져 폐허가 되었으나 누이는 잠시 우리 곁을 떠났을 뿐 저곳에서 더 나은 삶을 살고 있습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:891277e64afc6c1905ba6cc57ba093325e3d75492816837942bf7aed7b38db77"
+        ],
+        "text": "그대는 얼마 전까지도 한창 피어나던 누이가 갑자기 쓰러졌다며 슬퍼합니다. 그러나 그런 운명은 우리 인간만이 아니라 도시들과 땅 자체도 나누어 겪습니다. 그대가 보노니아에서 길을 떠날 때 클라테르나와 보노니아 자체와 무티나와 레기움을 등 뒤에 두고 왔지요. 오른쪽에는 브릭실룸이 있었고 앞에서는 그 이름만으로도 여전히 옛 명성을 울리는 플라켄티아가 그대를 맞았습니다. 왼쪽으로는 아펜니노산맥의 황폐한 땅을 안타까워하며 한때 크게 번성했던 민족들의 성채를 바라보고 아픈 마음으로 하나하나 다시 짚어 보셨습니다. 반쯤 무너진 그토록 많은 도시의 주검과 한눈에 펼쳐진 땅들의 장례 행렬을 보고도 한 여인의 죽음에 대해서는, 비록 거룩하고 놀라운 여인이었더라도 조금 더 위안을 얻을 수 있으리라는 생각이 들지 않으십니까? 더구나 저 도시와 땅들은 영영 쓰러져 폐허가 되었으나 누이는 잠시 우리 곁을 떠났을 뿐 저곳에서 더 나은 삶을 살고 있습니다.",
+        "translation_revision_id": "sha256:3710185b7ba55975075dd43c1c47d5d360cbe6051bd90b893ca095687c7e5d4d",
+        "work_passage_id": "AmbEp39.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp39.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:dcdd70b41224c7b062230ef37f29877adc72a359055e1c6def5da36415854327",
+        "part_links": [
+          [
+            "sha256:7a1785f533101fdd704f8d726906ea0b7265c8392dfaa2183237ba8cfa1a6d75"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:4cdd8da8b51dd8403192760f208ddf68e359aac878eaf5fbeb7fd3cc4b6525da"
+        ],
+        "translation_revision_ids": [
+          "sha256:be455f3b7b959da77abc665d3f0fc619a4c2b0a96ee3d45c6e19c4151b5a41df"
+        ],
+        "work_passage_id": "AmbEp39.4"
+      },
+      "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 39번 · 파우스티누스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.61, https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:24b65ddff5e17ea8a08626ba5167c38a5bcb60ce123592ec1abb52b5263dafba",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:dcdd70b41224c7b062230ef37f29877adc72a359055e1c6def5da36415854327",
+            "source_revision_id": "sha256:4cdd8da8b51dd8403192760f208ddf68e359aac878eaf5fbeb7fd3cc4b6525da",
+            "translation_revision_id": "sha256:be455f3b7b959da77abc665d3f0fc619a4c2b0a96ee3d45c6e19c4151b5a41df"
+          },
+          "work_passage_id": "AmbEp39.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:62a98ac8c3ca15b14e736c71fbfdc7e2027bfefbe2a4c377d9526e214f4e6800",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:dcdd70b41224c7b062230ef37f29877adc72a359055e1c6def5da36415854327",
+            "source_revision_id": "sha256:4cdd8da8b51dd8403192760f208ddf68e359aac878eaf5fbeb7fd3cc4b6525da",
+            "translation_revision_id": "sha256:be455f3b7b959da77abc665d3f0fc619a4c2b0a96ee3d45c6e19c4151b5a41df"
+          },
+          "work_passage_id": "AmbEp39.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:24b65ddff5e17ea8a08626ba5167c38a5bcb60ce123592ec1abb52b5263dafba",
+          "sha256:62a98ac8c3ca15b14e736c71fbfdc7e2027bfefbe2a4c377d9526e214f4e6800"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.61/ambrose-letter-39/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-39",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1145-1147열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1145-1147",
+          "letter_csel": 8,
+          "letter_maurist": 39,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1145-1147",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-39-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "page_key": "576",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1145-1146열",
+            "segment_id": "sha256:7a1785f533101fdd704f8d726906ea0b7265c8392dfaa2183237ba8cfa1a6d75",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "text": "Itaque non tam deplorandam, quam prosequendam orationibus reor: nec moestificandam lacrymis tuis, sed magis oblationibus animam ejus Domino commendandam arbitror.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1145-1147열",
+        "source_review_observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:4cdd8da8b51dd8403192760f208ddf68e359aac878eaf5fbeb7fd3cc4b6525da",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Itaque non tam deplorandam, quam prosequendam orationibus reor: nec moestificandam lacrymis tuis, sed magis oblationibus animam ejus Domino commendandam arbitror.",
+        "transcription_input_path": "data/ambrose-letter-39/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "01531576cb630957240bd41d6c72ad36192cdcf992b610d4b25934ad183c1575",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 39, 4",
+        "work_passage_id": "AmbEp39.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:7a1785f533101fdd704f8d726906ea0b7265c8392dfaa2183237ba8cfa1a6d75"
+            ],
+            "text": "그러므로 나는 누이의 죽음을 슬퍼하기보다 기도로 그 길을 배웅해 주어야 한다고 생각합니다. 그대의 눈물로 누이의 영혼을 슬프게 하기보다 예물을 바쳐 그 영혼을 주님께 맡겨 드리는 편이 좋겠습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:4cdd8da8b51dd8403192760f208ddf68e359aac878eaf5fbeb7fd3cc4b6525da"
+        ],
+        "text": "그러므로 나는 누이의 죽음을 슬퍼하기보다 기도로 그 길을 배웅해 주어야 한다고 생각합니다. 그대의 눈물로 누이의 영혼을 슬프게 하기보다 예물을 바쳐 그 영혼을 주님께 맡겨 드리는 편이 좋겠습니다.",
+        "translation_revision_id": "sha256:be455f3b7b959da77abc665d3f0fc619a4c2b0a96ee3d45c6e19c4151b5a41df",
+        "work_passage_id": "AmbEp39.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp39.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:01ec75d25a5949d5c69bd66f9ce93f54a875080cba6e7efc37341663bf3eedcf",
+        "part_links": [
+          [
+            "sha256:fac1f3c1da97509ebd0950cfac3d49bf5fe7356247cde0a54b705b25d9a67369",
+            "sha256:e78992fb061a410a1b5a055c6e8e1a3f7bb4d631a188ad8648b72e1a6b11209b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:f1759d6df970e7c91059b3d7065e775bbbe00a8380ae763996f96a585f32d804"
+        ],
+        "translation_revision_ids": [
+          "sha256:84d5fb4817cf372d3b2f997264d2fda480ec0feb1987e00df90360b6c89a8988"
+        ],
+        "work_passage_id": "AmbEp39.5"
+      },
+      "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 39번 · 파우스티누스에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.61, https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:b4ca2f093cfaf164227c339ca7ee36ca1eee9618560109cb2a70d1ed1ab0fef2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:01ec75d25a5949d5c69bd66f9ce93f54a875080cba6e7efc37341663bf3eedcf",
+            "source_revision_id": "sha256:f1759d6df970e7c91059b3d7065e775bbbe00a8380ae763996f96a585f32d804",
+            "translation_revision_id": "sha256:84d5fb4817cf372d3b2f997264d2fda480ec0feb1987e00df90360b6c89a8988"
+          },
+          "work_passage_id": "AmbEp39.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c21bd63c8c81a7b016727b46280f1a443608fd10bc5c37e25af237c16f57f9ce",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:01ec75d25a5949d5c69bd66f9ce93f54a875080cba6e7efc37341663bf3eedcf",
+            "source_revision_id": "sha256:f1759d6df970e7c91059b3d7065e775bbbe00a8380ae763996f96a585f32d804",
+            "translation_revision_id": "sha256:84d5fb4817cf372d3b2f997264d2fda480ec0feb1987e00df90360b6c89a8988"
+          },
+          "work_passage_id": "AmbEp39.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:b4ca2f093cfaf164227c339ca7ee36ca1eee9618560109cb2a70d1ed1ab0fef2",
+          "sha256:c21bd63c8c81a7b016727b46280f1a443608fd10bc5c37e25af237c16f57f9ce"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.61/ambrose-letter-39/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-39",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1145-1147열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1145-1147",
+          "letter_csel": 8,
+          "letter_maurist": 39,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1145-1147",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(II Cor. V, 16)",
+            "(Gal. II, 20)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-39-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "page_key": "576",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1145-1146열",
+            "segment_id": "sha256:fac1f3c1da97509ebd0950cfac3d49bf5fe7356247cde0a54b705b25d9a67369",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n576/mode/1up",
+            "text": "Verum forte asseras securum te de meritis ejus ac fide; nequire tamen ferre desiderium, quod eam jam non videas secundum carnem, idque tibi summo dolori sit. Nec illud te movet Apostolicum, quod ait: Quia neminem novimus ex hoc secundum carnem. Et si cognovimus secundum carnem Christum, sed nunc jam non novimus? Caro enim nostra perpetua esse ac diuturna non potest; necesse est occidat, ut resurgat: necesse est resolvatur, ut requiescat, ut fiat quidam finis peccati. Et ideo multos cognovimus secundum carnem, sed nunc jam non novimus. Ipsum Dominum Jesum cognovimus, inquit Apostolus, secundum carnem: sed nunc jam non novimus. Jam enim carnis deposuerat exuvias, jam specie hominis non videbatur, jam pro",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n577/mode/1up",
+            "page_key": "577",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1147-1148열",
+            "segment_id": "sha256:e78992fb061a410a1b5a055c6e8e1a3f7bb4d631a188ad8648b72e1a6b11209b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n577/mode/1up",
+            "text": "omnibus mortuus erat, et omnes in illo mortui; sed ut per ipsum renovati, et vivificati spiritu, jam non sibi, sed Christo vivant. Unde et alibi ait idem Apostolus: Vivo autem jam non ego, vivit autem in me Christus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1145-1147열",
+        "source_review_observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:f1759d6df970e7c91059b3d7065e775bbbe00a8380ae763996f96a585f32d804",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Verum forte asseras securum te de meritis ejus ac fide; nequire tamen ferre desiderium, quod eam jam non videas secundum carnem, idque tibi summo dolori sit. Nec illud te movet Apostolicum, quod ait: Quia neminem novimus ex hoc secundum carnem. Et si cognovimus secundum carnem Christum, sed nunc jam non novimus? Caro enim nostra perpetua esse ac diuturna non potest; necesse est occidat, ut resurgat: necesse est resolvatur, ut requiescat, ut fiat quidam finis peccati. Et ideo multos cognovimus secundum carnem, sed nunc jam non novimus. Ipsum Dominum Jesum cognovimus, inquit Apostolus, secundum carnem: sed nunc jam non novimus. Jam enim carnis deposuerat exuvias, jam specie hominis non videbatur, jam pro omnibus mortuus erat, et omnes in illo mortui; sed ut per ipsum renovati, et vivificati spiritu, jam non sibi, sed Christo vivant. Unde et alibi ait idem Apostolus: Vivo autem jam non ego, vivit autem in me Christus.",
+        "transcription_input_path": "data/ambrose-letter-39/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "33f80016f8bf438b6bd16020a9d967b368b233112dc53f9371650d35c2f9c4e9",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 39, 5",
+        "work_passage_id": "AmbEp39.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고후 5:14-16 및 갈 2:20 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:fac1f3c1da97509ebd0950cfac3d49bf5fe7356247cde0a54b705b25d9a67369",
+              "sha256:e78992fb061a410a1b5a055c6e8e1a3f7bb4d631a188ad8648b72e1a6b11209b"
+            ],
+            "text": "어쩌면 그대는 누이의 공덕과 믿음에 대해서는 마음이 놓이지만 이제 육신으로 누이를 볼 수 없어 그리움을 견디지 못하고 그것이 더할 수 없는 고통이라고 말할지도 모릅니다. 그렇다면 사도의 이 말씀도 그대 마음을 움직이지 못합니까? “이제부터 우리는 누구도 육신을 따라 알지 않습니다. 우리가 그리스도를 육신을 따라 안 적이 있다 해도 이제는 더 이상 그렇게 알지 않습니다.” 우리 육신은 한없이 오래갈 수 없습니다. 부활하려면 죽어야 하고 안식을 얻으려면 풀어져야 합니다. 그래야 죄도 어떤 의미에서 끝이 납니다. 그래서 우리는 많은 이를 육신을 따라 알았으나 이제는 더 이상 그렇게 알지 않습니다. 사도는 “우리가 주 예수까지도 육신을 따라 알았으나 이제는 더 이상 그렇게 알지 않습니다”라고 합니다. 주님은 이미 육신의 옷을 벗으셨고 더 이상 사람의 모습으로 보이지 않으셨습니다. 이미 모든 이를 위하여 죽으셨고 모든 이가 그분 안에서 죽었습니다. 그분을 통해 새로워지고 영으로 생명을 얻어 이제는 자신을 위해서가 아니라 그리스도를 위해 살게 하시려는 것이었습니다. 그래서 같은 사도가 다른 곳에서도 이렇게 말합니다. “이제는 내가 사는 것이 아니라 그리스도께서 내 안에 사십니다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:f1759d6df970e7c91059b3d7065e775bbbe00a8380ae763996f96a585f32d804"
+        ],
+        "text": "어쩌면 그대는 누이의 공덕과 믿음에 대해서는 마음이 놓이지만 이제 육신으로 누이를 볼 수 없어 그리움을 견디지 못하고 그것이 더할 수 없는 고통이라고 말할지도 모릅니다. 그렇다면 사도의 이 말씀도 그대 마음을 움직이지 못합니까? “이제부터 우리는 누구도 육신을 따라 알지 않습니다. 우리가 그리스도를 육신을 따라 안 적이 있다 해도 이제는 더 이상 그렇게 알지 않습니다.” 우리 육신은 한없이 오래갈 수 없습니다. 부활하려면 죽어야 하고 안식을 얻으려면 풀어져야 합니다. 그래야 죄도 어떤 의미에서 끝이 납니다. 그래서 우리는 많은 이를 육신을 따라 알았으나 이제는 더 이상 그렇게 알지 않습니다. 사도는 “우리가 주 예수까지도 육신을 따라 알았으나 이제는 더 이상 그렇게 알지 않습니다”라고 합니다. 주님은 이미 육신의 옷을 벗으셨고 더 이상 사람의 모습으로 보이지 않으셨습니다. 이미 모든 이를 위하여 죽으셨고 모든 이가 그분 안에서 죽었습니다. 그분을 통해 새로워지고 영으로 생명을 얻어 이제는 자신을 위해서가 아니라 그리스도를 위해 살게 하시려는 것이었습니다. 그래서 같은 사도가 다른 곳에서도 이렇게 말합니다. “이제는 내가 사는 것이 아니라 그리스도께서 내 안에 사십니다.”",
+        "translation_revision_id": "sha256:84d5fb4817cf372d3b2f997264d2fda480ec0feb1987e00df90360b6c89a8988",
+        "work_passage_id": "AmbEp39.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp39.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:3df9eb4eec5343d02b25e72ab25d646c929ab75032a1ff70586443a8a44435cc",
+        "part_links": [
+          [
+            "sha256:99c1ddc696d94eb4029628d3714861310a8db3ca40c3b1de4596e723107983aa"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:53786de39ed09283094b375226cd33876920cbbb7685834e035950d2bf536203"
+        ],
+        "translation_revision_ids": [
+          "sha256:1eb723ba14b58250ec42baa3260444a4cfca5ff836db1b33bb34075d6800de10"
+        ],
+        "work_passage_id": "AmbEp39.6"
+      },
+      "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 39번 · 파우스티누스에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.61, https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7b1f2a96cf2d90caa4d6caafc9373e9d461115d3354378babe8cded99b7d92a7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:3df9eb4eec5343d02b25e72ab25d646c929ab75032a1ff70586443a8a44435cc",
+            "source_revision_id": "sha256:53786de39ed09283094b375226cd33876920cbbb7685834e035950d2bf536203",
+            "translation_revision_id": "sha256:1eb723ba14b58250ec42baa3260444a4cfca5ff836db1b33bb34075d6800de10"
+          },
+          "work_passage_id": "AmbEp39.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:734df4b7b4594005530dcd4e3462567fd607382921e3e1203bae81f8ae07f3a2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:3df9eb4eec5343d02b25e72ab25d646c929ab75032a1ff70586443a8a44435cc",
+            "source_revision_id": "sha256:53786de39ed09283094b375226cd33876920cbbb7685834e035950d2bf536203",
+            "translation_revision_id": "sha256:1eb723ba14b58250ec42baa3260444a4cfca5ff836db1b33bb34075d6800de10"
+          },
+          "work_passage_id": "AmbEp39.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:7b1f2a96cf2d90caa4d6caafc9373e9d461115d3354378babe8cded99b7d92a7",
+          "sha256:734df4b7b4594005530dcd4e3462567fd607382921e3e1203bae81f8ae07f3a2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.61/ambrose-letter-39/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-39",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1145-1147열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1145-1147",
+          "letter_csel": 8,
+          "letter_maurist": 39,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1145-1147",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(II Cor. V, 17)",
+            "(Gen. VI, 3)",
+            "(Matth. XIII, 52)",
+            "(Cant. VII, 13)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-39-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n577/mode/1up",
+            "page_key": "577",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1147-1148열",
+            "segment_id": "sha256:99c1ddc696d94eb4029628d3714861310a8db3ca40c3b1de4596e723107983aa",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n577/mode/1up",
+            "text": "Meritoque qui ante cognoverat secundum carnem Christum, jam operationes ejus invisibiliter agnoscens, jam non carnem ejus, sed potentiam scrutans, qui ante persecutor discipulos hominis, et pedissequos carnis infestis odiis urgebat, postea doctor gentium factus, veneratores majestatis ejus ad praedicationem Evangelii instruere atque informare coeperat. Et ideo addidit: Si quis in Christo nova creatura, id est, qui perfectus in Christo, nova creatura est; quoniam qui caro est, imperfectus est. Denique ipse Dominus ait: Non permanebit spiritus meus in istis hominibus, quoniam carnes sunt. Carnalis itaque non est in Christo: sed si quis in Christo est; nova creatura est, non naturae novitate formatus, sed gratiae. Vetera itaque quae secundum carnem erant, transierunt: facta sunt nova omnia. Quae illa, nisi quae Scriba doctus in regno coelorum novit, similis illius patrisfamilias, qui profert de thesauro suo nova et vetera, neque vetera sine novis, neque nova sine veteribus? Ideo et Ecclesia dicit, quia nova et vetera servavi tibi. Sed transierunt vetera, id est, Legis mysteria abscondita, in Christo facta sunt omnia nova.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1145-1147열",
+        "source_review_observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:53786de39ed09283094b375226cd33876920cbbb7685834e035950d2bf536203",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Meritoque qui ante cognoverat secundum carnem Christum, jam operationes ejus invisibiliter agnoscens, jam non carnem ejus, sed potentiam scrutans, qui ante persecutor discipulos hominis, et pedissequos carnis infestis odiis urgebat, postea doctor gentium factus, veneratores majestatis ejus ad praedicationem Evangelii instruere atque informare coeperat. Et ideo addidit: Si quis in Christo nova creatura, id est, qui perfectus in Christo, nova creatura est; quoniam qui caro est, imperfectus est. Denique ipse Dominus ait: Non permanebit spiritus meus in istis hominibus, quoniam carnes sunt. Carnalis itaque non est in Christo: sed si quis in Christo est; nova creatura est, non naturae novitate formatus, sed gratiae. Vetera itaque quae secundum carnem erant, transierunt: facta sunt nova omnia. Quae illa, nisi quae Scriba doctus in regno coelorum novit, similis illius patrisfamilias, qui profert de thesauro suo nova et vetera, neque vetera sine novis, neque nova sine veteribus? Ideo et Ecclesia dicit, quia nova et vetera servavi tibi. Sed transierunt vetera, id est, Legis mysteria abscondita, in Christo facta sunt omnia nova.",
+        "transcription_input_path": "data/ambrose-letter-39/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "ea0a463e52bdaede11fde0726b4b2b4ca4074702d7dae22874d29af2338a7a2d",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 39, 6",
+        "work_passage_id": "AmbEp39.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고후 5:17 및 창 6:3, 마 13:52, 아 7:13 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:99c1ddc696d94eb4029628d3714861310a8db3ca40c3b1de4596e723107983aa"
+            ],
+            "text": "전에 그리스도를 육신을 따라 알던 바울은 이제 보이지 않게 일하시는 그분의 활동을 알아보고 그분의 육신 대신 그 능력을 살폈습니다. 전에는 한 인간의 제자들이요 육신을 따르는 무리라 하여 적의를 품고 그들을 몰아세우던 박해자였는데 그 뒤로는 이방 민족들의 스승이 되어 그분의 위엄을 경배하는 이들에게 복음을 선포하는 법을 가르치고 훈련하기 시작했습니다. 당연한 일입니다. 그래서 바울은 “누구든지 그리스도 안에 있으면 새로운 피조물입니다”라고 덧붙였습니다. 곧 그리스도 안에서 온전해진 이가 새로운 피조물이라는 뜻입니다. 육신인 채로는 온전하지 못하기 때문입니다. 주님께서도 친히 “이 사람들은 육신이므로 내 영이 그들 안에 머물지 않을 것이다”라고 하십니다. 그러므로 육신을 따르는 이는 그리스도 안에 있지 않습니다. 누구든지 그리스도 안에 있으면 새로운 피조물입니다. 본성이 새로워져서가 아니라 은혜가 새로워져서 그렇게 빚어졌습니다. 따라서 육신을 따르던 옛것들은 지나가고 모든 것이 새로워졌습니다. 그것들이 무엇입니까? 하늘나라에서 배운 서기관이 아는 것들입니다. 그는 자기 보물 창고에서 새것과 옛것을 꺼내는 집주인과 같습니다. 새것 없이 옛것만 꺼내지도 않고 옛것 없이 새것만 꺼내지도 않습니다. 그래서 교회도 “나는 새것과 옛것을 그대를 위해 간직했습니다”라고 말합니다. 그런데 옛것들 곧 율법에 감추어진 신비들은 지나가 그리스도 안에서 모두 새로워졌습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:53786de39ed09283094b375226cd33876920cbbb7685834e035950d2bf536203"
+        ],
+        "text": "전에 그리스도를 육신을 따라 알던 바울은 이제 보이지 않게 일하시는 그분의 활동을 알아보고 그분의 육신 대신 그 능력을 살폈습니다. 전에는 한 인간의 제자들이요 육신을 따르는 무리라 하여 적의를 품고 그들을 몰아세우던 박해자였는데 그 뒤로는 이방 민족들의 스승이 되어 그분의 위엄을 경배하는 이들에게 복음을 선포하는 법을 가르치고 훈련하기 시작했습니다. 당연한 일입니다. 그래서 바울은 “누구든지 그리스도 안에 있으면 새로운 피조물입니다”라고 덧붙였습니다. 곧 그리스도 안에서 온전해진 이가 새로운 피조물이라는 뜻입니다. 육신인 채로는 온전하지 못하기 때문입니다. 주님께서도 친히 “이 사람들은 육신이므로 내 영이 그들 안에 머물지 않을 것이다”라고 하십니다. 그러므로 육신을 따르는 이는 그리스도 안에 있지 않습니다. 누구든지 그리스도 안에 있으면 새로운 피조물입니다. 본성이 새로워져서가 아니라 은혜가 새로워져서 그렇게 빚어졌습니다. 따라서 육신을 따르던 옛것들은 지나가고 모든 것이 새로워졌습니다. 그것들이 무엇입니까? 하늘나라에서 배운 서기관이 아는 것들입니다. 그는 자기 보물 창고에서 새것과 옛것을 꺼내는 집주인과 같습니다. 새것 없이 옛것만 꺼내지도 않고 옛것 없이 새것만 꺼내지도 않습니다. 그래서 교회도 “나는 새것과 옛것을 그대를 위해 간직했습니다”라고 말합니다. 그런데 옛것들 곧 율법에 감추어진 신비들은 지나가 그리스도 안에서 모두 새로워졌습니다.",
+        "translation_revision_id": "sha256:1eb723ba14b58250ec42baa3260444a4cfca5ff836db1b33bb34075d6800de10",
+        "work_passage_id": "AmbEp39.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp39.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:6fb08a0eaa6f6da524bf27ac545319de5909dcf0dd11706c4b492410e818a82b",
+        "part_links": [
+          [
+            "sha256:2277284f4c3a63f2a4cd1ecb9fdf54fe84e186ef9a766ca426b5b5fe76ea6990"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:e19e55e07b108b626eeeca5d1053c64d6fd3514e8016480cc2a0c31f56318337"
+        ],
+        "translation_revision_ids": [
+          "sha256:9dcc3dd3ce2bcf54243a8664028f6f56162b75aa8e40e427803831ae7557c0cd"
+        ],
+        "work_passage_id": "AmbEp39.7"
+      },
+      "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 39번 · 파우스티누스에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.61, https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:20933cd9be074c26b05562193316096fbc53aab7c8f2b40773f659e33e1cf590",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:6fb08a0eaa6f6da524bf27ac545319de5909dcf0dd11706c4b492410e818a82b",
+            "source_revision_id": "sha256:e19e55e07b108b626eeeca5d1053c64d6fd3514e8016480cc2a0c31f56318337",
+            "translation_revision_id": "sha256:9dcc3dd3ce2bcf54243a8664028f6f56162b75aa8e40e427803831ae7557c0cd"
+          },
+          "work_passage_id": "AmbEp39.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:4c2de41270781a6dcb8c993ff50020c2ef8834af6b163d0556e70d67cd1868e2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:6fb08a0eaa6f6da524bf27ac545319de5909dcf0dd11706c4b492410e818a82b",
+            "source_revision_id": "sha256:e19e55e07b108b626eeeca5d1053c64d6fd3514e8016480cc2a0c31f56318337",
+            "translation_revision_id": "sha256:9dcc3dd3ce2bcf54243a8664028f6f56162b75aa8e40e427803831ae7557c0cd"
+          },
+          "work_passage_id": "AmbEp39.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:20933cd9be074c26b05562193316096fbc53aab7c8f2b40773f659e33e1cf590",
+          "sha256:4c2de41270781a6dcb8c993ff50020c2ef8834af6b163d0556e70d67cd1868e2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.61/ambrose-letter-39/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-39",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1145-1147열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1145-1147",
+          "letter_csel": 8,
+          "letter_maurist": 39,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1145-1147",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Gal. V, 6)",
+            "(Psal. CII, 5)",
+            "(II Cor. V, 18)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-39-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n577/mode/1up",
+            "page_key": "577",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1147-1148열",
+            "segment_id": "sha256:2277284f4c3a63f2a4cd1ecb9fdf54fe84e186ef9a766ca426b5b5fe76ea6990",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n577/mode/1up",
+            "text": "Haec est nova creatura, de qua Apostolus ad Galatas ait: In Christo enim Jesu neque circumcisio aliquid valet, neque praeputium: sed nova creatura, per quam jam renovata caro floret, et fructum invenit gratiae, quae ante inveterati flagitii spinas habebat. Quid ergo est quod moereamus, si jam ad animam dicitur: Renovabitur sicut aquilae juventus tua? Quid est quod ingemiscamus pro mortuis, cum jam reconciliatio mundi apud Deum Patrem facta sit per Dominum Jesum?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1145-1147열",
+        "source_review_observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:e19e55e07b108b626eeeca5d1053c64d6fd3514e8016480cc2a0c31f56318337",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Haec est nova creatura, de qua Apostolus ad Galatas ait: In Christo enim Jesu neque circumcisio aliquid valet, neque praeputium: sed nova creatura, per quam jam renovata caro floret, et fructum invenit gratiae, quae ante inveterati flagitii spinas habebat. Quid ergo est quod moereamus, si jam ad animam dicitur: Renovabitur sicut aquilae juventus tua? Quid est quod ingemiscamus pro mortuis, cum jam reconciliatio mundi apud Deum Patrem facta sit per Dominum Jesum?",
+        "transcription_input_path": "data/ambrose-letter-39/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "d371e8cf7dc2acf4498d29a8b97f3ee9c6c35517a8861dbec5b7f86a499dc9eb",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 39, 7",
+        "work_passage_id": "AmbEp39.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 6:15 및 시 103:5 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2277284f4c3a63f2a4cd1ecb9fdf54fe84e186ef9a766ca426b5b5fe76ea6990"
+            ],
+            "text": "이것이 바로 사도가 갈라디아인들에게 말한 새로운 피조물입니다. “그리스도 예수 안에서는 할례도 무할례도 아무 효력이 없고 새로운 피조물만이 중요합니다.” 이로써 전에는 뿌리 깊은 죄악의 가시만 내던 육신이 이제 새로워져 꽃을 피우고 은혜의 열매를 얻습니다. 이제 영혼에게 “네 젊음이 독수리처럼 새로워질 것이다”라는 말씀이 주어지는데 우리가 무엇 때문에 슬퍼하겠습니까? 주 예수를 통하여 세상이 이미 아버지 하나님과 화해했는데 죽은 이들을 두고 우리가 무엇 때문에 탄식하겠습니까?"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:e19e55e07b108b626eeeca5d1053c64d6fd3514e8016480cc2a0c31f56318337"
+        ],
+        "text": "이것이 바로 사도가 갈라디아인들에게 말한 새로운 피조물입니다. “그리스도 예수 안에서는 할례도 무할례도 아무 효력이 없고 새로운 피조물만이 중요합니다.” 이로써 전에는 뿌리 깊은 죄악의 가시만 내던 육신이 이제 새로워져 꽃을 피우고 은혜의 열매를 얻습니다. 이제 영혼에게 “네 젊음이 독수리처럼 새로워질 것이다”라는 말씀이 주어지는데 우리가 무엇 때문에 슬퍼하겠습니까? 주 예수를 통하여 세상이 이미 아버지 하나님과 화해했는데 죽은 이들을 두고 우리가 무엇 때문에 탄식하겠습니까?",
+        "translation_revision_id": "sha256:9dcc3dd3ce2bcf54243a8664028f6f56162b75aa8e40e427803831ae7557c0cd",
+        "work_passage_id": "AmbEp39.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp39.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:9aa7e079069ce5d252eeca0dbe71872948bf8a2453b95ef470a32501b0740c15",
+        "part_links": [
+          [
+            "sha256:16b237f4dab85d7d982a5cac32a675897f8234aa3295a6eb8075026fcc2a27af"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:d7b45f1a87e66247c19a67d30bd0b890aba0a3631d8472feab3b96628e4f990d"
+        ],
+        "translation_revision_ids": [
+          "sha256:4675001dc620283f7e1a52dbb9fb6bdbcf02b437e4bb8cb0de4519f2209bd894"
+        ],
+        "work_passage_id": "AmbEp39.8"
+      },
+      "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 39번 · 파우스티누스에게 보낸 편지』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.61, https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.61/ambrose-letter-39/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:695973059cff755e515c6f5f73c31c3f66c5a080ea7eedbea3cc6ccba204ab9e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:9aa7e079069ce5d252eeca0dbe71872948bf8a2453b95ef470a32501b0740c15",
+            "source_revision_id": "sha256:d7b45f1a87e66247c19a67d30bd0b890aba0a3631d8472feab3b96628e4f990d",
+            "translation_revision_id": "sha256:4675001dc620283f7e1a52dbb9fb6bdbcf02b437e4bb8cb0de4519f2209bd894"
+          },
+          "work_passage_id": "AmbEp39.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:237cbfbacaa1006c8d559a74aa39d53aad3d454d8684e3ea4b062d1f2121c2fb",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:9aa7e079069ce5d252eeca0dbe71872948bf8a2453b95ef470a32501b0740c15",
+            "source_revision_id": "sha256:d7b45f1a87e66247c19a67d30bd0b890aba0a3631d8472feab3b96628e4f990d",
+            "translation_revision_id": "sha256:4675001dc620283f7e1a52dbb9fb6bdbcf02b437e4bb8cb0de4519f2209bd894"
+          },
+          "work_passage_id": "AmbEp39.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:695973059cff755e515c6f5f73c31c3f66c5a080ea7eedbea3cc6ccba204ab9e",
+          "sha256:237cbfbacaa1006c8d559a74aa39d53aad3d454d8684e3ea4b062d1f2121c2fb"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.61/ambrose-letter-39/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-39",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1145-1147열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1145-1147",
+          "letter_csel": 8,
+          "letter_maurist": 39,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1145-1147",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Ibid., 20)",
+            "(Joan. I, 29)",
+            "(II Cor. V, 21)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-39-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n577/mode/1up",
+            "page_key": "577",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1147-1148열",
+            "segment_id": "sha256:16b237f4dab85d7d982a5cac32a675897f8234aa3295a6eb8075026fcc2a27af",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n577/mode/1up",
+            "text": "Quoniam ergo Christi beneficia tenemus, cum apud omnes, tum apud te pro Christo legatione fungimur; ut noveris irrevocabilia ejus esse dona, ut credas, quod semper credidisti: nec nimio moerore tuam in dubium adducas sententiam; quia ideo peccatum factus est Dominus Jesus, ut tolleret peccatum mundi; et essemus in illo omnes justitia Dei: jam non culpae obnoxii, sed justitiae remuneratione securi. Vale et nos dilige; quia nos te diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1145-1147열",
+        "source_review_observation": "PL 16 (1880) 1145-1147열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:d7b45f1a87e66247c19a67d30bd0b890aba0a3631d8472feab3b96628e4f990d",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Quoniam ergo Christi beneficia tenemus, cum apud omnes, tum apud te pro Christo legatione fungimur; ut noveris irrevocabilia ejus esse dona, ut credas, quod semper credidisti: nec nimio moerore tuam in dubium adducas sententiam; quia ideo peccatum factus est Dominus Jesus, ut tolleret peccatum mundi; et essemus in illo omnes justitia Dei: jam non culpae obnoxii, sed justitiae remuneratione securi. Vale et nos dilige; quia nos te diligimus.",
+        "transcription_input_path": "data/ambrose-letter-39/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "a83f794ebeeb5e5009a5d4ff8b20296e10da1999669bad308dbc1fa79087694e",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 39, 8",
+        "work_passage_id": "AmbEp39.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고후 5:20-21 및 롬 11:29 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:16b237f4dab85d7d982a5cac32a675897f8234aa3295a6eb8075026fcc2a27af"
+            ],
+            "text": "그러므로 우리는 그리스도께서 베푸신 은혜를 지니고 있기에 모든 이를 대할 때도 그렇거니와 그대를 대하면서도 그리스도를 대신하여 사절의 임무를 수행합니다. 그분은 당신의 선물을 돌이키지 않으신다는 것을 알아주십시오. 줄곧 믿어 온 것을 지금도 믿고 지나친 슬픔 때문에 그대 자신의 확신을 의심하지 마십시오. 주 예수께서 죄가 되신 것은 세상의 죄를 없애시고 우리 모두가 그분 안에서 하나님의 의가 되게 하시려는 것이었습니다. 그리하여 이제는 죄책에 매이지 않고 의에 따르는 보상을 확신하게 하셨습니다. 평안하십시오. 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:d7b45f1a87e66247c19a67d30bd0b890aba0a3631d8472feab3b96628e4f990d"
+        ],
+        "text": "그러므로 우리는 그리스도께서 베푸신 은혜를 지니고 있기에 모든 이를 대할 때도 그렇거니와 그대를 대하면서도 그리스도를 대신하여 사절의 임무를 수행합니다. 그분은 당신의 선물을 돌이키지 않으신다는 것을 알아주십시오. 줄곧 믿어 온 것을 지금도 믿고 지나친 슬픔 때문에 그대 자신의 확신을 의심하지 마십시오. 주 예수께서 죄가 되신 것은 세상의 죄를 없애시고 우리 모두가 그분 안에서 하나님의 의가 되게 하시려는 것이었습니다. 그리하여 이제는 죄책에 매이지 않고 의에 따르는 보상을 확신하게 하셨습니다. 평안하십시오. 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.",
+        "translation_revision_id": "sha256:4675001dc620283f7e1a52dbb9fb6bdbcf02b437e4bb8cb0de4519f2209bd894",
+        "work_passage_id": "AmbEp39.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp39.8"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-39/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.61",
+  "rights": {
+    "ambrose-letter-39-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-39-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 39. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1145-1147. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167413.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 39",
+      "PL 39번",
+      "PL 서신 39",
+      "PL 서신 39번",
+      "PL 16 서신 39",
+      "PL 16 서신 39번",
+      "마우리스트 39",
+      "마우리스트 39번",
+      "마우리스트 서신 39",
+      "마우리스트 서신 39번",
+      "구판 39",
+      "구판 39번",
+      "구판 서신 39",
+      "구판 서신 39번",
+      "미뉴판 39",
+      "미뉴판 39번",
+      "서신 39",
+      "서신 39번",
+      "서간 39",
+      "서간 39번",
+      "Epistula 39",
+      "Epistula 39번",
+      "Letter 39",
+      "Letter 39번",
+      "CSEL 8",
+      "CSEL 8번",
+      "CSEL 서신 8",
+      "CSEL 서신 8번",
+      "CSEL 82/1 8",
+      "CSEL 82/1 8번",
+      "CSEL 82/1 서신 8",
+      "CSEL 82/1 서신 8번",
+      "파우스티누스에게 보낸 편지 39",
+      "Letter to Faustinus 39"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-39-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-39",
+    "passages": 8,
+    "scope": "미뉴판 39번, CSEL 정규 서신 8번. 1-8절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 39번 · 파우스티누스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
