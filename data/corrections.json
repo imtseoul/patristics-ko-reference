@@ -114205,5 +114205,286 @@
     ],
     "location": "20",
     "work_id": "ambrose-letter-18"
+  },
+  {
+    "corrections": [
+      {
+        "after": "praeterierunt",
+        "before": "praeteterierunt",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n519/mode/1up",
+        "kind": "print_collation",
+        "work_location": "25"
+      }
+    ],
+    "location": "25",
+    "work_id": "ambrose-letter-19"
+  },
+  {
+    "corrections": [
+      {
+        "after": "prostituerat,",
+        "before": "prostituerat,,",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n520/mode/1up",
+        "kind": "print_collation",
+        "work_location": "27"
+      },
+      {
+        "after": "Quo",
+        "before": "« Quo",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n520/mode/1up",
+        "kind": "print_collation",
+        "work_location": "27"
+      }
+    ],
+    "location": "27",
+    "work_id": "ambrose-letter-19"
+  },
+  {
+    "corrections": [
+      {
+        "after": "committeretur",
+        "before": "comitteretur",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n520/mode/1up",
+        "kind": "print_collation",
+        "work_location": "29"
+      },
+      {
+        "after": "remedio",
+        "before": "reremedio",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n520/mode/1up",
+        "kind": "print_collation",
+        "work_location": "29"
+      }
+    ],
+    "location": "29",
+    "work_id": "ambrose-letter-19"
+  },
+  {
+    "corrections": [
+      {
+        "after": "dic adversum",
+        "before": "die adversum",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n524/mode/1up",
+        "kind": "print_collation",
+        "work_location": "16"
+      }
+    ],
+    "location": "16",
+    "work_id": "ambrose-letter-20"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Maximum dicere",
+        "before": "maximum dicere",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n529/mode/1up",
+        "kind": "print_collation",
+        "work_location": "23"
+      }
+    ],
+    "location": "23",
+    "work_id": "ambrose-letter-20"
+  },
+  {
+    "corrections": [
+      {
+        "after": "ecclesiastici",
+        "before": "ecelesiastici",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n530/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-21"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Ariano",
+        "before": "[Ariano]",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n527/mode/1up",
+        "kind": "print_collation",
+        "work_location": "13"
+      }
+    ],
+    "location": "13",
+    "work_id": "ambrose-letter-21"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Ariana",
+        "before": "[Ariana]",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n527/mode/1up",
+        "kind": "print_collation",
+        "work_location": "15"
+      }
+    ],
+    "location": "15",
+    "work_id": "ambrose-letter-21"
+  },
+  {
+    "corrections": [
+      {
+        "after": "praeferri);",
+        "before": "praeferri);,",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n527/mode/1up",
+        "kind": "print_collation",
+        "work_location": "16"
+      }
+    ],
+    "location": "16",
+    "work_id": "ambrose-letter-21"
+  },
+  {
+    "corrections": [
+      {
+        "after": "asservantes",
+        "before": "[asservantes]",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n528/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "ambrose-contra-auxentium"
+  },
+  {
+    "corrections": [
+      {
+        "after": "responsum",
+        "before": "responsam",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n531/mode/1up",
+        "kind": "print_collation",
+        "work_location": "18"
+      }
+    ],
+    "location": "18",
+    "work_id": "ambrose-contra-auxentium"
+  },
+  {
+    "corrections": [
+      {
+        "after": "legis,",
+        "before": "Legis;,",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n532/mode/1up",
+        "kind": "print_collation",
+        "work_location": "24"
+      }
+    ],
+    "location": "24",
+    "work_id": "ambrose-contra-auxentium"
+  },
+  {
+    "corrections": [
+      {
+        "after": "arbitror",
+        "before": "arbritor",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n533/mode/1up",
+        "kind": "print_collation",
+        "work_location": "30"
+      }
+    ],
+    "location": "30",
+    "work_id": "ambrose-contra-auxentium"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Ariani",
+        "before": "[Ariani]",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n533/mode/1up",
+        "kind": "print_collation",
+        "work_location": "31"
+      }
+    ],
+    "location": "31",
+    "work_id": "ambrose-contra-auxentium"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Imperator enim",
+        "before": "Imperator Enim",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n534/mode/1up",
+        "kind": "print_collation",
+        "work_location": "36"
+      }
+    ],
+    "location": "36",
+    "work_id": "ambrose-contra-auxentium"
+  },
+  {
+    "corrections": [
+      {
+        "after": "locutus",
+        "before": "[locutus]",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n535/mode/1up",
+        "kind": "print_collation",
+        "work_location": "3"
+      }
+    ],
+    "location": "3",
+    "work_id": "ambrose-letter-22"
+  },
+  {
+    "corrections": [
+      {
+        "after": "prophetae exercitus",
+        "before": "propheta exercitus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n536/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "ambrose-letter-22"
+  },
+  {
+    "corrections": [
+      {
+        "after": "tropaea.",
+        "before": "[tropaea.]",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n536/mode/1up",
+        "kind": "print_collation",
+        "work_location": "12"
+      },
+      {
+        "after": "acquisivi.",
+        "before": "[acquisivi.]",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n536/mode/1up",
+        "kind": "print_collation",
+        "work_location": "12"
+      }
+    ],
+    "location": "12",
+    "work_id": "ambrose-letter-22"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Hoc et",
+        "before": "Hoe et",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n537/mode/1up",
+        "kind": "print_collation",
+        "work_location": "18"
+      }
+    ],
+    "location": "18",
+    "work_id": "ambrose-letter-22"
+  },
+  {
+    "corrections": [
+      {
+        "after": "sed ficta",
+        "before": "sec ficta",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n538/mode/1up",
+        "kind": "print_collation",
+        "work_location": "22"
+      }
+    ],
+    "location": "22",
+    "work_id": "ambrose-letter-22"
   }
 ]
