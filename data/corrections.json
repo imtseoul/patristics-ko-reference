@@ -113394,5 +113394,19 @@
     ],
     "location": "12",
     "work_id": "ambrose-letter-31"
+  },
+  {
+    "corrections": [
+      {
+        "after": "laborare ⟨sequens Jesum; cum ipse dicat: Venite ad me⟩ omnes",
+        "before": "laborare omnes",
+        "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "kind": "print_omission_supplied",
+        "parallel": "https://presbytersproject.ihuw.pl/index.php?SourceID=1911&id=6",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-85"
   }
 ]

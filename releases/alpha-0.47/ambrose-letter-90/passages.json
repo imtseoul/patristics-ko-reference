@@ -1,0 +1,590 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:55c5b021ecc23f1aa9f161fc50979b5270cb8701dc9f3536ecde82c46e954c89",
+        "part_links": [
+          [
+            "sha256:f8242e14427103ccf135caad79af48dc6ff43d9c8e3f0d48821736d3d7137ed5"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:f4103e4e36377029aac1d6a3b0a2daeea111b138036079a8e08340607d340b3c"
+        ],
+        "translation_revision_ids": [
+          "sha256:bf9c7defa192ad949b9ccd6a7c36490294707962178abdcaeedf2697993ad127"
+        ],
+        "work_passage_id": "AmbEp90.1"
+      },
+      "annotation_rights_id": "ambrose-letter-90-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 90번 · 안토니우스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.47, https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1341-1342열의 서신 본문, 인사말과 편집자 참조를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:6f6d03499ec08e91b397d9ba0946844dab581399c9a17446e8c07d010dd172cd",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:55c5b021ecc23f1aa9f161fc50979b5270cb8701dc9f3536ecde82c46e954c89",
+            "source_revision_id": "sha256:f4103e4e36377029aac1d6a3b0a2daeea111b138036079a8e08340607d340b3c",
+            "translation_revision_id": "sha256:bf9c7defa192ad949b9ccd6a7c36490294707962178abdcaeedf2697993ad127"
+          },
+          "work_passage_id": "AmbEp90.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 3개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:926b56642661f8db1b9d041e8450750ec2c4cf15138b5a3d5b63c5c27fcc481b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:55c5b021ecc23f1aa9f161fc50979b5270cb8701dc9f3536ecde82c46e954c89",
+            "source_revision_id": "sha256:f4103e4e36377029aac1d6a3b0a2daeea111b138036079a8e08340607d340b3c",
+            "translation_revision_id": "sha256:bf9c7defa192ad949b9ccd6a7c36490294707962178abdcaeedf2697993ad127"
+          },
+          "work_passage_id": "AmbEp90.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:6f6d03499ec08e91b397d9ba0946844dab581399c9a17446e8c07d010dd172cd",
+          "sha256:926b56642661f8db1b9d041e8450750ec2c4cf15138b5a3d5b63c5c27fcc481b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.47/ambrose-letter-90/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 서신 90번 1-3절 전문. CSEL 82의 정규 서신 60번에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-90",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1341-1342열",
+        "edition_reference": {
+          "columns": "1341-1342",
+          "letter_csel": 60,
+          "letter_maurist": 90,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1341-1342",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-90-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n674/mode/1up",
+            "page_key": "674",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1341-1342열",
+            "segment_id": "sha256:f8242e14427103ccf135caad79af48dc6ff43d9c8e3f0d48821736d3d7137ed5",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n674/mode/1up",
+            "text": "AMBROSIUS ANTONIO. Numquam es tacitus mihi, nec umquam tuo me transmissum silentio querar, qui sciam quod tuo non desim pectori. Nam cum id pendas, quod pluris est; qui potes etiam id negare, quod saepe etiam in multos defluit, non tam amoris usu, quam officii vicissitudine?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1341-1342열",
+        "source_review_observation": "PL 16 (1880) 1341-1342열의 서신 본문, 인사말과 편집자 참조를 대조했다.",
+        "source_revision_id": "sha256:f4103e4e36377029aac1d6a3b0a2daeea111b138036079a8e08340607d340b3c",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "AMBROSIUS ANTONIO. Numquam es tacitus mihi, nec umquam tuo me transmissum silentio querar, qui sciam quod tuo non desim pectori. Nam cum id pendas, quod pluris est; qui potes etiam id negare, quod saepe etiam in multos defluit, non tam amoris usu, quam officii vicissitudine?",
+        "transcription_input_path": "data/ambrose-letter-90/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "e4d2fbb584711e4fdec5b201c064d95afb03de45a3a8bb28f74edfd7d5d32ded",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_text": "AMBROSIUS ANTONIO. Numquam es tacitus mihi, nec umquam tuo me transmissum silentio querar, qui sciam quod tuo non desim pectori. Nam cum id pendas, quod pluris est; qui potes etiam id negare, quod saepe etiam in multos defluit, non tam amoris usu, quam officii vicissitudine?",
+        "upstream_work_location": "Epistula 90, 1",
+        "work_passage_id": "AmbEp90.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-16",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:f8242e14427103ccf135caad79af48dc6ff43d9c8e3f0d48821736d3d7137ed5"
+            ],
+            "text": "암브로시우스가 안토니우스에게 보냅니다. 그대는 내게 한 번도 침묵한 적이 없습니다. 그대의 마음속에 내가 있음을 알기에 그대가 소식 한 번 없이 나를 지나쳐 버렸다고 불평할 일도 결코 없습니다. 그대가 더 귀한 것을 내게 주시는데 어찌 그보다 못한 것을 주지 않으시겠습니까? 편지야 깊이 사랑하는 사이가 아니어도 예의를 주고받느라 많은 이에게 보내는 일이 흔하지요."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:f4103e4e36377029aac1d6a3b0a2daeea111b138036079a8e08340607d340b3c"
+        ],
+        "text": "암브로시우스가 안토니우스에게 보냅니다. 그대는 내게 한 번도 침묵한 적이 없습니다. 그대의 마음속에 내가 있음을 알기에 그대가 소식 한 번 없이 나를 지나쳐 버렸다고 불평할 일도 결코 없습니다. 그대가 더 귀한 것을 내게 주시는데 어찌 그보다 못한 것을 주지 않으시겠습니까? 편지야 깊이 사랑하는 사이가 아니어도 예의를 주고받느라 많은 이에게 보내는 일이 흔하지요.",
+        "translation_revision_id": "sha256:bf9c7defa192ad949b9ccd6a7c36490294707962178abdcaeedf2697993ad127",
+        "work_passage_id": "AmbEp90.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp90.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:2c301bcb081aefa1687b3556a2654f291621bcd686a9328fa901f707c97258ae",
+        "part_links": [
+          [
+            "sha256:1b3562e72f45ae814c47c4a9719e268cdb1c7b70d08b967710519e2b13dfd2d5"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:db61909c5a62c04005898784b8ec8f33aaf8a89d866d99f7984ed4f237d100d0"
+        ],
+        "translation_revision_ids": [
+          "sha256:32a00d9420de5bd90a18fd8898ddbb16083be491ff2a7a7730939b276b3c6afc"
+        ],
+        "work_passage_id": "AmbEp90.2"
+      },
+      "annotation_rights_id": "ambrose-letter-90-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 90번 · 안토니우스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.47, https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1341-1342열의 서신 본문, 인사말과 편집자 참조를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:d210cbec35089410af506807be025d28577527e9ae3bed5d480c175f0eb18200",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:2c301bcb081aefa1687b3556a2654f291621bcd686a9328fa901f707c97258ae",
+            "source_revision_id": "sha256:db61909c5a62c04005898784b8ec8f33aaf8a89d866d99f7984ed4f237d100d0",
+            "translation_revision_id": "sha256:32a00d9420de5bd90a18fd8898ddbb16083be491ff2a7a7730939b276b3c6afc"
+          },
+          "work_passage_id": "AmbEp90.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 2개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:3e1e521666a03891f4e1d0903e224f35b222d225134d40aee05efd885bb9c1f2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:2c301bcb081aefa1687b3556a2654f291621bcd686a9328fa901f707c97258ae",
+            "source_revision_id": "sha256:db61909c5a62c04005898784b8ec8f33aaf8a89d866d99f7984ed4f237d100d0",
+            "translation_revision_id": "sha256:32a00d9420de5bd90a18fd8898ddbb16083be491ff2a7a7730939b276b3c6afc"
+          },
+          "work_passage_id": "AmbEp90.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d210cbec35089410af506807be025d28577527e9ae3bed5d480c175f0eb18200",
+          "sha256:3e1e521666a03891f4e1d0903e224f35b222d225134d40aee05efd885bb9c1f2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.47/ambrose-letter-90/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 서신 90번 1-3절 전문. CSEL 82의 정규 서신 60번에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-90",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1341-1342열",
+        "edition_reference": {
+          "columns": "1341-1342",
+          "letter_csel": 60,
+          "letter_maurist": 90,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1341-1342",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-90-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n674/mode/1up",
+            "page_key": "674",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1341-1342열",
+            "segment_id": "sha256:1b3562e72f45ae814c47c4a9719e268cdb1c7b70d08b967710519e2b13dfd2d5",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n674/mode/1up",
+            "text": "Ego vero etiam ex meo animo tuam vicem aestimo, ut numquam me tibi, et te mihi absentem putem; quoniam semper animis adhaeremus: numquam tuas litteras mihi deesse opiner, aut meas tibi; cum te quotidie coram alloquar, in te oculos, studia, atque omnia officia mea dirigam.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1341-1342열",
+        "source_review_observation": "PL 16 (1880) 1341-1342열의 서신 본문, 인사말과 편집자 참조를 대조했다.",
+        "source_revision_id": "sha256:db61909c5a62c04005898784b8ec8f33aaf8a89d866d99f7984ed4f237d100d0",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Ego vero etiam ex meo animo tuam vicem aestimo, ut numquam me tibi, et te mihi absentem putem; quoniam semper animis adhaeremus: numquam tuas litteras mihi deesse opiner, aut meas tibi; cum te quotidie coram alloquar, in te oculos, studia, atque omnia officia mea dirigam.",
+        "transcription_input_path": "data/ambrose-letter-90/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "6a801a470cf3f590b6d1001d69ffafab440c7ed1d7153919442ccf01c2ecba14",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_text": "Ego vero etiam ex meo animo tuam vicem aestimo, ut numquam me tibi, et te mihi absentem putem; quoniam semper animis adhaeremus: numquam tuas litteras mihi deesse opiner, aut meas tibi; cum te quotidie coram alloquar, in te oculos, studia, atque omnia officia mea dirigam.",
+        "upstream_work_location": "Epistula 90, 2",
+        "work_passage_id": "AmbEp90.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-16",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:1b3562e72f45ae814c47c4a9719e268cdb1c7b70d08b967710519e2b13dfd2d5"
+            ],
+            "text": "나는 내 마음에 비추어 그대의 마음을 헤아립니다. 우리 마음은 늘 맞닿아 있으니 내가 그대에게서, 그대가 내게서 떨어져 있다고는 생각하지 않습니다. 내게 그대의 편지가 아쉽다거나 그대에게 내 편지가 아쉬우리라는 생각도 들지 않습니다. 나는 날마다 그대를 마주하고 이야기하며 내 눈길과 관심과 온갖 정성을 그대에게 쏟고 있으니까요."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:db61909c5a62c04005898784b8ec8f33aaf8a89d866d99f7984ed4f237d100d0"
+        ],
+        "text": "나는 내 마음에 비추어 그대의 마음을 헤아립니다. 우리 마음은 늘 맞닿아 있으니 내가 그대에게서, 그대가 내게서 떨어져 있다고는 생각하지 않습니다. 내게 그대의 편지가 아쉽다거나 그대에게 내 편지가 아쉬우리라는 생각도 들지 않습니다. 나는 날마다 그대를 마주하고 이야기하며 내 눈길과 관심과 온갖 정성을 그대에게 쏟고 있으니까요.",
+        "translation_revision_id": "sha256:32a00d9420de5bd90a18fd8898ddbb16083be491ff2a7a7730939b276b3c6afc",
+        "work_passage_id": "AmbEp90.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp90.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:098423296919068ef91dc0d5e60919221d14bd753f7e5a321000c7a72bb77dab",
+        "part_links": [
+          [
+            "sha256:f8ed6eaaa72c8bd1d47f89e0941fbf0bd70b0e6db3463f5defadcc0f0d19c821"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:14c8fc4b925690280ae32bd212dc20914bab7de4ecd20a7605c3f83ffcaaf020"
+        ],
+        "translation_revision_ids": [
+          "sha256:b361d2119af50de6f9a233ffc39b1fbd3d149f775d61174f73bf74f7c95f438b"
+        ],
+        "work_passage_id": "AmbEp90.3"
+      },
+      "annotation_rights_id": "ambrose-letter-90-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 90번 · 안토니우스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.47, https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.47/ambrose-letter-90/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1341-1342열의 서신 본문, 인사말과 편집자 참조를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:db082593647159a41d68120305bc1065b4fca2ce09c13922c592de4689e67e4b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:098423296919068ef91dc0d5e60919221d14bd753f7e5a321000c7a72bb77dab",
+            "source_revision_id": "sha256:14c8fc4b925690280ae32bd212dc20914bab7de4ecd20a7605c3f83ffcaaf020",
+            "translation_revision_id": "sha256:b361d2119af50de6f9a233ffc39b1fbd3d149f775d61174f73bf74f7c95f438b"
+          },
+          "work_passage_id": "AmbEp90.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 3개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-16",
+          "review_id": "sha256:a7ff1115f713fff0794caf11348ddc52d159f7f73e0961eb5c260dc2cb2c2a85",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:098423296919068ef91dc0d5e60919221d14bd753f7e5a321000c7a72bb77dab",
+            "source_revision_id": "sha256:14c8fc4b925690280ae32bd212dc20914bab7de4ecd20a7605c3f83ffcaaf020",
+            "translation_revision_id": "sha256:b361d2119af50de6f9a233ffc39b1fbd3d149f775d61174f73bf74f7c95f438b"
+          },
+          "work_passage_id": "AmbEp90.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:db082593647159a41d68120305bc1065b4fca2ce09c13922c592de4689e67e4b",
+          "sha256:a7ff1115f713fff0794caf11348ddc52d159f7f73e0961eb5c260dc2cb2c2a85"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.47/ambrose-letter-90/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 서신 90번 1-3절 전문. CSEL 82의 정규 서신 60번에 해당한다.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-90",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1341-1342열",
+        "edition_reference": {
+          "columns": "1341-1342",
+          "letter_csel": 60,
+          "letter_maurist": 90,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1341-1342",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-90-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n674/mode/1up",
+            "page_key": "674",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1341-1342열",
+            "segment_id": "sha256:f8ed6eaaa72c8bd1d47f89e0941fbf0bd70b0e6db3463f5defadcc0f0d19c821",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n674/mode/1up",
+            "text": "His tecum delectat congredi; nam litterae tuae, ut aperte cum individuo pectoris mei loquar, verecundari me faciunt. Unde peto ut supersedeas gratiarum relatu; mihi enim mei in vos officii summa merces est, si me debito erga vos muneri non defuisse arbitrarer. Vale, et nos dilige, quia ego quoque te diligo.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1341-1342열",
+        "source_review_observation": "PL 16 (1880) 1341-1342열의 서신 본문, 인사말과 편집자 참조를 대조했다.",
+        "source_revision_id": "sha256:14c8fc4b925690280ae32bd212dc20914bab7de4ecd20a7605c3f83ffcaaf020",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "His tecum delectat congredi; nam litterae tuae, ut aperte cum individuo pectoris mei loquar, verecundari me faciunt. Unde peto ut supersedeas gratiarum relatu; mihi enim mei in vos officii summa merces est, si me debito erga vos muneri non defuisse arbitrarer. Vale, et nos dilige, quia ego quoque te diligo.",
+        "transcription_input_path": "data/ambrose-letter-90/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "232d6c5b58f89eda029c68f73edcb8851f45ea781b47b5379c2c38848ef7bb85",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_text": "His tecum delectat congredi; nam litterae tuae, ut aperte cum individuo pectoris mei loquar, verecundari me faciunt. Unde peto ut supersedeas gratiarum relatu; mihi enim mei in vos officii summa merces est, si me debito erga vos muneri non defuisse arbitrarer. Vale, et nos dilige, quia ego quoque te diligo.",
+        "upstream_work_location": "Epistula 90, 3",
+        "work_passage_id": "AmbEp90.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-16",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "편지의 수신자를 한 사람으로 부르다가 마지막 단락에서 복수형 vos를 쓴다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:f8ed6eaaa72c8bd1d47f89e0941fbf0bd70b0e6db3463f5defadcc0f0d19c821"
+            ],
+            "text": "이렇게 그대와 만나는 일이 즐겁습니다. 내 마음에서 떼어 낼 수 없는 그대에게 솔직히 말씀드리자면, 그대의 편지는 나를 부끄럽게 합니다. 그러니 이제는 고맙다는 말씀을 그만해 주십시오. 그대들에게 마땅히 해야 할 일을 소홀히 하지 않았다고 여길 수만 있다면, 내게는 그것이 그대들을 섬긴 가장 큰 보람입니다. 평안히 지내고 우리를 사랑해 주십시오. 나도 그대를 사랑합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:14c8fc4b925690280ae32bd212dc20914bab7de4ecd20a7605c3f83ffcaaf020"
+        ],
+        "text": "이렇게 그대와 만나는 일이 즐겁습니다. 내 마음에서 떼어 낼 수 없는 그대에게 솔직히 말씀드리자면, 그대의 편지는 나를 부끄럽게 합니다. 그러니 이제는 고맙다는 말씀을 그만해 주십시오. 그대들에게 마땅히 해야 할 일을 소홀히 하지 않았다고 여길 수만 있다면, 내게는 그것이 그대들을 섬긴 가장 큰 보람입니다. 평안히 지내고 우리를 사랑해 주십시오. 나도 그대를 사랑합니다.",
+        "translation_revision_id": "sha256:b361d2119af50de6f9a233ffc39b1fbd3d149f775d61174f73bf74f7c95f438b",
+        "work_passage_id": "AmbEp90.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp90.3"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-90/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.47",
+  "rights": {
+    "ambrose-letter-90-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-90-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 90. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1341-1342. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167438.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+      "license": "CC-BY-SA-4.0",
+      "scope": "합자와 공백을 정규화하고 별도 쪽수와 편집자 성경 참조를 본문에서 분리했다. 꺾쇠는 1880년판의 누락을 보충한 부분이다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 서신 90번 1-3절 전문. CSEL 82의 정규 서신 60번에 해당한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "서신 90번 · 안토니우스에게 보낸 편지",
+      "서신 90",
+      "서신 90번",
+      "서간 90",
+      "서간 90번",
+      "구판 서신 90",
+      "안토니우스에게 보낸 편지 90",
+      "Letter to Antonius 90",
+      "Epistula 90",
+      "Letter 90",
+      "CSEL 서신 60",
+      "CSEL 60"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-90-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-90",
+    "passages": 3,
+    "scope": "미뉴판 서신 90번 1-3절 전문. CSEL 82의 정규 서신 60번에 해당한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 90번 · 안토니우스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
