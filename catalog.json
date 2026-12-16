@@ -2,14 +2,10 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "alexander-clergy-letter",
-    "constantine-alexandria-letter",
-    "constantine-arius-edict",
-    "constantine-nicomedia-letter",
-    "constantine-theodotus-letter",
-    "nicaea-egypt-letter"
+    "ambrose-de-officiis-1",
+    "ambrose-letter-31"
   ],
-  "release_id": "alpha-0.45",
+  "release_id": "alpha-0.46",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -5188,6 +5184,105 @@
       "title": "라오디게아의 테오도토스에게 보낸 편지",
       "title_is_unambiguous": true,
       "translation_method": "PTA 그리스어 전자본문에서 한국어로 직접 AI 번역. 원문과 번역을 의미 구간별로 연결했다."
+    },
+    {
+      "aliases": [
+        "직무론 1권",
+        "직무론",
+        "성직자의 의무",
+        "성직자의 의무 1권",
+        "성직자의 직무 1권",
+        "De officiis",
+        "De officiis ministrorum",
+        "De officiis I",
+        "Off. 1",
+        "On the Duties of the Clergy"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "ambrose-de-officiis-1-notes-cc-by-sa-4.0",
+      "author": "밀라노의 암브로시우스",
+      "author_aliases": [
+        "밀라노의 암브로시우스",
+        "암브로시우스",
+        "암브로시오",
+        "암브로시우스 밀라노",
+        "Ambrosius",
+        "Ambrose",
+        "Ambrose of Milan",
+        "Ambrosius Mediolanensis"
+      ],
+      "chapters": 1,
+      "citation_scheme": "chapters_sections",
+      "coverage_kind": "selected_passages",
+      "data_release_id": "alpha-0.46",
+      "edition_short_label": "Migne, PL 16 (1880)",
+      "fixed_html_path": "releases/alpha-0.46/ambrose-de-officiis-1/index.html",
+      "html_path": "works/ambrose-de-officiis-1/index.html",
+      "id": "ambrose-de-officiis-1",
+      "json_path": "releases/alpha-0.46/ambrose-de-officiis-1/passages.json",
+      "json_sha256": "372cbab5e330eac122ee04d1dd797b5f3a8e71c2a1d0163c053097ddd4cda543",
+      "jsonl_path": "releases/alpha-0.46/ambrose-de-officiis-1/passages.jsonl",
+      "passages": 8,
+      "scope": "전 3권 가운데 제1권 제21장 90-97절 발췌. 21장 전체를 수록한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았다.",
+      "source_languages": [
+        "lat"
+      ],
+      "source_profile": "manual_print",
+      "title": "직무론 1권",
+      "title_is_unambiguous": true,
+      "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+    },
+    {
+      "aliases": [
+        "서신 31번 · 이레나이우스에게 보낸 편지",
+        "서신 31",
+        "서신 31번",
+        "서간 31",
+        "서간 31번",
+        "서신 제31호",
+        "구판 서신 31",
+        "이레나이우스에게 보낸 편지 31",
+        "이레네우스에게 보낸 편지 31",
+        "Epistula 31",
+        "Epistola XXXI",
+        "Letter 31",
+        "Letter XXXI",
+        "CSEL 서신 13",
+        "CSEL 13",
+        "Ep. 31"
+      ],
+      "ambiguous_aliases": [],
+      "annotation_rights_id": "ambrose-letter-31-notes-cc-by-sa-4.0",
+      "author": "밀라노의 암브로시우스",
+      "author_aliases": [
+        "밀라노의 암브로시우스",
+        "암브로시우스",
+        "암브로시오",
+        "암브로시우스 밀라노",
+        "Ambrosius",
+        "Ambrose",
+        "Ambrose of Milan",
+        "Ambrosius Mediolanensis"
+      ],
+      "chapters": 1,
+      "citation_scheme": "local_sections",
+      "data_release_id": "alpha-0.46",
+      "edition_short_label": "Migne, PL 16 (1880)",
+      "fixed_html_path": "releases/alpha-0.46/ambrose-letter-31/index.html",
+      "html_path": "works/ambrose-letter-31/index.html",
+      "id": "ambrose-letter-31",
+      "json_path": "releases/alpha-0.46/ambrose-letter-31/passages.json",
+      "json_sha256": "e4a787ff4404042d5cbf88ea6b78e3afb448e3162b50b88937e76558b7bedf38",
+      "jsonl_path": "releases/alpha-0.46/ambrose-letter-31/passages.jsonl",
+      "passages": 13,
+      "scope": "미뉴판 서신 31번 1-13절 전문. 팔러 편집본 서신 13번에 해당한다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았다.",
+      "source_languages": [
+        "lat"
+      ],
+      "source_profile": "manual_print",
+      "title": "서신 31번 · 이레나이우스에게 보낸 편지",
+      "title_is_unambiguous": true,
+      "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
     }
   ]
 }
