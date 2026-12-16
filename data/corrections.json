@@ -115066,5 +115066,129 @@
     ],
     "location": "2",
     "work_id": "ambrose-letter-62"
+  },
+  {
+    "corrections": [
+      {
+        "after": "epistola",
+        "before": "espistola",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n625/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "ambrose-letter-63"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Epicurus quem",
+        "before": "Epicuru quem",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n625/mode/1up",
+        "kind": "print_collation",
+        "work_location": "13"
+      },
+      {
+        "after": "generentur mala",
+        "before": "generentur, mala",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n625/mode/1up",
+        "kind": "print_collation",
+        "work_location": "13"
+      }
+    ],
+    "location": "13",
+    "work_id": "ambrose-letter-63"
+  },
+  {
+    "corrections": [
+      {
+        "after": "quotidiano",
+        "before": "quoditiano",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n631/mode/1up",
+        "kind": "print_collation",
+        "work_location": "57"
+      }
+    ],
+    "location": "57",
+    "work_id": "ambrose-letter-63"
+  },
+  {
+    "corrections": [
+      {
+        "after": "legis est igitur",
+        "before": "legis et igitur",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n632/mode/1up",
+        "kind": "print_collation",
+        "work_location": "63"
+      }
+    ],
+    "location": "63",
+    "work_id": "ambrose-letter-63"
+  },
+  {
+    "corrections": [
+      {
+        "after": "monachorum",
+        "before": "nonachorum",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n633/mode/1up",
+        "kind": "print_collation",
+        "work_location": "66"
+      }
+    ],
+    "location": "66",
+    "work_id": "ambrose-letter-63"
+  },
+  {
+    "corrections": [
+      {
+        "after": "sequimini",
+        "before": "sequimi",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n636/mode/1up",
+        "kind": "print_collation",
+        "work_location": "86"
+      }
+    ],
+    "location": "86",
+    "work_id": "ambrose-letter-63"
+  },
+  {
+    "corrections": [
+      {
+        "after": "relinquuntur",
+        "before": "relinquntur",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n636/mode/1up",
+        "kind": "print_collation",
+        "work_location": "87"
+      }
+    ],
+    "location": "87",
+    "work_id": "ambrose-letter-63"
+  },
+  {
+    "corrections": [
+      {
+        "after": "impedivit",
+        "before": "im pedivit",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n636/mode/1up",
+        "kind": "print_collation",
+        "work_location": "91"
+      }
+    ],
+    "location": "91",
+    "work_id": "ambrose-letter-63"
+  },
+  {
+    "corrections": [
+      {
+        "after": "serviat: regendam",
+        "before": "serviat. regendam",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n638/mode/1up",
+        "kind": "print_collation",
+        "work_location": "107"
+      }
+    ],
+    "location": "107",
+    "work_id": "ambrose-letter-63"
   }
 ]
