@@ -1,0 +1,1848 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:a379c9f8358447fbca974fe4000634fdc735ecd380ae1e1bee335ed792e11b94",
+        "part_links": [
+          [
+            "sha256:74d1ae22534c39c7a0583eb30723f51609cfc704ec29e0cb3b7540414ca1503f"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:242a114016af9fc3e02dc0e2fb3941dc993f3b144a0d2202899aed634ca55d3a"
+        ],
+        "translation_revision_ids": [
+          "sha256:4fb995ee914acacf3f154b53e0e84bee561b02d47dcf94c8351580a7bedc1412"
+        ],
+        "work_passage_id": "AmbEp78.1"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:721083852decbc5dffa7ec5299a87644e5eb22c5b9b95e277a0dcfdbcb6c607a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:a379c9f8358447fbca974fe4000634fdc735ecd380ae1e1bee335ed792e11b94",
+            "source_revision_id": "sha256:242a114016af9fc3e02dc0e2fb3941dc993f3b144a0d2202899aed634ca55d3a",
+            "translation_revision_id": "sha256:4fb995ee914acacf3f154b53e0e84bee561b02d47dcf94c8351580a7bedc1412"
+          },
+          "work_passage_id": "AmbEp78.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c251d62fd6e40c86d2a2b1143bf3065ee6129a9e8cc56a4b48ddfc44320b266e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:a379c9f8358447fbca974fe4000634fdc735ecd380ae1e1bee335ed792e11b94",
+            "source_revision_id": "sha256:242a114016af9fc3e02dc0e2fb3941dc993f3b144a0d2202899aed634ca55d3a",
+            "translation_revision_id": "sha256:4fb995ee914acacf3f154b53e0e84bee561b02d47dcf94c8351580a7bedc1412"
+          },
+          "work_passage_id": "AmbEp78.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:721083852decbc5dffa7ec5299a87644e5eb22c5b9b95e277a0dcfdbcb6c607a",
+          "sha256:c251d62fd6e40c86d2a2b1143bf3065ee6129a9e8cc56a4b48ddfc44320b266e"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-1",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "Lex paedagogus",
+            "before": "Lex pedagogus",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "kind": "print_collation",
+            "work_location": "1"
+          }
+        ],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Gen. XV, 6)",
+            "(Gal. IV, 22 et seq.)",
+            "(Galat. III, 24)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "page_key": "665",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1323-1324열",
+            "segment_id": "sha256:74d1ae22534c39c7a0583eb30723f51609cfc704ec29e0cb3b7540414ca1503f",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "text": "AMBROSIUS HORONTIANO. Si Abraham credidit Deo, et reputatum est ei ad justitiam, quod autem reputatur ad justitiam, ex incredulitate ad fidem est: utique ex fide justificamur, non ex operibus legis. Abrahae autem ipsi duo filii Ismael et Isaac, unus de ancilla, alter de libera. Et responsum hujusmodi, ut expelleret ancillam, et filium ancillae; non enim haeredem fore ancillae filium: et ideo non ancillae nos filios esse, sed liberae, qua libertate nos Christus liberavit. Unde colligitur quod ii magis Abrahae filii, qui ex fide; praestant enim fidei quam generationis haeredes. Lex paedagogus est, fides libera: abjiciamus ergo opera servitutis, teneamus gratiam libertatis: deseramus umbram, solem secuti: ritus Judaicos deseramus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:242a114016af9fc3e02dc0e2fb3941dc993f3b144a0d2202899aed634ca55d3a",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "AMBROSIUS HORONTIANO. Si Abraham credidit Deo, et reputatum est ei ad justitiam, quod autem reputatur ad justitiam, ex incredulitate ad fidem est: utique ex fide justificamur, non ex operibus legis. Abrahae autem ipsi duo filii Ismael et Isaac, unus de ancilla, alter de libera. Et responsum hujusmodi, ut expelleret ancillam, et filium ancillae; non enim haeredem fore ancillae filium: et ideo non ancillae nos filios esse, sed liberae, qua libertate nos Christus liberavit. Unde colligitur quod ii magis Abrahae filii, qui ex fide; praestant enim fidei quam generationis haeredes. Lex paedagogus est, fides libera: abjiciamus ergo opera servitutis, teneamus gratiam libertatis: deseramus umbram, solem secuti: ritus Judaicos deseramus.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "4eae0fedf48a18392e23596a568b09e82bc86a44c538918353b616b7de7f89ae",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 1",
+        "work_passage_id": "AmbEp78.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "창 15:6 및 갈 4:22-31 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:74d1ae22534c39c7a0583eb30723f51609cfc704ec29e0cb3b7540414ca1503f"
+            ],
+            "text": "암브로시우스가 오론티아누스에게. 아브라함이 하나님을 믿어 그것이 그에게 의로 인정되었고 불신에서 믿음으로 나아갈 때 의로 인정받는다면 우리는 분명 율법의 행위가 아니라 믿음으로 의롭다 하심을 받습니다. 아브라함에게는 이스마엘과 이삭이라는 두 아들이 있었습니다. 하나는 여종에게서, 다른 하나는 자유인인 여자에게서 났습니다. 그런데 여종의 아들은 상속인이 되지 못할 것이니 여종과 그 아들을 내보내라는 말씀이 있었습니다. 그러므로 우리는 여종의 자녀가 아니라 자유인인 여자의 자녀입니다. 그 자유로 그리스도께서 우리를 해방하셨습니다. 따라서 믿음에서 난 이들이야말로 아브라함의 자녀입니다. 믿음을 물려받은 이들이 혈통을 물려받은 이들보다 뛰어나기 때문입니다. 율법은 가정교사이고 믿음은 자유롭습니다. 그러니 종살이의 행위를 내던지고 자유의 은혜를 붙듭시다. 해를 따라 그림자를 떠납시다. 유다인들의 의례를 떠납시다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:242a114016af9fc3e02dc0e2fb3941dc993f3b144a0d2202899aed634ca55d3a"
+        ],
+        "text": "암브로시우스가 오론티아누스에게. 아브라함이 하나님을 믿어 그것이 그에게 의로 인정되었고 불신에서 믿음으로 나아갈 때 의로 인정받는다면 우리는 분명 율법의 행위가 아니라 믿음으로 의롭다 하심을 받습니다. 아브라함에게는 이스마엘과 이삭이라는 두 아들이 있었습니다. 하나는 여종에게서, 다른 하나는 자유인인 여자에게서 났습니다. 그런데 여종의 아들은 상속인이 되지 못할 것이니 여종과 그 아들을 내보내라는 말씀이 있었습니다. 그러므로 우리는 여종의 자녀가 아니라 자유인인 여자의 자녀입니다. 그 자유로 그리스도께서 우리를 해방하셨습니다. 따라서 믿음에서 난 이들이야말로 아브라함의 자녀입니다. 믿음을 물려받은 이들이 혈통을 물려받은 이들보다 뛰어나기 때문입니다. 율법은 가정교사이고 믿음은 자유롭습니다. 그러니 종살이의 행위를 내던지고 자유의 은혜를 붙듭시다. 해를 따라 그림자를 떠납시다. 유다인들의 의례를 떠납시다.",
+        "translation_revision_id": "sha256:4fb995ee914acacf3f154b53e0e84bee561b02d47dcf94c8351580a7bedc1412",
+        "work_passage_id": "AmbEp78.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp78.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c198b0e3997724c2aa090f42d40cb634c787140bda55b9fe10c6a144a741f994",
+        "part_links": [
+          [
+            "sha256:92515cc997a3786b152f6113da149026071e3f15308c8a55e4d7c628c7106774"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:e116aad90f63bd011055eacb612f13f85a3c535a65ad0dd62d36932fd1fe9627"
+        ],
+        "translation_revision_ids": [
+          "sha256:5368c3a72bdd130f1742d95ae2fa486544c3248ff5bdba2726e4210616bc5301"
+        ],
+        "work_passage_id": "AmbEp78.2"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7d3328430c9bc0a054f1c29ca3c7b5f232e6b3ac7085106c27df8ef1940b778e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c198b0e3997724c2aa090f42d40cb634c787140bda55b9fe10c6a144a741f994",
+            "source_revision_id": "sha256:e116aad90f63bd011055eacb612f13f85a3c535a65ad0dd62d36932fd1fe9627",
+            "translation_revision_id": "sha256:5368c3a72bdd130f1742d95ae2fa486544c3248ff5bdba2726e4210616bc5301"
+          },
+          "work_passage_id": "AmbEp78.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:8cb83efa456c7a43cd9b2f48552c66eb7fa2b39c9d0a1510280318d7e8defca8",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c198b0e3997724c2aa090f42d40cb634c787140bda55b9fe10c6a144a741f994",
+            "source_revision_id": "sha256:e116aad90f63bd011055eacb612f13f85a3c535a65ad0dd62d36932fd1fe9627",
+            "translation_revision_id": "sha256:5368c3a72bdd130f1742d95ae2fa486544c3248ff5bdba2726e4210616bc5301"
+          },
+          "work_passage_id": "AmbEp78.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:7d3328430c9bc0a054f1c29ca3c7b5f232e6b3ac7085106c27df8ef1940b778e",
+          "sha256:8cb83efa456c7a43cd9b2f48552c66eb7fa2b39c9d0a1510280318d7e8defca8"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. V, 2)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "page_key": "665",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1323-1324열",
+            "segment_id": "sha256:92515cc997a3786b152f6113da149026071e3f15308c8a55e4d7c628c7106774",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "text": "Circumcisio membri unius nihil prodest. Denique ait Apostolus: Ecce ego Paulus dico vobis, quoniam si circumcidamini, Christus vobis nihil proderit. Non quia non possit, sed quia indignos beneficiis suis judicet, qui vias ejus deserant.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:e116aad90f63bd011055eacb612f13f85a3c535a65ad0dd62d36932fd1fe9627",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Circumcisio membri unius nihil prodest. Denique ait Apostolus: Ecce ego Paulus dico vobis, quoniam si circumcidamini, Christus vobis nihil proderit. Non quia non possit, sed quia indignos beneficiis suis judicet, qui vias ejus deserant.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "c7e216cd1c1e44f8dcc50f6b7ff2e44b01dbbcc62ee390cd915b4eb9cc2c14dc",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 2",
+        "work_passage_id": "AmbEp78.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 5:2 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:92515cc997a3786b152f6113da149026071e3f15308c8a55e4d7c628c7106774"
+            ],
+            "text": "지체 하나에 받는 할례는 아무 유익이 없습니다. 사도도 말합니다. “보십시오. 나 바울이 여러분에게 말합니다. 여러분이 할례를 받으면 그리스도께서 여러분에게 아무 유익도 주지 않으실 것입니다.” 그렇게 하실 수 없기 때문이 아닙니다. 당신의 길을 떠나는 이들이 당신의 은택을 받을 자격이 없다고 판단하시기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:e116aad90f63bd011055eacb612f13f85a3c535a65ad0dd62d36932fd1fe9627"
+        ],
+        "text": "지체 하나에 받는 할례는 아무 유익이 없습니다. 사도도 말합니다. “보십시오. 나 바울이 여러분에게 말합니다. 여러분이 할례를 받으면 그리스도께서 여러분에게 아무 유익도 주지 않으실 것입니다.” 그렇게 하실 수 없기 때문이 아닙니다. 당신의 길을 떠나는 이들이 당신의 은택을 받을 자격이 없다고 판단하시기 때문입니다.",
+        "translation_revision_id": "sha256:5368c3a72bdd130f1742d95ae2fa486544c3248ff5bdba2726e4210616bc5301",
+        "work_passage_id": "AmbEp78.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp78.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:afd064428c6c7ae5f2648b7b5f139c022e6d28db7806b5a4efe3ef01ea0a63c6",
+        "part_links": [
+          [
+            "sha256:e72cc1127ad5fbc10929ef7aa1fefd978b72c5668e4f79d555355b2974170ffb"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:df7b9cab2f0425f0bc06f5c64ef213d542c0453b1a3a9cab47897a558fff4e77"
+        ],
+        "translation_revision_ids": [
+          "sha256:8623b62cbf9df4bfc022d0bfc36a20a27ff5dd44f226609933f25092677de9a4"
+        ],
+        "work_passage_id": "AmbEp78.3"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:a69364da791cbde8f031a1425c8317f5c67d6c834b803261d9f2651cbdd58610",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:afd064428c6c7ae5f2648b7b5f139c022e6d28db7806b5a4efe3ef01ea0a63c6",
+            "source_revision_id": "sha256:df7b9cab2f0425f0bc06f5c64ef213d542c0453b1a3a9cab47897a558fff4e77",
+            "translation_revision_id": "sha256:8623b62cbf9df4bfc022d0bfc36a20a27ff5dd44f226609933f25092677de9a4"
+          },
+          "work_passage_id": "AmbEp78.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:6070803034723174ded5d164574d386d57f9eb96d0d00009941bbfdc2a6c74d6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:afd064428c6c7ae5f2648b7b5f139c022e6d28db7806b5a4efe3ef01ea0a63c6",
+            "source_revision_id": "sha256:df7b9cab2f0425f0bc06f5c64ef213d542c0453b1a3a9cab47897a558fff4e77",
+            "translation_revision_id": "sha256:8623b62cbf9df4bfc022d0bfc36a20a27ff5dd44f226609933f25092677de9a4"
+          },
+          "work_passage_id": "AmbEp78.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:a69364da791cbde8f031a1425c8317f5c67d6c834b803261d9f2651cbdd58610",
+          "sha256:6070803034723174ded5d164574d386d57f9eb96d0d00009941bbfdc2a6c74d6"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Exod. IV, 25)",
+            "(I Cor. XIII, 10)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "page_key": "665",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1323-1324열",
+            "segment_id": "sha256:e72cc1127ad5fbc10929ef7aa1fefd978b72c5668e4f79d555355b2974170ffb",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "text": "Et quidem ante Sephora circumcidit filium suum, et periculum depulit, quod imminebat: sed tunc profuit Christus, cum adhuc perfecta differret. Cum parvulus esset populus credentium, venit non parvulus, sed perfectus in omnibus Dominus Jesus. Circumcisus est primo secundum legem, ne legem solveret: postea per crucem, ut legem impleret. Cessavit ergo quod ex parte est, quia venit quod perfectum est; crux enim in Christo non unum membrum, sed totius circumcidit superfluas corporis voluptates.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:df7b9cab2f0425f0bc06f5c64ef213d542c0453b1a3a9cab47897a558fff4e77",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Et quidem ante Sephora circumcidit filium suum, et periculum depulit, quod imminebat: sed tunc profuit Christus, cum adhuc perfecta differret. Cum parvulus esset populus credentium, venit non parvulus, sed perfectus in omnibus Dominus Jesus. Circumcisus est primo secundum legem, ne legem solveret: postea per crucem, ut legem impleret. Cessavit ergo quod ex parte est, quia venit quod perfectum est; crux enim in Christo non unum membrum, sed totius circumcidit superfluas corporis voluptates.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "c64d33617b2140840362e14c35a932488a793dbc16f8426f20856b2a911b8abc",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 3",
+        "work_passage_id": "AmbEp78.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "출 4:25 및 고전 13:10 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:e72cc1127ad5fbc10929ef7aa1fefd978b72c5668e4f79d555355b2974170ffb"
+            ],
+            "text": "예전에 십보라가 자기 아들에게 할례를 베풀어 눈앞에 닥친 위험을 물리친 일이 있었습니다. 그때는 그리스도께서 완전한 것들을 아직 뒤로 미루시면서도 도움을 베푸셨습니다. 믿는 백성이 어렸을 때 주 예수께서 오셨습니다. 그분 자신은 어리지 않고 모든 면에서 온전하셨습니다. 처음에는 율법을 폐하지 않으시려고 율법에 따라 할례를 받으셨고 나중에는 율법을 완성하시려고 십자가를 통해 할례를 받으셨습니다. 온전한 것이 왔으므로 부분적인 것은 그쳤습니다. 그리스도 안에서 십자가가 베어 낸 것은 지체 하나가 아니라 온몸의 지나친 쾌락이었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:df7b9cab2f0425f0bc06f5c64ef213d542c0453b1a3a9cab47897a558fff4e77"
+        ],
+        "text": "예전에 십보라가 자기 아들에게 할례를 베풀어 눈앞에 닥친 위험을 물리친 일이 있었습니다. 그때는 그리스도께서 완전한 것들을 아직 뒤로 미루시면서도 도움을 베푸셨습니다. 믿는 백성이 어렸을 때 주 예수께서 오셨습니다. 그분 자신은 어리지 않고 모든 면에서 온전하셨습니다. 처음에는 율법을 폐하지 않으시려고 율법에 따라 할례를 받으셨고 나중에는 율법을 완성하시려고 십자가를 통해 할례를 받으셨습니다. 온전한 것이 왔으므로 부분적인 것은 그쳤습니다. 그리스도 안에서 십자가가 베어 낸 것은 지체 하나가 아니라 온몸의 지나친 쾌락이었습니다.",
+        "translation_revision_id": "sha256:8623b62cbf9df4bfc022d0bfc36a20a27ff5dd44f226609933f25092677de9a4",
+        "work_passage_id": "AmbEp78.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp78.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:df91a9558b2c902578b9bce486ea6d525fb8cdb270e2dfa3b2625aacff6f2b87",
+        "part_links": [
+          [
+            "sha256:2998567b06452cf74804258c284271ca9cf3e5814ed6b1f4d8eb48b90ccc0452"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ed74a98f0334969279895a1f8a04d9f68205295d2ebea1e197c250f89fb4147a"
+        ],
+        "translation_revision_ids": [
+          "sha256:27d826e189456ed800c3e127594b6ab4a05de69279e60288979d51f0076986db"
+        ],
+        "work_passage_id": "AmbEp78.4"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:926e5099b871749b090f4ee9a27606ee29ba57d0be88ac202dec27a113c80a56",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:df91a9558b2c902578b9bce486ea6d525fb8cdb270e2dfa3b2625aacff6f2b87",
+            "source_revision_id": "sha256:ed74a98f0334969279895a1f8a04d9f68205295d2ebea1e197c250f89fb4147a",
+            "translation_revision_id": "sha256:27d826e189456ed800c3e127594b6ab4a05de69279e60288979d51f0076986db"
+          },
+          "work_passage_id": "AmbEp78.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:ac3032fb4c8a3311aa05bea990fb02fbe557a59dce98937765b6a1ecf2288b52",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:df91a9558b2c902578b9bce486ea6d525fb8cdb270e2dfa3b2625aacff6f2b87",
+            "source_revision_id": "sha256:ed74a98f0334969279895a1f8a04d9f68205295d2ebea1e197c250f89fb4147a",
+            "translation_revision_id": "sha256:27d826e189456ed800c3e127594b6ab4a05de69279e60288979d51f0076986db"
+          },
+          "work_passage_id": "AmbEp78.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:926e5099b871749b090f4ee9a27606ee29ba57d0be88ac202dec27a113c80a56",
+          "sha256:ac3032fb4c8a3311aa05bea990fb02fbe557a59dce98937765b6a1ecf2288b52"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(II Cor. V, 21)",
+            "(Galat. III, 13)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "page_key": "665",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1323-1324열",
+            "segment_id": "sha256:2998567b06452cf74804258c284271ca9cf3e5814ed6b1f4d8eb48b90ccc0452",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "text": "Fortasse adhuc quaeritur qua ratione circumcidi ex parte voluerit, qui venerat perfectam circumcisionem demonstraturus. De quo non puto esse diutius deliberandum. Nam si peccatum factus est, ut nostra peccata mundaret: si maledictum pro nobis factus est, ut legis maledicta vacuaret; ea ratione et circumcisus pro nobis est, ut circumcisionem Legis auferret, daturus salutem crucis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:ed74a98f0334969279895a1f8a04d9f68205295d2ebea1e197c250f89fb4147a",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Fortasse adhuc quaeritur qua ratione circumcidi ex parte voluerit, qui venerat perfectam circumcisionem demonstraturus. De quo non puto esse diutius deliberandum. Nam si peccatum factus est, ut nostra peccata mundaret: si maledictum pro nobis factus est, ut legis maledicta vacuaret; ea ratione et circumcisus pro nobis est, ut circumcisionem Legis auferret, daturus salutem crucis.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "cdbcda071c390760b465abea99572ee250070cec56274f05e31ff22d6c58daee",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 4",
+        "work_passage_id": "AmbEp78.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고후 5:21 및 갈 3:13 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2998567b06452cf74804258c284271ca9cf3e5814ed6b1f4d8eb48b90ccc0452"
+            ],
+            "text": "온전한 할례를 보이려고 오신 분이 어째서 몸의 일부에 할례를 받고자 하셨느냐고 여전히 물을 수 있습니다. 오래 생각할 필요는 없다고 봅니다. 우리 죄를 씻으시려고 죄가 되시고 율법의 저주를 없애시려고 우리를 위해 저주가 되셨다면 같은 까닭으로 우리를 위해 할례도 받으셨습니다. 율법의 할례를 거두시고 십자가의 구원을 주시려는 것이었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ed74a98f0334969279895a1f8a04d9f68205295d2ebea1e197c250f89fb4147a"
+        ],
+        "text": "온전한 할례를 보이려고 오신 분이 어째서 몸의 일부에 할례를 받고자 하셨느냐고 여전히 물을 수 있습니다. 오래 생각할 필요는 없다고 봅니다. 우리 죄를 씻으시려고 죄가 되시고 율법의 저주를 없애시려고 우리를 위해 저주가 되셨다면 같은 까닭으로 우리를 위해 할례도 받으셨습니다. 율법의 할례를 거두시고 십자가의 구원을 주시려는 것이었습니다.",
+        "translation_revision_id": "sha256:27d826e189456ed800c3e127594b6ab4a05de69279e60288979d51f0076986db",
+        "work_passage_id": "AmbEp78.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp78.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:0a05964c8fc40bfa23bfb2d1819bd7fcf8203eea12a919738d343bba32efd01b",
+        "part_links": [
+          [
+            "sha256:3f459aa60c351ce0eb241f749d9cf2ae6400d41c7dcfed2d0b2fffeae42e9540"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:653e6ad699c87b78d2a761756ceb61f21a469daf8dc6cd288dd462bfea9223a8"
+        ],
+        "translation_revision_ids": [
+          "sha256:be4f5c9332d5a097169f794cf57ed1baaf43932dad0901b37d6f9a9476f0a4c3"
+        ],
+        "work_passage_id": "AmbEp78.5"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:025474bb50641bdbf2b16eb0ee8829d7ad72a5c371919663d5b7d582bbea1e15",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:0a05964c8fc40bfa23bfb2d1819bd7fcf8203eea12a919738d343bba32efd01b",
+            "source_revision_id": "sha256:653e6ad699c87b78d2a761756ceb61f21a469daf8dc6cd288dd462bfea9223a8",
+            "translation_revision_id": "sha256:be4f5c9332d5a097169f794cf57ed1baaf43932dad0901b37d6f9a9476f0a4c3"
+          },
+          "work_passage_id": "AmbEp78.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:49f1816cc6531d6fb18779f8f5e904c209ce3411d9402fdfad5ed6c1dea91676",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:0a05964c8fc40bfa23bfb2d1819bd7fcf8203eea12a919738d343bba32efd01b",
+            "source_revision_id": "sha256:653e6ad699c87b78d2a761756ceb61f21a469daf8dc6cd288dd462bfea9223a8",
+            "translation_revision_id": "sha256:be4f5c9332d5a097169f794cf57ed1baaf43932dad0901b37d6f9a9476f0a4c3"
+          },
+          "work_passage_id": "AmbEp78.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:025474bb50641bdbf2b16eb0ee8829d7ad72a5c371919663d5b7d582bbea1e15",
+          "sha256:49f1816cc6531d6fb18779f8f5e904c209ce3411d9402fdfad5ed6c1dea91676"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-5",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "credidit",
+            "before": "creditit",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "kind": "print_collation",
+            "work_location": "5"
+          }
+        ],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. V, 5)",
+            "(Ibid., 6)",
+            "(Deut. VI, 4)",
+            "(I Cor. XIII, 7)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "page_key": "665",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1323-1324열",
+            "segment_id": "sha256:3f459aa60c351ce0eb241f749d9cf2ae6400d41c7dcfed2d0b2fffeae42e9540",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "text": "Spiritu igitur ex fide spem justitiae exspectandam nobis asserit apostolus, et in libertatem vocatos, libertatem nostram in occasionem carnis non debere conferre. Siquidem neque circumcisio aliquid valet, neque praeputium: sed fides quae per charitatem operatur. Et ideo scriptum est: Diliges Dominum Deum tuum. Qui autem diligit, utique credit, et credendo unusquisque diligere incipit. Denique Abraham credidit, et sic diligere coepit: et credidit non ex parte, sed per omnia. Aliter enim plenam non poterat habere charitatem; quia scriptum est: Charitas credit omnia. Si non credit omnia, non videtur charitas esse perfecta. Ergo perfecta charitas omnem fidem habet.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:653e6ad699c87b78d2a761756ceb61f21a469daf8dc6cd288dd462bfea9223a8",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Spiritu igitur ex fide spem justitiae exspectandam nobis asserit apostolus, et in libertatem vocatos, libertatem nostram in occasionem carnis non debere conferre. Siquidem neque circumcisio aliquid valet, neque praeputium: sed fides quae per charitatem operatur. Et ideo scriptum est: Diliges Dominum Deum tuum. Qui autem diligit, utique credit, et credendo unusquisque diligere incipit. Denique Abraham credidit, et sic diligere coepit: et credidit non ex parte, sed per omnia. Aliter enim plenam non poterat habere charitatem; quia scriptum est: Charitas credit omnia. Si non credit omnia, non videtur charitas esse perfecta. Ergo perfecta charitas omnem fidem habet.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "f82cf8fa67ed0a15febb7c7e5391325098f9de0a4ab4ffde2efd5eb1683c911d",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 5",
+        "work_passage_id": "AmbEp78.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 5:5-6, 13 및 신 6:5, 고전 13:7 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:3f459aa60c351ce0eb241f749d9cf2ae6400d41c7dcfed2d0b2fffeae42e9540"
+            ],
+            "text": "그러므로 사도는 우리가 성령으로 믿음을 따라 의롭게 되리라는 희망을 품고 기다려야 한다고 단언합니다. 또 자유를 누리도록 부르심을 받았으니 그 자유를 육신의 구실로 삼아서는 안 된다고 합니다. 할례를 받거나 받지 않거나 아무 효력이 없으며 사랑으로 일하는 믿음만 효력이 있습니다. 그래서 “주 너의 하나님을 사랑하여라”라고 기록되어 있습니다. 사랑하면 분명히 믿고 누구든지 믿으면서 사랑하기 시작합니다. 아브라함도 믿었고 그렇게 사랑하기 시작했습니다. 일부만 믿지 않고 모든 것을 믿었습니다. 그렇지 않았다면 온전한 사랑을 지닐 수 없었을 것입니다. “사랑은 모든 것을 믿습니다”라고 기록되어 있기 때문입니다. 모든 것을 믿지 않는다면 사랑이 완전해 보이지 않습니다. 그러므로 완전한 사랑은 모든 믿음을 지닙니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:653e6ad699c87b78d2a761756ceb61f21a469daf8dc6cd288dd462bfea9223a8"
+        ],
+        "text": "그러므로 사도는 우리가 성령으로 믿음을 따라 의롭게 되리라는 희망을 품고 기다려야 한다고 단언합니다. 또 자유를 누리도록 부르심을 받았으니 그 자유를 육신의 구실로 삼아서는 안 된다고 합니다. 할례를 받거나 받지 않거나 아무 효력이 없으며 사랑으로 일하는 믿음만 효력이 있습니다. 그래서 “주 너의 하나님을 사랑하여라”라고 기록되어 있습니다. 사랑하면 분명히 믿고 누구든지 믿으면서 사랑하기 시작합니다. 아브라함도 믿었고 그렇게 사랑하기 시작했습니다. 일부만 믿지 않고 모든 것을 믿었습니다. 그렇지 않았다면 온전한 사랑을 지닐 수 없었을 것입니다. “사랑은 모든 것을 믿습니다”라고 기록되어 있기 때문입니다. 모든 것을 믿지 않는다면 사랑이 완전해 보이지 않습니다. 그러므로 완전한 사랑은 모든 믿음을 지닙니다.",
+        "translation_revision_id": "sha256:be4f5c9332d5a097169f794cf57ed1baaf43932dad0901b37d6f9a9476f0a4c3",
+        "work_passage_id": "AmbEp78.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp78.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c3eb82035b2552e6f1c72c131b70c161275e5cd0f84f01fd463f49a42f3c6ea7",
+        "part_links": [
+          [
+            "sha256:28f29f599865e7d3cb4589094f86ed0fd9d065dd7a54d510f6e69c114556b782"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:50f16bca10e92cfb72d7516834d5a82a88ad6e8573c7120d157648d3d110055d"
+        ],
+        "translation_revision_ids": [
+          "sha256:6e47294a97a7eda9812868321c9706629eefb129bea4e9f953d15a5578dcff4a"
+        ],
+        "work_passage_id": "AmbEp78.6"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:8db35c0ec1678d51773332221c8bf62ac343e07a757f527db2597174b24b607b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c3eb82035b2552e6f1c72c131b70c161275e5cd0f84f01fd463f49a42f3c6ea7",
+            "source_revision_id": "sha256:50f16bca10e92cfb72d7516834d5a82a88ad6e8573c7120d157648d3d110055d",
+            "translation_revision_id": "sha256:6e47294a97a7eda9812868321c9706629eefb129bea4e9f953d15a5578dcff4a"
+          },
+          "work_passage_id": "AmbEp78.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0804920e7feca20c48afcc0d888f811a973674d96f4134501282e5d90cd6b7df",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c3eb82035b2552e6f1c72c131b70c161275e5cd0f84f01fd463f49a42f3c6ea7",
+            "source_revision_id": "sha256:50f16bca10e92cfb72d7516834d5a82a88ad6e8573c7120d157648d3d110055d",
+            "translation_revision_id": "sha256:6e47294a97a7eda9812868321c9706629eefb129bea4e9f953d15a5578dcff4a"
+          },
+          "work_passage_id": "AmbEp78.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:8db35c0ec1678d51773332221c8bf62ac343e07a757f527db2597174b24b607b",
+          "sha256:0804920e7feca20c48afcc0d888f811a973674d96f4134501282e5d90cd6b7df"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Cor. XIII, 2)",
+            "(Ibid., 13)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "page_key": "665",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1323-1324열",
+            "segment_id": "sha256:28f29f599865e7d3cb4589094f86ed0fd9d065dd7a54d510f6e69c114556b782",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "text": "Non tamen facile dixerim, quod continuo omnis fides perfectam charitatem habeat; quia Apostolus dixit: Si habuero omnem fidem, ita ut montes transferam, charitatem autem non habeam, nihil mihi prodest. Etenim cum tria sint maxime in viro christiano, spes, fides, charitas: major his est charitas.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:50f16bca10e92cfb72d7516834d5a82a88ad6e8573c7120d157648d3d110055d",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Non tamen facile dixerim, quod continuo omnis fides perfectam charitatem habeat; quia Apostolus dixit: Si habuero omnem fidem, ita ut montes transferam, charitatem autem non habeam, nihil mihi prodest. Etenim cum tria sint maxime in viro christiano, spes, fides, charitas: major his est charitas.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "9f8ac732e977c6e11f6dea95d0cb09f13695506e06dc0195c98f54d7d2487b5f",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 6",
+        "work_passage_id": "AmbEp78.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고전 13:2, 13 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:28f29f599865e7d3cb4589094f86ed0fd9d065dd7a54d510f6e69c114556b782"
+            ],
+            "text": "그렇다고 모든 믿음에 곧바로 완전한 사랑이 있다고 선뜻 말하지는 않겠습니다. 사도가 “산을 옮길 만한 모든 믿음이 있어도 사랑이 없으면 내게 아무 유익이 없습니다”라고 했기 때문입니다. 그리스도인에게 가장 중요한 세 가지는 희망과 믿음과 사랑인데 그 가운데 가장 큰 것은 사랑입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:50f16bca10e92cfb72d7516834d5a82a88ad6e8573c7120d157648d3d110055d"
+        ],
+        "text": "그렇다고 모든 믿음에 곧바로 완전한 사랑이 있다고 선뜻 말하지는 않겠습니다. 사도가 “산을 옮길 만한 모든 믿음이 있어도 사랑이 없으면 내게 아무 유익이 없습니다”라고 했기 때문입니다. 그리스도인에게 가장 중요한 세 가지는 희망과 믿음과 사랑인데 그 가운데 가장 큰 것은 사랑입니다.",
+        "translation_revision_id": "sha256:6e47294a97a7eda9812868321c9706629eefb129bea4e9f953d15a5578dcff4a",
+        "work_passage_id": "AmbEp78.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp78.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:56a117348433738c93b32f0ba69169c6ef53657a6f922d6942cb557f898989ea",
+        "part_links": [
+          [
+            "sha256:4df19b8b09ec14fe9c6d5daf8429be3746ee9d478f21d56d595a59fe95be30e4"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:714fe0919a267ed5c92b3e0f23d4505ff23ab60fb1fb4e2ce8660377c0798cab"
+        ],
+        "translation_revision_ids": [
+          "sha256:0045b18379c90a12288623674be9320cace15bd75ca415f555da3e3a37fb136f"
+        ],
+        "work_passage_id": "AmbEp78.7"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:11a42b5f5e4e15ab00edc47d229066b074fb762f433bbe2ce0a757b32b0bbe55",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:56a117348433738c93b32f0ba69169c6ef53657a6f922d6942cb557f898989ea",
+            "source_revision_id": "sha256:714fe0919a267ed5c92b3e0f23d4505ff23ab60fb1fb4e2ce8660377c0798cab",
+            "translation_revision_id": "sha256:0045b18379c90a12288623674be9320cace15bd75ca415f555da3e3a37fb136f"
+          },
+          "work_passage_id": "AmbEp78.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:80973265e7063220188fff4fa77581b81e234f3a334c5c8b0f3198cb866f4200",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:56a117348433738c93b32f0ba69169c6ef53657a6f922d6942cb557f898989ea",
+            "source_revision_id": "sha256:714fe0919a267ed5c92b3e0f23d4505ff23ab60fb1fb4e2ce8660377c0798cab",
+            "translation_revision_id": "sha256:0045b18379c90a12288623674be9320cace15bd75ca415f555da3e3a37fb136f"
+          },
+          "work_passage_id": "AmbEp78.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:11a42b5f5e4e15ab00edc47d229066b074fb762f433bbe2ce0a757b32b0bbe55",
+          "sha256:80973265e7063220188fff4fa77581b81e234f3a334c5c8b0f3198cb866f4200"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-7",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "si is qui",
+            "before": "si his qui",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "kind": "print_collation",
+            "work_location": "7"
+          },
+          {
+            "after": "utique is qui",
+            "before": "utique his qui",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "kind": "print_collation",
+            "work_location": "7"
+          }
+        ],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Joan. IV, 7)",
+            "(Ibid., III, 9)",
+            "(I Pet. IV, 8)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "page_key": "665",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1323-1324열",
+            "segment_id": "sha256:4df19b8b09ec14fe9c6d5daf8429be3746ee9d478f21d56d595a59fe95be30e4",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "text": "Sed arbitror propositi gratia hoc dixisse Apostolum; neque enim videtur mihi qui habeat omnem fidem, ita ut montes transferat, charitatem non habere; quomodo et illud, si habeat aliquis omnia mysteria, et omnem scientiam; quomodo non habeat charitatem, praesertim cum dicat Joannes: Quia omnis qui credit quia Jesus Christus est, de Deo natus est; et supra ipse dixerit: Quoniam qui de Deo natus est, non peccat? Unde colligitur, si is qui credit quia Jesus Christus est, de Deo natus est; et qui de Deo natus est, non peccat: utique is qui credat quia Jesus Christus est, non peccat. Si quis autem peccat, non credit: qui autem non credit, nec diligit: qui autem non diligit, peccato obnoxius est. Ergo non diligit, qui peccat; charitas enim multitudinem operit peccatorum. Quod si charitas peccandi excludit affectum, quandoquidem etiam timorem excludit foras, plena est utique perfectae fidei charitas.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:714fe0919a267ed5c92b3e0f23d4505ff23ab60fb1fb4e2ce8660377c0798cab",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Sed arbitror propositi gratia hoc dixisse Apostolum; neque enim videtur mihi qui habeat omnem fidem, ita ut montes transferat, charitatem non habere; quomodo et illud, si habeat aliquis omnia mysteria, et omnem scientiam; quomodo non habeat charitatem, praesertim cum dicat Joannes: Quia omnis qui credit quia Jesus Christus est, de Deo natus est; et supra ipse dixerit: Quoniam qui de Deo natus est, non peccat? Unde colligitur, si is qui credit quia Jesus Christus est, de Deo natus est; et qui de Deo natus est, non peccat: utique is qui credat quia Jesus Christus est, non peccat. Si quis autem peccat, non credit: qui autem non credit, nec diligit: qui autem non diligit, peccato obnoxius est. Ergo non diligit, qui peccat; charitas enim multitudinem operit peccatorum. Quod si charitas peccandi excludit affectum, quandoquidem etiam timorem excludit foras, plena est utique perfectae fidei charitas.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "137b99d858377c78281d159e2b738b517fe51620af62232975e68e1f7cb19331",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 7",
+        "work_passage_id": "AmbEp78.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요일 5:1 및 요일 3:9, 벧전 4:8 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:4df19b8b09ec14fe9c6d5daf8429be3746ee9d478f21d56d595a59fe95be30e4"
+            ],
+            "text": "그러나 사도는 논지를 밝히려고 그렇게 가정했다고 생각합니다. 산을 옮길 만한 모든 믿음이 있으면서 사랑이 없을 수 있다고는 생각하지 않습니다. 모든 신비와 모든 지식을 지닌 경우도 마찬가지입니다. 그런 사람에게 어떻게 사랑이 없겠습니까? 더구나 요한은 “예수께서 그리스도이심을 믿는 사람은 누구나 하나님에게서 났습니다”라고 말하지 않습니까? 앞에서는 그 자신이 “하나님에게서 난 사람은 죄를 짓지 않습니다”라고 했습니다. 예수께서 그리스도이심을 믿는 사람이 하나님에게서 났고 하나님에게서 난 사람이 죄를 짓지 않는다면 예수께서 그리스도이심을 믿는 사람은 분명 죄를 짓지 않는다는 결론이 나옵니다. 죄를 짓는다면 믿지 않는 것이며 믿지 않으면 사랑하지도 않습니다. 사랑하지 않으면 죄에 매입니다. 그러니 죄를 지을 때에는 사랑하지 않는 것입니다. 사랑은 허다한 죄를 덮기 때문입니다. 사랑이 두려움까지 밖으로 내쫓고 죄를 짓고 싶은 마음을 몰아낸다면 사랑에는 분명 온전한 믿음이 가득합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:714fe0919a267ed5c92b3e0f23d4505ff23ab60fb1fb4e2ce8660377c0798cab"
+        ],
+        "text": "그러나 사도는 논지를 밝히려고 그렇게 가정했다고 생각합니다. 산을 옮길 만한 모든 믿음이 있으면서 사랑이 없을 수 있다고는 생각하지 않습니다. 모든 신비와 모든 지식을 지닌 경우도 마찬가지입니다. 그런 사람에게 어떻게 사랑이 없겠습니까? 더구나 요한은 “예수께서 그리스도이심을 믿는 사람은 누구나 하나님에게서 났습니다”라고 말하지 않습니까? 앞에서는 그 자신이 “하나님에게서 난 사람은 죄를 짓지 않습니다”라고 했습니다. 예수께서 그리스도이심을 믿는 사람이 하나님에게서 났고 하나님에게서 난 사람이 죄를 짓지 않는다면 예수께서 그리스도이심을 믿는 사람은 분명 죄를 짓지 않는다는 결론이 나옵니다. 죄를 짓는다면 믿지 않는 것이며 믿지 않으면 사랑하지도 않습니다. 사랑하지 않으면 죄에 매입니다. 그러니 죄를 지을 때에는 사랑하지 않는 것입니다. 사랑은 허다한 죄를 덮기 때문입니다. 사랑이 두려움까지 밖으로 내쫓고 죄를 짓고 싶은 마음을 몰아낸다면 사랑에는 분명 온전한 믿음이 가득합니다.",
+        "translation_revision_id": "sha256:0045b18379c90a12288623674be9320cace15bd75ca415f555da3e3a37fb136f",
+        "work_passage_id": "AmbEp78.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp78.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:8f036b3dd5dc8efc678cf9f42dd83442f793afc33c0e6ff624b257075b76f2c4",
+        "part_links": [
+          [
+            "sha256:6f1150f27b396c7670033426b180068c49f3c3a17ca3c07db9ae9d1cbeba5a3d",
+            "sha256:7a7a0e689c742f42b362c02ab09f34e26d3b95d9791f86e4b8da7f2a05bc070b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:6327af98408ee704112e4baa2df928c017759c25d9ba21e62c0939e15e3bf946"
+        ],
+        "translation_revision_ids": [
+          "sha256:92b3ccf6dd6ad75ff964a70a77ad0dbc211caaef7eb4a439fb59b037196dd448"
+        ],
+        "work_passage_id": "AmbEp78.8"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:822d63152b6da87307a1cf023f3e4dd9a1291a18644c39e08de9d4269d341ca3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:8f036b3dd5dc8efc678cf9f42dd83442f793afc33c0e6ff624b257075b76f2c4",
+            "source_revision_id": "sha256:6327af98408ee704112e4baa2df928c017759c25d9ba21e62c0939e15e3bf946",
+            "translation_revision_id": "sha256:92b3ccf6dd6ad75ff964a70a77ad0dbc211caaef7eb4a439fb59b037196dd448"
+          },
+          "work_passage_id": "AmbEp78.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7fb4388813575113df4cf6ab86d79fcda4ded11ea87f44bc1ecc5c420e676244",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:8f036b3dd5dc8efc678cf9f42dd83442f793afc33c0e6ff624b257075b76f2c4",
+            "source_revision_id": "sha256:6327af98408ee704112e4baa2df928c017759c25d9ba21e62c0939e15e3bf946",
+            "translation_revision_id": "sha256:92b3ccf6dd6ad75ff964a70a77ad0dbc211caaef7eb4a439fb59b037196dd448"
+          },
+          "work_passage_id": "AmbEp78.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:822d63152b6da87307a1cf023f3e4dd9a1291a18644c39e08de9d4269d341ca3",
+          "sha256:7fb4388813575113df4cf6ab86d79fcda4ded11ea87f44bc1ecc5c420e676244"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Luc. XVII, 15)",
+            "(Matth. XIV, 32)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "page_key": "665",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1323-1324열",
+            "segment_id": "sha256:6f1150f27b396c7670033426b180068c49f3c3a17ca3c07db9ae9d1cbeba5a3d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+            "text": "Denique apostoli, qui futuri erant amici, dixerunt: Adauge nobis fidem, petentes a bono medico, ut infirmantem in se fidem sanaret. Infirmabatur adhuc fides in iis, cum audiret etiam Petrus: Minimae fidei, quare dubitasti? Ergo fides velut praevia",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "page_key": "666",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1325-1326열",
+            "segment_id": "sha256:7a7a0e689c742f42b362c02ab09f34e26d3b95d9791f86e4b8da7f2a05bc070b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "text": "charitatis occupat animam, et praeparat semitas venturae dilectioni. Sic omnis fides est, ubi perfectio charitatis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:6327af98408ee704112e4baa2df928c017759c25d9ba21e62c0939e15e3bf946",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Denique apostoli, qui futuri erant amici, dixerunt: Adauge nobis fidem, petentes a bono medico, ut infirmantem in se fidem sanaret. Infirmabatur adhuc fides in iis, cum audiret etiam Petrus: Minimae fidei, quare dubitasti? Ergo fides velut praevia charitatis occupat animam, et praeparat semitas venturae dilectioni. Sic omnis fides est, ubi perfectio charitatis.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5bb4792c4c6d6127866331d85766027bdc628c380bef163ba1ee73956c6cb1c6",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 8",
+        "work_passage_id": "AmbEp78.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "눅 17:5 및 마 14:31 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6f1150f27b396c7670033426b180068c49f3c3a17ca3c07db9ae9d1cbeba5a3d",
+              "sha256:7a7a0e689c742f42b362c02ab09f34e26d3b95d9791f86e4b8da7f2a05bc070b"
+            ],
+            "text": "마침내 주님의 벗이 될 사도들도 “우리에게 믿음을 더하여 주십시오”라고 말했습니다. 선한 의사에게 자기들 안에서 병든 믿음을 고쳐 달라고 청했습니다. 베드로까지 “믿음이 작은 이여, 왜 의심하였느냐?”라는 말씀을 들었을 때 그들의 믿음은 아직 약했습니다. 그러므로 믿음은 사랑에 앞서 영혼을 차지하고 뒤따라올 사랑을 위해 길을 닦습니다. 이처럼 사랑이 온전한 곳에 모든 믿음이 있습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:6327af98408ee704112e4baa2df928c017759c25d9ba21e62c0939e15e3bf946"
+        ],
+        "text": "마침내 주님의 벗이 될 사도들도 “우리에게 믿음을 더하여 주십시오”라고 말했습니다. 선한 의사에게 자기들 안에서 병든 믿음을 고쳐 달라고 청했습니다. 베드로까지 “믿음이 작은 이여, 왜 의심하였느냐?”라는 말씀을 들었을 때 그들의 믿음은 아직 약했습니다. 그러므로 믿음은 사랑에 앞서 영혼을 차지하고 뒤따라올 사랑을 위해 길을 닦습니다. 이처럼 사랑이 온전한 곳에 모든 믿음이 있습니다.",
+        "translation_revision_id": "sha256:92b3ccf6dd6ad75ff964a70a77ad0dbc211caaef7eb4a439fb59b037196dd448",
+        "work_passage_id": "AmbEp78.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp78.8"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:9f85226126195c9a855382820aefc9d7a36db4c2e3fe6c9b60be61c11d071bfa",
+        "part_links": [
+          [
+            "sha256:3b56145c33401f710f69ca704caf7e5f1129a090bc59ec552fb94ba3588042db"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:077885debfcfb724a7de939215be093e221c28ba8c509c41a1771e4a7cc92a98"
+        ],
+        "translation_revision_ids": [
+          "sha256:c4bc06dc818eb97213a7063211b4e23ab55d49f4c9cb74cc0f8959c891a0f9c2"
+        ],
+        "work_passage_id": "AmbEp78.9"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 9, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-9",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-9",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:04d44d402f226a4c18396a04070e74b012d55dc2b622dc08ef4e45ac5a5496c1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:9f85226126195c9a855382820aefc9d7a36db4c2e3fe6c9b60be61c11d071bfa",
+            "source_revision_id": "sha256:077885debfcfb724a7de939215be093e221c28ba8c509c41a1771e4a7cc92a98",
+            "translation_revision_id": "sha256:c4bc06dc818eb97213a7063211b4e23ab55d49f4c9cb74cc0f8959c891a0f9c2"
+          },
+          "work_passage_id": "AmbEp78.9"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:4a3aa8c05b45ccb6a9eb2ff7c60dd6beb15937fd8657c76f9810600c689096b6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:9f85226126195c9a855382820aefc9d7a36db4c2e3fe6c9b60be61c11d071bfa",
+            "source_revision_id": "sha256:077885debfcfb724a7de939215be093e221c28ba8c509c41a1771e4a7cc92a98",
+            "translation_revision_id": "sha256:c4bc06dc818eb97213a7063211b4e23ab55d49f4c9cb74cc0f8959c891a0f9c2"
+          },
+          "work_passage_id": "AmbEp78.9"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:04d44d402f226a4c18396a04070e74b012d55dc2b622dc08ef4e45ac5a5496c1",
+          "sha256:4a3aa8c05b45ccb6a9eb2ff7c60dd6beb15937fd8657c76f9810600c689096b6"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-9",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 9
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Cor. XIII, 7)",
+            "(Ibid.)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "page_key": "666",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1325-1326열",
+            "segment_id": "sha256:3b56145c33401f710f69ca704caf7e5f1129a090bc59ec552fb94ba3588042db",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "text": "Ideo puto dici quia charitas credit omnia, hoc est, facit fidem omnia credere, et habere hujusmodi animam omnem fidem. Ac per hoc ubi perfecta charitas, ibi omnis fides: sicut ubi perfecta charitas, ibi spes omnis. Denique sicut omnia credit, ita scriptum est quia sperat omnia. Ideo major, quia spem, fidemque complectitur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:077885debfcfb724a7de939215be093e221c28ba8c509c41a1771e4a7cc92a98",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Ideo puto dici quia charitas credit omnia, hoc est, facit fidem omnia credere, et habere hujusmodi animam omnem fidem. Ac per hoc ubi perfecta charitas, ibi omnis fides: sicut ubi perfecta charitas, ibi spes omnis. Denique sicut omnia credit, ita scriptum est quia sperat omnia. Ideo major, quia spem, fidemque complectitur.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "a067241726e10460e064ebfadf592fa926b01497617936e3d8e4033f4de386f2",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 9",
+        "work_passage_id": "AmbEp78.9"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고전 13:7 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:3b56145c33401f710f69ca704caf7e5f1129a090bc59ec552fb94ba3588042db"
+            ],
+            "text": "“사랑은 모든 것을 믿습니다”라고 하는 까닭이 여기에 있다고 생각합니다. 사랑은 믿음으로 하여금 모든 것을 믿게 하고 그런 영혼이 모든 믿음을 지니게 합니다. 그러므로 온전한 사랑이 있는 곳에 모든 믿음이 있습니다. 온전한 사랑이 있는 곳에 모든 희망이 있는 것과 같습니다. 사랑은 모든 것을 믿듯이 “모든 것을 바랍니다”라고 기록되어 있습니다. 희망과 믿음을 모두 품기에 사랑이 더 큽니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:077885debfcfb724a7de939215be093e221c28ba8c509c41a1771e4a7cc92a98"
+        ],
+        "text": "“사랑은 모든 것을 믿습니다”라고 하는 까닭이 여기에 있다고 생각합니다. 사랑은 믿음으로 하여금 모든 것을 믿게 하고 그런 영혼이 모든 믿음을 지니게 합니다. 그러므로 온전한 사랑이 있는 곳에 모든 믿음이 있습니다. 온전한 사랑이 있는 곳에 모든 희망이 있는 것과 같습니다. 사랑은 모든 것을 믿듯이 “모든 것을 바랍니다”라고 기록되어 있습니다. 희망과 믿음을 모두 품기에 사랑이 더 큽니다.",
+        "translation_revision_id": "sha256:c4bc06dc818eb97213a7063211b4e23ab55d49f4c9cb74cc0f8959c891a0f9c2",
+        "work_passage_id": "AmbEp78.9"
+      },
+      "work_location": "9",
+      "work_passage_id": "AmbEp78.9"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:99a6025b543364ab069288690ce1b4035818526d58ee9779c2146ffcf7a6b29e",
+        "part_links": [
+          [
+            "sha256:b48a5b5490bc8e83dea33cb26f7e193dbd74dfc99e04e87f9fdbd64937b045b6"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:853313c98a872729c31d523e5d9b4dc211ddaeb4135b98cf90c1f3765e44e489"
+        ],
+        "translation_revision_ids": [
+          "sha256:8748ec5c3730a806aff52a525910603c3568e8067f7d15978cabbfa20a6c8df3"
+        ],
+        "work_passage_id": "AmbEp78.10"
+      },
+      "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 78번 · 오론티아누스에게 보낸 편지』 자체 단락 10, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-10",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-78/index.html#p-10",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:183d10173eac115da2f317be882486c291e38bcc4f6f6e08acb958f018fc14b3",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:99a6025b543364ab069288690ce1b4035818526d58ee9779c2146ffcf7a6b29e",
+            "source_revision_id": "sha256:853313c98a872729c31d523e5d9b4dc211ddaeb4135b98cf90c1f3765e44e489",
+            "translation_revision_id": "sha256:8748ec5c3730a806aff52a525910603c3568e8067f7d15978cabbfa20a6c8df3"
+          },
+          "work_passage_id": "AmbEp78.10"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:ee4fe024e79397d8d3fcc9c6edafb8c401e1337b50b9ba0382e2420dfbdc137e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:99a6025b543364ab069288690ce1b4035818526d58ee9779c2146ffcf7a6b29e",
+            "source_revision_id": "sha256:853313c98a872729c31d523e5d9b4dc211ddaeb4135b98cf90c1f3765e44e489",
+            "translation_revision_id": "sha256:8748ec5c3730a806aff52a525910603c3568e8067f7d15978cabbfa20a6c8df3"
+          },
+          "work_passage_id": "AmbEp78.10"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:183d10173eac115da2f317be882486c291e38bcc4f6f6e08acb958f018fc14b3",
+          "sha256:ee4fe024e79397d8d3fcc9c6edafb8c401e1337b50b9ba0382e2420dfbdc137e"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-78/index.html#p-10",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-78",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1323-1325열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1323-1325",
+          "letter_csel": 66,
+          "letter_maurist": 78,
+          "section": 10
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1323-1325",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. VI, 14)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-78-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "page_key": "666",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1325-1326열",
+            "segment_id": "sha256:b48a5b5490bc8e83dea33cb26f7e193dbd74dfc99e04e87f9fdbd64937b045b6",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "text": "Hanc charitatem habens, nihil timet; quia charitas timorem excludit foras; et ideo ablegato et exuto timore, omnia suffert, omnia sustinet. Qui ergo per charitatem omnia sustinet, non potest timere martyrium. Et ideo quasi victor, alibi in fine ait: Mihi enim mundus crucifixus est, et ego mundo. Vale, fili, et nos dilige; quia nos te diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1323-1325열",
+        "source_review_observation": "PL 16 (1880) 1323-1325열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:853313c98a872729c31d523e5d9b4dc211ddaeb4135b98cf90c1f3765e44e489",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Hanc charitatem habens, nihil timet; quia charitas timorem excludit foras; et ideo ablegato et exuto timore, omnia suffert, omnia sustinet. Qui ergo per charitatem omnia sustinet, non potest timere martyrium. Et ideo quasi victor, alibi in fine ait: Mihi enim mundus crucifixus est, et ego mundo. Vale, fili, et nos dilige; quia nos te diligimus.",
+        "transcription_input_path": "data/ambrose-letter-78/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "06ee98c0d2deb2d8de5751942aff03b1b7099791ea8204a073962d170fdbe037",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 78, 10",
+        "work_passage_id": "AmbEp78.10"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "요일 4:18 및 갈 6:14 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b48a5b5490bc8e83dea33cb26f7e193dbd74dfc99e04e87f9fdbd64937b045b6"
+            ],
+            "text": "이 사랑을 품으면 아무것도 두려워하지 않습니다. 사랑은 두려움을 밖으로 내쫓기 때문입니다. 그리하여 두려움을 멀리 보내고 벗어 버린 뒤에는 모든 것을 감싸고 모든 것을 견딥니다. 사랑으로 모든 것을 견디면 순교도 두려워할 수 없습니다. 그래서 사도는 다른 편지 끝에서 승리한 사람답게 “내게는 세상이 십자가에 못 박혔고 세상에는 내가 십자가에 못 박혔습니다”라고 말합니다. 아들이여, 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:853313c98a872729c31d523e5d9b4dc211ddaeb4135b98cf90c1f3765e44e489"
+        ],
+        "text": "이 사랑을 품으면 아무것도 두려워하지 않습니다. 사랑은 두려움을 밖으로 내쫓기 때문입니다. 그리하여 두려움을 멀리 보내고 벗어 버린 뒤에는 모든 것을 감싸고 모든 것을 견딥니다. 사랑으로 모든 것을 견디면 순교도 두려워할 수 없습니다. 그래서 사도는 다른 편지 끝에서 승리한 사람답게 “내게는 세상이 십자가에 못 박혔고 세상에는 내가 십자가에 못 박혔습니다”라고 말합니다. 아들이여, 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오.",
+        "translation_revision_id": "sha256:8748ec5c3730a806aff52a525910603c3568e8067f7d15978cabbfa20a6c8df3",
+        "work_passage_id": "AmbEp78.10"
+      },
+      "work_location": "10",
+      "work_passage_id": "AmbEp78.10"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-78/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.70",
+  "rights": {
+    "ambrose-letter-78-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-78-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 78. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1323-1325. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167437.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 78",
+      "PL 78번",
+      "PL 서신 78",
+      "PL 서신 78번",
+      "PL 16 서신 78",
+      "PL 16 서신 78번",
+      "마우리스트 78",
+      "마우리스트 78번",
+      "마우리스트 서신 78",
+      "마우리스트 서신 78번",
+      "구판 78",
+      "구판 78번",
+      "구판 서신 78",
+      "구판 서신 78번",
+      "미뉴판 78",
+      "미뉴판 78번",
+      "서신 78",
+      "서신 78번",
+      "서간 78",
+      "서간 78번",
+      "Epistula 78",
+      "Epistula 78번",
+      "Letter 78",
+      "Letter 78번",
+      "CSEL 66",
+      "CSEL 66번",
+      "CSEL 서신 66",
+      "CSEL 서신 66번",
+      "CSEL 82/2 66",
+      "CSEL 82/2 66번",
+      "CSEL 82/2 서신 66",
+      "CSEL 82/2 서신 66번",
+      "오론티아누스에게 보낸 편지 78",
+      "Letter to Orontianus 78"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-78-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-78",
+    "passages": 10,
+    "scope": "미뉴판 78번, CSEL 정규 서신 66번. 1-10절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 78번 · 오론티아누스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

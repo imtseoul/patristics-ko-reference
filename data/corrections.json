@@ -115333,5 +115333,90 @@
     ],
     "location": "2",
     "work_id": "ambrose-letter-74"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Lex paedagogus",
+        "before": "Lex pedagogus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "ambrose-letter-78"
+  },
+  {
+    "corrections": [
+      {
+        "after": "credidit",
+        "before": "creditit",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+        "kind": "print_collation",
+        "work_location": "5"
+      }
+    ],
+    "location": "5",
+    "work_id": "ambrose-letter-78"
+  },
+  {
+    "corrections": [
+      {
+        "after": "si is qui",
+        "before": "si his qui",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7"
+      },
+      {
+        "after": "utique is qui",
+        "before": "utique his qui",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n665/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7"
+      }
+    ],
+    "location": "7",
+    "work_id": "ambrose-letter-78"
+  },
+  {
+    "corrections": [
+      {
+        "after": "ad eum qui",
+        "before": "ad cum qui",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n667/mode/1up",
+        "kind": "print_collation",
+        "work_location": "6"
+      }
+    ],
+    "location": "6",
+    "work_id": "ambrose-letter-80"
+  },
+  {
+    "corrections": [
+      {
+        "after": "cecidit",
+        "before": "cedidit",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n668/mode/1up",
+        "kind": "print_collation",
+        "work_location": "6"
+      }
+    ],
+    "location": "6",
+    "work_id": "ambrose-letter-81"
+  },
+  {
+    "corrections": [
+      {
+        "after": "angustiis",
+        "before": "augustiis",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "ambrose-letter-81"
   }
 ]

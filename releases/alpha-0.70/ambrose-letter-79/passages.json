@@ -1,0 +1,793 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:d8f81edfbdc879e05a211b67acebf1018a7291a9be4a2b8a806c5d4cfd47796f",
+        "part_links": [
+          [
+            "sha256:28935fe7906346f60976b6c8fb45e603f02ce6d8332d716cc4a998f61d160586"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:2cc397a4f55dab7a29972c005c3070faaa504ac5c9a647c179fe8b50ec93dfab"
+        ],
+        "translation_revision_ids": [
+          "sha256:1183ab5f67d6b3e9c6faf59c9fe51c1a2161c33dcafe5d9eb3aac1f48167afec"
+        ],
+        "work_passage_id": "AmbEp79.1"
+      },
+      "annotation_rights_id": "ambrose-letter-79-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 79번 · 벨리키우스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-79/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-79/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1325-1326열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:8cfe1548ae137fffe2b06c54174f4c7224512920b9da70c6273a95e9b4c8afcf",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:d8f81edfbdc879e05a211b67acebf1018a7291a9be4a2b8a806c5d4cfd47796f",
+            "source_revision_id": "sha256:2cc397a4f55dab7a29972c005c3070faaa504ac5c9a647c179fe8b50ec93dfab",
+            "translation_revision_id": "sha256:1183ab5f67d6b3e9c6faf59c9fe51c1a2161c33dcafe5d9eb3aac1f48167afec"
+          },
+          "work_passage_id": "AmbEp79.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:93172b54e78a1437caac99df2c4f364b16d1042df7b5426e756eaf081be8fe6b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:d8f81edfbdc879e05a211b67acebf1018a7291a9be4a2b8a806c5d4cfd47796f",
+            "source_revision_id": "sha256:2cc397a4f55dab7a29972c005c3070faaa504ac5c9a647c179fe8b50ec93dfab",
+            "translation_revision_id": "sha256:1183ab5f67d6b3e9c6faf59c9fe51c1a2161c33dcafe5d9eb3aac1f48167afec"
+          },
+          "work_passage_id": "AmbEp79.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:8cfe1548ae137fffe2b06c54174f4c7224512920b9da70c6273a95e9b4c8afcf",
+          "sha256:93172b54e78a1437caac99df2c4f364b16d1042df7b5426e756eaf081be8fe6b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-79/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 79번, CSEL 정규 서신 9번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-79",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1325-1326열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1325-1326",
+          "letter_csel": 9,
+          "letter_maurist": 79,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1325-1326",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Deut. XXXII, 39)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-79-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "page_key": "666",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1325-1326열",
+            "segment_id": "sha256:28935fe7906346f60976b6c8fb45e603f02ce6d8332d716cc4a998f61d160586",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "text": "AMBROSIUS BELLICIO salutem. Jactatum te gravi aegritudine significasti mihi credidisse in Dominum Jesum, et jam coepisse revalescere. Ad salutem igitur ea infirmitas fuit, plus aculei quam periculi ferens; quia diu promissum remorabaris. Hoc est quod ait: Percutiam, et sanabo. Percussit infirmitate, sanavit fide. Vidit enim interiorem affectum tuum non vacuum piae cupiditatis, sed excuti dilationibus; et ideo admonere maluit, ita ut salutem non laederet, devotionem excitaret.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1325-1326열",
+        "source_review_observation": "PL 16 (1880) 1325-1326열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:2cc397a4f55dab7a29972c005c3070faaa504ac5c9a647c179fe8b50ec93dfab",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "AMBROSIUS BELLICIO salutem. Jactatum te gravi aegritudine significasti mihi credidisse in Dominum Jesum, et jam coepisse revalescere. Ad salutem igitur ea infirmitas fuit, plus aculei quam periculi ferens; quia diu promissum remorabaris. Hoc est quod ait: Percutiam, et sanabo. Percussit infirmitate, sanavit fide. Vidit enim interiorem affectum tuum non vacuum piae cupiditatis, sed excuti dilationibus; et ideo admonere maluit, ita ut salutem non laederet, devotionem excitaret.",
+        "transcription_input_path": "data/ambrose-letter-79/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "02c55056a549609a1ae1dc4b9e7065cdff820d75fff622cdf8ac8980db5a362f",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 79, 1",
+        "work_passage_id": "AmbEp79.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "신 32:39 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:28935fe7906346f60976b6c8fb45e603f02ce6d8332d716cc4a998f61d160586"
+            ],
+            "text": "암브로시우스가 벨리키우스에게 문안합니다. 그대는 중병에 시달리다가 주 예수를 믿게 되었고 벌써 기운을 되찾기 시작했다고 내게 알려 왔습니다. 그러니 그 병은 그대를 구원하기 위한 것이었습니다. 그대가 오래전에 한 약속을 미루고 있었기에 위험을 가져오기보다 그대를 찔러 깨운 것입니다. “내가 치고 내가 고치겠다”라는 말씀이 바로 이 뜻입니다. 병으로 치시고 믿음으로 고치셨습니다. 그대의 속마음에 경건한 열망이 있으나 자꾸 미루는 사이에 사그라지는 것을 보셨습니다. 그래서 그대의 생명을 해치지 않으면서도 헌신할 마음을 일깨우도록 타이르기를 택하셨습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:2cc397a4f55dab7a29972c005c3070faaa504ac5c9a647c179fe8b50ec93dfab"
+        ],
+        "text": "암브로시우스가 벨리키우스에게 문안합니다. 그대는 중병에 시달리다가 주 예수를 믿게 되었고 벌써 기운을 되찾기 시작했다고 내게 알려 왔습니다. 그러니 그 병은 그대를 구원하기 위한 것이었습니다. 그대가 오래전에 한 약속을 미루고 있었기에 위험을 가져오기보다 그대를 찔러 깨운 것입니다. “내가 치고 내가 고치겠다”라는 말씀이 바로 이 뜻입니다. 병으로 치시고 믿음으로 고치셨습니다. 그대의 속마음에 경건한 열망이 있으나 자꾸 미루는 사이에 사그라지는 것을 보셨습니다. 그래서 그대의 생명을 해치지 않으면서도 헌신할 마음을 일깨우도록 타이르기를 택하셨습니다.",
+        "translation_revision_id": "sha256:1183ab5f67d6b3e9c6faf59c9fe51c1a2161c33dcafe5d9eb3aac1f48167afec",
+        "work_passage_id": "AmbEp79.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp79.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c2fa6753777817b79e84581543d8e39756f97360e0cfac10690f8e79d508f24b",
+        "part_links": [
+          [
+            "sha256:28076ddd57aeeeb03952ed3cadff49e2bf03597b7274f0b7c7e233e432327c33"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:40d98248d87e122b94f9b29af09a4153062f23290da37601a97212152ed135ef"
+        ],
+        "translation_revision_ids": [
+          "sha256:a60bd1fe63443d6d45a34c6f68aef1f443129772a81e446dfd6a2d5e2f23d925"
+        ],
+        "work_passage_id": "AmbEp79.2"
+      },
+      "annotation_rights_id": "ambrose-letter-79-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 79번 · 벨리키우스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-79/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-79/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1325-1326열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:1d8f0ef62febc9da0a1f6c601519f47a64eb17ed40107b793856c1211d471266",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c2fa6753777817b79e84581543d8e39756f97360e0cfac10690f8e79d508f24b",
+            "source_revision_id": "sha256:40d98248d87e122b94f9b29af09a4153062f23290da37601a97212152ed135ef",
+            "translation_revision_id": "sha256:a60bd1fe63443d6d45a34c6f68aef1f443129772a81e446dfd6a2d5e2f23d925"
+          },
+          "work_passage_id": "AmbEp79.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0b8c879df4f67daa1655c1caeb04abc8eb69fdf8daf33a37bea0985a75f12537",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c2fa6753777817b79e84581543d8e39756f97360e0cfac10690f8e79d508f24b",
+            "source_revision_id": "sha256:40d98248d87e122b94f9b29af09a4153062f23290da37601a97212152ed135ef",
+            "translation_revision_id": "sha256:a60bd1fe63443d6d45a34c6f68aef1f443129772a81e446dfd6a2d5e2f23d925"
+          },
+          "work_passage_id": "AmbEp79.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:1d8f0ef62febc9da0a1f6c601519f47a64eb17ed40107b793856c1211d471266",
+          "sha256:0b8c879df4f67daa1655c1caeb04abc8eb69fdf8daf33a37bea0985a75f12537"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-79/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 79번, CSEL 정규 서신 9번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-79",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1325-1326열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1325-1326",
+          "letter_csel": 9,
+          "letter_maurist": 79,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1325-1326",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Matth. VIII, 7)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-79-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "page_key": "666",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1325-1326열",
+            "segment_id": "sha256:28076ddd57aeeeb03952ed3cadff49e2bf03597b7274f0b7c7e233e432327c33",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "text": "Quomodo enim saluti noceret, qui solet dicere, ut legimus in Evangelio: Ego veniam, et curabo eum? Ergo et cum a tuis invitaretur, ut inviseret domum tuam, sine dubio dixit: Ego veniam, et curabo eum. Et si non audisti eum, ille tamen quasi Deus insensibiliter locutus est: et si non vidisti eum, ille tamen quod te incorporaliter inviserit, dubitari non potest.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1325-1326열",
+        "source_review_observation": "PL 16 (1880) 1325-1326열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:40d98248d87e122b94f9b29af09a4153062f23290da37601a97212152ed135ef",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Quomodo enim saluti noceret, qui solet dicere, ut legimus in Evangelio: Ego veniam, et curabo eum? Ergo et cum a tuis invitaretur, ut inviseret domum tuam, sine dubio dixit: Ego veniam, et curabo eum. Et si non audisti eum, ille tamen quasi Deus insensibiliter locutus est: et si non vidisti eum, ille tamen quod te incorporaliter inviserit, dubitari non potest.",
+        "transcription_input_path": "data/ambrose-letter-79/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "8082f185a5dd0551d5d24be2eba21891432bf769fdefad1437199a98519f8ecb",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 79, 2",
+        "work_passage_id": "AmbEp79.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "마 8:7 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:28076ddd57aeeeb03952ed3cadff49e2bf03597b7274f0b7c7e233e432327c33"
+            ],
+            "text": "복음서에서 읽듯이 “내가 가서 그를 고쳐 주겠다”라고 늘 말씀하시는 분이 어떻게 생명을 해치시겠습니까? 그대의 가족들이 그대의 집을 찾아 달라고 청했을 때에도 분명 “내가 가서 그를 고쳐 주겠다”라고 하셨을 것입니다. 그대가 듣지 못했을지라도 하나님이신 그분은 감각으로 알아차릴 수 없는 방식으로 말씀하셨습니다. 그대가 보지 못했을지라도 육신의 모습 없이 그대를 찾아오셨음은 의심할 수 없습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:40d98248d87e122b94f9b29af09a4153062f23290da37601a97212152ed135ef"
+        ],
+        "text": "복음서에서 읽듯이 “내가 가서 그를 고쳐 주겠다”라고 늘 말씀하시는 분이 어떻게 생명을 해치시겠습니까? 그대의 가족들이 그대의 집을 찾아 달라고 청했을 때에도 분명 “내가 가서 그를 고쳐 주겠다”라고 하셨을 것입니다. 그대가 듣지 못했을지라도 하나님이신 그분은 감각으로 알아차릴 수 없는 방식으로 말씀하셨습니다. 그대가 보지 못했을지라도 육신의 모습 없이 그대를 찾아오셨음은 의심할 수 없습니다.",
+        "translation_revision_id": "sha256:a60bd1fe63443d6d45a34c6f68aef1f443129772a81e446dfd6a2d5e2f23d925",
+        "work_passage_id": "AmbEp79.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp79.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:5a2a11b91c4fc44ddfa3ab3e79713d8ec8bc8d3c79dd05348e15412e5dbb1f16",
+        "part_links": [
+          [
+            "sha256:f4c8e04507f79399aab155eee78fcd27652e6546d5ef572426e28830362645d5"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:210cbbbeb1c9292855a047b59e63478b1ace61370d8d7d89e2a5e159e479cb40"
+        ],
+        "translation_revision_ids": [
+          "sha256:639b635566a4d547381ff1e79292e25e9070a56d4b42d2a2d5edc9683d3433ab"
+        ],
+        "work_passage_id": "AmbEp79.3"
+      },
+      "annotation_rights_id": "ambrose-letter-79-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 79번 · 벨리키우스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-79/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-79/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1325-1326열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2f016060a883fa69a855070117b0b689521bc30dba0b9f881af3ca1fbb594cb7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:5a2a11b91c4fc44ddfa3ab3e79713d8ec8bc8d3c79dd05348e15412e5dbb1f16",
+            "source_revision_id": "sha256:210cbbbeb1c9292855a047b59e63478b1ace61370d8d7d89e2a5e159e479cb40",
+            "translation_revision_id": "sha256:639b635566a4d547381ff1e79292e25e9070a56d4b42d2a2d5edc9683d3433ab"
+          },
+          "work_passage_id": "AmbEp79.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:289d57ddcf82d7ea5f1ee6b4be98a5d09030fa41bad170cd16315d30926e2dd2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:5a2a11b91c4fc44ddfa3ab3e79713d8ec8bc8d3c79dd05348e15412e5dbb1f16",
+            "source_revision_id": "sha256:210cbbbeb1c9292855a047b59e63478b1ace61370d8d7d89e2a5e159e479cb40",
+            "translation_revision_id": "sha256:639b635566a4d547381ff1e79292e25e9070a56d4b42d2a2d5edc9683d3433ab"
+          },
+          "work_passage_id": "AmbEp79.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:2f016060a883fa69a855070117b0b689521bc30dba0b9f881af3ca1fbb594cb7",
+          "sha256:289d57ddcf82d7ea5f1ee6b4be98a5d09030fa41bad170cd16315d30926e2dd2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-79/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 79번, CSEL 정규 서신 9번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-79",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1325-1326열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1325-1326",
+          "letter_csel": 9,
+          "letter_maurist": 79,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1325-1326",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Act. XVII, 28)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-79-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "page_key": "666",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1325-1326열",
+            "segment_id": "sha256:f4c8e04507f79399aab155eee78fcd27652e6546d5ef572426e28830362645d5",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "text": "Sed vidisti eum, qui credidisti ei; vidisti eum, qui recepisti eum hospitio tuae mentis: vidisti eum spiritu, vidisti eum oculis interioribus. Tene ergo hospitem novum, diu exspectatum, sed sero susceptum: in quo et vivimus, et sumus et movemur. Gustasti igitur fidei prima exordia, non fiat verbum occultum in corde tuo. Haec omnis gratia est, hoc est omne munus. Nemo enim penetralia domus de ingressu aestimat, siquidem omnis fructus in interioribus est; neque enim sapientis est a fenestra respicere in domum, et stultitia hominis audire per ostium.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1325-1326열",
+        "source_review_observation": "PL 16 (1880) 1325-1326열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:210cbbbeb1c9292855a047b59e63478b1ace61370d8d7d89e2a5e159e479cb40",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Sed vidisti eum, qui credidisti ei; vidisti eum, qui recepisti eum hospitio tuae mentis: vidisti eum spiritu, vidisti eum oculis interioribus. Tene ergo hospitem novum, diu exspectatum, sed sero susceptum: in quo et vivimus, et sumus et movemur. Gustasti igitur fidei prima exordia, non fiat verbum occultum in corde tuo. Haec omnis gratia est, hoc est omne munus. Nemo enim penetralia domus de ingressu aestimat, siquidem omnis fructus in interioribus est; neque enim sapientis est a fenestra respicere in domum, et stultitia hominis audire per ostium.",
+        "transcription_input_path": "data/ambrose-letter-79/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "e8d28b92262432b9455b1752e450ec34a9252890c1b38ac5ed0a062ef2f5baa2",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 79, 3",
+        "work_passage_id": "AmbEp79.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "행 17:28 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:f4c8e04507f79399aab155eee78fcd27652e6546d5ef572426e28830362645d5"
+            ],
+            "text": "그런데 그대는 그분을 믿었으니 그분을 본 것입니다. 마음에 손님으로 맞아들였으니 그분을 본 것입니다. 영으로 보았고 내면의 눈으로 보았습니다. 그러니 오래 기다리다가 뒤늦게 맞아들인 새 손님을 붙드십시오. 우리는 그분 안에서 살고 존재하고 움직입니다. 이제 그대는 믿음의 첫맛을 보았습니다. 말씀이 그대 마음속에 감추어진 채로 있지 않게 하십시오. 여기에 모든 은혜와 모든 선물이 있습니다. 집에 들어서는 입구만 보고 안채를 헤아리는 사람은 없습니다. 좋은 것은 모두 안에 있기 때문입니다. 창문으로 집 안을 기웃거리는 것은 지혜로운 일도 아니며 문간에서 엿듣는 것은 어리석은 일입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:210cbbbeb1c9292855a047b59e63478b1ace61370d8d7d89e2a5e159e479cb40"
+        ],
+        "text": "그런데 그대는 그분을 믿었으니 그분을 본 것입니다. 마음에 손님으로 맞아들였으니 그분을 본 것입니다. 영으로 보았고 내면의 눈으로 보았습니다. 그러니 오래 기다리다가 뒤늦게 맞아들인 새 손님을 붙드십시오. 우리는 그분 안에서 살고 존재하고 움직입니다. 이제 그대는 믿음의 첫맛을 보았습니다. 말씀이 그대 마음속에 감추어진 채로 있지 않게 하십시오. 여기에 모든 은혜와 모든 선물이 있습니다. 집에 들어서는 입구만 보고 안채를 헤아리는 사람은 없습니다. 좋은 것은 모두 안에 있기 때문입니다. 창문으로 집 안을 기웃거리는 것은 지혜로운 일도 아니며 문간에서 엿듣는 것은 어리석은 일입니다.",
+        "translation_revision_id": "sha256:639b635566a4d547381ff1e79292e25e9070a56d4b42d2a2d5edc9683d3433ab",
+        "work_passage_id": "AmbEp79.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp79.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:08ee251cb416b2b739f9d0a4aa2408e7ddae3e3ce19fa4db55c17cf80a628f77",
+        "part_links": [
+          [
+            "sha256:a59ba1d88351c8be9aa7f7ed8cfa7a1c91b5386cd79cdc3f689e84597a75024d"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:e9c3ca2c24505bca57bfea816fc382f15e0cf07f409ae4e4cfdfbccf73a92c07"
+        ],
+        "translation_revision_ids": [
+          "sha256:ec1b160a7bb39c2c3eec4849b1ff54a86e43f1a65ba2efa7fc92c6446dbe9a47"
+        ],
+        "work_passage_id": "AmbEp79.4"
+      },
+      "annotation_rights_id": "ambrose-letter-79-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 79번 · 벨리키우스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-79/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-79/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1325-1326열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c612c2d3e150b6eff0bd320054a8d093227e32ad3b78739cd605e690a16ac11c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:08ee251cb416b2b739f9d0a4aa2408e7ddae3e3ce19fa4db55c17cf80a628f77",
+            "source_revision_id": "sha256:e9c3ca2c24505bca57bfea816fc382f15e0cf07f409ae4e4cfdfbccf73a92c07",
+            "translation_revision_id": "sha256:ec1b160a7bb39c2c3eec4849b1ff54a86e43f1a65ba2efa7fc92c6446dbe9a47"
+          },
+          "work_passage_id": "AmbEp79.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:387659e766e4a37e8214eb1de24801d564875f04a908dd5d8f6fd2465032d05e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:08ee251cb416b2b739f9d0a4aa2408e7ddae3e3ce19fa4db55c17cf80a628f77",
+            "source_revision_id": "sha256:e9c3ca2c24505bca57bfea816fc382f15e0cf07f409ae4e4cfdfbccf73a92c07",
+            "translation_revision_id": "sha256:ec1b160a7bb39c2c3eec4849b1ff54a86e43f1a65ba2efa7fc92c6446dbe9a47"
+          },
+          "work_passage_id": "AmbEp79.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:c612c2d3e150b6eff0bd320054a8d093227e32ad3b78739cd605e690a16ac11c",
+          "sha256:387659e766e4a37e8214eb1de24801d564875f04a908dd5d8f6fd2465032d05e"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-79/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 79번, CSEL 정규 서신 9번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-79",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1325-1326열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1325-1326",
+          "letter_csel": 9,
+          "letter_maurist": 79,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1325-1326",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Cor. II, 9)",
+            "(Ibid.)",
+            "(I Pet. I, 12)",
+            "(Exod. XVII, 15 et seq.)",
+            "(Num. XXXII, 12)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-79-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "page_key": "666",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1325-1326열",
+            "segment_id": "sha256:a59ba1d88351c8be9aa7f7ed8cfa7a1c91b5386cd79cdc3f689e84597a75024d",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n666/mode/1up",
+            "text": "Alia sunt sacramentorum perfectiorum mysteria; quia Oculus non vidit, nec auris audivit, quae praeparavit Deus diligentibus eum, ut dixit Scriptura. Alia sunt illa, quae de gloria futura annuntiarunt prophetae, quibus revelatum est, et evangelizarunt sancti, Spiritu Dei misso de coelo, in quem concupiscunt et angeli videre, ut ait apostolus Petrus. Alia sunt illa, in quibus est mundi redemptio, peccatorum remissio, gratiarum divisio, sacramentorum participatio: quae cum acceperis, tunc mirabere tantum donatum esse homini, ut illud manna, quod miramur fluxisse de coelo Judaeis, nec tantae gratiae nec tantae operationis judices ad salutem fuisse. Illud enim quicumque acceperunt in deserto, mortui sunt, praeter Jesum Nave, et Caleb: hoc sacramentum quicumque gustaverit, non morietur in aeternum. Sanet te Dominus Jesus. Vale.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1325-1326열",
+        "source_review_observation": "PL 16 (1880) 1325-1326열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:e9c3ca2c24505bca57bfea816fc382f15e0cf07f409ae4e4cfdfbccf73a92c07",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "text": "Alia sunt sacramentorum perfectiorum mysteria; quia Oculus non vidit, nec auris audivit, quae praeparavit Deus diligentibus eum, ut dixit Scriptura. Alia sunt illa, quae de gloria futura annuntiarunt prophetae, quibus revelatum est, et evangelizarunt sancti, Spiritu Dei misso de coelo, in quem concupiscunt et angeli videre, ut ait apostolus Petrus. Alia sunt illa, in quibus est mundi redemptio, peccatorum remissio, gratiarum divisio, sacramentorum participatio: quae cum acceperis, tunc mirabere tantum donatum esse homini, ut illud manna, quod miramur fluxisse de coelo Judaeis, nec tantae gratiae nec tantae operationis judices ad salutem fuisse. Illud enim quicumque acceperunt in deserto, mortui sunt, praeter Jesum Nave, et Caleb: hoc sacramentum quicumque gustaverit, non morietur in aeternum. Sanet te Dominus Jesus. Vale.",
+        "transcription_input_path": "data/ambrose-letter-79/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "318a960114e6dc86cd6d77bea8d17d0b98ebf3e3faa5fa782fea55cd4b67e5e2",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "3478cc9b70a5437947b4471bfe0af9fa58414247c5cf45010df2bb84c1cde649",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+        "upstream_work_location": "Epistula 79, 4",
+        "work_passage_id": "AmbEp79.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고전 2:9 및 벧전 1:12, 민 26:65, 요 6:49-51 참조. 라틴어 Jesus Nave는 눈의 아들 여호수아를 가리킨다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:a59ba1d88351c8be9aa7f7ed8cfa7a1c91b5386cd79cdc3f689e84597a75024d"
+            ],
+            "text": "더 온전한 성사에는 또 다른 신비가 있습니다. 성경에서 말하듯이 “하나님께서 당신을 사랑하는 이들을 위하여 마련하신 것은 눈으로 보지 못했고 귀로 듣지 못했습니다.” 장차 올 영광에 관하여 계시를 받은 예언자들이 선포한 것, 하늘에서 보내신 하나님의 영으로 성도들이 복음으로 알린 것은 또 다릅니다. 사도 베드로가 말하듯이 천사들도 그 안을 들여다보고 싶어 합니다. 세상의 속량과 죄의 용서와 은혜의 분배와 성사에 참여하는 일이 담긴 신비는 또 다릅니다. 그대가 이 신비를 받으면 사람에게 이토록 큰 선물을 주셨다는 데 놀랄 것입니다. 하늘에서 유다인들에게 만나가 쏟아졌다고 우리도 놀라지만 그대는 그 만나조차 구원을 위해 이만큼 큰 은혜와 능력을 지니지는 못했다고 판단할 것입니다. 광야에서 만나를 받은 사람들은 눈의 아들 여호수아와 갈렙을 제외하고 모두 죽었습니다. 이 성사를 맛보는 사람은 누구나 영원히 죽지 않을 것입니다. 주 예수께서 그대를 고쳐 주시기를 바랍니다. 평안하십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:e9c3ca2c24505bca57bfea816fc382f15e0cf07f409ae4e4cfdfbccf73a92c07"
+        ],
+        "text": "더 온전한 성사에는 또 다른 신비가 있습니다. 성경에서 말하듯이 “하나님께서 당신을 사랑하는 이들을 위하여 마련하신 것은 눈으로 보지 못했고 귀로 듣지 못했습니다.” 장차 올 영광에 관하여 계시를 받은 예언자들이 선포한 것, 하늘에서 보내신 하나님의 영으로 성도들이 복음으로 알린 것은 또 다릅니다. 사도 베드로가 말하듯이 천사들도 그 안을 들여다보고 싶어 합니다. 세상의 속량과 죄의 용서와 은혜의 분배와 성사에 참여하는 일이 담긴 신비는 또 다릅니다. 그대가 이 신비를 받으면 사람에게 이토록 큰 선물을 주셨다는 데 놀랄 것입니다. 하늘에서 유다인들에게 만나가 쏟아졌다고 우리도 놀라지만 그대는 그 만나조차 구원을 위해 이만큼 큰 은혜와 능력을 지니지는 못했다고 판단할 것입니다. 광야에서 만나를 받은 사람들은 눈의 아들 여호수아와 갈렙을 제외하고 모두 죽었습니다. 이 성사를 맛보는 사람은 누구나 영원히 죽지 않을 것입니다. 주 예수께서 그대를 고쳐 주시기를 바랍니다. 평안하십시오.",
+        "translation_revision_id": "sha256:ec1b160a7bb39c2c3eec4849b1ff54a86e43f1a65ba2efa7fc92c6446dbe9a47",
+        "work_passage_id": "AmbEp79.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp79.4"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-79/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.70",
+  "rights": {
+    "ambrose-letter-79-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-79-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 79. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1325-1326. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167437.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167437",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 79번, CSEL 정규 서신 9번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 79",
+      "PL 79번",
+      "PL 서신 79",
+      "PL 서신 79번",
+      "PL 16 서신 79",
+      "PL 16 서신 79번",
+      "마우리스트 79",
+      "마우리스트 79번",
+      "마우리스트 서신 79",
+      "마우리스트 서신 79번",
+      "구판 79",
+      "구판 79번",
+      "구판 서신 79",
+      "구판 서신 79번",
+      "미뉴판 79",
+      "미뉴판 79번",
+      "서신 79",
+      "서신 79번",
+      "서간 79",
+      "서간 79번",
+      "Epistula 79",
+      "Epistula 79번",
+      "Letter 79",
+      "Letter 79번",
+      "CSEL 9",
+      "CSEL 9번",
+      "CSEL 서신 9",
+      "CSEL 서신 9번",
+      "CSEL 82/1 9",
+      "CSEL 82/1 9번",
+      "CSEL 82/1 서신 9",
+      "CSEL 82/1 서신 9번",
+      "벨리키우스에게 보낸 편지 79",
+      "Letter to Bellicius 79"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-79-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-79",
+    "passages": 4,
+    "scope": "미뉴판 79번, CSEL 정규 서신 9번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 79번 · 벨리키우스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

@@ -1,0 +1,2283 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c6ff6883fe93eea4ade3b2141f8bf1daf54f69ed117f519acda802d9dbacf036",
+        "part_links": [
+          [
+            "sha256:c5b0bc2a2ece7ab0f9e4fb7fb116bc649f6df76003a907e8987a535747205c64"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9546892dab1e3989bb347ce8c05409f8c6b334f3da990f6450d5987f4c544125"
+        ],
+        "translation_revision_ids": [
+          "sha256:0ca17b7deba7c4eccfe220ec7ea4a9e5d85c4d369fa4e7572a02c1500a6cbf56"
+        ],
+        "work_passage_id": "AmbEp82.1"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2d8b8b4702a4cf5450f3eaecee48a14569af6131cdb4f8a15af5c71fe8430b5c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c6ff6883fe93eea4ade3b2141f8bf1daf54f69ed117f519acda802d9dbacf036",
+            "source_revision_id": "sha256:9546892dab1e3989bb347ce8c05409f8c6b334f3da990f6450d5987f4c544125",
+            "translation_revision_id": "sha256:0ca17b7deba7c4eccfe220ec7ea4a9e5d85c4d369fa4e7572a02c1500a6cbf56"
+          },
+          "work_passage_id": "AmbEp82.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2d14e01b266bad026696b03e50a814fcd48a1bb105ab7f5cb3cfeae39dcfe83d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c6ff6883fe93eea4ade3b2141f8bf1daf54f69ed117f519acda802d9dbacf036",
+            "source_revision_id": "sha256:9546892dab1e3989bb347ce8c05409f8c6b334f3da990f6450d5987f4c544125",
+            "translation_revision_id": "sha256:0ca17b7deba7c4eccfe220ec7ea4a9e5d85c4d369fa4e7572a02c1500a6cbf56"
+          },
+          "work_passage_id": "AmbEp82.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:2d8b8b4702a4cf5450f3eaecee48a14569af6131cdb4f8a15af5c71fe8430b5c",
+          "sha256:2d14e01b266bad026696b03e50a814fcd48a1bb105ab7f5cb3cfeae39dcfe83d"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+            "page_key": "669",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1331-1332열",
+            "segment_id": "sha256:c5b0bc2a2ece7ab0f9e4fb7fb116bc649f6df76003a907e8987a535747205c64",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+            "text": "AMBROSIUS MARCELLO. Apud me decursus est tui textus negotii, quod non intulisti, sed recepisti; quia erat et pietatis necessitas, et probandae in pauperes liberalitatis voluntas. Cognovi autem secundum sacrae formam praeceptionis, in quam me induit et beatissimi Apostoli auctoritas, et tuae doctrinae ac vitae forma et disciplina. Nam cum ipse arguerem quod adhuc inter vos maneret veternosum jurgium, cognoscendi mihi necessitatem partes imposuerunt.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9546892dab1e3989bb347ce8c05409f8c6b334f3da990f6450d5987f4c544125",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "AMBROSIUS MARCELLO. Apud me decursus est tui textus negotii, quod non intulisti, sed recepisti; quia erat et pietatis necessitas, et probandae in pauperes liberalitatis voluntas. Cognovi autem secundum sacrae formam praeceptionis, in quam me induit et beatissimi Apostoli auctoritas, et tuae doctrinae ac vitae forma et disciplina. Nam cum ipse arguerem quod adhuc inter vos maneret veternosum jurgium, cognoscendi mihi necessitatem partes imposuerunt.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "497dd47b9a5db122bb6da90b187769ef3690b08968285ebaf6672f68ea28f0fe",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 1",
+        "work_passage_id": "AmbEp82.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:c5b0bc2a2ece7ab0f9e4fb7fb116bc649f6df76003a907e8987a535747205c64"
+            ],
+            "text": "암브로시우스가 마르켈루스에게. 그대가 얽힌 사건의 전말이 내 앞에서 다루어졌습니다. 그대는 먼저 소송을 제기한 것이 아니라 소송에 응했습니다. 가족에 대한 도리도 다해야 했고 가난한 이들에게 기꺼이 베풀겠다는 뜻도 입증하고 싶었기 때문입니다. 나는 거룩한 계명의 규범에 따라 사건을 심리했습니다. 지극히 복된 사도의 권위와 그대가 가르침과 생활에서 보인 모범과 규율이 나를 그렇게 이끌었습니다. 그대들 사이에 묵은 다툼이 아직도 계속되느냐고 내가 나무라자 양쪽 당사자가 나더러 기어이 심리를 맡으라고 했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9546892dab1e3989bb347ce8c05409f8c6b334f3da990f6450d5987f4c544125"
+        ],
+        "text": "암브로시우스가 마르켈루스에게. 그대가 얽힌 사건의 전말이 내 앞에서 다루어졌습니다. 그대는 먼저 소송을 제기한 것이 아니라 소송에 응했습니다. 가족에 대한 도리도 다해야 했고 가난한 이들에게 기꺼이 베풀겠다는 뜻도 입증하고 싶었기 때문입니다. 나는 거룩한 계명의 규범에 따라 사건을 심리했습니다. 지극히 복된 사도의 권위와 그대가 가르침과 생활에서 보인 모범과 규율이 나를 그렇게 이끌었습니다. 그대들 사이에 묵은 다툼이 아직도 계속되느냐고 내가 나무라자 양쪽 당사자가 나더러 기어이 심리를 맡으라고 했습니다.",
+        "translation_revision_id": "sha256:0ca17b7deba7c4eccfe220ec7ea4a9e5d85c4d369fa4e7572a02c1500a6cbf56",
+        "work_passage_id": "AmbEp82.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp82.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:d2b090ecdfd52fd737639d66b9519e80d318b57f2cfb670e960f2c931130f93d",
+        "part_links": [
+          [
+            "sha256:732e406ab847f54d2db9700e6bf62db57d0c1d92cbbf65362f0e2d4151b2692c"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:a998cd0507561a06e7c38e910b7586926921c63356a89a079b86b236bfdd3167"
+        ],
+        "translation_revision_ids": [
+          "sha256:50272f43c769e45bcc43e6aec9b190578764eb8218ab46897754d4bf586e8080"
+        ],
+        "work_passage_id": "AmbEp82.2"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c4cde933d46c19f8aa45dc1e6b3ac562acaba32009737286bd6ec6aa7e43bb33",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:d2b090ecdfd52fd737639d66b9519e80d318b57f2cfb670e960f2c931130f93d",
+            "source_revision_id": "sha256:a998cd0507561a06e7c38e910b7586926921c63356a89a079b86b236bfdd3167",
+            "translation_revision_id": "sha256:50272f43c769e45bcc43e6aec9b190578764eb8218ab46897754d4bf586e8080"
+          },
+          "work_passage_id": "AmbEp82.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5a9282f65af48b69bc6a632054bbabbb6b2885e75febb6a1206a1f2443afe83d",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:d2b090ecdfd52fd737639d66b9519e80d318b57f2cfb670e960f2c931130f93d",
+            "source_revision_id": "sha256:a998cd0507561a06e7c38e910b7586926921c63356a89a079b86b236bfdd3167",
+            "translation_revision_id": "sha256:50272f43c769e45bcc43e6aec9b190578764eb8218ab46897754d4bf586e8080"
+          },
+          "work_passage_id": "AmbEp82.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:c4cde933d46c19f8aa45dc1e6b3ac562acaba32009737286bd6ec6aa7e43bb33",
+          "sha256:5a9282f65af48b69bc6a632054bbabbb6b2885e75febb6a1206a1f2443afe83d"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+            "page_key": "669",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1331-1332열",
+            "segment_id": "sha256:732e406ab847f54d2db9700e6bf62db57d0c1d92cbbf65362f0e2d4151b2692c",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+            "text": "Erubui recusare, fateor, cum praesertim togati utriusque partis invicem se lacesserent, dicentes ut meo sub examine liqueret, cui parti majora juris vel justitiae suffragia forent. Quid plura? Cum jam conclusi essent dies, et paucarum horarum superesset spatium, quibus tamen alia audiret praefectus negotia; petierunt causae patroni prorogari paucorum dierum tempora, ut ego residerem cognitor. Tantus ardor erat christianis viris, ne praefectus de episcopi judicaret negotio. Aiebant praeterea nescio quae gesta indecore, et pro suo quisque studio jactabat, quae episcopo potius judice, quam praefecto examinari oporteret.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:a998cd0507561a06e7c38e910b7586926921c63356a89a079b86b236bfdd3167",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Erubui recusare, fateor, cum praesertim togati utriusque partis invicem se lacesserent, dicentes ut meo sub examine liqueret, cui parti majora juris vel justitiae suffragia forent. Quid plura? Cum jam conclusi essent dies, et paucarum horarum superesset spatium, quibus tamen alia audiret praefectus negotia; petierunt causae patroni prorogari paucorum dierum tempora, ut ego residerem cognitor. Tantus ardor erat christianis viris, ne praefectus de episcopi judicaret negotio. Aiebant praeterea nescio quae gesta indecore, et pro suo quisque studio jactabat, quae episcopo potius judice, quam praefecto examinari oporteret.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "cc873c900f7141f43ce350f737cca792423221c56ea0cdebbc1f2dd9bda8be9f",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 2",
+        "work_passage_id": "AmbEp82.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:732e406ab847f54d2db9700e6bf62db57d0c1d92cbbf65362f0e2d4151b2692c"
+            ],
+            "text": "솔직히 거절하기가 부끄러웠습니다. 특히 양쪽 변호인들이 서로 도전하며 내 앞에서 심리를 받아 어느 쪽에 법과 정의의 뒷받침이 더 큰지 밝히자고 했기 때문입니다. 더 말해 무엇하겠습니까? 벌써 기한이 다 되어 몇 시간밖에 남지 않았고 그 시간에도 장관은 다른 사건을 심리해야 했습니다. 소송 대리인들은 내가 심리할 수 있도록 며칠만 더 기한을 늘려 달라고 청했습니다. 그리스도인인 이들은 감독의 사건을 장관이 재판하는 일을 그토록 열렬히 막고자 했습니다. 게다가 무언가 체면에 어긋나는 일들이 있었다면서 저마다 자기 쪽에 유리한 이야기를 늘어놓았습니다. 장관보다 감독이 재판관이 되어 살펴야 할 일들이었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:a998cd0507561a06e7c38e910b7586926921c63356a89a079b86b236bfdd3167"
+        ],
+        "text": "솔직히 거절하기가 부끄러웠습니다. 특히 양쪽 변호인들이 서로 도전하며 내 앞에서 심리를 받아 어느 쪽에 법과 정의의 뒷받침이 더 큰지 밝히자고 했기 때문입니다. 더 말해 무엇하겠습니까? 벌써 기한이 다 되어 몇 시간밖에 남지 않았고 그 시간에도 장관은 다른 사건을 심리해야 했습니다. 소송 대리인들은 내가 심리할 수 있도록 며칠만 더 기한을 늘려 달라고 청했습니다. 그리스도인인 이들은 감독의 사건을 장관이 재판하는 일을 그토록 열렬히 막고자 했습니다. 게다가 무언가 체면에 어긋나는 일들이 있었다면서 저마다 자기 쪽에 유리한 이야기를 늘어놓았습니다. 장관보다 감독이 재판관이 되어 살펴야 할 일들이었습니다.",
+        "translation_revision_id": "sha256:50272f43c769e45bcc43e6aec9b190578764eb8218ab46897754d4bf586e8080",
+        "work_passage_id": "AmbEp82.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp82.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1b3192bf0e2dd35a595c85e394bafc0427aece185efd06315c3015cbe63247fc",
+        "part_links": [
+          [
+            "sha256:c19e5ff139521ce144a62a7431ee4a6f0ef7cba680ebaca02564bba52b8f760f"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:e9f8e903b3bd32a90b1e6784e741685e565016ef70d4b5eba428b805c7985f3c"
+        ],
+        "translation_revision_ids": [
+          "sha256:4117a1df017b9f9ca5b2132a33af873549eb24559f0550089ecff5ac9ef89f85"
+        ],
+        "work_passage_id": "AmbEp82.3"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c53fbddab2fff700530685d9c11875b04d2cfdba083acb46b636284d4de9c957",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1b3192bf0e2dd35a595c85e394bafc0427aece185efd06315c3015cbe63247fc",
+            "source_revision_id": "sha256:e9f8e903b3bd32a90b1e6784e741685e565016ef70d4b5eba428b805c7985f3c",
+            "translation_revision_id": "sha256:4117a1df017b9f9ca5b2132a33af873549eb24559f0550089ecff5ac9ef89f85"
+          },
+          "work_passage_id": "AmbEp82.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:68f0c176949a8c6de0634c495ca4f140a7425aeb8d6b79112d55d2694b7e6ee7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1b3192bf0e2dd35a595c85e394bafc0427aece185efd06315c3015cbe63247fc",
+            "source_revision_id": "sha256:e9f8e903b3bd32a90b1e6784e741685e565016ef70d4b5eba428b805c7985f3c",
+            "translation_revision_id": "sha256:4117a1df017b9f9ca5b2132a33af873549eb24559f0550089ecff5ac9ef89f85"
+          },
+          "work_passage_id": "AmbEp82.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:c53fbddab2fff700530685d9c11875b04d2cfdba083acb46b636284d4de9c957",
+          "sha256:68f0c176949a8c6de0634c495ca4f140a7425aeb8d6b79112d55d2694b7e6ee7"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Cor. V, 12)",
+            "(I Cor. VI, 4)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+            "page_key": "669",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1331-1332열",
+            "segment_id": "sha256:c19e5ff139521ce144a62a7431ee4a6f0ef7cba680ebaca02564bba52b8f760f",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+            "text": "His confusus, simul admonitus Apostolicae praeceptionis, quae arguit, dicens: Nonne de iis qui intus sunt, vos judicatis? Et iterum: Saecularia igitur judicia si habueritis, contemptibiles qui sunt in Ecclesia, illos constituite ad judicandum. Ad verecundiam vestram dico. Sic non est inter vos sapiens quisquam, qui possit judicare inter fratrem suum: sed frater cum fratre judicio contendit, et hoc apud infideles; recepi cognitionem, ita tamen ut compositionis essem arbiter. Videbam enim quod si pro tuis judicarem partibus, posset ille non acquiescere: si pro illo ferretur sententia, obediret tua et sanctae sororis defensio. Erat ergo iniqua decernendi conditio. Posset etiam illis videri suspecta necessitudinis sacerdotalis gratia. Quando enim victus quemvis alium quam se aequiorem putat? Et quod verum est, erant vetusti jurgii intolerabilia utrique parti dispendia; si finis ejus aut fructu careret, aut liberalitatis solatio.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:e9f8e903b3bd32a90b1e6784e741685e565016ef70d4b5eba428b805c7985f3c",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "His confusus, simul admonitus Apostolicae praeceptionis, quae arguit, dicens: Nonne de iis qui intus sunt, vos judicatis? Et iterum: Saecularia igitur judicia si habueritis, contemptibiles qui sunt in Ecclesia, illos constituite ad judicandum. Ad verecundiam vestram dico. Sic non est inter vos sapiens quisquam, qui possit judicare inter fratrem suum: sed frater cum fratre judicio contendit, et hoc apud infideles; recepi cognitionem, ita tamen ut compositionis essem arbiter. Videbam enim quod si pro tuis judicarem partibus, posset ille non acquiescere: si pro illo ferretur sententia, obediret tua et sanctae sororis defensio. Erat ergo iniqua decernendi conditio. Posset etiam illis videri suspecta necessitudinis sacerdotalis gratia. Quando enim victus quemvis alium quam se aequiorem putat? Et quod verum est, erant vetusti jurgii intolerabilia utrique parti dispendia; si finis ejus aut fructu careret, aut liberalitatis solatio.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5e7f5bbc98cb7a64d6a3c72530a3968aa9b4b37cf4ed79a15058df3cc9438e45",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 3",
+        "work_passage_id": "AmbEp82.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고전 5:12 및 고전 6:4-6 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:c19e5ff139521ce144a62a7431ee4a6f0ef7cba680ebaca02564bba52b8f760f"
+            ],
+            "text": "이 말에 난처해진 나는 사도가 꾸짖으며 내린 명령을 떠올렸습니다. “안에 있는 이들은 여러분이 심판하지 않습니까?” 또 이렇게 말했습니다. “세상일로 재판할 일이 있으면 교회에서 대수롭지 않게 여기는 이들을 세워 재판을 맡기십시오. 여러분을 부끄럽게 하려고 하는 말입니다. 여러분 가운데 형제 사이의 일을 판가름할 지혜로운 사람이 정녕 하나도 없습니까? 형제가 형제를 상대로 재판을 벌이고 그것도 믿지 않는 이들 앞에서 그렇게 합니까?” 그래서 나는 화해를 중재한다는 조건으로 심리를 맡았습니다. 그대 편에 유리한 판결을 내리면 상대방은 승복하지 않을 수도 있었습니다. 반대로 상대방에게 유리한 판결이 나면 그대와 경건한 자매를 변호하는 쪽은 따를 것이었습니다. 그러니 판결을 내릴 조건이 공평하지 않았습니다. 저쪽에서는 내가 같은 사제라는 인연 때문에 그대에게 호의를 베푼다고 의심할 수도 있었습니다. 패소한 사람이 언제 자기보다 다른 누군가가 더 공정하다고 생각하겠습니까? 실상 오랜 다툼으로 양쪽 다 감당하기 어려운 손실을 보았으니 결말에서 실익을 얻거나 관대하게 양보했다는 위안이라도 얻지 못하면 견디기 어려웠습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:e9f8e903b3bd32a90b1e6784e741685e565016ef70d4b5eba428b805c7985f3c"
+        ],
+        "text": "이 말에 난처해진 나는 사도가 꾸짖으며 내린 명령을 떠올렸습니다. “안에 있는 이들은 여러분이 심판하지 않습니까?” 또 이렇게 말했습니다. “세상일로 재판할 일이 있으면 교회에서 대수롭지 않게 여기는 이들을 세워 재판을 맡기십시오. 여러분을 부끄럽게 하려고 하는 말입니다. 여러분 가운데 형제 사이의 일을 판가름할 지혜로운 사람이 정녕 하나도 없습니까? 형제가 형제를 상대로 재판을 벌이고 그것도 믿지 않는 이들 앞에서 그렇게 합니까?” 그래서 나는 화해를 중재한다는 조건으로 심리를 맡았습니다. 그대 편에 유리한 판결을 내리면 상대방은 승복하지 않을 수도 있었습니다. 반대로 상대방에게 유리한 판결이 나면 그대와 경건한 자매를 변호하는 쪽은 따를 것이었습니다. 그러니 판결을 내릴 조건이 공평하지 않았습니다. 저쪽에서는 내가 같은 사제라는 인연 때문에 그대에게 호의를 베푼다고 의심할 수도 있었습니다. 패소한 사람이 언제 자기보다 다른 누군가가 더 공정하다고 생각하겠습니까? 실상 오랜 다툼으로 양쪽 다 감당하기 어려운 손실을 보았으니 결말에서 실익을 얻거나 관대하게 양보했다는 위안이라도 얻지 못하면 견디기 어려웠습니다.",
+        "translation_revision_id": "sha256:4117a1df017b9f9ca5b2132a33af873549eb24559f0550089ecff5ac9ef89f85",
+        "work_passage_id": "AmbEp82.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp82.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:cfca8042bd2b01cd0ff5e582ae6f70c59e9667d3b72479c2758d6e1e229ba45d",
+        "part_links": [
+          [
+            "sha256:b1e76f2571742116be3e1b2da640b71f76e1868a210e352c86af275d7284340e",
+            "sha256:0ecb157961855524421e8c3c0957be842d3ef350d59585f1a6b01c13ea7a97a6"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:3a1e8c6c768b601a4499eab244823be581d3f5f8bcdc2b0b9b1c4a7fb9301f74"
+        ],
+        "translation_revision_ids": [
+          "sha256:bd555b8b08e985d4252600987e70da7ecdafb73e7d2ae2e67605e73e3a2be17a"
+        ],
+        "work_passage_id": "AmbEp82.4"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:688e23bfc15e4fb8ba11c6b076ba99f416771ff56567d9ff931fce8fef6a979f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:cfca8042bd2b01cd0ff5e582ae6f70c59e9667d3b72479c2758d6e1e229ba45d",
+            "source_revision_id": "sha256:3a1e8c6c768b601a4499eab244823be581d3f5f8bcdc2b0b9b1c4a7fb9301f74",
+            "translation_revision_id": "sha256:bd555b8b08e985d4252600987e70da7ecdafb73e7d2ae2e67605e73e3a2be17a"
+          },
+          "work_passage_id": "AmbEp82.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:616406991e2746c910861b7930aeaed9a132a0cae6051b0baf0b21731ebd9f94",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:cfca8042bd2b01cd0ff5e582ae6f70c59e9667d3b72479c2758d6e1e229ba45d",
+            "source_revision_id": "sha256:3a1e8c6c768b601a4499eab244823be581d3f5f8bcdc2b0b9b1c4a7fb9301f74",
+            "translation_revision_id": "sha256:bd555b8b08e985d4252600987e70da7ecdafb73e7d2ae2e67605e73e3a2be17a"
+          },
+          "work_passage_id": "AmbEp82.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:688e23bfc15e4fb8ba11c6b076ba99f416771ff56567d9ff931fce8fef6a979f",
+          "sha256:616406991e2746c910861b7930aeaed9a132a0cae6051b0baf0b21731ebd9f94"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+            "page_key": "669",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1331-1332열",
+            "segment_id": "sha256:b1e76f2571742116be3e1b2da640b71f76e1868a210e352c86af275d7284340e",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n669/mode/1up",
+            "text": "Cum igitur anceps judicium, jus controversum, multiplices ab utraque parte actiones cernerem, invidiae plenas supplicationes, rescriptorum quoque obreptiones obtexerent: adverterem etiam gravi conditione illum, si vicisset, acturum de duplis fructibus, et de sumptibus annosae litis:",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "page_key": "670",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1333-1334열",
+            "segment_id": "sha256:0ecb157961855524421e8c3c0957be842d3ef350d59585f1a6b01c13ea7a97a6",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "text": "tuo autem officio non convenire, ut expensas jurgii posceres: nec competere, ut quidquam de fructibus possessor ageres, quos percepisses; malui jurgium compositione caedere, quam pronuntiatione acerbare. Alia enim habebant excitari jurgia: tum, quod est gravissimum, etsi jurgia sublata forent, erant tamen odia mansura, quae apud bonos mores dispendii sunt.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:3a1e8c6c768b601a4499eab244823be581d3f5f8bcdc2b0b9b1c4a7fb9301f74",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Cum igitur anceps judicium, jus controversum, multiplices ab utraque parte actiones cernerem, invidiae plenas supplicationes, rescriptorum quoque obreptiones obtexerent: adverterem etiam gravi conditione illum, si vicisset, acturum de duplis fructibus, et de sumptibus annosae litis: tuo autem officio non convenire, ut expensas jurgii posceres: nec competere, ut quidquam de fructibus possessor ageres, quos percepisses; malui jurgium compositione caedere, quam pronuntiatione acerbare. Alia enim habebant excitari jurgia: tum, quod est gravissimum, etsi jurgia sublata forent, erant tamen odia mansura, quae apud bonos mores dispendii sunt.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "0facc736209a00606686a39a6ca5678de2ea44547b5b31cec59e1d12fe569806",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 4",
+        "work_passage_id": "AmbEp82.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b1e76f2571742116be3e1b2da640b71f76e1868a210e352c86af275d7284340e",
+              "sha256:0ecb157961855524421e8c3c0957be842d3ef350d59585f1a6b01c13ea7a97a6"
+            ],
+            "text": "판결이 어떻게 날지 불투명했고 권리를 두고 다투는 데다 양쪽의 소송도 여러 갈래였습니다. 서로 미움을 불러일으키는 청원서들에 속임수로 황제의 회답을 받아 낸 일까지 얽혀 있었습니다. 상대방이 이기면 수익의 두 배와 여러 해에 걸친 소송 비용을 청구하여 큰 부담을 지울 참이었습니다. 그대 쪽에서는 소송비를 요구하는 일이 그대의 직무에 어울리지 않았습니다. 땅을 점유하면서 수익을 이미 거두었으니 그 수익을 두고 별도의 청구를 하는 것도 합당하지 않았습니다. 나는 판결로 다툼을 더 격화하기보다 합의로 끝내기로 했습니다. 그대로 두면 다른 다툼들이 일어날 터였습니다. 무엇보다 심각한 문제는 소송이 끝나더라도 미움이 남아 선한 품행을 해치리라는 점이었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:3a1e8c6c768b601a4499eab244823be581d3f5f8bcdc2b0b9b1c4a7fb9301f74"
+        ],
+        "text": "판결이 어떻게 날지 불투명했고 권리를 두고 다투는 데다 양쪽의 소송도 여러 갈래였습니다. 서로 미움을 불러일으키는 청원서들에 속임수로 황제의 회답을 받아 낸 일까지 얽혀 있었습니다. 상대방이 이기면 수익의 두 배와 여러 해에 걸친 소송 비용을 청구하여 큰 부담을 지울 참이었습니다. 그대 쪽에서는 소송비를 요구하는 일이 그대의 직무에 어울리지 않았습니다. 땅을 점유하면서 수익을 이미 거두었으니 그 수익을 두고 별도의 청구를 하는 것도 합당하지 않았습니다. 나는 판결로 다툼을 더 격화하기보다 합의로 끝내기로 했습니다. 그대로 두면 다른 다툼들이 일어날 터였습니다. 무엇보다 심각한 문제는 소송이 끝나더라도 미움이 남아 선한 품행을 해치리라는 점이었습니다.",
+        "translation_revision_id": "sha256:bd555b8b08e985d4252600987e70da7ecdafb73e7d2ae2e67605e73e3a2be17a",
+        "work_passage_id": "AmbEp82.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp82.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:46137dce71c739f28b549293aa7b65c4f667bb7136be597aba06f03c8aa1e9c3",
+        "part_links": [
+          [
+            "sha256:6ea2b0ac80b95865b896ce9d89a350301e65e2b9171fb1163d1d5049d51ad536"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:617e678c48bea284367695282cc9b55e607d3ac9604f495fbfade22e235a22ec"
+        ],
+        "translation_revision_ids": [
+          "sha256:b5a257d544a825ad842adbefb232e642e27a02233138cca3b73c66909cc22934"
+        ],
+        "work_passage_id": "AmbEp82.5"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:1bef9046e512d9803a398920a3afba9f6929d04a0ad7c6be2c3e74cd5d0d062f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:46137dce71c739f28b549293aa7b65c4f667bb7136be597aba06f03c8aa1e9c3",
+            "source_revision_id": "sha256:617e678c48bea284367695282cc9b55e607d3ac9604f495fbfade22e235a22ec",
+            "translation_revision_id": "sha256:b5a257d544a825ad842adbefb232e642e27a02233138cca3b73c66909cc22934"
+          },
+          "work_passage_id": "AmbEp82.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c73b859a0b79ff048afc0f6c796bad7976f4dcc01fdb569c7c26bc68bffd4441",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:46137dce71c739f28b549293aa7b65c4f667bb7136be597aba06f03c8aa1e9c3",
+            "source_revision_id": "sha256:617e678c48bea284367695282cc9b55e607d3ac9604f495fbfade22e235a22ec",
+            "translation_revision_id": "sha256:b5a257d544a825ad842adbefb232e642e27a02233138cca3b73c66909cc22934"
+          },
+          "work_passage_id": "AmbEp82.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:1bef9046e512d9803a398920a3afba9f6929d04a0ad7c6be2c3e74cd5d0d062f",
+          "sha256:c73b859a0b79ff048afc0f6c796bad7976f4dcc01fdb569c7c26bc68bffd4441"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(I Cor. VI, 7)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "page_key": "670",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1333-1334열",
+            "segment_id": "sha256:6ea2b0ac80b95865b896ce9d89a350301e65e2b9171fb1163d1d5049d51ad536",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "text": "Inter hos aestus positus, cum me persona sacerdotis, feminae sexus, viduae gravitas, amici quoque contemplatio, trino quodam non perfunctorio conveniret nomine, illud sequendum putavi; ut neminem vinci vellem, et omnes vincere. Nec fefellit sententia; vicistis enim omnes germanitati, vicistis naturae, vicistis Scripturae dicenti: Quare non magis injuriam accipitis? quare non magis fraudem patimini?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:617e678c48bea284367695282cc9b55e607d3ac9604f495fbfade22e235a22ec",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Inter hos aestus positus, cum me persona sacerdotis, feminae sexus, viduae gravitas, amici quoque contemplatio, trino quodam non perfunctorio conveniret nomine, illud sequendum putavi; ut neminem vinci vellem, et omnes vincere. Nec fefellit sententia; vicistis enim omnes germanitati, vicistis naturae, vicistis Scripturae dicenti: Quare non magis injuriam accipitis? quare non magis fraudem patimini?",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "ed6d413bd564c249252ed2879fd7646e89a2f59f246ea19b17d1a1d16084c74e",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 5",
+        "work_passage_id": "AmbEp82.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고전 6:7 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6ea2b0ac80b95865b896ce9d89a350301e65e2b9171fb1163d1d5049d51ad536"
+            ],
+            "text": "이렇게 갈피를 잡기 어려운 가운데 세 가지 사정이 내게 무겁게 다가왔습니다. 사제라는 그대의 신분, 여성이자 과부인 자매의 존엄, 벗에 대한 배려였습니다. 나는 아무도 지지 않고 모두 이기게 하자는 방침을 따르기로 했습니다. 내 판단은 빗나가지 않았습니다. 그대들은 모두 형제의 정을 위해 이겼고 타고난 인정을 위해 이겼으며 “차라리 불의를 당하는 편이 낫지 않습니까? 차라리 손해를 보는 편이 낫지 않습니까?”라는 성경 말씀을 위해 이겼습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:617e678c48bea284367695282cc9b55e607d3ac9604f495fbfade22e235a22ec"
+        ],
+        "text": "이렇게 갈피를 잡기 어려운 가운데 세 가지 사정이 내게 무겁게 다가왔습니다. 사제라는 그대의 신분, 여성이자 과부인 자매의 존엄, 벗에 대한 배려였습니다. 나는 아무도 지지 않고 모두 이기게 하자는 방침을 따르기로 했습니다. 내 판단은 빗나가지 않았습니다. 그대들은 모두 형제의 정을 위해 이겼고 타고난 인정을 위해 이겼으며 “차라리 불의를 당하는 편이 낫지 않습니까? 차라리 손해를 보는 편이 낫지 않습니까?”라는 성경 말씀을 위해 이겼습니다.",
+        "translation_revision_id": "sha256:b5a257d544a825ad842adbefb232e642e27a02233138cca3b73c66909cc22934",
+        "work_passage_id": "AmbEp82.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp82.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:806a024161902e67f676cc6aec813436ee93aedbb5a2c272d62bb37137870cb8",
+        "part_links": [
+          [
+            "sha256:57de581b321e7bf57693c193d77db957fe75088dd139cbdb3342257ebec72d41"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:2ae94f936025514759928e8287cf916f0827b4734f411f211c6b07e114dfec04"
+        ],
+        "translation_revision_ids": [
+          "sha256:7684e3fa7e0f8b82a403379bbfc0787711e6882d13035838065ae3dc2f055871"
+        ],
+        "work_passage_id": "AmbEp82.6"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:38036d6e8a987cdf4c639bad9e59afc249b38a30c230a40694e0ffe7d551538b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:806a024161902e67f676cc6aec813436ee93aedbb5a2c272d62bb37137870cb8",
+            "source_revision_id": "sha256:2ae94f936025514759928e8287cf916f0827b4734f411f211c6b07e114dfec04",
+            "translation_revision_id": "sha256:7684e3fa7e0f8b82a403379bbfc0787711e6882d13035838065ae3dc2f055871"
+          },
+          "work_passage_id": "AmbEp82.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c34e1807a2bbaccfbae9048ff314dac065fc5faa90d525cc416d573f92ac7c12",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:806a024161902e67f676cc6aec813436ee93aedbb5a2c272d62bb37137870cb8",
+            "source_revision_id": "sha256:2ae94f936025514759928e8287cf916f0827b4734f411f211c6b07e114dfec04",
+            "translation_revision_id": "sha256:7684e3fa7e0f8b82a403379bbfc0787711e6882d13035838065ae3dc2f055871"
+          },
+          "work_passage_id": "AmbEp82.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:38036d6e8a987cdf4c639bad9e59afc249b38a30c230a40694e0ffe7d551538b",
+          "sha256:c34e1807a2bbaccfbae9048ff314dac065fc5faa90d525cc416d573f92ac7c12"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Act. XX, 35)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "page_key": "670",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1333-1334열",
+            "segment_id": "sha256:57de581b321e7bf57693c193d77db957fe75088dd139cbdb3342257ebec72d41",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "text": "Sed putas te gravatum jactura juris, damno pecuniae. Meliora utique sacerdotibus damna, quam lucra saeculi sunt: Beatius est enim dare, quam accipere. Sed forte dicas: Fraudem non debui pati, injuriam non debui perpeti, damnum subire. Quid ergo? Inferre velles? Sed etsi tu non inferres, ille se passum diceret. Itaque vide quid dicat Apostolus: Quare non magis fraudem patimini? Ut prope videatur, qui non patitur, fecisse; tolerare enim debet, qui fortior est.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:2ae94f936025514759928e8287cf916f0827b4734f411f211c6b07e114dfec04",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Sed putas te gravatum jactura juris, damno pecuniae. Meliora utique sacerdotibus damna, quam lucra saeculi sunt: Beatius est enim dare, quam accipere. Sed forte dicas: Fraudem non debui pati, injuriam non debui perpeti, damnum subire. Quid ergo? Inferre velles? Sed etsi tu non inferres, ille se passum diceret. Itaque vide quid dicat Apostolus: Quare non magis fraudem patimini? Ut prope videatur, qui non patitur, fecisse; tolerare enim debet, qui fortior est.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "454ad16ef9489c9c7cfb7275f73078e0ad74f0a963a5c69e8920577529c78acc",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 6",
+        "work_passage_id": "AmbEp82.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "행 20:35 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:57de581b321e7bf57693c193d77db957fe75088dd139cbdb3342257ebec72d41"
+            ],
+            "text": "그대는 권리를 잃고 돈을 손해 보아 부담을 떠안았다고 생각합니다. 그렇지만 사제들에게는 세속의 이득보다 이런 손해가 훨씬 낫습니다. “받는 것보다 주는 것이 더 복되기” 때문입니다. 그대는 혹시 “내가 속임을 당하고 불의를 견디며 손해를 볼 까닭이 없었습니다”라고 말할지 모릅니다. 그러면 어떻게 하겠습니까? 그대가 남에게 그런 일을 하기를 바랐습니까? 설령 그대가 그렇게 하지 않았더라도 상대방은 자기가 당했다고 말할 것입니다. 그러니 사도가 무슨 말을 하는지 보십시오. “차라리 손해를 보는 편이 낫지 않습니까?” 이 말대로라면 손해를 감수하지 않는 쪽이 도리어 손해를 끼친 것으로 보일 지경입니다. 더 강한 쪽이 참고 견뎌야 하기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:2ae94f936025514759928e8287cf916f0827b4734f411f211c6b07e114dfec04"
+        ],
+        "text": "그대는 권리를 잃고 돈을 손해 보아 부담을 떠안았다고 생각합니다. 그렇지만 사제들에게는 세속의 이득보다 이런 손해가 훨씬 낫습니다. “받는 것보다 주는 것이 더 복되기” 때문입니다. 그대는 혹시 “내가 속임을 당하고 불의를 견디며 손해를 볼 까닭이 없었습니다”라고 말할지 모릅니다. 그러면 어떻게 하겠습니까? 그대가 남에게 그런 일을 하기를 바랐습니까? 설령 그대가 그렇게 하지 않았더라도 상대방은 자기가 당했다고 말할 것입니다. 그러니 사도가 무슨 말을 하는지 보십시오. “차라리 손해를 보는 편이 낫지 않습니까?” 이 말대로라면 손해를 감수하지 않는 쪽이 도리어 손해를 끼친 것으로 보일 지경입니다. 더 강한 쪽이 참고 견뎌야 하기 때문입니다.",
+        "translation_revision_id": "sha256:7684e3fa7e0f8b82a403379bbfc0787711e6882d13035838065ae3dc2f055871",
+        "work_passage_id": "AmbEp82.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp82.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:7645f6aa0b260e96f57db52bb1e918bb5d389badeed3edaf688884231495a338",
+        "part_links": [
+          [
+            "sha256:2ee042391a4c189c24dfda1a5613648b3fa8ee856624430cf1a85902dacc823b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:658aa4106f0a96c23cc25773ad42a90b14e58aff77e617f61a4e877a62fd1503"
+        ],
+        "translation_revision_ids": [
+          "sha256:48d9d1a86260c745274ba251f7b0f31441161d13cf590cf5a49e19e22ca54f1f"
+        ],
+        "work_passage_id": "AmbEp82.7"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d65c22cb1bf0addff6fb58b1c4decaac94428f518ea4229732e9ee67d96f3812",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:7645f6aa0b260e96f57db52bb1e918bb5d389badeed3edaf688884231495a338",
+            "source_revision_id": "sha256:658aa4106f0a96c23cc25773ad42a90b14e58aff77e617f61a4e877a62fd1503",
+            "translation_revision_id": "sha256:48d9d1a86260c745274ba251f7b0f31441161d13cf590cf5a49e19e22ca54f1f"
+          },
+          "work_passage_id": "AmbEp82.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:55af0e6d538a9384a56426b96f32b44f070debd0ba57f7c3445f75e744d1ac5c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:7645f6aa0b260e96f57db52bb1e918bb5d389badeed3edaf688884231495a338",
+            "source_revision_id": "sha256:658aa4106f0a96c23cc25773ad42a90b14e58aff77e617f61a4e877a62fd1503",
+            "translation_revision_id": "sha256:48d9d1a86260c745274ba251f7b0f31441161d13cf590cf5a49e19e22ca54f1f"
+          },
+          "work_passage_id": "AmbEp82.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d65c22cb1bf0addff6fb58b1c4decaac94428f518ea4229732e9ee67d96f3812",
+          "sha256:55af0e6d538a9384a56426b96f32b44f070debd0ba57f7c3445f75e744d1ac5c"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "page_key": "670",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1333-1334열",
+            "segment_id": "sha256:2ee042391a4c189c24dfda1a5613648b3fa8ee856624430cf1a85902dacc823b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "text": "Verum quid ego ita tecum ago, quasi hoc meum, et non tuum sit? Tu enim obtulisti, quasi arbiter litis, ut soror in diem vitae suae possideret partem praedii, post obitum ejus fratri cederet omnis possessio. Neque quisquam eum vel tuo, vel Ecclesiae conveniret nomine: sed sibi haberet, si ita mallet, ut nihil dispensaret Ecclesiae. Hoc cum ego praedicarem, et praeferrem tantam animo tuo infusam liberalitatis gratiam, respondit germanus tuus placere sibi oblationem, si metus deteriorandae possessionis decederet. Quemadmodum enim femina, et quod est amplius, vidua possessionem regeret tributariam? Quid sibi profuturum, quod sibi jura possessionis cederes; si majora ex incultu agri subeunda sibi damna arbitraretur?",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:658aa4106f0a96c23cc25773ad42a90b14e58aff77e617f61a4e877a62fd1503",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Verum quid ego ita tecum ago, quasi hoc meum, et non tuum sit? Tu enim obtulisti, quasi arbiter litis, ut soror in diem vitae suae possideret partem praedii, post obitum ejus fratri cederet omnis possessio. Neque quisquam eum vel tuo, vel Ecclesiae conveniret nomine: sed sibi haberet, si ita mallet, ut nihil dispensaret Ecclesiae. Hoc cum ego praedicarem, et praeferrem tantam animo tuo infusam liberalitatis gratiam, respondit germanus tuus placere sibi oblationem, si metus deteriorandae possessionis decederet. Quemadmodum enim femina, et quod est amplius, vidua possessionem regeret tributariam? Quid sibi profuturum, quod sibi jura possessionis cederes; si majora ex incultu agri subeunda sibi damna arbitraretur?",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "9281c4feaef1306ac5524d3d22eaf791be0a3685ef38f606eeea84b6b9b04450",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 7",
+        "work_passage_id": "AmbEp82.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:2ee042391a4c189c24dfda1a5613648b3fa8ee856624430cf1a85902dacc823b"
+            ],
+            "text": "그런데 왜 내가 그대의 생각을 마치 내 생각인 양 그대에게 말하고 있습니까? 그대가 직접 소송의 중재자라도 된 듯 제안했습니다. 자매가 살아 있는 동안에는 농장의 일부를 소유하고 그가 죽은 뒤에는 토지 전부를 형제에게 넘기자는 것이었습니다. 누구도 그대나 교회의 이름으로 형제에게 청구하지 않고 그가 원한다면 교회에 아무것도 나누어 주지 않고 다 가져도 좋다고 했습니다. 내가 이 제안을 칭찬하고 그대의 마음에 부어 주신 관대함의 은혜가 얼마나 큰지 높이 평가하자 그대의 형제는 토지가 황폐해질 염려만 없다면 그 제안이 마음에 든다고 대답했습니다. 여자가, 더구나 과부가 세금이 부과되는 토지를 어떻게 관리하겠느냐는 것입니다. 밭을 제대로 갈지 않아 자기가 더 큰 손실을 떠안게 된다면 그대가 토지에 대한 권리를 넘겨준들 무슨 소용이 있겠느냐고 했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:658aa4106f0a96c23cc25773ad42a90b14e58aff77e617f61a4e877a62fd1503"
+        ],
+        "text": "그런데 왜 내가 그대의 생각을 마치 내 생각인 양 그대에게 말하고 있습니까? 그대가 직접 소송의 중재자라도 된 듯 제안했습니다. 자매가 살아 있는 동안에는 농장의 일부를 소유하고 그가 죽은 뒤에는 토지 전부를 형제에게 넘기자는 것이었습니다. 누구도 그대나 교회의 이름으로 형제에게 청구하지 않고 그가 원한다면 교회에 아무것도 나누어 주지 않고 다 가져도 좋다고 했습니다. 내가 이 제안을 칭찬하고 그대의 마음에 부어 주신 관대함의 은혜가 얼마나 큰지 높이 평가하자 그대의 형제는 토지가 황폐해질 염려만 없다면 그 제안이 마음에 든다고 대답했습니다. 여자가, 더구나 과부가 세금이 부과되는 토지를 어떻게 관리하겠느냐는 것입니다. 밭을 제대로 갈지 않아 자기가 더 큰 손실을 떠안게 된다면 그대가 토지에 대한 권리를 넘겨준들 무슨 소용이 있겠느냐고 했습니다.",
+        "translation_revision_id": "sha256:48d9d1a86260c745274ba251f7b0f31441161d13cf590cf5a49e19e22ca54f1f",
+        "work_passage_id": "AmbEp82.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp82.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:ba975d91edcee86d329ffdad0928e5c0a82ea28bcc7fd8e35cf294b243cb8c1e",
+        "part_links": [
+          [
+            "sha256:f888ca6ca132647b5b2abe4f23b0fd7bc6c3eb06958e933179167cbaca97cfad"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:bd480beab0843998e995400f4126d6d89c82770883a69f5a1e1c0642b818d14b"
+        ],
+        "translation_revision_ids": [
+          "sha256:d0d5377437913bf8c880513201fb7c33d29a6afbf813869d854274ea6d7c5ecd"
+        ],
+        "work_passage_id": "AmbEp82.8"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0b4943534ab330b87c866edf7e00964687ae7f03c578a736b9bd6bcf711d0435",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:ba975d91edcee86d329ffdad0928e5c0a82ea28bcc7fd8e35cf294b243cb8c1e",
+            "source_revision_id": "sha256:bd480beab0843998e995400f4126d6d89c82770883a69f5a1e1c0642b818d14b",
+            "translation_revision_id": "sha256:d0d5377437913bf8c880513201fb7c33d29a6afbf813869d854274ea6d7c5ecd"
+          },
+          "work_passage_id": "AmbEp82.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:b566709852d44c4d1f3df733de13a1d77ae33ecc31088da510d895e9ee62e1d6",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:ba975d91edcee86d329ffdad0928e5c0a82ea28bcc7fd8e35cf294b243cb8c1e",
+            "source_revision_id": "sha256:bd480beab0843998e995400f4126d6d89c82770883a69f5a1e1c0642b818d14b",
+            "translation_revision_id": "sha256:d0d5377437913bf8c880513201fb7c33d29a6afbf813869d854274ea6d7c5ecd"
+          },
+          "work_passage_id": "AmbEp82.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:0b4943534ab330b87c866edf7e00964687ae7f03c578a736b9bd6bcf711d0435",
+          "sha256:b566709852d44c4d1f3df733de13a1d77ae33ecc31088da510d895e9ee62e1d6"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "page_key": "670",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1333-1334열",
+            "segment_id": "sha256:f888ca6ca132647b5b2abe4f23b0fd7bc6c3eb06958e933179167cbaca97cfad",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "text": "Movebat hoc utriusque partis togatos. Itaque omnium conspirante assensu, placuit ut Laetus v. c. agrum susciperet, et certum numerum frumenti, vini, olei, sorori quotannis pensitaret. Ergo sanctae germanae tuae non jus, sed sollicitudo decessit: non fructus, sed culturae labor: non reditus, sed incerti eventus quaedam, ut dicitur vulgo, alea. Si tempestates ventorum graves proventum impedierint, sorori tamen tuae sua ubertas manebit. Si nimia siccitate aruerint locorum gignentia, sorori tamen tuae sata non minuetur fecunditas. Sibi ascribet Laetus conditionem oblationis suae: si necessitates temporum et extraordinariae incubuerint exactiones, germana tua beneficio tuo, ut dispendio Laeti, immunis erit: Laetus autem se proprietate locorum solabitur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:bd480beab0843998e995400f4126d6d89c82770883a69f5a1e1c0642b818d14b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Movebat hoc utriusque partis togatos. Itaque omnium conspirante assensu, placuit ut Laetus v. c. agrum susciperet, et certum numerum frumenti, vini, olei, sorori quotannis pensitaret. Ergo sanctae germanae tuae non jus, sed sollicitudo decessit: non fructus, sed culturae labor: non reditus, sed incerti eventus quaedam, ut dicitur vulgo, alea. Si tempestates ventorum graves proventum impedierint, sorori tamen tuae sua ubertas manebit. Si nimia siccitate aruerint locorum gignentia, sorori tamen tuae sata non minuetur fecunditas. Sibi ascribet Laetus conditionem oblationis suae: si necessitates temporum et extraordinariae incubuerint exactiones, germana tua beneficio tuo, ut dispendio Laeti, immunis erit: Laetus autem se proprietate locorum solabitur.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "1647fb4d85e9740f680374c71c02f1dc9481f1e7046218b800a4493389b71340",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 8",
+        "work_passage_id": "AmbEp82.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "라틴어 v. c.는 vir clarissimus를 줄인 존칭이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:f888ca6ca132647b5b2abe4f23b0fd7bc6c3eb06958e933179167cbaca97cfad"
+            ],
+            "text": "양쪽 변호인들 모두 이 점이 마음에 걸렸습니다. 그래서 모두 뜻을 모아 명망 높은 라이투스가 밭을 넘겨받고 해마다 일정량의 밀과 포도주와 기름을 자매에게 지급하기로 했습니다. 그대의 경건한 자매가 덜어 낸 것은 관리의 근심이지 권리가 아닙니다. 소출은 그대로 두고 경작의 수고를 덜었습니다. 수입을 잃지 않고 흔히 말하듯 결과를 알 수 없는 도박의 위험을 벗어났습니다. 거센 폭풍이 수확을 가로막아도 그대의 자매는 여전히 풍족할 것입니다. 심한 가뭄에 그 땅의 작물이 말라붙어도 그대의 자매가 받을 곡식은 줄지 않습니다. 라이투스는 자기가 제안한 조건을 스스로 책임질 것입니다. 시대의 형편 때문에 뜻밖의 징세 부담까지 덮치더라도 그대가 베푼 호의와 라이투스가 치를 대가 덕분에 그대의 자매는 부담을 면할 것입니다. 라이투스는 그 땅의 소유권을 갖는 것으로 위안을 삼을 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:bd480beab0843998e995400f4126d6d89c82770883a69f5a1e1c0642b818d14b"
+        ],
+        "text": "양쪽 변호인들 모두 이 점이 마음에 걸렸습니다. 그래서 모두 뜻을 모아 명망 높은 라이투스가 밭을 넘겨받고 해마다 일정량의 밀과 포도주와 기름을 자매에게 지급하기로 했습니다. 그대의 경건한 자매가 덜어 낸 것은 관리의 근심이지 권리가 아닙니다. 소출은 그대로 두고 경작의 수고를 덜었습니다. 수입을 잃지 않고 흔히 말하듯 결과를 알 수 없는 도박의 위험을 벗어났습니다. 거센 폭풍이 수확을 가로막아도 그대의 자매는 여전히 풍족할 것입니다. 심한 가뭄에 그 땅의 작물이 말라붙어도 그대의 자매가 받을 곡식은 줄지 않습니다. 라이투스는 자기가 제안한 조건을 스스로 책임질 것입니다. 시대의 형편 때문에 뜻밖의 징세 부담까지 덮치더라도 그대가 베푼 호의와 라이투스가 치를 대가 덕분에 그대의 자매는 부담을 면할 것입니다. 라이투스는 그 땅의 소유권을 갖는 것으로 위안을 삼을 것입니다.",
+        "translation_revision_id": "sha256:d0d5377437913bf8c880513201fb7c33d29a6afbf813869d854274ea6d7c5ecd",
+        "work_passage_id": "AmbEp82.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp82.8"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:a92c509775a2e21c6419126c4d06eb94bab8c4f9a01c256463bcf0fcf15133c7",
+        "part_links": [
+          [
+            "sha256:7dcd812c2b06acc3ed98e09ca76c17cf3fc1528c4c583df3d95226091c1521af"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:67e7fb32e8e459fbae3bbecdd5ca1858cb84a896bc36f6362841477fd48c4cd7"
+        ],
+        "translation_revision_ids": [
+          "sha256:ad2a1866a80428285725c7897e4b1e8433c6462347e99062351e37fb6bbcd5b7"
+        ],
+        "work_passage_id": "AmbEp82.9"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 9, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-9",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-9",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f381a9d8c14d89a12065eaaa45e7b8bfd596ad0167693a07abc1084abe34514c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:a92c509775a2e21c6419126c4d06eb94bab8c4f9a01c256463bcf0fcf15133c7",
+            "source_revision_id": "sha256:67e7fb32e8e459fbae3bbecdd5ca1858cb84a896bc36f6362841477fd48c4cd7",
+            "translation_revision_id": "sha256:ad2a1866a80428285725c7897e4b1e8433c6462347e99062351e37fb6bbcd5b7"
+          },
+          "work_passage_id": "AmbEp82.9"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:62b99fe7756e05a47a91fadc62c2243e9188863ffa0140a9696989763a1340ff",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:a92c509775a2e21c6419126c4d06eb94bab8c4f9a01c256463bcf0fcf15133c7",
+            "source_revision_id": "sha256:67e7fb32e8e459fbae3bbecdd5ca1858cb84a896bc36f6362841477fd48c4cd7",
+            "translation_revision_id": "sha256:ad2a1866a80428285725c7897e4b1e8433c6462347e99062351e37fb6bbcd5b7"
+          },
+          "work_passage_id": "AmbEp82.9"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:f381a9d8c14d89a12065eaaa45e7b8bfd596ad0167693a07abc1084abe34514c",
+          "sha256:62b99fe7756e05a47a91fadc62c2243e9188863ffa0140a9696989763a1340ff"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-9",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 9
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Galat. V, 22)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "page_key": "670",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1333-1334열",
+            "segment_id": "sha256:7dcd812c2b06acc3ed98e09ca76c17cf3fc1528c4c583df3d95226091c1521af",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "text": "Vicistis ergo omnes: Laetus, quia jus loci adeptus est, quod non tenebat: soror, quia annuis potietur fructibus jam sine lite, sine jurgio; nemo tamen plenius, nemo gloriosius quam tu vicisti, qui dum erga sororem confirmari vis liberalitatem tuam, in utrumque eam fraternae consortem necessitudinis contulisti. Nam et fratri concessisti proprietatem, et sorori usus fructum: nihil autem adimitur Ecclesiae, quod pietati acquiritur; charitas enim non damnum, sed lucrum Christi est; denique charitas fructus Spiritus sancti est. Apostolico igitur charactere cognitio decursa est. Dolebamus ante quod litem haberes: profuit jurgium, ut formam indueres apostolicae vitae et praeceptionis. Illud sacerdotio non congruebat, haec transactio et apostolicam decet normam.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:67e7fb32e8e459fbae3bbecdd5ca1858cb84a896bc36f6362841477fd48c4cd7",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Vicistis ergo omnes: Laetus, quia jus loci adeptus est, quod non tenebat: soror, quia annuis potietur fructibus jam sine lite, sine jurgio; nemo tamen plenius, nemo gloriosius quam tu vicisti, qui dum erga sororem confirmari vis liberalitatem tuam, in utrumque eam fraternae consortem necessitudinis contulisti. Nam et fratri concessisti proprietatem, et sorori usus fructum: nihil autem adimitur Ecclesiae, quod pietati acquiritur; charitas enim non damnum, sed lucrum Christi est; denique charitas fructus Spiritus sancti est. Apostolico igitur charactere cognitio decursa est. Dolebamus ante quod litem haberes: profuit jurgium, ut formam indueres apostolicae vitae et praeceptionis. Illud sacerdotio non congruebat, haec transactio et apostolicam decet normam.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "00683cce84ea77aa9ac817eff7c70f73784aa37b86a9a37d3d9b8406f44e63c2",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 9",
+        "work_passage_id": "AmbEp82.9"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "갈 5:22 참조. 용익권은 남이 소유한 재산을 사용하고 그 수익을 누리는 권리다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:7dcd812c2b06acc3ed98e09ca76c17cf3fc1528c4c583df3d95226091c1521af"
+            ],
+            "text": "그러니 모두 이겼습니다. 라이투스는 전에 없던 토지의 권리를 얻었고 자매는 이제 소송도 다툼도 없이 해마다 수익을 누리게 되었습니다. 그러나 그대만큼 온전히, 그대만큼 영예롭게 이긴 사람은 없습니다. 자매에게 베풀던 호의를 확고히 하려다가 형제의 정으로 두 사람 모두에게 그 호의를 나누어 주었기 때문입니다. 형제에게는 소유권을 주고 자매에게는 용익권을 주었습니다. 가족에게 도리를 다하여 얻은 것만큼 교회가 잃는 것은 없습니다. 사랑은 그리스도께 손실이 아니라 이득이며 사랑은 성령의 열매입니다. 이렇게 사건의 심리는 사도의 가르침에 따라 진행되었습니다. 전에는 그대가 소송을 벌이는 것을 우리가 안타까워했습니다. 그런데 이 다툼은 그대가 사도의 삶과 가르침을 본받는 데 도움이 되었습니다. 소송은 사제직에 어울리지 않았으나 이번 합의는 사도가 제시한 규범에도 어울립니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:67e7fb32e8e459fbae3bbecdd5ca1858cb84a896bc36f6362841477fd48c4cd7"
+        ],
+        "text": "그러니 모두 이겼습니다. 라이투스는 전에 없던 토지의 권리를 얻었고 자매는 이제 소송도 다툼도 없이 해마다 수익을 누리게 되었습니다. 그러나 그대만큼 온전히, 그대만큼 영예롭게 이긴 사람은 없습니다. 자매에게 베풀던 호의를 확고히 하려다가 형제의 정으로 두 사람 모두에게 그 호의를 나누어 주었기 때문입니다. 형제에게는 소유권을 주고 자매에게는 용익권을 주었습니다. 가족에게 도리를 다하여 얻은 것만큼 교회가 잃는 것은 없습니다. 사랑은 그리스도께 손실이 아니라 이득이며 사랑은 성령의 열매입니다. 이렇게 사건의 심리는 사도의 가르침에 따라 진행되었습니다. 전에는 그대가 소송을 벌이는 것을 우리가 안타까워했습니다. 그런데 이 다툼은 그대가 사도의 삶과 가르침을 본받는 데 도움이 되었습니다. 소송은 사제직에 어울리지 않았으나 이번 합의는 사도가 제시한 규범에도 어울립니다.",
+        "translation_revision_id": "sha256:ad2a1866a80428285725c7897e4b1e8433c6462347e99062351e37fb6bbcd5b7",
+        "work_passage_id": "AmbEp82.9"
+      },
+      "work_location": "9",
+      "work_passage_id": "AmbEp82.9"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:363650fa168b70e03c7764a52531802e692ed6bec56562180bd63fb720b69207",
+        "part_links": [
+          [
+            "sha256:7e9340a4fa1a8ab7f7bfa6becec1cc2a854878b1ba09ec8bdd7589bf4f660f2b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:9439105aef27bc4672614e42a18fd6424af7324f48c0291c4bee0f7138a73df7"
+        ],
+        "translation_revision_ids": [
+          "sha256:21e9177bdc363900bd48eb95b8202f6a7083b97b5fb15d219d0a849670db1abe"
+        ],
+        "work_passage_id": "AmbEp82.10"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 10, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-10",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-10",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:54055170dea5f74170cd04bf4150953cbbbe24353229c08e33eb3c588e2f9ece",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:363650fa168b70e03c7764a52531802e692ed6bec56562180bd63fb720b69207",
+            "source_revision_id": "sha256:9439105aef27bc4672614e42a18fd6424af7324f48c0291c4bee0f7138a73df7",
+            "translation_revision_id": "sha256:21e9177bdc363900bd48eb95b8202f6a7083b97b5fb15d219d0a849670db1abe"
+          },
+          "work_passage_id": "AmbEp82.10"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3bb465e47625793a25be14817f2800fe4d812fcecf203f58cafb3e489c62b3b8",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:363650fa168b70e03c7764a52531802e692ed6bec56562180bd63fb720b69207",
+            "source_revision_id": "sha256:9439105aef27bc4672614e42a18fd6424af7324f48c0291c4bee0f7138a73df7",
+            "translation_revision_id": "sha256:21e9177bdc363900bd48eb95b8202f6a7083b97b5fb15d219d0a849670db1abe"
+          },
+          "work_passage_id": "AmbEp82.10"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:54055170dea5f74170cd04bf4150953cbbbe24353229c08e33eb3c588e2f9ece",
+          "sha256:3bb465e47625793a25be14817f2800fe4d812fcecf203f58cafb3e489c62b3b8"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-10",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 10
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Luc. XVI, 9)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "page_key": "670",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1333-1334열",
+            "segment_id": "sha256:7e9340a4fa1a8ab7f7bfa6becec1cc2a854878b1ba09ec8bdd7589bf4f660f2b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "text": "Nec vereare ne immunis sit atque exsors Ecclesia liberalitatis tuae. Habet et illa fructus tuos et quidem uberiores, habet fructus doctrinae tuae, habet tuae vitae stipendium; habet fecunditatem, quam tuis institutis rigasti. His dives reditibus, non quaerit temporalia; quia aeterna possidet. Addidisti autem ei non solum apostolicos, sed etiam evangelicos fructus; Dominus enim dixit: Facite vobis amicos de iniquo mammona. Fecisti et tu amicos, et quod mirabile est, ex dissidentibus. Fecisti in jus germanitatis redire fratres, fecisti eos hac charitate, hac gratia securos esse, quod suscipiantur in aeterna tabernacula.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:9439105aef27bc4672614e42a18fd6424af7324f48c0291c4bee0f7138a73df7",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Nec vereare ne immunis sit atque exsors Ecclesia liberalitatis tuae. Habet et illa fructus tuos et quidem uberiores, habet fructus doctrinae tuae, habet tuae vitae stipendium; habet fecunditatem, quam tuis institutis rigasti. His dives reditibus, non quaerit temporalia; quia aeterna possidet. Addidisti autem ei non solum apostolicos, sed etiam evangelicos fructus; Dominus enim dixit: Facite vobis amicos de iniquo mammona. Fecisti et tu amicos, et quod mirabile est, ex dissidentibus. Fecisti in jus germanitatis redire fratres, fecisti eos hac charitate, hac gratia securos esse, quod suscipiantur in aeterna tabernacula.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "03193317d662dc881d1bf512420aad9c51f85c706ce48fd76ce57f286c1f53bf",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 10",
+        "work_passage_id": "AmbEp82.10"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "눅 16:9 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:7e9340a4fa1a8ab7f7bfa6becec1cc2a854878b1ba09ec8bdd7589bf4f660f2b"
+            ],
+            "text": "그대가 넉넉히 베푸는 데서 교회만 제외되어 아무 몫도 받지 못할까 염려하지 마십시오. 교회도 그대의 열매를, 참으로 더 풍성한 열매를 받습니다. 그대의 가르침이 맺은 열매를 얻고 그대가 일생 바치는 봉사를 받으며 그대의 훈육으로 물을 주어 키운 풍성한 결실을 누립니다. 이런 수입으로 부유하고 영원한 것을 소유하니 잠시 있다 사라질 것을 찾지 않습니다. 그대는 사도에게서 배운 열매에 복음에서 배운 열매까지 더해 주었습니다. 주님은 “불의한 재물로 너희를 위해 벗을 사귀어라”라고 하셨습니다. 그대도 벗을 얻었습니다. 놀랍게도 서로 다투던 이들을 벗으로 삼았습니다. 그대는 형제들이 다시 형제의 권리를 누리게 했고 이 사랑과 은혜로 그들이 영원한 장막에 받아들여지리라는 확신을 갖게 했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:9439105aef27bc4672614e42a18fd6424af7324f48c0291c4bee0f7138a73df7"
+        ],
+        "text": "그대가 넉넉히 베푸는 데서 교회만 제외되어 아무 몫도 받지 못할까 염려하지 마십시오. 교회도 그대의 열매를, 참으로 더 풍성한 열매를 받습니다. 그대의 가르침이 맺은 열매를 얻고 그대가 일생 바치는 봉사를 받으며 그대의 훈육으로 물을 주어 키운 풍성한 결실을 누립니다. 이런 수입으로 부유하고 영원한 것을 소유하니 잠시 있다 사라질 것을 찾지 않습니다. 그대는 사도에게서 배운 열매에 복음에서 배운 열매까지 더해 주었습니다. 주님은 “불의한 재물로 너희를 위해 벗을 사귀어라”라고 하셨습니다. 그대도 벗을 얻었습니다. 놀랍게도 서로 다투던 이들을 벗으로 삼았습니다. 그대는 형제들이 다시 형제의 권리를 누리게 했고 이 사랑과 은혜로 그들이 영원한 장막에 받아들여지리라는 확신을 갖게 했습니다.",
+        "translation_revision_id": "sha256:21e9177bdc363900bd48eb95b8202f6a7083b97b5fb15d219d0a849670db1abe",
+        "work_passage_id": "AmbEp82.10"
+      },
+      "work_location": "10",
+      "work_passage_id": "AmbEp82.10"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1c8329f980191c9a7788be480764e44aec671a427cc76ea40a27fe0262d3c112",
+        "part_links": [
+          [
+            "sha256:a3dcfb21e4554796a796d216baa94ff58190175cf09e87c9a6e0e6183912de44"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b748df304d679b4d3d387555cfb52db3c244f2b3f4ebbbbce766aada191218d7"
+        ],
+        "translation_revision_ids": [
+          "sha256:44bf4d8a71538752ba03215a3b9d54d6173e2f12f61de21a235c51848916b2cb"
+        ],
+        "work_passage_id": "AmbEp82.11"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 11, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-11",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-11",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:07387dabe2118bf093c34ee9b7a78b0b9070be369acb3c5fa04df9ff963d23ba",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1c8329f980191c9a7788be480764e44aec671a427cc76ea40a27fe0262d3c112",
+            "source_revision_id": "sha256:b748df304d679b4d3d387555cfb52db3c244f2b3f4ebbbbce766aada191218d7",
+            "translation_revision_id": "sha256:44bf4d8a71538752ba03215a3b9d54d6173e2f12f61de21a235c51848916b2cb"
+          },
+          "work_passage_id": "AmbEp82.11"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5df8001cfe594e230908c183cefab69f397b35dc09e1919f3ad5b61bbbb23f82",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1c8329f980191c9a7788be480764e44aec671a427cc76ea40a27fe0262d3c112",
+            "source_revision_id": "sha256:b748df304d679b4d3d387555cfb52db3c244f2b3f4ebbbbce766aada191218d7",
+            "translation_revision_id": "sha256:44bf4d8a71538752ba03215a3b9d54d6173e2f12f61de21a235c51848916b2cb"
+          },
+          "work_passage_id": "AmbEp82.11"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:07387dabe2118bf093c34ee9b7a78b0b9070be369acb3c5fa04df9ff963d23ba",
+          "sha256:5df8001cfe594e230908c183cefab69f397b35dc09e1919f3ad5b61bbbb23f82"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-11",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 11
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "page_key": "670",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1333-1334열",
+            "segment_id": "sha256:a3dcfb21e4554796a796d216baa94ff58190175cf09e87c9a6e0e6183912de44",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n670/mode/1up",
+            "text": "Christo igitur auctore et duobus arbitris sacerdotibus, te qui formam prior dedisti, me qui sententiam prompsi, facta pax non claudicabit; quando tanta fidei convenerunt suffragia, ut perfidia non possit esse sine poena.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b748df304d679b4d3d387555cfb52db3c244f2b3f4ebbbbce766aada191218d7",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Christo igitur auctore et duobus arbitris sacerdotibus, te qui formam prior dedisti, me qui sententiam prompsi, facta pax non claudicabit; quando tanta fidei convenerunt suffragia, ut perfidia non possit esse sine poena.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5022e9b877b946cef7d3e529e3855cb5e1c5d3da1747013ecd2683bb5314cbb5",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 11",
+        "work_passage_id": "AmbEp82.11"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:a3dcfb21e4554796a796d216baa94ff58190175cf09e87c9a6e0e6183912de44"
+            ],
+            "text": "그리스도께서 이끄시고 두 사제가 중재하여 이룬 평화는 흔들리지 않을 것입니다. 그대가 먼저 방안을 내놓았고 내가 결정을 내렸습니다. 신의를 지키겠다는 증거가 이토록 많이 모였으니 신의를 저버리고도 벌을 면할 수는 없을 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b748df304d679b4d3d387555cfb52db3c244f2b3f4ebbbbce766aada191218d7"
+        ],
+        "text": "그리스도께서 이끄시고 두 사제가 중재하여 이룬 평화는 흔들리지 않을 것입니다. 그대가 먼저 방안을 내놓았고 내가 결정을 내렸습니다. 신의를 지키겠다는 증거가 이토록 많이 모였으니 신의를 저버리고도 벌을 면할 수는 없을 것입니다.",
+        "translation_revision_id": "sha256:44bf4d8a71538752ba03215a3b9d54d6173e2f12f61de21a235c51848916b2cb",
+        "work_passage_id": "AmbEp82.11"
+      },
+      "work_location": "11",
+      "work_passage_id": "AmbEp82.11"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:9ffed8bab25c590a575e4e29a14a69e731da997e17bcde9849f2de97bdd5ee2a",
+        "part_links": [
+          [
+            "sha256:dac4a7b846b82dd0959719898826c581e4107797212a2b3f63f2b4c1a757a1be"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:a9eb2c768b51e28b0ff0f16cfbc028cb79851eebaa0123a32e720f144729f54c"
+        ],
+        "translation_revision_ids": [
+          "sha256:d81714c1b1afb3ba804126c49c38dcd10f9e4a14372db26d516958557fe0261d"
+        ],
+        "work_passage_id": "AmbEp82.12"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 12, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-12",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-12",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:4318c7619beb42d3a5d1f6119a8d96f4eac01d5d22b0d512bfc46637fe34f204",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:9ffed8bab25c590a575e4e29a14a69e731da997e17bcde9849f2de97bdd5ee2a",
+            "source_revision_id": "sha256:a9eb2c768b51e28b0ff0f16cfbc028cb79851eebaa0123a32e720f144729f54c",
+            "translation_revision_id": "sha256:d81714c1b1afb3ba804126c49c38dcd10f9e4a14372db26d516958557fe0261d"
+          },
+          "work_passage_id": "AmbEp82.12"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d582ff24c0e4634b4aa226bad5efc41d5eedf2f752605c553a697bf6f8465664",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:9ffed8bab25c590a575e4e29a14a69e731da997e17bcde9849f2de97bdd5ee2a",
+            "source_revision_id": "sha256:a9eb2c768b51e28b0ff0f16cfbc028cb79851eebaa0123a32e720f144729f54c",
+            "translation_revision_id": "sha256:d81714c1b1afb3ba804126c49c38dcd10f9e4a14372db26d516958557fe0261d"
+          },
+          "work_passage_id": "AmbEp82.12"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:4318c7619beb42d3a5d1f6119a8d96f4eac01d5d22b0d512bfc46637fe34f204",
+          "sha256:d582ff24c0e4634b4aa226bad5efc41d5eedf2f752605c553a697bf6f8465664"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-12",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 12
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n671/mode/1up",
+            "page_key": "671",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1335-1336열",
+            "segment_id": "sha256:dac4a7b846b82dd0959719898826c581e4107797212a2b3f63f2b4c1a757a1be",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n671/mode/1up",
+            "text": "Arabit Laetus sorori, cui antea alienos invidebat labores: messem Laetus sorori colliget, in qua ante ferre non poterat alienas donationes: deferet fructus ad sororis horrea, et hoc laetus faciet, recepta etiam jam nominis sui proprietate.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:a9eb2c768b51e28b0ff0f16cfbc028cb79851eebaa0123a32e720f144729f54c",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Arabit Laetus sorori, cui antea alienos invidebat labores: messem Laetus sorori colliget, in qua ante ferre non poterat alienas donationes: deferet fructus ad sororis horrea, et hoc laetus faciet, recepta etiam jam nominis sui proprietate.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b07e023ab4d6babd125abfeda3201dc8bfc0602d92ced56c57ec9b5b91188c25",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 12",
+        "work_passage_id": "AmbEp82.12"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "라틴어로 라이투스라는 이름과 기쁘다는 뜻의 형용사는 철자가 같다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:dac4a7b846b82dd0959719898826c581e4107797212a2b3f63f2b4c1a757a1be"
+            ],
+            "text": "전에는 다른 이들이 자매를 위해 수고하는 것도 못마땅하게 여기던 라이투스가 이제 자매를 위해 밭을 갈 것입니다. 전에는 남들이 자매에게 수확을 나누어 주는 것도 참지 못하던 라이투스가 자매를 위해 곡식을 거둘 것입니다. 자매의 곳간에 소출을 가져다줄 것이며 이제 제 이름의 본뜻까지 되찾아 기쁜 마음으로 그렇게 할 것입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:a9eb2c768b51e28b0ff0f16cfbc028cb79851eebaa0123a32e720f144729f54c"
+        ],
+        "text": "전에는 다른 이들이 자매를 위해 수고하는 것도 못마땅하게 여기던 라이투스가 이제 자매를 위해 밭을 갈 것입니다. 전에는 남들이 자매에게 수확을 나누어 주는 것도 참지 못하던 라이투스가 자매를 위해 곡식을 거둘 것입니다. 자매의 곳간에 소출을 가져다줄 것이며 이제 제 이름의 본뜻까지 되찾아 기쁜 마음으로 그렇게 할 것입니다.",
+        "translation_revision_id": "sha256:d81714c1b1afb3ba804126c49c38dcd10f9e4a14372db26d516958557fe0261d",
+        "work_passage_id": "AmbEp82.12"
+      },
+      "work_location": "12",
+      "work_passage_id": "AmbEp82.12"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:6ae05c2e26a3d3ae9f5c01b96e6179bc6bf50cc3c361c9b4c1f8207d58195a18",
+        "part_links": [
+          [
+            "sha256:215e7114de021313f43339e19053e89189c2461cc1662dad03473e4995d87224"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:38cf4cdb46a65c657affbe7d8fb05d5f3ed38ea0c9ea40e1c0d2f31cdd94b3cd"
+        ],
+        "translation_revision_ids": [
+          "sha256:14e5f253c54a6c483d2cf0c503c1a948175c08ae8fad032d4fd9f61d59eabf7e"
+        ],
+        "work_passage_id": "AmbEp82.13"
+      },
+      "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 82번 · 마르켈루스에게 보낸 편지』 자체 단락 13, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.70, https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-13",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.70/ambrose-letter-82/index.html#p-13",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f8adfbfe4560a9386e6778f7691c331dc47b0df13b43aee23b7f3f33f21fd2f8",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:6ae05c2e26a3d3ae9f5c01b96e6179bc6bf50cc3c361c9b4c1f8207d58195a18",
+            "source_revision_id": "sha256:38cf4cdb46a65c657affbe7d8fb05d5f3ed38ea0c9ea40e1c0d2f31cdd94b3cd",
+            "translation_revision_id": "sha256:14e5f253c54a6c483d2cf0c503c1a948175c08ae8fad032d4fd9f61d59eabf7e"
+          },
+          "work_passage_id": "AmbEp82.13"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c5cfa5ef960682405e9888de03623544e95024329cf022b6e2d28504945173e2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:6ae05c2e26a3d3ae9f5c01b96e6179bc6bf50cc3c361c9b4c1f8207d58195a18",
+            "source_revision_id": "sha256:38cf4cdb46a65c657affbe7d8fb05d5f3ed38ea0c9ea40e1c0d2f31cdd94b3cd",
+            "translation_revision_id": "sha256:14e5f253c54a6c483d2cf0c503c1a948175c08ae8fad032d4fd9f61d59eabf7e"
+          },
+          "work_passage_id": "AmbEp82.13"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:f8adfbfe4560a9386e6778f7691c331dc47b0df13b43aee23b7f3f33f21fd2f8",
+          "sha256:c5cfa5ef960682405e9888de03623544e95024329cf022b6e2d28504945173e2"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.70/ambrose-letter-82/index.html#p-13",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-82",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1331-1335열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1331-1335",
+          "letter_csel": 24,
+          "letter_maurist": 82,
+          "section": 13
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1331-1335",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Psal. CXXXVIII, 13)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-82-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n671/mode/1up",
+            "page_key": "671",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1335-1336열",
+            "segment_id": "sha256:215e7114de021313f43339e19053e89189c2461cc1662dad03473e4995d87224",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n671/mode/1up",
+            "text": "Tu interea conformatus in apostolum Christi, assumens propheticam auctoritatem, dices ad Dominum: Possedisti renes meos. Haec melius possessio Christum decet; ut virtutes sacerdotis possideat sui, hos fructus capiat, qui sunt integritatis et continentiae, et quod est amplius, charitatis et tranquillitatis. Vale, et nos dilige; quia nos te diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1331-1335열",
+        "source_review_observation": "PL 16 (1880) 1331-1335열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:38cf4cdb46a65c657affbe7d8fb05d5f3ed38ea0c9ea40e1c0d2f31cdd94b3cd",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "text": "Tu interea conformatus in apostolum Christi, assumens propheticam auctoritatem, dices ad Dominum: Possedisti renes meos. Haec melius possessio Christum decet; ut virtutes sacerdotis possideat sui, hos fructus capiat, qui sunt integritatis et continentiae, et quod est amplius, charitatis et tranquillitatis. Vale, et nos dilige; quia nos te diligimus.",
+        "transcription_input_path": "data/ambrose-letter-82/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "b934ada62d3100a1ed9cc60d7c3c52b4f5d0112e6af2da9890c5fbfdb2d0ef58",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "36531a4ba5f97f0f807b83068a5793f50f0d60ad425e4fdb233d9890198dd95b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+        "upstream_work_location": "Epistula 82, 13",
+        "work_passage_id": "AmbEp82.13"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "시 139:13 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:215e7114de021313f43339e19053e89189c2461cc1662dad03473e4995d87224"
+            ],
+            "text": "그동안 그대는 그리스도의 사도를 본받아 예언자의 권위를 입고 주님께 “당신께서 제 콩팥을 소유하셨습니다”라고 아뢸 것입니다. 이런 소유가 그리스도께 더욱 어울립니다. 당신 사제의 덕을 소유하시고 그 열매 곧 고결함과 절제의 열매를, 더욱이 사랑과 평온의 열매를 거두시는 것입니다. 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:38cf4cdb46a65c657affbe7d8fb05d5f3ed38ea0c9ea40e1c0d2f31cdd94b3cd"
+        ],
+        "text": "그동안 그대는 그리스도의 사도를 본받아 예언자의 권위를 입고 주님께 “당신께서 제 콩팥을 소유하셨습니다”라고 아뢸 것입니다. 이런 소유가 그리스도께 더욱 어울립니다. 당신 사제의 덕을 소유하시고 그 열매 곧 고결함과 절제의 열매를, 더욱이 사랑과 평온의 열매를 거두시는 것입니다. 평안하십시오. 우리도 그대를 사랑하니 그대도 우리를 사랑해 주십시오.",
+        "translation_revision_id": "sha256:14e5f253c54a6c483d2cf0c503c1a948175c08ae8fad032d4fd9f61d59eabf7e",
+        "work_passage_id": "AmbEp82.13"
+      },
+      "work_location": "13",
+      "work_passage_id": "AmbEp82.13"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-82/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.70",
+  "rights": {
+    "ambrose-letter-82-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-82-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 82. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1331-1335. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167438.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167438",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 82",
+      "PL 82번",
+      "PL 서신 82",
+      "PL 서신 82번",
+      "PL 16 서신 82",
+      "PL 16 서신 82번",
+      "마우리스트 82",
+      "마우리스트 82번",
+      "마우리스트 서신 82",
+      "마우리스트 서신 82번",
+      "구판 82",
+      "구판 82번",
+      "구판 서신 82",
+      "구판 서신 82번",
+      "미뉴판 82",
+      "미뉴판 82번",
+      "서신 82",
+      "서신 82번",
+      "서간 82",
+      "서간 82번",
+      "Epistula 82",
+      "Epistula 82번",
+      "Letter 82",
+      "Letter 82번",
+      "CSEL 24",
+      "CSEL 24번",
+      "CSEL 서신 24",
+      "CSEL 서신 24번",
+      "CSEL 82/1 24",
+      "CSEL 82/1 24번",
+      "CSEL 82/1 서신 24",
+      "CSEL 82/1 서신 24번",
+      "마르켈루스에게 보낸 편지 82",
+      "Letter to Marcellus 82"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-82-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-82",
+    "passages": 13,
+    "scope": "미뉴판 82번, CSEL 정규 서신 24번. 1-13절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 82번 · 마르켈루스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
