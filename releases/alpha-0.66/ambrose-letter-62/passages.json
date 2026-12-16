@@ -1,0 +1,813 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:aa6ce392d1104e3adef82bbf83a6c316ef09001150fe5f97c17a4c513a59fff4",
+        "part_links": [
+          [
+            "sha256:a5b586ee0e09931033f00a8e2b8a511b5f1167b85784aa727cba5101c0d8f231",
+            "sha256:70b345fe542952428fc141ee5580bc6bda54f7448653a31118c6941768a81d37"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b8896eb931b0553c7a5f0bcdd99668019f6dddf31bff5584eb2e70d0fdf94a8f"
+        ],
+        "translation_revision_ids": [
+          "sha256:c8781f86e5a25b87d17c6b26c1575f398e5d4ead47b43205bfa343264032ec61"
+        ],
+        "work_passage_id": "AmbEp62.1"
+      },
+      "annotation_rights_id": "ambrose-letter-62-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 62번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.66, https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1238-1239열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:af96fada513b9469f638be6ccbf9e4d8b34e621e52d4e985989fbc942886fb42",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:aa6ce392d1104e3adef82bbf83a6c316ef09001150fe5f97c17a4c513a59fff4",
+            "source_revision_id": "sha256:b8896eb931b0553c7a5f0bcdd99668019f6dddf31bff5584eb2e70d0fdf94a8f",
+            "translation_revision_id": "sha256:c8781f86e5a25b87d17c6b26c1575f398e5d4ead47b43205bfa343264032ec61"
+          },
+          "work_passage_id": "AmbEp62.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:598a4a2fb52f726868556022759cf6fa21ef30d27c35030347e5c309a90785da",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:aa6ce392d1104e3adef82bbf83a6c316ef09001150fe5f97c17a4c513a59fff4",
+            "source_revision_id": "sha256:b8896eb931b0553c7a5f0bcdd99668019f6dddf31bff5584eb2e70d0fdf94a8f",
+            "translation_revision_id": "sha256:c8781f86e5a25b87d17c6b26c1575f398e5d4ead47b43205bfa343264032ec61"
+          },
+          "work_passage_id": "AmbEp62.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:af96fada513b9469f638be6ccbf9e4d8b34e621e52d4e985989fbc942886fb42",
+          "sha256:598a4a2fb52f726868556022759cf6fa21ef30d27c35030347e5c309a90785da"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.66/ambrose-letter-62/index.html#p-1",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "AMBROSIUS",
+            "before": "AMBROSIO",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n622/mode/1up",
+            "kind": "print_collation",
+            "work_location": "1"
+          }
+        ],
+        "citation_note": "미뉴판 62번, CSEL 별집 3번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-62",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1238-1239열",
+        "edition_reference": {
+          "collection": "별집",
+          "columns": "1238-1239",
+          "letter_csel": "extra 3",
+          "letter_maurist": 62,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1238-1239",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-62-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n622/mode/1up",
+            "page_key": "622",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1237-1238열",
+            "segment_id": "sha256:a5b586ee0e09931033f00a8e2b8a511b5f1167b85784aa727cba5101c0d8f231",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n622/mode/1up",
+            "text": "AMBROSIUS THEODOSIO imperatori. Quamvis proxime scripserim augustae",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "page_key": "623",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1239-1240열",
+            "segment_id": "sha256:70b345fe542952428fc141ee5580bc6bda54f7448653a31118c6941768a81d37",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "text": "clementiae tuae etiam secundo, mihi tamen non satis fuit velut pari vice sermonis officium reddidisse; cum beneficiis clementiae tuae tam frequentibus oppigneratus sim, ut nullis officiis possim compensare quae debeo, beatissime atque augustissime Imperator.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1238-1239열",
+        "source_review_observation": "PL 16 (1880) 1238-1239열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b8896eb931b0553c7a5f0bcdd99668019f6dddf31bff5584eb2e70d0fdf94a8f",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+        "text": "AMBROSIUS THEODOSIO imperatori. Quamvis proxime scripserim augustae clementiae tuae etiam secundo, mihi tamen non satis fuit velut pari vice sermonis officium reddidisse; cum beneficiis clementiae tuae tam frequentibus oppigneratus sim, ut nullis officiis possim compensare quae debeo, beatissime atque augustissime Imperator.",
+        "transcription_input_path": "data/ambrose-letter-62/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "dd79f68df0a30fb4f3c6864f69b349a2512d00e29362cb2c7b7bca682067e9c4",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "1c6e0b64b681e25f9b7bbdf81abfb23e57fe7308cdfd7e19bb9624d917f3da85",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+        "upstream_work_location": "Epistula 62, 1",
+        "work_passage_id": "AmbEp62.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "미뉴판 1238열의 발신자 표기는 Ambrosius다. CSEL 별집 3번으로 수록되었다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:a5b586ee0e09931033f00a8e2b8a511b5f1167b85784aa727cba5101c0d8f231",
+              "sha256:70b345fe542952428fc141ee5580bc6bda54f7448653a31118c6941768a81d37"
+            ],
+            "text": "암브로시우스가 테오도시우스 황제 폐하께 올립니다. 지극히 복되고 존엄하신 황제 폐하, 제가 얼마 전에도 자비로우신 폐하께 두 번이나 글을 올렸지만 그저 받은 말씀에 걸맞게 답례를 했다는 것만으로는 제 마음이 차지 않았습니다. 자비로우신 폐하께서 제게 베풀어 주신 은혜가 너무도 많아 무슨 일을 해도 제가 진 빚을 다 갚을 길이 없기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b8896eb931b0553c7a5f0bcdd99668019f6dddf31bff5584eb2e70d0fdf94a8f"
+        ],
+        "text": "암브로시우스가 테오도시우스 황제 폐하께 올립니다. 지극히 복되고 존엄하신 황제 폐하, 제가 얼마 전에도 자비로우신 폐하께 두 번이나 글을 올렸지만 그저 받은 말씀에 걸맞게 답례를 했다는 것만으로는 제 마음이 차지 않았습니다. 자비로우신 폐하께서 제게 베풀어 주신 은혜가 너무도 많아 무슨 일을 해도 제가 진 빚을 다 갚을 길이 없기 때문입니다.",
+        "translation_revision_id": "sha256:c8781f86e5a25b87d17c6b26c1575f398e5d4ead47b43205bfa343264032ec61",
+        "work_passage_id": "AmbEp62.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp62.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:c27893783131084118438277b09478451eb230c2993173939b9daeade23b6966",
+        "part_links": [
+          [
+            "sha256:39dfefa8ee928c985600ecf30dd2c145c3d1347b9a55d432681461d2b66bf4ba"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:defa4ff2b015a2412e742978a372c2c7a204ba6d03adff984ac2c525ac190446"
+        ],
+        "translation_revision_ids": [
+          "sha256:dbc797828b68b01f01e0bdebc29e289038696b68da8d0fbfd34b1fa9bd6e778c"
+        ],
+        "work_passage_id": "AmbEp62.2"
+      },
+      "annotation_rights_id": "ambrose-letter-62-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 62번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.66, https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1238-1239열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:fcb33125c835daf9dbd0d8f72896d0139f951fe830e2e4104bdb9c867140dfcb",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:c27893783131084118438277b09478451eb230c2993173939b9daeade23b6966",
+            "source_revision_id": "sha256:defa4ff2b015a2412e742978a372c2c7a204ba6d03adff984ac2c525ac190446",
+            "translation_revision_id": "sha256:dbc797828b68b01f01e0bdebc29e289038696b68da8d0fbfd34b1fa9bd6e778c"
+          },
+          "work_passage_id": "AmbEp62.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7797f2098f379e596cd3db9ee204f013e7e275403f235f0f7e57f5d3b3548788",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:c27893783131084118438277b09478451eb230c2993173939b9daeade23b6966",
+            "source_revision_id": "sha256:defa4ff2b015a2412e742978a372c2c7a204ba6d03adff984ac2c525ac190446",
+            "translation_revision_id": "sha256:dbc797828b68b01f01e0bdebc29e289038696b68da8d0fbfd34b1fa9bd6e778c"
+          },
+          "work_passage_id": "AmbEp62.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:fcb33125c835daf9dbd0d8f72896d0139f951fe830e2e4104bdb9c867140dfcb",
+          "sha256:7797f2098f379e596cd3db9ee204f013e7e275403f235f0f7e57f5d3b3548788"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.66/ambrose-letter-62/index.html#p-2",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "maxime",
+            "before": "maximoe",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "kind": "print_collation",
+            "work_location": "2"
+          }
+        ],
+        "citation_note": "미뉴판 62번, CSEL 별집 3번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-62",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1238-1239열",
+        "edition_reference": {
+          "collection": "별집",
+          "columns": "1238-1239",
+          "letter_csel": "extra 3",
+          "letter_maurist": 62,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1238-1239",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-62-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "page_key": "623",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1239-1240열",
+            "segment_id": "sha256:39dfefa8ee928c985600ecf30dd2c145c3d1347b9a55d432681461d2b66bf4ba",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "text": "Itaque ut prima occasio non praetermittenda fuit, qua per cubicularium tuum clementiae tuae gratias agerem, et alloquii mei officium repraesentarem; maxime ne desidiae putaretur fuisse potius quam necessitatis, quod tempore superiore non scripserim. Itaque requirenda mihi causa fuit, qua pietati tuae deferrem debitum salutationis obsequium.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1238-1239열",
+        "source_review_observation": "PL 16 (1880) 1238-1239열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:defa4ff2b015a2412e742978a372c2c7a204ba6d03adff984ac2c525ac190446",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+        "text": "Itaque ut prima occasio non praetermittenda fuit, qua per cubicularium tuum clementiae tuae gratias agerem, et alloquii mei officium repraesentarem; maxime ne desidiae putaretur fuisse potius quam necessitatis, quod tempore superiore non scripserim. Itaque requirenda mihi causa fuit, qua pietati tuae deferrem debitum salutationis obsequium.",
+        "transcription_input_path": "data/ambrose-letter-62/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "232b1045a6fed48c5ddd0b4961c02af48143e366cb9a0d864368e306c6e80fe3",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "1c6e0b64b681e25f9b7bbdf81abfb23e57fe7308cdfd7e19bb9624d917f3da85",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+        "upstream_work_location": "Epistula 62, 2",
+        "work_passage_id": "AmbEp62.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:39dfefa8ee928c985600ecf30dd2c145c3d1347b9a55d432681461d2b66bf4ba"
+            ],
+            "text": "그래서 폐하의 침실을 맡은 관리를 통해 자비로우신 폐하께 감사드리고 문안의 도리를 다할 첫 기회를 놓칠 수 없었습니다. 특히 그 전에 제가 편지를 올리지 못한 것이 피치 못할 사정 때문이 아니라 게으름 때문이었다고 생각하실까 염려했습니다. 그러므로 경건하신 폐하께 마땅히 드려야 할 문안을 올릴 기회를 찾아야 했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:defa4ff2b015a2412e742978a372c2c7a204ba6d03adff984ac2c525ac190446"
+        ],
+        "text": "그래서 폐하의 침실을 맡은 관리를 통해 자비로우신 폐하께 감사드리고 문안의 도리를 다할 첫 기회를 놓칠 수 없었습니다. 특히 그 전에 제가 편지를 올리지 못한 것이 피치 못할 사정 때문이 아니라 게으름 때문이었다고 생각하실까 염려했습니다. 그러므로 경건하신 폐하께 마땅히 드려야 할 문안을 올릴 기회를 찾아야 했습니다.",
+        "translation_revision_id": "sha256:dbc797828b68b01f01e0bdebc29e289038696b68da8d0fbfd34b1fa9bd6e778c",
+        "work_passage_id": "AmbEp62.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp62.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:aa773b3b24fab764dac21db2663275d7e24e5306ccb9174782649c9b30629173",
+        "part_links": [
+          [
+            "sha256:bc4dc34428dcf77fdf8d39534885f8d3ac885af4192daa6cdf75af9f38b9505c"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:e962e90fd212bb738cbe920382f7172accf459778a3ea610246dadff67b3e553"
+        ],
+        "translation_revision_ids": [
+          "sha256:df2c53e05003282230cbe755986f917d822a4483d768a023690f22e09667e2b7"
+        ],
+        "work_passage_id": "AmbEp62.3"
+      },
+      "annotation_rights_id": "ambrose-letter-62-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 62번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.66, https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1238-1239열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f3da5a2e3a0f5473f6285613ddc65a664e9683cacf85f70ff0173723bca33dc2",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:aa773b3b24fab764dac21db2663275d7e24e5306ccb9174782649c9b30629173",
+            "source_revision_id": "sha256:e962e90fd212bb738cbe920382f7172accf459778a3ea610246dadff67b3e553",
+            "translation_revision_id": "sha256:df2c53e05003282230cbe755986f917d822a4483d768a023690f22e09667e2b7"
+          },
+          "work_passage_id": "AmbEp62.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:c6c81d650e67e7b74735229063c225667e9183a294a33685a7da79b49b0f9ea4",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:aa773b3b24fab764dac21db2663275d7e24e5306ccb9174782649c9b30629173",
+            "source_revision_id": "sha256:e962e90fd212bb738cbe920382f7172accf459778a3ea610246dadff67b3e553",
+            "translation_revision_id": "sha256:df2c53e05003282230cbe755986f917d822a4483d768a023690f22e09667e2b7"
+          },
+          "work_passage_id": "AmbEp62.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:f3da5a2e3a0f5473f6285613ddc65a664e9683cacf85f70ff0173723bca33dc2",
+          "sha256:c6c81d650e67e7b74735229063c225667e9183a294a33685a7da79b49b0f9ea4"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.66/ambrose-letter-62/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 62번, CSEL 별집 3번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-62",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1238-1239열",
+        "edition_reference": {
+          "collection": "별집",
+          "columns": "1238-1239",
+          "letter_csel": "extra 3",
+          "letter_maurist": 62,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1238-1239",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-62-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "page_key": "623",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1239-1240열",
+            "segment_id": "sha256:bc4dc34428dcf77fdf8d39534885f8d3ac885af4192daa6cdf75af9f38b9505c",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "text": "Merito autem ad praeferendam epistolam meam filium meum Felicem diaconum misi, simul ut mei vicem officii repraesentaret, memoratum quoque pro his qui ad matrem pietatis tuae Ecclesiam, petentes misericordiam, confugerunt; quorum lacrymas sustinere non potui, quin adventum clementiae tuae meis obsecrationibus praevenirem.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1238-1239열",
+        "source_review_observation": "PL 16 (1880) 1238-1239열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:e962e90fd212bb738cbe920382f7172accf459778a3ea610246dadff67b3e553",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+        "text": "Merito autem ad praeferendam epistolam meam filium meum Felicem diaconum misi, simul ut mei vicem officii repraesentaret, memoratum quoque pro his qui ad matrem pietatis tuae Ecclesiam, petentes misericordiam, confugerunt; quorum lacrymas sustinere non potui, quin adventum clementiae tuae meis obsecrationibus praevenirem.",
+        "transcription_input_path": "data/ambrose-letter-62/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "f3c2d2a57d3af7e075165de200bb3f4506fc6e736e94c271c53d1f6f71c5c06b",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "1c6e0b64b681e25f9b7bbdf81abfb23e57fe7308cdfd7e19bb9624d917f3da85",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+        "upstream_work_location": "Epistula 62, 3",
+        "work_passage_id": "AmbEp62.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "황제에게 피신한 이들의 사정을 알리도록 펠릭스 집사를 보낸다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:bc4dc34428dcf77fdf8d39534885f8d3ac885af4192daa6cdf75af9f38b9505c"
+            ],
+            "text": "그래서 제 아들인 펠릭스 집사에게 이 편지를 가지고 가게 했습니다. 그가 저를 대신하여 문안의 도리를 다하고 자비를 구하며 폐하의 어머니인 교회로 피신한 이들의 사정도 말씀드리도록 했습니다. 그들의 눈물을 차마 지켜볼 수 없어 자비로우신 폐하께서 오시기 전에 제 간청부터 먼저 올리지 않을 수 없었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:e962e90fd212bb738cbe920382f7172accf459778a3ea610246dadff67b3e553"
+        ],
+        "text": "그래서 제 아들인 펠릭스 집사에게 이 편지를 가지고 가게 했습니다. 그가 저를 대신하여 문안의 도리를 다하고 자비를 구하며 폐하의 어머니인 교회로 피신한 이들의 사정도 말씀드리도록 했습니다. 그들의 눈물을 차마 지켜볼 수 없어 자비로우신 폐하께서 오시기 전에 제 간청부터 먼저 올리지 않을 수 없었습니다.",
+        "translation_revision_id": "sha256:df2c53e05003282230cbe755986f917d822a4483d768a023690f22e09667e2b7",
+        "work_passage_id": "AmbEp62.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp62.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:97e002f440f3c7e83162882242fef0828b40d4591d83d35f690963f477457b30",
+        "part_links": [
+          [
+            "sha256:1bfaad5d7e2c4bd029508d4cfa331dd9fd35d0b55d0d51a873b279583e35a796"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:36388e112466904c36cf01e7b84976e0c60ad1d8b7c742f7e6764076133f8243"
+        ],
+        "translation_revision_ids": [
+          "sha256:3485e83c6e70bc4194cc79bfa3e8ca67c2f939bf62656892b938cf52005e558b"
+        ],
+        "work_passage_id": "AmbEp62.4"
+      },
+      "annotation_rights_id": "ambrose-letter-62-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 62번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.66, https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-62/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1238-1239열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:92cb3b828fa471f16d199a3832e8eb4958f7352e83ef9f79775c79c3bc054938",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:97e002f440f3c7e83162882242fef0828b40d4591d83d35f690963f477457b30",
+            "source_revision_id": "sha256:36388e112466904c36cf01e7b84976e0c60ad1d8b7c742f7e6764076133f8243",
+            "translation_revision_id": "sha256:3485e83c6e70bc4194cc79bfa3e8ca67c2f939bf62656892b938cf52005e558b"
+          },
+          "work_passage_id": "AmbEp62.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:0da1c43a2b33b88187cc358800d91402014f12bf21c9fb50c0154f075ac43cfa",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:97e002f440f3c7e83162882242fef0828b40d4591d83d35f690963f477457b30",
+            "source_revision_id": "sha256:36388e112466904c36cf01e7b84976e0c60ad1d8b7c742f7e6764076133f8243",
+            "translation_revision_id": "sha256:3485e83c6e70bc4194cc79bfa3e8ca67c2f939bf62656892b938cf52005e558b"
+          },
+          "work_passage_id": "AmbEp62.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:92cb3b828fa471f16d199a3832e8eb4958f7352e83ef9f79775c79c3bc054938",
+          "sha256:0da1c43a2b33b88187cc358800d91402014f12bf21c9fb50c0154f075ac43cfa"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.66/ambrose-letter-62/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 62번, CSEL 별집 3번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-62",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1238-1239열",
+        "edition_reference": {
+          "collection": "별집",
+          "columns": "1238-1239",
+          "letter_csel": "extra 3",
+          "letter_maurist": 62,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1238-1239",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-62-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "page_key": "623",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1239-1240열",
+            "segment_id": "sha256:1bfaad5d7e2c4bd029508d4cfa331dd9fd35d0b55d0d51a873b279583e35a796",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+            "text": "Grande est quod petimus, sed ab eo cui Dominus inaudita et admiranda concessit, ab eo cujus clementiam novimus, et obsidem pietatem tenemus. Unde plus exspectare nos confitemur; quoniam ut te virtute vicisti, ita etiam tua te vincere debes pietate. Victoria enim tua antiquo more vetustisque miraculis, qualis sancto Moysi, et sancto Jesu Nave, et Samueli, atque David, non humana aestimatione, sed coelestis gratiae effusione tibi collata censetur: hic pietatem aequalem poscimus, cujus merito tanta victoria ipsa quaesita est.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1238-1239열",
+        "source_review_observation": "PL 16 (1880) 1238-1239열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:36388e112466904c36cf01e7b84976e0c60ad1d8b7c742f7e6764076133f8243",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+        "text": "Grande est quod petimus, sed ab eo cui Dominus inaudita et admiranda concessit, ab eo cujus clementiam novimus, et obsidem pietatem tenemus. Unde plus exspectare nos confitemur; quoniam ut te virtute vicisti, ita etiam tua te vincere debes pietate. Victoria enim tua antiquo more vetustisque miraculis, qualis sancto Moysi, et sancto Jesu Nave, et Samueli, atque David, non humana aestimatione, sed coelestis gratiae effusione tibi collata censetur: hic pietatem aequalem poscimus, cujus merito tanta victoria ipsa quaesita est.",
+        "transcription_input_path": "data/ambrose-letter-62/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "94f3c144a9d1c1857582592f940fdcc2ef859a133786f7f3dbabcd78f760ebd9",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "1c6e0b64b681e25f9b7bbdf81abfb23e57fe7308cdfd7e19bb9624d917f3da85",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+        "upstream_work_location": "Epistula 62, 4",
+        "work_passage_id": "AmbEp62.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:1bfaad5d7e2c4bd029508d4cfa331dd9fd35d0b55d0d51a873b279583e35a796"
+            ],
+            "text": "저희가 청하는 일은 큽니다. 그러나 저희가 청을 올리는 분은 주님께서 유례없는 놀라운 일을 허락하셨고 그 자비를 저희가 잘 아는 분입니다. 저희에게는 폐하의 경건이 보증입니다. 그래서 더 큰 기대를 품고 있음을 고백합니다. 폐하께서 용기로 스스로를 이기셨듯이 경건으로도 스스로를 이기셔야 하기 때문입니다. 폐하의 승리는 옛날 거룩한 모세와 눈의 아들 여호수아와 사무엘과 다윗이 받은 승리처럼 옛일과 옛 기적들의 전례를 따라 사람의 셈으로가 아니라 하늘의 은혜가 쏟아져 주어진 것으로 여겨집니다. 이 일에도 그토록 큰 승리를 얻게 해 주었던 경건을 한결같이 베풀어 주시기를 청합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:36388e112466904c36cf01e7b84976e0c60ad1d8b7c742f7e6764076133f8243"
+        ],
+        "text": "저희가 청하는 일은 큽니다. 그러나 저희가 청을 올리는 분은 주님께서 유례없는 놀라운 일을 허락하셨고 그 자비를 저희가 잘 아는 분입니다. 저희에게는 폐하의 경건이 보증입니다. 그래서 더 큰 기대를 품고 있음을 고백합니다. 폐하께서 용기로 스스로를 이기셨듯이 경건으로도 스스로를 이기셔야 하기 때문입니다. 폐하의 승리는 옛날 거룩한 모세와 눈의 아들 여호수아와 사무엘과 다윗이 받은 승리처럼 옛일과 옛 기적들의 전례를 따라 사람의 셈으로가 아니라 하늘의 은혜가 쏟아져 주어진 것으로 여겨집니다. 이 일에도 그토록 큰 승리를 얻게 해 주었던 경건을 한결같이 베풀어 주시기를 청합니다.",
+        "translation_revision_id": "sha256:3485e83c6e70bc4194cc79bfa3e8ca67c2f939bf62656892b938cf52005e558b",
+        "work_passage_id": "AmbEp62.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp62.4"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-62/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.66",
+  "rights": {
+    "ambrose-letter-62-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-62-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 62. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1238-1239. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167433.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167433",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 62번, CSEL 별집 3번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 62",
+      "PL 62번",
+      "PL 서신 62",
+      "PL 서신 62번",
+      "PL 16 서신 62",
+      "PL 16 서신 62번",
+      "마우리스트 62",
+      "마우리스트 62번",
+      "마우리스트 서신 62",
+      "마우리스트 서신 62번",
+      "구판 62",
+      "구판 62번",
+      "구판 서신 62",
+      "구판 서신 62번",
+      "미뉴판 62",
+      "미뉴판 62번",
+      "서신 62",
+      "서신 62번",
+      "서간 62",
+      "서간 62번",
+      "Epistula 62",
+      "Epistula 62번",
+      "Letter 62",
+      "Letter 62번",
+      "CSEL 별집 3",
+      "CSEL 별집 3번",
+      "CSEL 별집 서신 3",
+      "CSEL 별집 서신 3번",
+      "CSEL extra 3",
+      "CSEL extra 3번",
+      "CSEL extra collectionem 3",
+      "CSEL extra collectionem 3번",
+      "별집 3",
+      "별집 3번",
+      "별집 서신 3",
+      "별집 서신 3번",
+      "CSEL 82/3 별집 3",
+      "CSEL 82/3 별집 3번",
+      "테오도시우스 황제에게 보낸 편지 62",
+      "Letter to Theodosius 62"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-62-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-62",
+    "passages": 4,
+    "scope": "미뉴판 62번, CSEL 별집 3번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 62번 · 테오도시우스 황제에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

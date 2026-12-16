@@ -1,0 +1,808 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:782b5c98e0c5d44d0950263b37f7a2a89dc7032539b123d4a791d9f75d1a4b66",
+        "part_links": [
+          [
+            "sha256:7f4a89f2feb19da020a497060f09b8cd707dc5fc2b393ffa74ea16d25f8f040e",
+            "sha256:1634f3061c46a7a640e7268e5286dc1f8d3d9d27e9463e71c60fa1771db07d85"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:2dfba27cc8b60e6bd9e86a0b07452d840a6939eb6118909c7c91da99fa366de5"
+        ],
+        "translation_revision_ids": [
+          "sha256:40b360629a460bf3742a28e10a31c3870e08181abdc9c7d0f910ccd8db1443dd"
+        ],
+        "work_passage_id": "AmbEp59.1"
+      },
+      "annotation_rights_id": "ambrose-letter-59-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 59번 · 세베루스 감독에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.66, https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1232-1233열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:28131ba81c7c8c6fa562ef09676be842f8bd99493f7cad08504f29b3e0d714d5",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:782b5c98e0c5d44d0950263b37f7a2a89dc7032539b123d4a791d9f75d1a4b66",
+            "source_revision_id": "sha256:2dfba27cc8b60e6bd9e86a0b07452d840a6939eb6118909c7c91da99fa366de5",
+            "translation_revision_id": "sha256:40b360629a460bf3742a28e10a31c3870e08181abdc9c7d0f910ccd8db1443dd"
+          },
+          "work_passage_id": "AmbEp59.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:e3c13a7b05720ae0ff777d747dc6f8ba2cec36194dcb32443318862832a77209",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:782b5c98e0c5d44d0950263b37f7a2a89dc7032539b123d4a791d9f75d1a4b66",
+            "source_revision_id": "sha256:2dfba27cc8b60e6bd9e86a0b07452d840a6939eb6118909c7c91da99fa366de5",
+            "translation_revision_id": "sha256:40b360629a460bf3742a28e10a31c3870e08181abdc9c7d0f910ccd8db1443dd"
+          },
+          "work_passage_id": "AmbEp59.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:28131ba81c7c8c6fa562ef09676be842f8bd99493f7cad08504f29b3e0d714d5",
+          "sha256:e3c13a7b05720ae0ff777d747dc6f8ba2cec36194dcb32443318862832a77209"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.66/ambrose-letter-59/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 59번, CSEL 정규 서신 49번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-59",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1232-1233열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1232-1233",
+          "letter_csel": 49,
+          "letter_maurist": 59,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1232-1233",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-59-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n619/mode/1up",
+            "page_key": "619",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1231-1232열",
+            "segment_id": "sha256:7f4a89f2feb19da020a497060f09b8cd707dc5fc2b393ffa74ea16d25f8f040e",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n619/mode/1up",
+            "text": "AMBROSIUS SEVERO episcopo. Ex ultimo Persidis profectus sinu",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "page_key": "620",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1233-1234열",
+            "segment_id": "sha256:1634f3061c46a7a640e7268e5286dc1f8d3d9d27e9463e71c60fa1771db07d85",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "text": "Jacobus frater et compresbyter noster, Campaniae sibi ad requiescendum littora, et vestras elegit amoenitates. Advertis quibus in locis quasi ab hujus mundi vacuam tempestatibus suppetere sibi posse praesumpserit securitatem, ubi post diuturnos labores reliquum vitae exigat.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1232-1233열",
+        "source_review_observation": "PL 16 (1880) 1232-1233열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:2dfba27cc8b60e6bd9e86a0b07452d840a6939eb6118909c7c91da99fa366de5",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "AMBROSIUS SEVERO episcopo. Ex ultimo Persidis profectus sinu Jacobus frater et compresbyter noster, Campaniae sibi ad requiescendum littora, et vestras elegit amoenitates. Advertis quibus in locis quasi ab hujus mundi vacuam tempestatibus suppetere sibi posse praesumpserit securitatem, ubi post diuturnos labores reliquum vitae exigat.",
+        "transcription_input_path": "data/ambrose-letter-59/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "1c07a5446987a1d06f5531bb2e97f302bfd9995b0c7a7f7ad8417c5ed53e3f77",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 59, 1",
+        "work_passage_id": "AmbEp59.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:7f4a89f2feb19da020a497060f09b8cd707dc5fc2b393ffa74ea16d25f8f040e",
+              "sha256:1634f3061c46a7a640e7268e5286dc1f8d3d9d27e9463e71c60fa1771db07d85"
+            ],
+            "text": "암브로시우스가 세베루스 감독에게. 우리 형제요 동료 장로인 야고보가 페르시아의 가장 깊숙한 곳에서 길을 떠나 쉴 곳으로 캄파니아의 해안과 그대들 고장의 아름다운 경치를 택했습니다. 오랜 수고를 마친 뒤 여생을 보낼 곳으로 그가 어디에 가면 이 세상의 풍파와는 상관없는 듯한 평안을 누릴 수 있으리라고 믿었는지 그대도 아시겠지요."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:2dfba27cc8b60e6bd9e86a0b07452d840a6939eb6118909c7c91da99fa366de5"
+        ],
+        "text": "암브로시우스가 세베루스 감독에게. 우리 형제요 동료 장로인 야고보가 페르시아의 가장 깊숙한 곳에서 길을 떠나 쉴 곳으로 캄파니아의 해안과 그대들 고장의 아름다운 경치를 택했습니다. 오랜 수고를 마친 뒤 여생을 보낼 곳으로 그가 어디에 가면 이 세상의 풍파와는 상관없는 듯한 평안을 누릴 수 있으리라고 믿었는지 그대도 아시겠지요.",
+        "translation_revision_id": "sha256:40b360629a460bf3742a28e10a31c3870e08181abdc9c7d0f910ccd8db1443dd",
+        "work_passage_id": "AmbEp59.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp59.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:5e06ecd9a9b79794642f08392a0bcf183b560e01e94308325b8abce6bae2df66",
+        "part_links": [
+          [
+            "sha256:1b9239b8e9a1dd14e7e11b38c241b1794873ced64920894ff20443118c270f1f"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:603013806b99c3787bf0b4e3491347d6e46e65735c7be9998c18cb213140126e"
+        ],
+        "translation_revision_ids": [
+          "sha256:e1f3e6c184dcdaed4263c4555d87f4031ad143b5d66be12227027062ac2d16c1"
+        ],
+        "work_passage_id": "AmbEp59.2"
+      },
+      "annotation_rights_id": "ambrose-letter-59-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 59번 · 세베루스 감독에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.66, https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1232-1233열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:b11e5edbddb0c8c858088e4a71d77bd06b652807d7e81460dc5874e46f6c9dcc",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:5e06ecd9a9b79794642f08392a0bcf183b560e01e94308325b8abce6bae2df66",
+            "source_revision_id": "sha256:603013806b99c3787bf0b4e3491347d6e46e65735c7be9998c18cb213140126e",
+            "translation_revision_id": "sha256:e1f3e6c184dcdaed4263c4555d87f4031ad143b5d66be12227027062ac2d16c1"
+          },
+          "work_passage_id": "AmbEp59.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:324cbdaded296ddb19297340c5c888f2fb7a5f2e58ca3fc2a9cdeb04473650db",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:5e06ecd9a9b79794642f08392a0bcf183b560e01e94308325b8abce6bae2df66",
+            "source_revision_id": "sha256:603013806b99c3787bf0b4e3491347d6e46e65735c7be9998c18cb213140126e",
+            "translation_revision_id": "sha256:e1f3e6c184dcdaed4263c4555d87f4031ad143b5d66be12227027062ac2d16c1"
+          },
+          "work_passage_id": "AmbEp59.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:b11e5edbddb0c8c858088e4a71d77bd06b652807d7e81460dc5874e46f6c9dcc",
+          "sha256:324cbdaded296ddb19297340c5c888f2fb7a5f2e58ca3fc2a9cdeb04473650db"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.66/ambrose-letter-59/index.html#p-2",
+      "source": {
+        "applied_corrections": [
+          {
+            "after": "Etenim",
+            "before": "Etnim",
+            "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "kind": "print_collation",
+            "work_location": "2"
+          }
+        ],
+        "citation_note": "미뉴판 59번, CSEL 정규 서신 49번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-59",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1232-1233열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1232-1233",
+          "letter_csel": 49,
+          "letter_maurist": 59,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1232-1233",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Psal. XXIII, 2)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-59-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "page_key": "620",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1233-1234열",
+            "segment_id": "sha256:1b9239b8e9a1dd14e7e11b38c241b1794873ced64920894ff20443118c270f1f",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "text": "Remota enim vestri ora littoris non solum a periculis, sed etiam ab omni strepitu tranquillitatem infundit sensibus, et traducit animos a terribilibus, et saevis curarum aestibus ad honestam quietem; ut illud commune omnium specialiter vobis videatur congruere et convenire, quod ait David de sancta Ecclesia: Ipse super maria fundavit eam, et super flumina praeparavit eam. Etenim liber animus a barbarorum incursibus, et praeliorum acerbitatibus, vacat orationibus, inservit Deo, curat ea quae sunt Domini, fovet illa quae pacis sunt et tranquillitatis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1232-1233열",
+        "source_review_observation": "PL 16 (1880) 1232-1233열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:603013806b99c3787bf0b4e3491347d6e46e65735c7be9998c18cb213140126e",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "Remota enim vestri ora littoris non solum a periculis, sed etiam ab omni strepitu tranquillitatem infundit sensibus, et traducit animos a terribilibus, et saevis curarum aestibus ad honestam quietem; ut illud commune omnium specialiter vobis videatur congruere et convenire, quod ait David de sancta Ecclesia: Ipse super maria fundavit eam, et super flumina praeparavit eam. Etenim liber animus a barbarorum incursibus, et praeliorum acerbitatibus, vacat orationibus, inservit Deo, curat ea quae sunt Domini, fovet illa quae pacis sunt et tranquillitatis.",
+        "transcription_input_path": "data/ambrose-letter-59/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "bb43992c8c8ddea889ba6f1551194a30e46b0123144ee5fdbc0f0d72369f5d71",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 59, 2",
+        "work_passage_id": "AmbEp59.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "시 24:2 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:1b9239b8e9a1dd14e7e11b38c241b1794873ced64920894ff20443118c270f1f"
+            ],
+            "text": "그대들 고장의 바닷가는 위험에서 멀리 떨어져 있을 뿐 아니라 온갖 소음에서도 벗어나 있어 감각에 평온을 불어넣습니다. 걱정이 무섭고 사납게 들끓던 마음을 품위 있는 안식으로 이끕니다. 그래서 다윗이 거룩한 교회를 두고 한 말이 모두에게 해당하면서도 그대들에게 특히 꼭 들어맞는 듯합니다. “그분이 바다 위에 그 터를 닦으시고 강물 위에 그 자리를 마련하셨다.” 이민족의 침입과 전쟁의 참혹함에서 자유로운 마음은 기도할 여유를 얻어 하나님을 섬기고 주님의 일을 돌보며 평화롭고 고요한 삶에 보탬이 되는 일을 가꿉니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:603013806b99c3787bf0b4e3491347d6e46e65735c7be9998c18cb213140126e"
+        ],
+        "text": "그대들 고장의 바닷가는 위험에서 멀리 떨어져 있을 뿐 아니라 온갖 소음에서도 벗어나 있어 감각에 평온을 불어넣습니다. 걱정이 무섭고 사납게 들끓던 마음을 품위 있는 안식으로 이끕니다. 그래서 다윗이 거룩한 교회를 두고 한 말이 모두에게 해당하면서도 그대들에게 특히 꼭 들어맞는 듯합니다. “그분이 바다 위에 그 터를 닦으시고 강물 위에 그 자리를 마련하셨다.” 이민족의 침입과 전쟁의 참혹함에서 자유로운 마음은 기도할 여유를 얻어 하나님을 섬기고 주님의 일을 돌보며 평화롭고 고요한 삶에 보탬이 되는 일을 가꿉니다.",
+        "translation_revision_id": "sha256:e1f3e6c184dcdaed4263c4555d87f4031ad143b5d66be12227027062ac2d16c1",
+        "work_passage_id": "AmbEp59.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp59.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1149c25660858c48e971c6a1f809480d2108a30fd0ba0a7997bce3c8ec4ad65f",
+        "part_links": [
+          [
+            "sha256:49f4522b2d1ff5fd1a853d8e42f5f64c7935d085ec8f60c71ce895f5a6c905cf"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:ab2dc63083a582ff297ded4f699b47910675bebcb38fa2ab097a3e98c61a7f87"
+        ],
+        "translation_revision_ids": [
+          "sha256:2ed710da3cc31b791c33d8e5a80bfb951675fb8407c145a56b07751133491e3e"
+        ],
+        "work_passage_id": "AmbEp59.3"
+      },
+      "annotation_rights_id": "ambrose-letter-59-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 59번 · 세베루스 감독에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.66, https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1232-1233열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:22d686a7736c189c25739c38f246818d55a99af6d89e9f4af2346479687d4027",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1149c25660858c48e971c6a1f809480d2108a30fd0ba0a7997bce3c8ec4ad65f",
+            "source_revision_id": "sha256:ab2dc63083a582ff297ded4f699b47910675bebcb38fa2ab097a3e98c61a7f87",
+            "translation_revision_id": "sha256:2ed710da3cc31b791c33d8e5a80bfb951675fb8407c145a56b07751133491e3e"
+          },
+          "work_passage_id": "AmbEp59.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:b7c078d04d5ece9f75e5e8c30a0b639686714e2f982cc091ff1ac0e531005cec",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1149c25660858c48e971c6a1f809480d2108a30fd0ba0a7997bce3c8ec4ad65f",
+            "source_revision_id": "sha256:ab2dc63083a582ff297ded4f699b47910675bebcb38fa2ab097a3e98c61a7f87",
+            "translation_revision_id": "sha256:2ed710da3cc31b791c33d8e5a80bfb951675fb8407c145a56b07751133491e3e"
+          },
+          "work_passage_id": "AmbEp59.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:22d686a7736c189c25739c38f246818d55a99af6d89e9f4af2346479687d4027",
+          "sha256:b7c078d04d5ece9f75e5e8c30a0b639686714e2f982cc091ff1ac0e531005cec"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.66/ambrose-letter-59/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 59번, CSEL 정규 서신 49번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-59",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1232-1233열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1232-1233",
+          "letter_csel": 49,
+          "letter_maurist": 59,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1232-1233",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Habac. III, 7)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-59-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "page_key": "620",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1233-1234열",
+            "segment_id": "sha256:49f4522b2d1ff5fd1a853d8e42f5f64c7935d085ec8f60c71ce895f5a6c905cf",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "text": "Nos autem objecti barbaricis motibus, et bellorum procellis, in medio versamur omnium molestiarum freto, et pro his laboribus et periculis graviora colligimus futurae vitae pericula. Unde de nobis propheticum illud concinere videtur: Pro laboribus vidi tabernacula Aethiopum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1232-1233열",
+        "source_review_observation": "PL 16 (1880) 1232-1233열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:ab2dc63083a582ff297ded4f699b47910675bebcb38fa2ab097a3e98c61a7f87",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "Nos autem objecti barbaricis motibus, et bellorum procellis, in medio versamur omnium molestiarum freto, et pro his laboribus et periculis graviora colligimus futurae vitae pericula. Unde de nobis propheticum illud concinere videtur: Pro laboribus vidi tabernacula Aethiopum.",
+        "transcription_input_path": "data/ambrose-letter-59/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "4d7e21460a1824c09010263c32755899b92efc0b1a019b6d8a0df82f691f2a1c",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 59, 3",
+        "work_passage_id": "AmbEp59.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "합 3:7 참조. 암브로시우스는 그리스어 성경에 따라 에티오피아 사람들의 장막이라고 인용한다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:49f4522b2d1ff5fd1a853d8e42f5f64c7935d085ec8f60c71ce895f5a6c905cf"
+            ],
+            "text": "그러나 우리는 이민족의 소요와 전쟁의 폭풍에 그대로 노출되어 온갖 괴로움이 들끓는 바다 한복판에 있습니다. 이런 수고와 위험을 겪는 대가로 도리어 장차 올 삶에 더 큰 위험을 쌓아 갑니다. 그러니 예언자의 이 노래가 우리를 두고 한 말처럼 들립니다. “나는 수고의 대가로 에티오피아 사람들의 장막을 보았다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:ab2dc63083a582ff297ded4f699b47910675bebcb38fa2ab097a3e98c61a7f87"
+        ],
+        "text": "그러나 우리는 이민족의 소요와 전쟁의 폭풍에 그대로 노출되어 온갖 괴로움이 들끓는 바다 한복판에 있습니다. 이런 수고와 위험을 겪는 대가로 도리어 장차 올 삶에 더 큰 위험을 쌓아 갑니다. 그러니 예언자의 이 노래가 우리를 두고 한 말처럼 들립니다. “나는 수고의 대가로 에티오피아 사람들의 장막을 보았다.”",
+        "translation_revision_id": "sha256:2ed710da3cc31b791c33d8e5a80bfb951675fb8407c145a56b07751133491e3e",
+        "work_passage_id": "AmbEp59.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp59.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:7f8a57c43d53117b7de31f777254ec9eb76f048778cf2c1312dc77629e86ab82",
+        "part_links": [
+          [
+            "sha256:53a9de4b44b370c7d2df2ed1c7972417f8ae4ca4948b7a0cf9b325f5bfc87b43"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:486301f9a3e11d84dafe56f07194388f86b693a2abafa25498073da5d64b423b"
+        ],
+        "translation_revision_ids": [
+          "sha256:6e329c52092d66f945fe5686fe5e85a4eaba3dfc9627c650bc6fea3307f31235"
+        ],
+        "work_passage_id": "AmbEp59.4"
+      },
+      "annotation_rights_id": "ambrose-letter-59-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 59번 · 세베루스 감독에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.66, https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.66/ambrose-letter-59/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1232-1233열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:cfe0119c546567da05a27221d989952ed6cf0d89dc22a5745db95b5b0394c4a1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:7f8a57c43d53117b7de31f777254ec9eb76f048778cf2c1312dc77629e86ab82",
+            "source_revision_id": "sha256:486301f9a3e11d84dafe56f07194388f86b693a2abafa25498073da5d64b423b",
+            "translation_revision_id": "sha256:6e329c52092d66f945fe5686fe5e85a4eaba3dfc9627c650bc6fea3307f31235"
+          },
+          "work_passage_id": "AmbEp59.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:73bf1e2bef9b1af5b4aa4ee072330085dd1acad8686f9b99c09eac1d0d8e303c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:7f8a57c43d53117b7de31f777254ec9eb76f048778cf2c1312dc77629e86ab82",
+            "source_revision_id": "sha256:486301f9a3e11d84dafe56f07194388f86b693a2abafa25498073da5d64b423b",
+            "translation_revision_id": "sha256:6e329c52092d66f945fe5686fe5e85a4eaba3dfc9627c650bc6fea3307f31235"
+          },
+          "work_passage_id": "AmbEp59.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:cfe0119c546567da05a27221d989952ed6cf0d89dc22a5745db95b5b0394c4a1",
+          "sha256:73bf1e2bef9b1af5b4aa4ee072330085dd1acad8686f9b99c09eac1d0d8e303c"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.66/ambrose-letter-59/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 59번, CSEL 정규 서신 49번. 1-4절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-59",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1232-1233열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1232-1233",
+          "letter_csel": 49,
+          "letter_maurist": 59,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1232-1233",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Psal. CXIX, 5)",
+            "(I Cor. II, 15)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-59-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "page_key": "620",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1233-1234열",
+            "segment_id": "sha256:53a9de4b44b370c7d2df2ed1c7972417f8ae4ca4948b7a0cf9b325f5bfc87b43",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+            "text": "Etenim in istius mundi tenebris, quibus obumbratur veritas futurae perfectionis; cum annum tertium et quinquagesimum jam perduxerim in hoc corpore situs, in quo tam graves jamdudum sustinemus gemitus, quomodo non in tabernaculis Aethiopum tendimus, et habitamus cum habitantibus Madian? Qui propter tenebrosi operis conscientiam dijudicari etiam ab homine mortali reformidant: Spiritalis enim dijudicat omnia, ipse autem a nemine dijudicatur. Vale, frater, et nos dilige, ut facis; quia nos te diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1232-1233열",
+        "source_review_observation": "PL 16 (1880) 1232-1233열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:486301f9a3e11d84dafe56f07194388f86b693a2abafa25498073da5d64b423b",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "Etenim in istius mundi tenebris, quibus obumbratur veritas futurae perfectionis; cum annum tertium et quinquagesimum jam perduxerim in hoc corpore situs, in quo tam graves jamdudum sustinemus gemitus, quomodo non in tabernaculis Aethiopum tendimus, et habitamus cum habitantibus Madian? Qui propter tenebrosi operis conscientiam dijudicari etiam ab homine mortali reformidant: Spiritalis enim dijudicat omnia, ipse autem a nemine dijudicatur. Vale, frater, et nos dilige, ut facis; quia nos te diligimus.",
+        "transcription_input_path": "data/ambrose-letter-59/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "223208aa927bc66e65d13532a0484b16a23dd439b6867c2352c65f2118ab2fb0",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 59, 4",
+        "work_passage_id": "AmbEp59.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "고전 2:15 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:53a9de4b44b370c7d2df2ed1c7972417f8ae4ca4948b7a0cf9b325f5bfc87b43"
+            ],
+            "text": "장차 이루어질 완성의 실상이 이 세상의 어둠에 가려져 있습니다. 우리는 이 몸 안에서 이미 오래전부터 그토록 무겁게 탄식하고 있으며 나도 이 몸을 입고 이제 쉰세 해를 보냈습니다. 이런 어둠 속에서 우리가 에티오피아 사람들의 장막에 천막을 치고 미디안 주민들과 함께 사는 셈이 아니겠습니까? 그들은 어두운 행위를 저질렀음을 스스로 알기에 죽을 수밖에 없는 사람에게서조차 심판받기를 두려워합니다. “영에 속한 사람은 모든 것을 판단하지만 자신은 누구에게도 판단받지 않습니다.” 형제여, 평안하십시오. 지금까지 그랬듯이 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:486301f9a3e11d84dafe56f07194388f86b693a2abafa25498073da5d64b423b"
+        ],
+        "text": "장차 이루어질 완성의 실상이 이 세상의 어둠에 가려져 있습니다. 우리는 이 몸 안에서 이미 오래전부터 그토록 무겁게 탄식하고 있으며 나도 이 몸을 입고 이제 쉰세 해를 보냈습니다. 이런 어둠 속에서 우리가 에티오피아 사람들의 장막에 천막을 치고 미디안 주민들과 함께 사는 셈이 아니겠습니까? 그들은 어두운 행위를 저질렀음을 스스로 알기에 죽을 수밖에 없는 사람에게서조차 심판받기를 두려워합니다. “영에 속한 사람은 모든 것을 판단하지만 자신은 누구에게도 판단받지 않습니다.” 형제여, 평안하십시오. 지금까지 그랬듯이 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.",
+        "translation_revision_id": "sha256:6e329c52092d66f945fe5686fe5e85a4eaba3dfc9627c650bc6fea3307f31235",
+        "work_passage_id": "AmbEp59.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp59.4"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-59/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.66",
+  "rights": {
+    "ambrose-letter-59-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-59-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 59. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1232-1233. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167416.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 59번, CSEL 정규 서신 49번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 59",
+      "PL 59번",
+      "PL 서신 59",
+      "PL 서신 59번",
+      "PL 16 서신 59",
+      "PL 16 서신 59번",
+      "마우리스트 59",
+      "마우리스트 59번",
+      "마우리스트 서신 59",
+      "마우리스트 서신 59번",
+      "구판 59",
+      "구판 59번",
+      "구판 서신 59",
+      "구판 서신 59번",
+      "미뉴판 59",
+      "미뉴판 59번",
+      "서신 59",
+      "서신 59번",
+      "서간 59",
+      "서간 59번",
+      "Epistula 59",
+      "Epistula 59번",
+      "Letter 59",
+      "Letter 59번",
+      "CSEL 49",
+      "CSEL 49번",
+      "CSEL 서신 49",
+      "CSEL 서신 49번",
+      "CSEL 82/2 49",
+      "CSEL 82/2 49번",
+      "CSEL 82/2 서신 49",
+      "CSEL 82/2 서신 49번",
+      "세베루스 감독에게 보낸 편지 59",
+      "Letter to Severus 59"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-59-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-59",
+    "passages": 4,
+    "scope": "미뉴판 59번, CSEL 정규 서신 49번. 1-4절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 59번 · 세베루스 감독에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

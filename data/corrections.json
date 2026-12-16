@@ -115014,5 +115014,57 @@
     ],
     "location": "14",
     "work_id": "ambrose-letter-50"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Antiochiae",
+        "before": "Antochiae",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n617/mode/1up",
+        "kind": "print_collation",
+        "work_location": "9"
+      }
+    ],
+    "location": "9",
+    "work_id": "ambrose-letter-57"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Etenim",
+        "before": "Etnim",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n620/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-59"
+  },
+  {
+    "corrections": [
+      {
+        "after": "AMBROSIUS",
+        "before": "AMBROSIO",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n622/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "ambrose-letter-62"
+  },
+  {
+    "corrections": [
+      {
+        "after": "maxime",
+        "before": "maximoe",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n623/mode/1up",
+        "kind": "print_collation",
+        "work_location": "2"
+      }
+    ],
+    "location": "2",
+    "work_id": "ambrose-letter-62"
   }
 ]
