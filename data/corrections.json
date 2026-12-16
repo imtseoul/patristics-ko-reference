@@ -114975,5 +114975,44 @@
     ],
     "location": "5",
     "work_id": "ambrose-letter-48"
+  },
+  {
+    "corrections": [
+      {
+        "after": "in angusto",
+        "before": "in augusto",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n606/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7"
+      }
+    ],
+    "location": "7",
+    "work_id": "ambrose-letter-50"
+  },
+  {
+    "corrections": [
+      {
+        "after": "cymbalum",
+        "before": "cymhalum",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n607/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "ambrose-letter-50"
+  },
+  {
+    "corrections": [
+      {
+        "after": "manasse",
+        "before": "Manasse",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n607/mode/1up",
+        "kind": "print_collation",
+        "work_location": "14"
+      }
+    ],
+    "location": "14",
+    "work_id": "ambrose-letter-50"
   }
 ]

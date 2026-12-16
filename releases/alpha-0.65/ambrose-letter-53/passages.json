@@ -1,0 +1,1119 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:abb256b5ed93f9c5c7ea282eb75d7a82b07d65ade8edde3a59f428cee3f84616",
+        "part_links": [
+          [
+            "sha256:10d94b6608ed02c1578daf51edb7133eeba261b8ee124867687939244f66e16e"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:fd9c2ca8b5901ce363b514da79fe0f3a7276c27d911ac2cefee23d6e7fac1aef"
+        ],
+        "translation_revision_ids": [
+          "sha256:7633ff16eee54665b578de29001308c59b6da78ea113077d55da6e7fdf15830b"
+        ],
+        "work_passage_id": "AmbEp53.1"
+      },
+      "annotation_rights_id": "ambrose-letter-53-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 53번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.65, https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:bcbd3315d10e66d962f1c3c3ebd386245d26823c0af3275eaa418c328116a3de",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:abb256b5ed93f9c5c7ea282eb75d7a82b07d65ade8edde3a59f428cee3f84616",
+            "source_revision_id": "sha256:fd9c2ca8b5901ce363b514da79fe0f3a7276c27d911ac2cefee23d6e7fac1aef",
+            "translation_revision_id": "sha256:7633ff16eee54665b578de29001308c59b6da78ea113077d55da6e7fdf15830b"
+          },
+          "work_passage_id": "AmbEp53.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:a591d003e4a9e4357479a34635e84c9eba678898bde01b23ca62f5b611634682",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:abb256b5ed93f9c5c7ea282eb75d7a82b07d65ade8edde3a59f428cee3f84616",
+            "source_revision_id": "sha256:fd9c2ca8b5901ce363b514da79fe0f3a7276c27d911ac2cefee23d6e7fac1aef",
+            "translation_revision_id": "sha256:7633ff16eee54665b578de29001308c59b6da78ea113077d55da6e7fdf15830b"
+          },
+          "work_passage_id": "AmbEp53.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:bcbd3315d10e66d962f1c3c3ebd386245d26823c0af3275eaa418c328116a3de",
+          "sha256:a591d003e4a9e4357479a34635e84c9eba678898bde01b23ca62f5b611634682"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.65/ambrose-letter-53/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-53",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1215-1217열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1215-1217",
+          "letter_csel": 25,
+          "letter_maurist": 53,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1215-1217",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-53-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "page_key": "611",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1215-1216열",
+            "segment_id": "sha256:10d94b6608ed02c1578daf51edb7133eeba261b8ee124867687939244f66e16e",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "text": "AMBROSIUS THEODOSIO imperatori. Silentium meum rupit sermo clementiae tuae; nihil enim in tam tristibus rebus melius facere in animum induxeram, quam si fieri posset, me ipsum abdere. Sed quia in secessu aliquo delitescere et sacerdotio exire non poteram, vel silentio intra me latebam.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1215-1217열",
+        "source_review_observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:fd9c2ca8b5901ce363b514da79fe0f3a7276c27d911ac2cefee23d6e7fac1aef",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "AMBROSIUS THEODOSIO imperatori. Silentium meum rupit sermo clementiae tuae; nihil enim in tam tristibus rebus melius facere in animum induxeram, quam si fieri posset, me ipsum abdere. Sed quia in secessu aliquo delitescere et sacerdotio exire non poteram, vel silentio intra me latebam.",
+        "transcription_input_path": "data/ambrose-letter-53/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "4c4ff92fb2d5654495cf837f18e4d983306908f8d4c0e3ed962e87e9be2c1238",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 53, 1",
+        "work_passage_id": "AmbEp53.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:10d94b6608ed02c1578daf51edb7133eeba261b8ee124867687939244f66e16e"
+            ],
+            "text": "암브로시우스가 테오도시우스 황제 폐하께 올립니다. 자비로우신 폐하의 말씀이 제 침묵을 깨뜨렸습니다. 이토록 슬픈 일을 당하여 할 수만 있다면 저 자신을 감추는 것보다 더 좋은 길이 없다고 마음먹고 있었습니다. 그러나 어디 외딴곳에 숨어 사제직을 떠날 수도 없어 침묵으로나마 제 안에 숨어 있었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:fd9c2ca8b5901ce363b514da79fe0f3a7276c27d911ac2cefee23d6e7fac1aef"
+        ],
+        "text": "암브로시우스가 테오도시우스 황제 폐하께 올립니다. 자비로우신 폐하의 말씀이 제 침묵을 깨뜨렸습니다. 이토록 슬픈 일을 당하여 할 수만 있다면 저 자신을 감추는 것보다 더 좋은 길이 없다고 마음먹고 있었습니다. 그러나 어디 외딴곳에 숨어 사제직을 떠날 수도 없어 침묵으로나마 제 안에 숨어 있었습니다.",
+        "translation_revision_id": "sha256:7633ff16eee54665b578de29001308c59b6da78ea113077d55da6e7fdf15830b",
+        "work_passage_id": "AmbEp53.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp53.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:51e305920fccad6131cb8ea88d60f6245d217c9d55f5e8ce8a537ca90a8f3160",
+        "part_links": [
+          [
+            "sha256:30e2e39856b2131dc597516b6ed9a3cbc7c5ebad1d3488751ea9d931b35a2bf5"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:eb891e1e9e57ae337fdc68d2be0d140c35876ee8a0ec5e5b10c3f26beaef8ae2"
+        ],
+        "translation_revision_ids": [
+          "sha256:7ea3fd3fa34a1b22918846b2769f27afbc11d19ec9edfba17fb6b0a795d85fdc"
+        ],
+        "work_passage_id": "AmbEp53.2"
+      },
+      "annotation_rights_id": "ambrose-letter-53-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 53번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.65, https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:550c9cfb79cbb4b6be4143de930d335134839ec0b3648c9bbd63000696ef4002",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:51e305920fccad6131cb8ea88d60f6245d217c9d55f5e8ce8a537ca90a8f3160",
+            "source_revision_id": "sha256:eb891e1e9e57ae337fdc68d2be0d140c35876ee8a0ec5e5b10c3f26beaef8ae2",
+            "translation_revision_id": "sha256:7ea3fd3fa34a1b22918846b2769f27afbc11d19ec9edfba17fb6b0a795d85fdc"
+          },
+          "work_passage_id": "AmbEp53.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:40bfe8e6ec9e27f092019e67ea51536bc3ada26cf1171110410143497cf34235",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:51e305920fccad6131cb8ea88d60f6245d217c9d55f5e8ce8a537ca90a8f3160",
+            "source_revision_id": "sha256:eb891e1e9e57ae337fdc68d2be0d140c35876ee8a0ec5e5b10c3f26beaef8ae2",
+            "translation_revision_id": "sha256:7ea3fd3fa34a1b22918846b2769f27afbc11d19ec9edfba17fb6b0a795d85fdc"
+          },
+          "work_passage_id": "AmbEp53.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:550c9cfb79cbb4b6be4143de930d335134839ec0b3648c9bbd63000696ef4002",
+          "sha256:40bfe8e6ec9e27f092019e67ea51536bc3ada26cf1171110410143497cf34235"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.65/ambrose-letter-53/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-53",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1215-1217열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1215-1217",
+          "letter_csel": 25,
+          "letter_maurist": 53,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1215-1217",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-53-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "page_key": "611",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1215-1216열",
+            "segment_id": "sha256:30e2e39856b2131dc597516b6ed9a3cbc7c5ebad1d3488751ea9d931b35a2bf5",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "text": "Doleo enim, fateor, dolore acerbo, non solum quod immatura aetate Valentinianus augustus decesserit, sed etiam quod informatus fide, ac tuis institutis tantam devotionem erga Deum nostrum induerat, atque tanto in me incubuerat affectu, ut quem ante persequebatur, nunc diligeret: quem ante ut adversarium repellebat, nunc ut parentem putaret. Quod ego non pro recordatione injuriae veteris exprompsi, sed pro testimonio conversionis. Illud enim alienum, hoc suum, quod a te infusum sibi ita tenuit, ut matris persuasionem excluderet. Ille se a me nutritum praeferebat; ille ut sedulum patrem desiderabat, ille simulato a quibusdam adventus mei nuntio, impatienter praestolabatur. Quin etiam illis ipsis publici doloris diebus, cum sanctos et summos sacerdotes Domini intra Gallias haberet; ut a me tamen sacramentis baptismatis initiaretur, scribendum arbitratus est: quod etsi non rationabiliter, amabiliter tamen erga me suum studium testificatus est.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1215-1217열",
+        "source_review_observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:eb891e1e9e57ae337fdc68d2be0d140c35876ee8a0ec5e5b10c3f26beaef8ae2",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "Doleo enim, fateor, dolore acerbo, non solum quod immatura aetate Valentinianus augustus decesserit, sed etiam quod informatus fide, ac tuis institutis tantam devotionem erga Deum nostrum induerat, atque tanto in me incubuerat affectu, ut quem ante persequebatur, nunc diligeret: quem ante ut adversarium repellebat, nunc ut parentem putaret. Quod ego non pro recordatione injuriae veteris exprompsi, sed pro testimonio conversionis. Illud enim alienum, hoc suum, quod a te infusum sibi ita tenuit, ut matris persuasionem excluderet. Ille se a me nutritum praeferebat; ille ut sedulum patrem desiderabat, ille simulato a quibusdam adventus mei nuntio, impatienter praestolabatur. Quin etiam illis ipsis publici doloris diebus, cum sanctos et summos sacerdotes Domini intra Gallias haberet; ut a me tamen sacramentis baptismatis initiaretur, scribendum arbitratus est: quod etsi non rationabiliter, amabiliter tamen erga me suum studium testificatus est.",
+        "transcription_input_path": "data/ambrose-letter-53/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "304416d81499d996c4363b29cae1f7e386ec14eae5d679216bb148dd618da8be",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 53, 2",
+        "work_passage_id": "AmbEp53.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "발렌티니아누스 2세는 392년에 죽었다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:30e2e39856b2131dc597516b6ed9a3cbc7c5ebad1d3488751ea9d931b35a2bf5"
+            ],
+            "text": "고백하건대 저는 참으로 쓰라린 슬픔을 겪고 있습니다. 발렌티니아누스 아우구스투스가 아직 젊은 나이에 세상을 떠났기 때문만은 아닙니다. 그분은 믿음의 가르침과 폐하의 훈도를 받아 우리 하나님께 그토록 깊은 경건을 갖게 되고 제게도 그토록 깊은 애정을 쏟으셨습니다. 전에는 저를 박해하셨는데 이제는 사랑하셨고 전에는 적이라고 물리치셨는데 이제는 아버지처럼 여기셨습니다. 제가 이 말을 꺼낸 것은 옛날에 당한 모욕을 떠올리려는 것이 아니라 그분이 돌아서셨음을 증언하려는 것입니다. 예전 행동은 남의 뜻에서 나왔지만 나중 행동은 그분 자신의 뜻이었습니다. 그분은 폐하께서 심어 주신 가르침을 굳게 간직하여 어머니의 설득까지 물리치셨습니다. 제 보살핌을 받으며 자랐다고 자랑하셨고 자기를 살뜰히 돌보는 아버지처럼 저를 그리워하셨습니다. 누군가 제가 곧 도착한다고 거짓 소식을 알렸을 때는 초조하게 저를 기다리셨습니다. 온 백성이 슬퍼하게 된 바로 그 무렵에도 갈리아에 주님의 거룩하고 지체 높은 사제들이 계셨건만 저에게 세례의 성사를 받아 신앙에 입문하고 싶다며 편지를 써야겠다고 생각하셨습니다. 꼭 합리적인 선택은 아니었을지라도 저를 향한 그분의 정성이 얼마나 사랑스러운지 알 수 있었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:eb891e1e9e57ae337fdc68d2be0d140c35876ee8a0ec5e5b10c3f26beaef8ae2"
+        ],
+        "text": "고백하건대 저는 참으로 쓰라린 슬픔을 겪고 있습니다. 발렌티니아누스 아우구스투스가 아직 젊은 나이에 세상을 떠났기 때문만은 아닙니다. 그분은 믿음의 가르침과 폐하의 훈도를 받아 우리 하나님께 그토록 깊은 경건을 갖게 되고 제게도 그토록 깊은 애정을 쏟으셨습니다. 전에는 저를 박해하셨는데 이제는 사랑하셨고 전에는 적이라고 물리치셨는데 이제는 아버지처럼 여기셨습니다. 제가 이 말을 꺼낸 것은 옛날에 당한 모욕을 떠올리려는 것이 아니라 그분이 돌아서셨음을 증언하려는 것입니다. 예전 행동은 남의 뜻에서 나왔지만 나중 행동은 그분 자신의 뜻이었습니다. 그분은 폐하께서 심어 주신 가르침을 굳게 간직하여 어머니의 설득까지 물리치셨습니다. 제 보살핌을 받으며 자랐다고 자랑하셨고 자기를 살뜰히 돌보는 아버지처럼 저를 그리워하셨습니다. 누군가 제가 곧 도착한다고 거짓 소식을 알렸을 때는 초조하게 저를 기다리셨습니다. 온 백성이 슬퍼하게 된 바로 그 무렵에도 갈리아에 주님의 거룩하고 지체 높은 사제들이 계셨건만 저에게 세례의 성사를 받아 신앙에 입문하고 싶다며 편지를 써야겠다고 생각하셨습니다. 꼭 합리적인 선택은 아니었을지라도 저를 향한 그분의 정성이 얼마나 사랑스러운지 알 수 있었습니다.",
+        "translation_revision_id": "sha256:7ea3fd3fa34a1b22918846b2769f27afbc11d19ec9edfba17fb6b0a795d85fdc",
+        "work_passage_id": "AmbEp53.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp53.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:06c02ff30fdb87aacd717e864eb5c68d27b7cf8639dc904cba9e0693ee150942",
+        "part_links": [
+          [
+            "sha256:b8cb653644a669708f0d6e229e8c0d84c3611bd68a93a1e24cb8eaacc5f0ecf3"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:145f4f33d75e6dfa869a81e00314f3ddfa0118bddbae6ca493976c7b4c445cb7"
+        ],
+        "translation_revision_ids": [
+          "sha256:38f3ca55b2458f30f7aa7140e55af63bccfdb6cf3ec5f5efc6f7b9a3e4abfbc5"
+        ],
+        "work_passage_id": "AmbEp53.3"
+      },
+      "annotation_rights_id": "ambrose-letter-53-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 53번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.65, https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d992600a45af4342f7a01865076cdb35cb9a9fbbe73bffa7cf75bca215145e23",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:06c02ff30fdb87aacd717e864eb5c68d27b7cf8639dc904cba9e0693ee150942",
+            "source_revision_id": "sha256:145f4f33d75e6dfa869a81e00314f3ddfa0118bddbae6ca493976c7b4c445cb7",
+            "translation_revision_id": "sha256:38f3ca55b2458f30f7aa7140e55af63bccfdb6cf3ec5f5efc6f7b9a3e4abfbc5"
+          },
+          "work_passage_id": "AmbEp53.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:cc215cc67d9e876695812d31d57d2a7000ae6c0936b12067aeea9afa8982a2f1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:06c02ff30fdb87aacd717e864eb5c68d27b7cf8639dc904cba9e0693ee150942",
+            "source_revision_id": "sha256:145f4f33d75e6dfa869a81e00314f3ddfa0118bddbae6ca493976c7b4c445cb7",
+            "translation_revision_id": "sha256:38f3ca55b2458f30f7aa7140e55af63bccfdb6cf3ec5f5efc6f7b9a3e4abfbc5"
+          },
+          "work_passage_id": "AmbEp53.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d992600a45af4342f7a01865076cdb35cb9a9fbbe73bffa7cf75bca215145e23",
+          "sha256:cc215cc67d9e876695812d31d57d2a7000ae6c0936b12067aeea9afa8982a2f1"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.65/ambrose-letter-53/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-53",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1215-1217열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1215-1217",
+          "letter_csel": 25,
+          "letter_maurist": 53,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1215-1217",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-53-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "page_key": "611",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1215-1216열",
+            "segment_id": "sha256:b8cb653644a669708f0d6e229e8c0d84c3611bd68a93a1e24cb8eaacc5f0ecf3",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "text": "Hunc ergo non intimo anhelem spiritu, secretisque mentis atque animi visceribus amplectar? Hunc mihi mortuum putem? Immo mihi magis mortuum. Quas ego Domino deferebam gratias, quod ita in me conversus esset, quod ita emendatus, quasi senioris cujusdam aetatis mores induisset: quas clementiae tuae, quod eum non solum regno reddidisses; sed etiam, quod est amplius, instituisses fidei et pietatis tuae disciplinis? Hunc ergo non doleam, aevi integrum, antequam sacramentorum quae desideravit, adipisceretur gratiam, repentina obisse morte? Refrigerasti animum, quod etiam ipse dignatus es ferre testimonium meo dolori. Te, Imperator, arbitrum teneo affectus mei, te meae mentis interpretem.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1215-1217열",
+        "source_review_observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:145f4f33d75e6dfa869a81e00314f3ddfa0118bddbae6ca493976c7b4c445cb7",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "Hunc ergo non intimo anhelem spiritu, secretisque mentis atque animi visceribus amplectar? Hunc mihi mortuum putem? Immo mihi magis mortuum. Quas ego Domino deferebam gratias, quod ita in me conversus esset, quod ita emendatus, quasi senioris cujusdam aetatis mores induisset: quas clementiae tuae, quod eum non solum regno reddidisses; sed etiam, quod est amplius, instituisses fidei et pietatis tuae disciplinis? Hunc ergo non doleam, aevi integrum, antequam sacramentorum quae desideravit, adipisceretur gratiam, repentina obisse morte? Refrigerasti animum, quod etiam ipse dignatus es ferre testimonium meo dolori. Te, Imperator, arbitrum teneo affectus mei, te meae mentis interpretem.",
+        "transcription_input_path": "data/ambrose-letter-53/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "8800bfe7fe4a907d0666a9ee8ea859420eb635063a24b2f294bbe3e0ceff7bf3",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 53, 3",
+        "work_passage_id": "AmbEp53.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b8cb653644a669708f0d6e229e8c0d84c3611bd68a93a1e24cb8eaacc5f0ecf3"
+            ],
+            "text": "그러니 제가 어떻게 영혼 깊이 그분을 그리워하지 않겠으며 마음과 정신 깊숙이 그분을 품지 않겠습니까? 그분이 제게 죽었다고 여기겠습니까? 오히려 누구보다 제게 그분의 죽음이 뼈아픕니다. 그분이 제게 그토록 마음을 돌리시고 자신을 바로잡아 나이보다 훨씬 성숙한 품성을 갖추셨으니 제가 주님께 얼마나 감사드렸겠습니까! 그분에게 제국을 돌려주셨을 뿐 아니라 그보다 더 큰 일로 폐하의 믿음과 경건을 본받도록 가르쳐 주셨으니 자비로우신 폐하께 제가 얼마나 감사드렸겠습니까! 한창나이에 그토록 바라시던 성사의 은혜를 받기도 전에 갑자기 돌아가셨는데 제가 어찌 슬퍼하지 않겠습니까? 폐하께서도 제 슬픔이 얼마나 큰지 친히 증언해 주셔서 제 마음이 위로를 얻었습니다. 황제 폐하, 제 애정이 어떠했는지 판단해 주실 분도 제 마음을 헤아려 말씀해 주실 분도 폐하이십니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:145f4f33d75e6dfa869a81e00314f3ddfa0118bddbae6ca493976c7b4c445cb7"
+        ],
+        "text": "그러니 제가 어떻게 영혼 깊이 그분을 그리워하지 않겠으며 마음과 정신 깊숙이 그분을 품지 않겠습니까? 그분이 제게 죽었다고 여기겠습니까? 오히려 누구보다 제게 그분의 죽음이 뼈아픕니다. 그분이 제게 그토록 마음을 돌리시고 자신을 바로잡아 나이보다 훨씬 성숙한 품성을 갖추셨으니 제가 주님께 얼마나 감사드렸겠습니까! 그분에게 제국을 돌려주셨을 뿐 아니라 그보다 더 큰 일로 폐하의 믿음과 경건을 본받도록 가르쳐 주셨으니 자비로우신 폐하께 제가 얼마나 감사드렸겠습니까! 한창나이에 그토록 바라시던 성사의 은혜를 받기도 전에 갑자기 돌아가셨는데 제가 어찌 슬퍼하지 않겠습니까? 폐하께서도 제 슬픔이 얼마나 큰지 친히 증언해 주셔서 제 마음이 위로를 얻었습니다. 황제 폐하, 제 애정이 어떠했는지 판단해 주실 분도 제 마음을 헤아려 말씀해 주실 분도 폐하이십니다.",
+        "translation_revision_id": "sha256:38f3ca55b2458f30f7aa7140e55af63bccfdb6cf3ec5f5efc6f7b9a3e4abfbc5",
+        "work_passage_id": "AmbEp53.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp53.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:1f36de6d65be2773fdaebde1ae124640d6522b1f24591b36f1b0419e99a8b361",
+        "part_links": [
+          [
+            "sha256:5d5a918c857dc574248fc6cb0073bcd8d6c0d08230482de060a4e643b6bda731"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:f8ed93c704036e8718868c6ca1ec54a726f8fa04984a2997854e5ae36bb25dd3"
+        ],
+        "translation_revision_ids": [
+          "sha256:182e8a0dd9e444728217b69b5e669e1a623acbea52261712c771ba159030cdd4"
+        ],
+        "work_passage_id": "AmbEp53.4"
+      },
+      "annotation_rights_id": "ambrose-letter-53-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 53번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.65, https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d1df643945abb9d2ba498900a0baa90e1e505dff1028072ba84d38922e2ac86a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:1f36de6d65be2773fdaebde1ae124640d6522b1f24591b36f1b0419e99a8b361",
+            "source_revision_id": "sha256:f8ed93c704036e8718868c6ca1ec54a726f8fa04984a2997854e5ae36bb25dd3",
+            "translation_revision_id": "sha256:182e8a0dd9e444728217b69b5e669e1a623acbea52261712c771ba159030cdd4"
+          },
+          "work_passage_id": "AmbEp53.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f79f046700828d48300700d665a750fd7e16f5cbf755cba2ea0ab301b661462c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:1f36de6d65be2773fdaebde1ae124640d6522b1f24591b36f1b0419e99a8b361",
+            "source_revision_id": "sha256:f8ed93c704036e8718868c6ca1ec54a726f8fa04984a2997854e5ae36bb25dd3",
+            "translation_revision_id": "sha256:182e8a0dd9e444728217b69b5e669e1a623acbea52261712c771ba159030cdd4"
+          },
+          "work_passage_id": "AmbEp53.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d1df643945abb9d2ba498900a0baa90e1e505dff1028072ba84d38922e2ac86a",
+          "sha256:f79f046700828d48300700d665a750fd7e16f5cbf755cba2ea0ab301b661462c"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.65/ambrose-letter-53/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-53",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1215-1217열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1215-1217",
+          "letter_csel": 25,
+          "letter_maurist": 53,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1215-1217",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-53-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "page_key": "611",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1215-1216열",
+            "segment_id": "sha256:5d5a918c857dc574248fc6cb0073bcd8d6c0d08230482de060a4e643b6bda731",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "text": "Sed flendi tempora alias non deerunt: nunc de sepultura ejus, quoniam scripsit clementia tua ita hic procurandam. Si exsors recessit baptismatis, quid cognoverim, nunc repressi. Est hic porphyreticum labrum pulcherrimum, et in usus hujusmodi aptissimum; nam et Maximianus Diocletiani socius ita humatus est. Sunt tabulae porphyreticae pretiosissimae, quibus vestiatur operculum, quo regales exuviae claudantur.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1215-1217열",
+        "source_review_observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:f8ed93c704036e8718868c6ca1ec54a726f8fa04984a2997854e5ae36bb25dd3",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "Sed flendi tempora alias non deerunt: nunc de sepultura ejus, quoniam scripsit clementia tua ita hic procurandam. Si exsors recessit baptismatis, quid cognoverim, nunc repressi. Est hic porphyreticum labrum pulcherrimum, et in usus hujusmodi aptissimum; nam et Maximianus Diocletiani socius ita humatus est. Sunt tabulae porphyreticae pretiosissimae, quibus vestiatur operculum, quo regales exuviae claudantur.",
+        "transcription_input_path": "data/ambrose-letter-53/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "d562adff311d66338d5108688e6ad5a4adeda053e5202248b2bb5c91d29eff88",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 53, 4",
+        "work_passage_id": "AmbEp53.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "라틴어 labrum은 큰 대야나 수조를 뜻한다. 여기서는 유해를 안치할 용기다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:5d5a918c857dc574248fc6cb0073bcd8d6c0d08230482de060a4e643b6bda731"
+            ],
+            "text": "슬퍼하며 울 시간은 나중에도 얼마든지 있을 것입니다. 이제는 장례 문제를 말씀드리겠습니다. 자비로우신 폐하께서 이곳에서 장례를 마련하라고 써 보내셨기 때문입니다. 그분이 세례에 참여하지 못한 채 떠나셨는지에 대해 제가 아는 바는 지금 말씀을 아꼈습니다. 이곳에 무척 아름답고 이런 용도에 아주 알맞은 큰 수조가 하나 있습니다. 자줏빛 반암으로 만든 것입니다. 디오클레티아누스와 함께 다스렸던 막시미아누스도 이렇게 묻혔습니다. 황제의 유해를 모시고 덮을 뚜껑을 입힐 값비싼 반암 판들도 있습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:f8ed93c704036e8718868c6ca1ec54a726f8fa04984a2997854e5ae36bb25dd3"
+        ],
+        "text": "슬퍼하며 울 시간은 나중에도 얼마든지 있을 것입니다. 이제는 장례 문제를 말씀드리겠습니다. 자비로우신 폐하께서 이곳에서 장례를 마련하라고 써 보내셨기 때문입니다. 그분이 세례에 참여하지 못한 채 떠나셨는지에 대해 제가 아는 바는 지금 말씀을 아꼈습니다. 이곳에 무척 아름답고 이런 용도에 아주 알맞은 큰 수조가 하나 있습니다. 자줏빛 반암으로 만든 것입니다. 디오클레티아누스와 함께 다스렸던 막시미아누스도 이렇게 묻혔습니다. 황제의 유해를 모시고 덮을 뚜껑을 입힐 값비싼 반암 판들도 있습니다.",
+        "translation_revision_id": "sha256:182e8a0dd9e444728217b69b5e669e1a623acbea52261712c771ba159030cdd4",
+        "work_passage_id": "AmbEp53.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp53.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:95914ed86fdc3a7e325b9bf0b7fdf1fda49502f08aff142a165d629eaae0e545",
+        "part_links": [
+          [
+            "sha256:1f2f05fd8dad16505c7f0ca45a0308995b3b180f78d6c99097360111c2f1ff3f",
+            "sha256:951868041fb4f15449147d3f98c3bf4f7ffb35753deb71c35daea343ca31ef07"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:31a6bc971c8409ae2a6bac93be7d0fc6d4ae9364ffe5a48ee96ecc414f4ad736"
+        ],
+        "translation_revision_ids": [
+          "sha256:a256e6c3e5636699d184af91dd4260f31f772a0541b50519b8f67a0dbd58304f"
+        ],
+        "work_passage_id": "AmbEp53.5"
+      },
+      "annotation_rights_id": "ambrose-letter-53-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 53번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.65, https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5d2f94410931cb78bb4436c67611b3377d71ae991ad754e610c9a66a31c22bc5",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:95914ed86fdc3a7e325b9bf0b7fdf1fda49502f08aff142a165d629eaae0e545",
+            "source_revision_id": "sha256:31a6bc971c8409ae2a6bac93be7d0fc6d4ae9364ffe5a48ee96ecc414f4ad736",
+            "translation_revision_id": "sha256:a256e6c3e5636699d184af91dd4260f31f772a0541b50519b8f67a0dbd58304f"
+          },
+          "work_passage_id": "AmbEp53.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:7ad0c17ca13d1c57ce15509f412fe7444801ab2d4f337ae70bf7e37988aed87e",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:95914ed86fdc3a7e325b9bf0b7fdf1fda49502f08aff142a165d629eaae0e545",
+            "source_revision_id": "sha256:31a6bc971c8409ae2a6bac93be7d0fc6d4ae9364ffe5a48ee96ecc414f4ad736",
+            "translation_revision_id": "sha256:a256e6c3e5636699d184af91dd4260f31f772a0541b50519b8f67a0dbd58304f"
+          },
+          "work_passage_id": "AmbEp53.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:5d2f94410931cb78bb4436c67611b3377d71ae991ad754e610c9a66a31c22bc5",
+          "sha256:7ad0c17ca13d1c57ce15509f412fe7444801ab2d4f337ae70bf7e37988aed87e"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.65/ambrose-letter-53/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-53",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1215-1217열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1215-1217",
+          "letter_csel": 25,
+          "letter_maurist": 53,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1215-1217",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-53-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "page_key": "611",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1215-1216열",
+            "segment_id": "sha256:1f2f05fd8dad16505c7f0ca45a0308995b3b180f78d6c99097360111c2f1ff3f",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n611/mode/1up",
+            "text": "Hoc fuerat praeparatum, sed exspectabatur rescriptum clementiae tuae: cujus perceptione recreatae sunt sanctae filiae tuae, filii tui Valentiniani sorores, quae se gravibus afficiunt modis; et amplius exagitabantur, quod diu nihil scriberetur sibi. Unde iis non parum accessit solatii, sed dum inhumatae sunt reliquiae, nequaquam sibi parcunt; videntur enim sibi germani sui quotidianum funus tenere. Et re vera cum sine fletu magno ac sine dolore gravi numquam sint; tamen quotiescumque",
+            "transmission": "latin_original_in_print_edition"
+          },
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n612/mode/1up",
+            "page_key": "612",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1217-1218열",
+            "segment_id": "sha256:951868041fb4f15449147d3f98c3bf4f7ffb35753deb71c35daea343ca31ef07",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n612/mode/1up",
+            "text": "eo accedunt, exsangues revertuntur. Et ipsis igitur consuletur, et charissimis exuviis, si acceleretur sepultura, ne aestivo penitus solvantur calore; vix enim superiorem aestatem transegimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1215-1217열",
+        "source_review_observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:31a6bc971c8409ae2a6bac93be7d0fc6d4ae9364ffe5a48ee96ecc414f4ad736",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "Hoc fuerat praeparatum, sed exspectabatur rescriptum clementiae tuae: cujus perceptione recreatae sunt sanctae filiae tuae, filii tui Valentiniani sorores, quae se gravibus afficiunt modis; et amplius exagitabantur, quod diu nihil scriberetur sibi. Unde iis non parum accessit solatii, sed dum inhumatae sunt reliquiae, nequaquam sibi parcunt; videntur enim sibi germani sui quotidianum funus tenere. Et re vera cum sine fletu magno ac sine dolore gravi numquam sint; tamen quotiescumque eo accedunt, exsangues revertuntur. Et ipsis igitur consuletur, et charissimis exuviis, si acceleretur sepultura, ne aestivo penitus solvantur calore; vix enim superiorem aestatem transegimus.",
+        "transcription_input_path": "data/ambrose-letter-53/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "07a4908b1758b249da16939874bbaa33456d04e672e89ead84221e533344e7aa",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 53, 5",
+        "work_passage_id": "AmbEp53.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "황제와 그 자매들을 테오도시우스의 자녀로 부르는 표현이다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:1f2f05fd8dad16505c7f0ca45a0308995b3b180f78d6c99097360111c2f1ff3f",
+              "sha256:951868041fb4f15449147d3f98c3bf4f7ffb35753deb71c35daea343ca31ef07"
+            ],
+            "text": "준비는 이처럼 해 두었으나 자비로우신 폐하의 회신을 기다리고 있었습니다. 회신을 받고 나서야 폐하의 거룩한 따님들 곧 폐하께서 아들로 여기신 발렌티니아누스의 누이들이 기운을 되찾았습니다. 그분들은 몹시 괴로워하며 몸을 돌보지 않으셨습니다. 오랫동안 아무 편지도 오지 않아 더욱 마음을 졸이셨습니다. 그래서 이번 회신으로 적잖은 위로를 받으셨지만 유해를 매장하지 못한 동안에는 자신들을 조금도 아끼지 않으십니다. 날마다 친형제의 장례를 치르는 심정이신 모양입니다. 실제로도 언제나 많은 눈물을 흘리며 깊이 슬퍼하시지만 그곳에 다녀오실 때마다 얼굴에 핏기가 하나도 없습니다. 그러므로 여름 더위에 유해가 완전히 부패하기 전에 장례를 서두르는 것이 그분들을 위해서도, 사랑하는 이의 유해를 위해서도 좋겠습니다. 지난 더위도 겨우 넘겼기 때문입니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:31a6bc971c8409ae2a6bac93be7d0fc6d4ae9364ffe5a48ee96ecc414f4ad736"
+        ],
+        "text": "준비는 이처럼 해 두었으나 자비로우신 폐하의 회신을 기다리고 있었습니다. 회신을 받고 나서야 폐하의 거룩한 따님들 곧 폐하께서 아들로 여기신 발렌티니아누스의 누이들이 기운을 되찾았습니다. 그분들은 몹시 괴로워하며 몸을 돌보지 않으셨습니다. 오랫동안 아무 편지도 오지 않아 더욱 마음을 졸이셨습니다. 그래서 이번 회신으로 적잖은 위로를 받으셨지만 유해를 매장하지 못한 동안에는 자신들을 조금도 아끼지 않으십니다. 날마다 친형제의 장례를 치르는 심정이신 모양입니다. 실제로도 언제나 많은 눈물을 흘리며 깊이 슬퍼하시지만 그곳에 다녀오실 때마다 얼굴에 핏기가 하나도 없습니다. 그러므로 여름 더위에 유해가 완전히 부패하기 전에 장례를 서두르는 것이 그분들을 위해서도, 사랑하는 이의 유해를 위해서도 좋겠습니다. 지난 더위도 겨우 넘겼기 때문입니다.",
+        "translation_revision_id": "sha256:a256e6c3e5636699d184af91dd4260f31f772a0541b50519b8f67a0dbd58304f",
+        "work_passage_id": "AmbEp53.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp53.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:9fd19e80e968c44f5573a5e924390520c91ded9f63dca60f0655d74fed4172a6",
+        "part_links": [
+          [
+            "sha256:e6825ae6b3b0c757d12331dae2baea086fff3f6c39a3647981df53f9a36127e0"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:b70f1ee1c40d846b7951a2c57ba10aeb1a2acfe6179def790e8b95c161e72697"
+        ],
+        "translation_revision_ids": [
+          "sha256:c714c4ae6299190016643a01f56a428ae4616853224b6ccf9d44cc6d0039c2ce"
+        ],
+        "work_passage_id": "AmbEp53.6"
+      },
+      "annotation_rights_id": "ambrose-letter-53-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 53번 · 테오도시우스 황제에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.65, https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.65/ambrose-letter-53/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:44d8f58e554fa2a247249a309331d4d68509876f6eb16d9d712cf59d93d19da1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:9fd19e80e968c44f5573a5e924390520c91ded9f63dca60f0655d74fed4172a6",
+            "source_revision_id": "sha256:b70f1ee1c40d846b7951a2c57ba10aeb1a2acfe6179def790e8b95c161e72697",
+            "translation_revision_id": "sha256:c714c4ae6299190016643a01f56a428ae4616853224b6ccf9d44cc6d0039c2ce"
+          },
+          "work_passage_id": "AmbEp53.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d29f8e798afc6bd413a03102aa8b4d4e805e8db8aa03b5e3981f9681dff824e9",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:9fd19e80e968c44f5573a5e924390520c91ded9f63dca60f0655d74fed4172a6",
+            "source_revision_id": "sha256:b70f1ee1c40d846b7951a2c57ba10aeb1a2acfe6179def790e8b95c161e72697",
+            "translation_revision_id": "sha256:c714c4ae6299190016643a01f56a428ae4616853224b6ccf9d44cc6d0039c2ce"
+          },
+          "work_passage_id": "AmbEp53.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:44d8f58e554fa2a247249a309331d4d68509876f6eb16d9d712cf59d93d19da1",
+          "sha256:d29f8e798afc6bd413a03102aa8b4d4e805e8db8aa03b5e3981f9681dff824e9"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.65/ambrose-letter-53/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-53",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1215-1217열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1215-1217",
+          "letter_csel": 25,
+          "letter_maurist": 53,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1215-1217",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-53-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n612/mode/1up",
+            "page_key": "612",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1217-1218열",
+            "segment_id": "sha256:e6825ae6b3b0c757d12331dae2baea086fff3f6c39a3647981df53f9a36127e0",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n612/mode/1up",
+            "text": "Mandatum tuum servo et commendo Domino. Diligat te Dominus, quia tu Domini servos diligis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1215-1217열",
+        "source_review_observation": "PL 16 (1880) 1215-1217열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:b70f1ee1c40d846b7951a2c57ba10aeb1a2acfe6179def790e8b95c161e72697",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "text": "Mandatum tuum servo et commendo Domino. Diligat te Dominus, quia tu Domini servos diligis.",
+        "transcription_input_path": "data/ambrose-letter-53/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "bffd05aa941b658df03659ad34c253c22c4ab42d6361dd65d03936d7d10b4054",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "c4286ec54d24757e6774f2b9fc3b0497870c96b80b825455228e85541ac7d37b",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+        "upstream_work_location": "Epistula 53, 6",
+        "work_passage_id": "AmbEp53.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:e6825ae6b3b0c757d12331dae2baea086fff3f6c39a3647981df53f9a36127e0"
+            ],
+            "text": "폐하의 명을 지키며 그 일을 주님께 맡겨 드립니다. 폐하께서 주님의 종들을 사랑하시니 주님께서도 폐하를 사랑하시기를 바랍니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:b70f1ee1c40d846b7951a2c57ba10aeb1a2acfe6179def790e8b95c161e72697"
+        ],
+        "text": "폐하의 명을 지키며 그 일을 주님께 맡겨 드립니다. 폐하께서 주님의 종들을 사랑하시니 주님께서도 폐하를 사랑하시기를 바랍니다.",
+        "translation_revision_id": "sha256:c714c4ae6299190016643a01f56a428ae4616853224b6ccf9d44cc6d0039c2ce",
+        "work_passage_id": "AmbEp53.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp53.6"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-53/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.65",
+  "rights": {
+    "ambrose-letter-53-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-53-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 53. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1215-1217. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167416.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167416",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 53",
+      "PL 53번",
+      "PL 서신 53",
+      "PL 서신 53번",
+      "PL 16 서신 53",
+      "PL 16 서신 53번",
+      "마우리스트 53",
+      "마우리스트 53번",
+      "마우리스트 서신 53",
+      "마우리스트 서신 53번",
+      "구판 53",
+      "구판 53번",
+      "구판 서신 53",
+      "구판 서신 53번",
+      "미뉴판 53",
+      "미뉴판 53번",
+      "서신 53",
+      "서신 53번",
+      "서간 53",
+      "서간 53번",
+      "Epistula 53",
+      "Epistula 53번",
+      "Letter 53",
+      "Letter 53번",
+      "CSEL 25",
+      "CSEL 25번",
+      "CSEL 서신 25",
+      "CSEL 서신 25번",
+      "CSEL 82/1 25",
+      "CSEL 82/1 25번",
+      "CSEL 82/1 서신 25",
+      "CSEL 82/1 서신 25번",
+      "테오도시우스 황제에게 보낸 편지 53",
+      "Letter to Theodosius 53"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-53-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-53",
+    "passages": 6,
+    "scope": "미뉴판 53번, CSEL 정규 서신 25번. 1-6절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 53번 · 테오도시우스 황제에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}
