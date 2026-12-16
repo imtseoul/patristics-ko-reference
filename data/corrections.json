@@ -113372,6 +113372,32 @@
   {
     "corrections": [
       {
+        "after": "anhelos",
+        "before": "anbelos",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n28/mode/1up",
+        "kind": "print_collation",
+        "work_location": "18.74"
+      }
+    ],
+    "location": "18.74",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "vultus species emineret",
+        "before": "vultus specie semineret",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n28/mode/1up",
+        "kind": "print_collation",
+        "work_location": "18.77"
+      }
+    ],
+    "location": "18.77",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
         "after": "Archytae",
         "before": "Architae",
         "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n31/mode/1up",
@@ -113380,6 +113406,202 @@
       }
     ],
     "location": "21.94",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "judicem",
+        "before": "jadicem",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n35/mode/1up",
+        "kind": "print_collation",
+        "work_location": "26.124"
+      }
+    ],
+    "location": "26.124",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "paucorum",
+        "before": "pancorum",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n36/mode/1up",
+        "kind": "print_collation",
+        "work_location": "26.125"
+      }
+    ],
+    "location": "26.125",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "nostram",
+        "before": "nostrane",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n37/mode/1up",
+        "kind": "print_collation",
+        "work_location": "28.136"
+      }
+    ],
+    "location": "28.136",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "angustiam",
+        "before": "augustiam",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n40/mode/1up",
+        "kind": "print_collation",
+        "work_location": "30.152"
+      }
+    ],
+    "location": "30.152",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "infoecundus",
+        "before": "in foecundus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n41/mode/1up",
+        "kind": "print_collation",
+        "work_location": "31.161"
+      }
+    ],
+    "location": "31.161",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Spontaneos",
+        "before": "Spontane os",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n41/mode/1up",
+        "kind": "print_collation",
+        "work_location": "31.162"
+      }
+    ],
+    "location": "31.162",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Scriptura",
+        "before": "Scripura",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n41/mode/1up",
+        "kind": "print_collation",
+        "work_location": "32.165"
+      }
+    ],
+    "location": "32.165",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "sitientem",
+        "before": "sitient em",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n42/mode/1up",
+        "kind": "print_collation",
+        "work_location": "32.167"
+      }
+    ],
+    "location": "32.167",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "viginti",
+        "before": "vinginti",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n47/mode/1up",
+        "kind": "print_collation",
+        "work_location": "40.198"
+      }
+    ],
+    "location": "40.198",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Tunc",
+        "before": "T unc",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n49/mode/1up",
+        "kind": "print_collation",
+        "work_location": "41.205"
+      }
+    ],
+    "location": "41.205",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "temere aut incuriose",
+        "before": "timere aut incuriose",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n52/mode/1up",
+        "kind": "print_collation",
+        "work_location": "47.228"
+      },
+      {
+        "after": "excusare. Nam",
+        "before": "excusare Nam",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n52/mode/1up",
+        "kind": "print_collation",
+        "work_location": "47.228"
+      }
+    ],
+    "location": "47.228",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "imaginem",
+        "before": "imagiginem",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n54/mode/1up",
+        "kind": "print_collation",
+        "work_location": "49.244"
+      },
+      {
+        "after": "civitate tua",
+        "before": "civitatetua",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n54/mode/1up",
+        "kind": "print_collation",
+        "work_location": "49.244"
+      }
+    ],
+    "location": "49.244",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "tabernaculum",
+        "before": "tabernaculam",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n56/mode/1up",
+        "kind": "print_collation",
+        "work_location": "50.249"
+      }
+    ],
+    "location": "50.249",
+    "work_id": "ambrose-de-officiis-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "committitur",
+        "before": "committititur",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n57/mode/1up",
+        "kind": "print_collation",
+        "work_location": "50.255"
+      }
+    ],
+    "location": "50.255",
     "work_id": "ambrose-de-officiis-1"
   },
   {

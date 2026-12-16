@@ -2,10 +2,9 @@
   "base_url": "https://patristics.missionalbible.org",
   "human_review_status": "not_reviewed",
   "patched_work_ids": [
-    "ambrose-de-officiis-1",
-    "ambrose-letter-44"
+    "ambrose-de-officiis-1"
   ],
-  "release_id": "alpha-0.48",
+  "release_id": "alpha-0.49",
   "release_kind": "changed_work_patch",
   "rights_url": "https://patristics.missionalbible.org/rights.html",
   "schema_version": "patristics-library-catalog-0.1",
@@ -5211,19 +5210,18 @@
         "Ambrose of Milan",
         "Ambrosius Mediolanensis"
       ],
-      "chapters": 17,
+      "chapters": 50,
       "citation_scheme": "chapters_sections",
-      "coverage_kind": "selected_passages",
-      "data_release_id": "alpha-0.48",
+      "data_release_id": "alpha-0.49",
       "edition_short_label": "Migne, PL 16 (1880)",
-      "fixed_html_path": "releases/alpha-0.48/ambrose-de-officiis-1/index.html",
+      "fixed_html_path": "releases/alpha-0.49/ambrose-de-officiis-1/index.html",
       "html_path": "works/ambrose-de-officiis-1/index.html",
       "id": "ambrose-de-officiis-1",
-      "json_path": "releases/alpha-0.48/ambrose-de-officiis-1/passages.json",
-      "json_sha256": "47a833d2a07cb3213728392af4f78fc869e1e13b52dd08236ee10342c2c5366f",
-      "jsonl_path": "releases/alpha-0.48/ambrose-de-officiis-1/passages.jsonl",
-      "passages": 71,
-      "scope": "전 3권 중 제1권 1-15장, 21장, 38장 발췌. 각 장의 본문은 모두 수록했다. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았다.",
+      "json_path": "releases/alpha-0.49/ambrose-de-officiis-1/passages.json",
+      "json_sha256": "4bb291a9dae47378e7f306de71a79ef5714328ae8bc8e8c2050d545702fe8f06",
+      "jsonl_path": "releases/alpha-0.49/ambrose-de-officiis-1/passages.jsonl",
+      "passages": 258,
+      "scope": "전 3권 중 제1권 전문. 1-50장, 1-258절. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았다.",
       "source_languages": [
         "lat"
       ],
