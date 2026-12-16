@@ -1,5 +1,5 @@
 import {installReaderToolbar} from './reader-toolbar.mjs?v=dd5cd401afb9';
-import {installReaderFeatures} from './reader-features.mjs?v=b379d8e8544f';
+import {installReaderFeatures} from './reader-features.mjs?v=31de862b953d';
 import {installReaderSearch} from './reader-search.mjs?v=c4143cc66a6d';
 const chapterMenu = document.querySelector('.chapter-menu');
 chapterMenu?.querySelectorAll('a').forEach(link => {
@@ -49,7 +49,7 @@ async function installTopicContext() {
   };
   try {
     const [{default:navigation},{topicBrowseURL,topicReaderURL,topicReadingPosition}] = await Promise.all([
-      import('./topic-navigation.mjs?v=701b392d6fb6'), import('./topics.mjs?v=a8af75e33a45'),
+      import('./topic-navigation.mjs?v=701b392d6fb6'), import('./topics.mjs?v=eb68939d24d3'),
     ]);
     const topic = navigation.topics.find(t=>t.id===id);
     if (!topic?.passages.length) return;
