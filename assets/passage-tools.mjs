@@ -1,4 +1,4 @@
-import versions from './reader-metadata-index.mjs?v=836638aa9079';
+import versions from './reader-metadata-index.mjs?v=c09a7eef1a5f';
 import {copyControl} from './copy-control.mjs?v=1b32deb2f89c';
 import {readSaved,saveReadings,mergeSaved,removeSaved,readRemoved,storageProblem} from './saved-readings.mjs?v=cc89cfac9055';
 

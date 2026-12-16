@@ -114538,5 +114538,83 @@
     ],
     "location": "11",
     "work_id": "ambrose-letter-26"
+  },
+  {
+    "corrections": [
+      {
+        "after": "sequatur.",
+        "before": "sequatur,.",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n550/mode/1up",
+        "kind": "print_collation",
+        "work_location": "16"
+      }
+    ],
+    "location": "16",
+    "work_id": "ambrose-letter-27"
+  },
+  {
+    "corrections": [
+      {
+        "after": "tuorum. Id",
+        "before": "tuorum Id",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n551/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "ambrose-letter-28"
+  },
+  {
+    "corrections": [
+      {
+        "after": "ad coelestia.",
+        "before": "ad coelestia",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n552/mode/1up",
+        "kind": "print_collation",
+        "work_location": "5"
+      }
+    ],
+    "location": "5",
+    "work_id": "ambrose-letter-28"
+  },
+  {
+    "corrections": [
+      {
+        "after": "virtus exuberantior",
+        "before": "virus exuberantior",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n552/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7"
+      }
+    ],
+    "location": "7",
+    "work_id": "ambrose-letter-28"
+  },
+  {
+    "corrections": [
+      {
+        "after": "nihil",
+        "before": "nihilh",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n553/mode/1up",
+        "kind": "print_collation",
+        "work_location": "1"
+      }
+    ],
+    "location": "1",
+    "work_id": "ambrose-letter-29"
+  },
+  {
+    "corrections": [
+      {
+        "after": "aeternam.",
+        "before": "aeternam..",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n556/mode/1up",
+        "kind": "print_collation",
+        "work_location": "24"
+      }
+    ],
+    "location": "24",
+    "work_id": "ambrose-letter-29"
   }
 ]
