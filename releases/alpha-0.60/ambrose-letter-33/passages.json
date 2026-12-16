@@ -1,0 +1,1460 @@
+{
+  "attribution_url": "https://patristics.missionalbible.org/rights.html",
+  "correction_registry_url": "https://patristics.missionalbible.org/data/corrections.json",
+  "coverage": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "coverage_kind": "complete_adopted_edition",
+  "human_review_status": "not_reviewed",
+  "passages": [
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:76c7edc993b2ef1661c425bcefcefb5031b09bd0d1990a7fca60802c29097e2e",
+        "part_links": [
+          [
+            "sha256:a59e505e830c9325a5224e72a09e04335c43d8abde3e93d749545ebae5344337"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:31737721a408d35755157601e5864541dc9a3ddbeb5e0859d7f54c5138ccb115"
+        ],
+        "translation_revision_ids": [
+          "sha256:113ec47b7b5872fb46e17bf2169b978d5646625825b3a3bdfec65643ccf1a353"
+        ],
+        "work_passage_id": "AmbEp33.1"
+      },
+      "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 33번 · 이레나이우스에게 보낸 편지』 자체 단락 1, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.60, https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-1",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-1",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:2460fbc1b6595efb0c7c6668aece3ac3e1f6b0b32c64f301994a1e85063f2e4a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:76c7edc993b2ef1661c425bcefcefb5031b09bd0d1990a7fca60802c29097e2e",
+            "source_revision_id": "sha256:31737721a408d35755157601e5864541dc9a3ddbeb5e0859d7f54c5138ccb115",
+            "translation_revision_id": "sha256:113ec47b7b5872fb46e17bf2169b978d5646625825b3a3bdfec65643ccf1a353"
+          },
+          "work_passage_id": "AmbEp33.1"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:32118958b5e64e00e04fe7c542f76328c2b3883eeaf480f076a86001dfa3746b",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:76c7edc993b2ef1661c425bcefcefb5031b09bd0d1990a7fca60802c29097e2e",
+            "source_revision_id": "sha256:31737721a408d35755157601e5864541dc9a3ddbeb5e0859d7f54c5138ccb115",
+            "translation_revision_id": "sha256:113ec47b7b5872fb46e17bf2169b978d5646625825b3a3bdfec65643ccf1a353"
+          },
+          "work_passage_id": "AmbEp33.1"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:2460fbc1b6595efb0c7c6668aece3ac3e1f6b0b32c64f301994a1e85063f2e4a",
+          "sha256:32118958b5e64e00e04fe7c542f76328c2b3883eeaf480f076a86001dfa3746b"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.60/ambrose-letter-33/index.html#p-1",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-33",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1117-1119열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1117-1119",
+          "letter_csel": 14,
+          "letter_maurist": 33,
+          "section": 1
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1117-1119",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Deut. XXI, 16)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-33-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "page_key": "562",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1117-1118열",
+            "segment_id": "sha256:a59e505e830c9325a5224e72a09e04335c43d8abde3e93d749545ebae5344337",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "text": "AMBROSIUS IRENAEO salutem. Superiore epistola scripsimus liberandam ab adversariis animam nostram, et cum ea indissociabilis vitae subeundum consortium. Et quia sermo iste nobis de Deuteronomio exemplum assumpsit assertionis suae, quo loci subjectum est de viro, qui duas uxores habebat, unam odibilem, alteram amabilem; non perfunctorie motus videris, ne forte duas animas istum sibi adscivisse aliquis intelligat: quod fieri nequaquam potest.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1117-1119열",
+        "source_review_observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:31737721a408d35755157601e5864541dc9a3ddbeb5e0859d7f54c5138ccb115",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "AMBROSIUS IRENAEO salutem. Superiore epistola scripsimus liberandam ab adversariis animam nostram, et cum ea indissociabilis vitae subeundum consortium. Et quia sermo iste nobis de Deuteronomio exemplum assumpsit assertionis suae, quo loci subjectum est de viro, qui duas uxores habebat, unam odibilem, alteram amabilem; non perfunctorie motus videris, ne forte duas animas istum sibi adscivisse aliquis intelligat: quod fieri nequaquam potest.",
+        "transcription_input_path": "data/ambrose-letter-33/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "07155e37610855926aabc45f76915fa73bd7440f3598ea5b1f8ca9609b462af4",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 33, 1",
+        "work_passage_id": "AmbEp33.1"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "신 21:10-17 참조. 앞 편지에서 포로가 된 여인을 영혼으로 풀이한 대목은 미뉴판 31번 11-12절이다. 팔러판에서 이 두 편지는 13번과 14번으로 이어진다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:a59e505e830c9325a5224e72a09e04335c43d8abde3e93d749545ebae5344337"
+            ],
+            "text": "암브로시우스가 이레나이우스에게 문안합니다. 앞 편지에서 우리는 자기 영혼을 원수들에게서 구해 내어 그 영혼과 갈라설 수 없는 평생의 인연을 맺어야 한다고 썼습니다. 그때 내 주장을 뒷받침하려고 신명기에서 한 예를 들었습니다. 바로 그 뒤에는 한 남자가 아내를 둘 두었는데 한 사람은 미워하고 다른 사람은 사랑했다는 이야기가 나옵니다. 그대는 누군가 이 남자가 자기 영혼을 둘이나 취한 것으로 이해하지나 않을까 적잖이 염려하신 듯합니다. 그런 일은 결코 있을 수 없습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:31737721a408d35755157601e5864541dc9a3ddbeb5e0859d7f54c5138ccb115"
+        ],
+        "text": "암브로시우스가 이레나이우스에게 문안합니다. 앞 편지에서 우리는 자기 영혼을 원수들에게서 구해 내어 그 영혼과 갈라설 수 없는 평생의 인연을 맺어야 한다고 썼습니다. 그때 내 주장을 뒷받침하려고 신명기에서 한 예를 들었습니다. 바로 그 뒤에는 한 남자가 아내를 둘 두었는데 한 사람은 미워하고 다른 사람은 사랑했다는 이야기가 나옵니다. 그대는 누군가 이 남자가 자기 영혼을 둘이나 취한 것으로 이해하지나 않을까 적잖이 염려하신 듯합니다. 그런 일은 결코 있을 수 없습니다.",
+        "translation_revision_id": "sha256:113ec47b7b5872fb46e17bf2169b978d5646625825b3a3bdfec65643ccf1a353",
+        "work_passage_id": "AmbEp33.1"
+      },
+      "work_location": "1",
+      "work_passage_id": "AmbEp33.1"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:320e7de8529192a562c4f4983b10ed5284998f22360e5bf3439927fd8bb8a04a",
+        "part_links": [
+          [
+            "sha256:6757aadbb34729673846e66a6e6de5b23e604fa2d1c54cdebc986e87f213c8fc"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:11cbd90b738852b15fcc9cdfef157ae8022fb74aca94a00d8a4ca1d0eae0f37d"
+        ],
+        "translation_revision_ids": [
+          "sha256:16a4c6fcc5a7358fda1f6bd1a321a3d3fe62b1594867f5795dbcb1da32f0bea0"
+        ],
+        "work_passage_id": "AmbEp33.2"
+      },
+      "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 33번 · 이레나이우스에게 보낸 편지』 자체 단락 2, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.60, https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-2",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-2",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:d6547aefd3bee6978c1b1a5b96646aaf2183cd42bbe4d010fab58a349b69a513",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:320e7de8529192a562c4f4983b10ed5284998f22360e5bf3439927fd8bb8a04a",
+            "source_revision_id": "sha256:11cbd90b738852b15fcc9cdfef157ae8022fb74aca94a00d8a4ca1d0eae0f37d",
+            "translation_revision_id": "sha256:16a4c6fcc5a7358fda1f6bd1a321a3d3fe62b1594867f5795dbcb1da32f0bea0"
+          },
+          "work_passage_id": "AmbEp33.2"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:5bf3b81cc35b20683d0a24702adaf896d14c3824c9ab60ce1976506f99b949e1",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:320e7de8529192a562c4f4983b10ed5284998f22360e5bf3439927fd8bb8a04a",
+            "source_revision_id": "sha256:11cbd90b738852b15fcc9cdfef157ae8022fb74aca94a00d8a4ca1d0eae0f37d",
+            "translation_revision_id": "sha256:16a4c6fcc5a7358fda1f6bd1a321a3d3fe62b1594867f5795dbcb1da32f0bea0"
+          },
+          "work_passage_id": "AmbEp33.2"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:d6547aefd3bee6978c1b1a5b96646aaf2183cd42bbe4d010fab58a349b69a513",
+          "sha256:5bf3b81cc35b20683d0a24702adaf896d14c3824c9ab60ce1976506f99b949e1"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.60/ambrose-letter-33/index.html#p-2",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-33",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1117-1119열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1117-1119",
+          "letter_csel": 14,
+          "letter_maurist": 33,
+          "section": 2
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1117-1119",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-33-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "page_key": "562",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1117-1118열",
+            "segment_id": "sha256:6757aadbb34729673846e66a6e6de5b23e604fa2d1c54cdebc986e87f213c8fc",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "text": "Verum ipse non ignoras quod interdum Scriptura cum allegoriam dicit, alia ad speciem Synagogae, alia ad Ecclesiae refert: alia ad animam, alia ad Verbi mysterium, alia ad diversas species et qualitates animarum: quae discernit, qui dijudicat spiritu. Unde sequenti capitulo Legis non duas animas, sed diversas qualitates unius animae comprehensas esse arbitror. Est enim amabilis animae species, quae concupiscit voluptaria, quae laborem fugit, compunctionem declinat, judicium Dei negligit. Ideo amabilis, quia dulcis et suavis ad tempus videtur, quae mentem non afficiat, sed oblectet. At illa altera tristior, quae zelo Dei conficiatur, sicut uxor severa scortari comparem suum nolit, non patiatur, non sinat, nihil indulgeat corpori, nihil voluptati et delectationi relaxet, abdicet occulta dedecoris, dura laborum sequatur, gravia periculorum.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1117-1119열",
+        "source_review_observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:11cbd90b738852b15fcc9cdfef157ae8022fb74aca94a00d8a4ca1d0eae0f37d",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Verum ipse non ignoras quod interdum Scriptura cum allegoriam dicit, alia ad speciem Synagogae, alia ad Ecclesiae refert: alia ad animam, alia ad Verbi mysterium, alia ad diversas species et qualitates animarum: quae discernit, qui dijudicat spiritu. Unde sequenti capitulo Legis non duas animas, sed diversas qualitates unius animae comprehensas esse arbitror. Est enim amabilis animae species, quae concupiscit voluptaria, quae laborem fugit, compunctionem declinat, judicium Dei negligit. Ideo amabilis, quia dulcis et suavis ad tempus videtur, quae mentem non afficiat, sed oblectet. At illa altera tristior, quae zelo Dei conficiatur, sicut uxor severa scortari comparem suum nolit, non patiatur, non sinat, nihil indulgeat corpori, nihil voluptati et delectationi relaxet, abdicet occulta dedecoris, dura laborum sequatur, gravia periculorum.",
+        "transcription_input_path": "data/ambrose-letter-33/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "1146219e30ce95c84f9604271af5b942d4a1e30e4cca37b58164887e3025a7fb",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 33, 2",
+        "work_passage_id": "AmbEp33.2"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6757aadbb34729673846e66a6e6de5b23e604fa2d1c54cdebc986e87f213c8fc"
+            ],
+            "text": "그대도 잘 아시듯이 성경이 때로 비유로 말할 때에는 어떤 것은 회당에, 어떤 것은 교회에 견줍니다. 또 어떤 것은 영혼에, 어떤 것은 말씀의 신비에, 또 어떤 것은 영혼들의 다양한 모습과 성질에 연결합니다. 성령으로 판단하는 이가 이것들을 분별합니다. 그러므로 율법의 다음 대목에는 두 영혼이 아니라 한 영혼의 서로 다른 성질이 담겨 있다고 나는 생각합니다. 영혼에는 사랑받는 면이 있습니다. 즐거운 것을 탐내고 수고를 피하며 양심이 찔리는 것을 꺼리고 하나님의 심판을 대수롭지 않게 여기는 면입니다. 한동안은 달콤하고 유쾌해 보이며 마음을 아프게 하지 않고 즐겁게 해 주므로 사랑을 받습니다. 다른 면은 한층 침울합니다. 하나님을 향한 열심에 사로잡혀 엄격한 아내가 남편이 창녀를 찾는 것을 바라지도 용납하지도 허락하지도 않듯이 육체에 조금도 양보하지 않고 쾌락과 즐거움에 여지를 주지 않습니다. 남몰래 저지르는 수치스러운 짓을 물리치며 고된 수고와 큰 위험을 마다하지 않습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:11cbd90b738852b15fcc9cdfef157ae8022fb74aca94a00d8a4ca1d0eae0f37d"
+        ],
+        "text": "그대도 잘 아시듯이 성경이 때로 비유로 말할 때에는 어떤 것은 회당에, 어떤 것은 교회에 견줍니다. 또 어떤 것은 영혼에, 어떤 것은 말씀의 신비에, 또 어떤 것은 영혼들의 다양한 모습과 성질에 연결합니다. 성령으로 판단하는 이가 이것들을 분별합니다. 그러므로 율법의 다음 대목에는 두 영혼이 아니라 한 영혼의 서로 다른 성질이 담겨 있다고 나는 생각합니다. 영혼에는 사랑받는 면이 있습니다. 즐거운 것을 탐내고 수고를 피하며 양심이 찔리는 것을 꺼리고 하나님의 심판을 대수롭지 않게 여기는 면입니다. 한동안은 달콤하고 유쾌해 보이며 마음을 아프게 하지 않고 즐겁게 해 주므로 사랑을 받습니다. 다른 면은 한층 침울합니다. 하나님을 향한 열심에 사로잡혀 엄격한 아내가 남편이 창녀를 찾는 것을 바라지도 용납하지도 허락하지도 않듯이 육체에 조금도 양보하지 않고 쾌락과 즐거움에 여지를 주지 않습니다. 남몰래 저지르는 수치스러운 짓을 물리치며 고된 수고와 큰 위험을 마다하지 않습니다.",
+        "translation_revision_id": "sha256:16a4c6fcc5a7358fda1f6bd1a321a3d3fe62b1594867f5795dbcb1da32f0bea0",
+        "work_passage_id": "AmbEp33.2"
+      },
+      "work_location": "2",
+      "work_passage_id": "AmbEp33.2"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:722a97d2ae7e74819b7cbc87f8ea715356fe1b77ea2d9e7b15337c7319f68994",
+        "part_links": [
+          [
+            "sha256:728cb02b52c2dc9e027d030545f41cb1164d942be4409a56e8055779388a7ac7"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:c2f94425e93d5c986cd113fb4939797f28535403494c2ad77fe970a5548f9556"
+        ],
+        "translation_revision_ids": [
+          "sha256:736f814cfc0f84264c29d9616294e9172e55890d2c15f64779c37f14fae6e8b4"
+        ],
+        "work_passage_id": "AmbEp33.3"
+      },
+      "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 33번 · 이레나이우스에게 보낸 편지』 자체 단락 3, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.60, https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-3",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-3",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:de88f3002a74de08476b20e128429768525ff2096cde6de6b7b0ed4820a63505",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:722a97d2ae7e74819b7cbc87f8ea715356fe1b77ea2d9e7b15337c7319f68994",
+            "source_revision_id": "sha256:c2f94425e93d5c986cd113fb4939797f28535403494c2ad77fe970a5548f9556",
+            "translation_revision_id": "sha256:736f814cfc0f84264c29d9616294e9172e55890d2c15f64779c37f14fae6e8b4"
+          },
+          "work_passage_id": "AmbEp33.3"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:39cce9164d8c7bc53074ee6e35295ff7e9ab4a55cb2f6ad6f20ebecbc8e66729",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:722a97d2ae7e74819b7cbc87f8ea715356fe1b77ea2d9e7b15337c7319f68994",
+            "source_revision_id": "sha256:c2f94425e93d5c986cd113fb4939797f28535403494c2ad77fe970a5548f9556",
+            "translation_revision_id": "sha256:736f814cfc0f84264c29d9616294e9172e55890d2c15f64779c37f14fae6e8b4"
+          },
+          "work_passage_id": "AmbEp33.3"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:de88f3002a74de08476b20e128429768525ff2096cde6de6b7b0ed4820a63505",
+          "sha256:39cce9164d8c7bc53074ee6e35295ff7e9ab4a55cb2f6ad6f20ebecbc8e66729"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.60/ambrose-letter-33/index.html#p-3",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-33",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1117-1119열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1117-1119",
+          "letter_csel": 14,
+          "letter_maurist": 33,
+          "section": 3
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1117-1119",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Exod. XIII, 2; Luc. II, 23)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-33-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "page_key": "562",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1117-1118열",
+            "segment_id": "sha256:728cb02b52c2dc9e027d030545f41cb1164d942be4409a56e8055779388a7ac7",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "text": "Si igitur pepererint ei ambae, non poterit, inquit, primitivum filium amabilis in haereditatis institutione praeponere primitivo filio odibilis; cum sciat odibilis filium primitivum esse. In quo non tam praelationem simpliciter significari puto, quasi inter primitivos duos, quam expressionem solum odibilis filium primitivi habere praerogativam. Primitivus enim primogenitus est, sancti autem primogeniti sunt; quia omnis masculus adaperiens vulvam, sanctus Domino vocabitur. Non tamen omnis primogenitus sanctus; non enim sanctus Esau, qui utique primogenitus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1117-1119열",
+        "source_review_observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:c2f94425e93d5c986cd113fb4939797f28535403494c2ad77fe970a5548f9556",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Si igitur pepererint ei ambae, non poterit, inquit, primitivum filium amabilis in haereditatis institutione praeponere primitivo filio odibilis; cum sciat odibilis filium primitivum esse. In quo non tam praelationem simpliciter significari puto, quasi inter primitivos duos, quam expressionem solum odibilis filium primitivi habere praerogativam. Primitivus enim primogenitus est, sancti autem primogeniti sunt; quia omnis masculus adaperiens vulvam, sanctus Domino vocabitur. Non tamen omnis primogenitus sanctus; non enim sanctus Esau, qui utique primogenitus.",
+        "transcription_input_path": "data/ambrose-letter-33/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "994f2156b701c5471cc877b5a37311f62f6e6636c22007d50cb502e1409eecf6",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 33, 3",
+        "work_passage_id": "AmbEp33.3"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "신 21:15-17 및 눅 2:23 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:728cb02b52c2dc9e027d030545f41cb1164d942be4409a56e8055779388a7ac7"
+            ],
+            "text": "성경은 그 두 아내가 모두 그에게 아들을 낳아 주었을 경우를 말합니다. “미움받는 아내의 아들이 맏이임을 알면서 유산을 물려줄 때 사랑받는 아내의 첫아들을 미움받는 아내의 첫아들보다 앞세울 수 없다.” 여기서 말하는 뜻은 두 첫아들 가운데 누구를 앞세울지에 그치지 않고 미움받는 아내의 아들에게만 맏아들의 특권이 있음을 밝히는 데 있다고 생각합니다. 첫아들은 곧 맏아들이며 성도들이 맏아들들입니다. “태를 여는 모든 사내아이는 주님께 거룩한 이라 불릴 것이다”라고 하셨기 때문입니다. 그렇다고 맏아들이 모두 거룩한 것은 아닙니다. 에서도 분명히 맏아들이었지만 거룩하지 않았습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:c2f94425e93d5c986cd113fb4939797f28535403494c2ad77fe970a5548f9556"
+        ],
+        "text": "성경은 그 두 아내가 모두 그에게 아들을 낳아 주었을 경우를 말합니다. “미움받는 아내의 아들이 맏이임을 알면서 유산을 물려줄 때 사랑받는 아내의 첫아들을 미움받는 아내의 첫아들보다 앞세울 수 없다.” 여기서 말하는 뜻은 두 첫아들 가운데 누구를 앞세울지에 그치지 않고 미움받는 아내의 아들에게만 맏아들의 특권이 있음을 밝히는 데 있다고 생각합니다. 첫아들은 곧 맏아들이며 성도들이 맏아들들입니다. “태를 여는 모든 사내아이는 주님께 거룩한 이라 불릴 것이다”라고 하셨기 때문입니다. 그렇다고 맏아들이 모두 거룩한 것은 아닙니다. 에서도 분명히 맏아들이었지만 거룩하지 않았습니다.",
+        "translation_revision_id": "sha256:736f814cfc0f84264c29d9616294e9172e55890d2c15f64779c37f14fae6e8b4",
+        "work_passage_id": "AmbEp33.3"
+      },
+      "work_location": "3",
+      "work_passage_id": "AmbEp33.3"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:ccf1d898d7fda5df078f6dacdcc858418bff2ad4d3980520d8b5a472d62a17ef",
+        "part_links": [
+          [
+            "sha256:015bf8d14aa1310242f9ce2651b3eb1958bbf5dd76cb30959c494804079907a2"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:36ae6b28c539aa94a19903f2bd691bdb3ae1a65cbb326d3ec25391314a36b7fb"
+        ],
+        "translation_revision_ids": [
+          "sha256:ae3ecd900f04182bfb6f6f7aa833b0d1a7a2e50d1e5297eb570065108ebd0373"
+        ],
+        "work_passage_id": "AmbEp33.4"
+      },
+      "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 33번 · 이레나이우스에게 보낸 편지』 자체 단락 4, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.60, https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-4",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-4",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:6d73d6d80371775ec21d70e1252824007f02b1f11dc80497b66045c3b1836994",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:ccf1d898d7fda5df078f6dacdcc858418bff2ad4d3980520d8b5a472d62a17ef",
+            "source_revision_id": "sha256:36ae6b28c539aa94a19903f2bd691bdb3ae1a65cbb326d3ec25391314a36b7fb",
+            "translation_revision_id": "sha256:ae3ecd900f04182bfb6f6f7aa833b0d1a7a2e50d1e5297eb570065108ebd0373"
+          },
+          "work_passage_id": "AmbEp33.4"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:58e29e1c6c9f53bb20e007fe02a2043d7b558b2c00dea8c3001c96039cb4ad76",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:ccf1d898d7fda5df078f6dacdcc858418bff2ad4d3980520d8b5a472d62a17ef",
+            "source_revision_id": "sha256:36ae6b28c539aa94a19903f2bd691bdb3ae1a65cbb326d3ec25391314a36b7fb",
+            "translation_revision_id": "sha256:ae3ecd900f04182bfb6f6f7aa833b0d1a7a2e50d1e5297eb570065108ebd0373"
+          },
+          "work_passage_id": "AmbEp33.4"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:6d73d6d80371775ec21d70e1252824007f02b1f11dc80497b66045c3b1836994",
+          "sha256:58e29e1c6c9f53bb20e007fe02a2043d7b558b2c00dea8c3001c96039cb4ad76"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.60/ambrose-letter-33/index.html#p-4",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-33",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1117-1119열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1117-1119",
+          "letter_csel": 14,
+          "letter_maurist": 33,
+          "section": 4
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1117-1119",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Num. III, 12)",
+            "(Hebr. XII, 22)",
+            "(Gen. XXIX, 34)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-33-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "page_key": "562",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1117-1118열",
+            "segment_id": "sha256:015bf8d14aa1310242f9ce2651b3eb1958bbf5dd76cb30959c494804079907a2",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "text": "Sancti autem primogeniti sunt; denique habes in Numeris: Ecce tuli levitas de medio filiorum Israel pro omni primogenito, qui aperit vulvam, a filiis Israel. Mihi enim in quo die percussi omne primogenitum Aegypti, sanctificavi omne primogenitum Israel. Ergo levitas pro primogenitis accepit, quasi sanctos; sanctos enim primogenitos esse cognoscimus ex epistola ad Hebraeos scripta, in qua habemus: Sed appropinquastis Sion monti, et civitati Hierusalem, et decem millibus angelorum; et Ecclesiae primitivorum. Ergo sicut primogeniti Ecclesiae sancti, sic et levitae; quoniam ipsi quoque primogeniti. Non enim nascendi ordine sancti, sed sanctificationis munere; Levi enim tertius filius fuit Liae, non primus utique.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1117-1119열",
+        "source_review_observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:36ae6b28c539aa94a19903f2bd691bdb3ae1a65cbb326d3ec25391314a36b7fb",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Sancti autem primogeniti sunt; denique habes in Numeris: Ecce tuli levitas de medio filiorum Israel pro omni primogenito, qui aperit vulvam, a filiis Israel. Mihi enim in quo die percussi omne primogenitum Aegypti, sanctificavi omne primogenitum Israel. Ergo levitas pro primogenitis accepit, quasi sanctos; sanctos enim primogenitos esse cognoscimus ex epistola ad Hebraeos scripta, in qua habemus: Sed appropinquastis Sion monti, et civitati Hierusalem, et decem millibus angelorum; et Ecclesiae primitivorum. Ergo sicut primogeniti Ecclesiae sancti, sic et levitae; quoniam ipsi quoque primogeniti. Non enim nascendi ordine sancti, sed sanctificationis munere; Levi enim tertius filius fuit Liae, non primus utique.",
+        "transcription_input_path": "data/ambrose-letter-33/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "ce41e4c2e2a84a2d4421ffba3f03cc6ea67802907307cf1f2bf56cd4a1da472a",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 33, 4",
+        "work_passage_id": "AmbEp33.4"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "민 3:12-13 및 히 12:22-23, 창 29:34 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:015bf8d14aa1310242f9ce2651b3eb1958bbf5dd76cb30959c494804079907a2"
+            ],
+            "text": "그러나 성도들은 맏아들들입니다. 민수기에도 이렇게 적혀 있습니다. “보라, 나는 이스라엘 자손 가운데서 레위인들을 택하여 이스라엘 자손 중 태를 열고 나온 맏아들들을 모두 대신하게 하였다. 내가 이집트의 맏아들들을 모두 치던 날 이스라엘의 맏아들들을 모두 거룩하게 구별하여 내 것으로 삼았기 때문이다.” 그러므로 그분은 레위인들을 거룩한 이들로 여기시어 맏아들들 대신 받아들이셨습니다. 성도들이 맏아들들이라는 사실은 히브리인들에게 보낸 편지에서도 알 수 있습니다. 거기에는 “여러분은 시온산과 예루살렘 도성과 수많은 천사들과 맏아들들의 교회에 가까이 왔습니다”라고 적혀 있습니다. 그러므로 교회의 맏아들들이 거룩하듯이 레위인들도 거룩합니다. 그들 역시 맏아들들이기 때문입니다. 그들이 거룩한 까닭은 태어난 순서에 있지 않고 거룩하게 하시는 은사에 있습니다. 레위는 레아의 첫째 아들이 아니라 셋째 아들이었습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:36ae6b28c539aa94a19903f2bd691bdb3ae1a65cbb326d3ec25391314a36b7fb"
+        ],
+        "text": "그러나 성도들은 맏아들들입니다. 민수기에도 이렇게 적혀 있습니다. “보라, 나는 이스라엘 자손 가운데서 레위인들을 택하여 이스라엘 자손 중 태를 열고 나온 맏아들들을 모두 대신하게 하였다. 내가 이집트의 맏아들들을 모두 치던 날 이스라엘의 맏아들들을 모두 거룩하게 구별하여 내 것으로 삼았기 때문이다.” 그러므로 그분은 레위인들을 거룩한 이들로 여기시어 맏아들들 대신 받아들이셨습니다. 성도들이 맏아들들이라는 사실은 히브리인들에게 보낸 편지에서도 알 수 있습니다. 거기에는 “여러분은 시온산과 예루살렘 도성과 수많은 천사들과 맏아들들의 교회에 가까이 왔습니다”라고 적혀 있습니다. 그러므로 교회의 맏아들들이 거룩하듯이 레위인들도 거룩합니다. 그들 역시 맏아들들이기 때문입니다. 그들이 거룩한 까닭은 태어난 순서에 있지 않고 거룩하게 하시는 은사에 있습니다. 레위는 레아의 첫째 아들이 아니라 셋째 아들이었습니다.",
+        "translation_revision_id": "sha256:ae3ecd900f04182bfb6f6f7aa833b0d1a7a2e50d1e5297eb570065108ebd0373",
+        "work_passage_id": "AmbEp33.4"
+      },
+      "work_location": "4",
+      "work_passage_id": "AmbEp33.4"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:2f47c676c0cbb59698fb985a32ada4c8391960d1e417a4db4068052e3099ecb8",
+        "part_links": [
+          [
+            "sha256:b2d4569da8402da13f5f513581e0fa579431465a1c5cbcef9ad8b7a3bc4a3b61"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:41af7cb772595ea96be8eb30dae617d45294b27b5967ff216655f59aca9f731c"
+        ],
+        "translation_revision_ids": [
+          "sha256:a2ab052cc778e921b08b712095a9e305f1a17c23d4355e5191d239e8b4c8ced9"
+        ],
+        "work_passage_id": "AmbEp33.5"
+      },
+      "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 33번 · 이레나이우스에게 보낸 편지』 자체 단락 5, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.60, https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-5",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-5",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3a528980020919b0c138fa77ddf34ca9360dea4b0c615396dfe54ebb3dd59838",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:2f47c676c0cbb59698fb985a32ada4c8391960d1e417a4db4068052e3099ecb8",
+            "source_revision_id": "sha256:41af7cb772595ea96be8eb30dae617d45294b27b5967ff216655f59aca9f731c",
+            "translation_revision_id": "sha256:a2ab052cc778e921b08b712095a9e305f1a17c23d4355e5191d239e8b4c8ced9"
+          },
+          "work_passage_id": "AmbEp33.5"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:1ae44e86e8e25cf79f52a8c0354eba0d1c232e7f2747c9908a9388e938f10297",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:2f47c676c0cbb59698fb985a32ada4c8391960d1e417a4db4068052e3099ecb8",
+            "source_revision_id": "sha256:41af7cb772595ea96be8eb30dae617d45294b27b5967ff216655f59aca9f731c",
+            "translation_revision_id": "sha256:a2ab052cc778e921b08b712095a9e305f1a17c23d4355e5191d239e8b4c8ced9"
+          },
+          "work_passage_id": "AmbEp33.5"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3a528980020919b0c138fa77ddf34ca9360dea4b0c615396dfe54ebb3dd59838",
+          "sha256:1ae44e86e8e25cf79f52a8c0354eba0d1c232e7f2747c9908a9388e938f10297"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.60/ambrose-letter-33/index.html#p-5",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-33",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1117-1119열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1117-1119",
+          "letter_csel": 14,
+          "letter_maurist": 33,
+          "section": 5
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1117-1119",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Psal. LVII, 4)",
+            "(Galat. I, 15)",
+            "(Joan. I, 26)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-33-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "page_key": "562",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1117-1118열",
+            "segment_id": "sha256:b2d4569da8402da13f5f513581e0fa579431465a1c5cbcef9ad8b7a3bc4a3b61",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "text": "Qui autem sanctificatur, ipse aperit vulvam. Quam vulvam? Audi dicentem: Erraverunt peccatores ab utero. Quia intellexisti primogenitum, qui aperit vulvam; intellige uterum bonae matris, a quo non errant sancti, sed peccatores. Levitae autem auferuntur de medio Israel; quia nihil habent commune cum populo, cujus primogenita saecularia destruuntur. Primogenita enim saeculi alterius matris sunt, a cujus utero segregatus Paulus est, cum ad gratiam vocaretur Dei. Et ideo de medio populi segregatus, Verbum recepit, quod est medium in corde nostro. Unde et illud dictum est: Medius autem vestrum stat, quem vos non videtis.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1117-1119열",
+        "source_review_observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:41af7cb772595ea96be8eb30dae617d45294b27b5967ff216655f59aca9f731c",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Qui autem sanctificatur, ipse aperit vulvam. Quam vulvam? Audi dicentem: Erraverunt peccatores ab utero. Quia intellexisti primogenitum, qui aperit vulvam; intellige uterum bonae matris, a quo non errant sancti, sed peccatores. Levitae autem auferuntur de medio Israel; quia nihil habent commune cum populo, cujus primogenita saecularia destruuntur. Primogenita enim saeculi alterius matris sunt, a cujus utero segregatus Paulus est, cum ad gratiam vocaretur Dei. Et ideo de medio populi segregatus, Verbum recepit, quod est medium in corde nostro. Unde et illud dictum est: Medius autem vestrum stat, quem vos non videtis.",
+        "transcription_input_path": "data/ambrose-letter-33/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "48fded2cc46e8b5b55b93e5de67758aa9b122786bf1e3ed95b24920ddd1f22ab",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 33, 5",
+        "work_passage_id": "AmbEp33.5"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "시 58:3 및 갈 1:15, 요 1:26 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:b2d4569da8402da13f5f513581e0fa579431465a1c5cbcef9ad8b7a3bc4a3b61"
+            ],
+            "text": "거룩하게 된 이가 바로 태를 여는 맏아들입니다. 어느 태를 말합니까? “죄인들은 모태에서부터 길을 벗어났다”라는 말씀을 들어 보십시오. 태를 여는 맏아들이 누구인지 깨달았으니 이제 선한 어머니의 태를 생각해 보십시오. 그 태에서 벗어나 길을 잃는 쪽은 성도들이 아니라 죄인들입니다. 레위인들을 이스라엘 한가운데서 따로 데려가신 까닭은 세상에 속한 맏아들들이 멸망하는 그 백성과 레위인들에게 공통점이 없기 때문입니다. 세상의 맏아들들은 다른 어머니에게 속합니다. 바울은 하나님의 은혜로 부르심을 받을 때 그 어머니의 태에서 따로 구별되었습니다. 이처럼 백성 한가운데서 구별되어 우리 마음 한가운데 계시는 말씀을 받아들였습니다. 그래서 “여러분이 보지 못하는 분이 여러분 한가운데 서 계십니다”라고 했습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:41af7cb772595ea96be8eb30dae617d45294b27b5967ff216655f59aca9f731c"
+        ],
+        "text": "거룩하게 된 이가 바로 태를 여는 맏아들입니다. 어느 태를 말합니까? “죄인들은 모태에서부터 길을 벗어났다”라는 말씀을 들어 보십시오. 태를 여는 맏아들이 누구인지 깨달았으니 이제 선한 어머니의 태를 생각해 보십시오. 그 태에서 벗어나 길을 잃는 쪽은 성도들이 아니라 죄인들입니다. 레위인들을 이스라엘 한가운데서 따로 데려가신 까닭은 세상에 속한 맏아들들이 멸망하는 그 백성과 레위인들에게 공통점이 없기 때문입니다. 세상의 맏아들들은 다른 어머니에게 속합니다. 바울은 하나님의 은혜로 부르심을 받을 때 그 어머니의 태에서 따로 구별되었습니다. 이처럼 백성 한가운데서 구별되어 우리 마음 한가운데 계시는 말씀을 받아들였습니다. 그래서 “여러분이 보지 못하는 분이 여러분 한가운데 서 계십니다”라고 했습니다.",
+        "translation_revision_id": "sha256:a2ab052cc778e921b08b712095a9e305f1a17c23d4355e5191d239e8b4c8ced9",
+        "work_passage_id": "AmbEp33.5"
+      },
+      "work_location": "5",
+      "work_passage_id": "AmbEp33.5"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:16a0cf9dbdd05162bf2f0455705e0ae4c12d5cbf32deae1d27ff8d86eb222e03",
+        "part_links": [
+          [
+            "sha256:933f8b8deeced117c81692171873c4f7bf97497eee6598214421036e15c274ce"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:759b6dceb5e7c17de0debfeb5de4b002b9c114782b9ed63cad817e407b3dc6f7"
+        ],
+        "translation_revision_ids": [
+          "sha256:a167a293a0a0076e03041c9dd53d8b1f529da73bb072c599f0af5ca38545d575"
+        ],
+        "work_passage_id": "AmbEp33.6"
+      },
+      "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 33번 · 이레나이우스에게 보낸 편지』 자체 단락 6, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.60, https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-6",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-6",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:b12d6f45d01b0d3f155580ce8c5cd7d58b6daf65a67784ebbdf379e0d65a256c",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:16a0cf9dbdd05162bf2f0455705e0ae4c12d5cbf32deae1d27ff8d86eb222e03",
+            "source_revision_id": "sha256:759b6dceb5e7c17de0debfeb5de4b002b9c114782b9ed63cad817e407b3dc6f7",
+            "translation_revision_id": "sha256:a167a293a0a0076e03041c9dd53d8b1f529da73bb072c599f0af5ca38545d575"
+          },
+          "work_passage_id": "AmbEp33.6"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:efe5977e2f12641e1a20bf5503259b550972363a528aaef7780b70f33109b23a",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:16a0cf9dbdd05162bf2f0455705e0ae4c12d5cbf32deae1d27ff8d86eb222e03",
+            "source_revision_id": "sha256:759b6dceb5e7c17de0debfeb5de4b002b9c114782b9ed63cad817e407b3dc6f7",
+            "translation_revision_id": "sha256:a167a293a0a0076e03041c9dd53d8b1f529da73bb072c599f0af5ca38545d575"
+          },
+          "work_passage_id": "AmbEp33.6"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:b12d6f45d01b0d3f155580ce8c5cd7d58b6daf65a67784ebbdf379e0d65a256c",
+          "sha256:efe5977e2f12641e1a20bf5503259b550972363a528aaef7780b70f33109b23a"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.60/ambrose-letter-33/index.html#p-6",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-33",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1117-1119열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1117-1119",
+          "letter_csel": 14,
+          "letter_maurist": 33,
+          "section": 6
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1117-1119",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Deut. XXI, 17)",
+            "(Gen. XLV, 22)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-33-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "page_key": "562",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1117-1118열",
+            "segment_id": "sha256:933f8b8deeced117c81692171873c4f7bf97497eee6598214421036e15c274ce",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n562/mode/1up",
+            "text": "Non otiosus itaque nobis a Lege in Legem excursus fuit, ut primogenitum non esse amabilis illius, id est, remissioris et voluptariae filium doceremus; quamvis propositi capituli verba hoc exprimant, dicente Scriptura: Non poterit filium amabilis primitivum praeponere, cum sciat filium odibilis primitivum esse. Ille est vere primitivus, qui sanctae matris sanctus est partus; sicut illa vera mater, a cujus utero non errant veri filii, sed peccatores. Ergo ille non verae matris filius, non primitivus verus, sed quasi primitivus juvatur sumptu, ne egeat; non ut dives sit, honoratur: hic autem dupla ex omnibus accepit, ut abundet; sicut etiam in Genesi habes patriarchas a fratre suo Joseph geminae singulos stolae donatos munere, cum remitterentur ad patrem, ut significarent patri repertum Joseph, quem defunctum esse crediderat pater.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1117-1119열",
+        "source_review_observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:759b6dceb5e7c17de0debfeb5de4b002b9c114782b9ed63cad817e407b3dc6f7",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Non otiosus itaque nobis a Lege in Legem excursus fuit, ut primogenitum non esse amabilis illius, id est, remissioris et voluptariae filium doceremus; quamvis propositi capituli verba hoc exprimant, dicente Scriptura: Non poterit filium amabilis primitivum praeponere, cum sciat filium odibilis primitivum esse. Ille est vere primitivus, qui sanctae matris sanctus est partus; sicut illa vera mater, a cujus utero non errant veri filii, sed peccatores. Ergo ille non verae matris filius, non primitivus verus, sed quasi primitivus juvatur sumptu, ne egeat; non ut dives sit, honoratur: hic autem dupla ex omnibus accepit, ut abundet; sicut etiam in Genesi habes patriarchas a fratre suo Joseph geminae singulos stolae donatos munere, cum remitterentur ad patrem, ut significarent patri repertum Joseph, quem defunctum esse crediderat pater.",
+        "transcription_input_path": "data/ambrose-letter-33/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "d3a9e0436a45a7cdfb728305b991448aee4b288b580b576380794c7d00c26301",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 33, 6",
+        "work_passage_id": "AmbEp33.6"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "창 45:22 참조. 암브로시우스는 형제들이 옷을 두 벌씩 받았다는 읽기를 따른다."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:933f8b8deeced117c81692171873c4f7bf97497eee6598214421036e15c274ce"
+            ],
+            "text": "그러므로 율법의 한 대목에서 다른 대목으로 돌아온 데는 까닭이 있습니다. 사랑받는 아내 곧 느슨하고 쾌락을 즐기는 아내의 아들이 맏아들이 아님을 가르치기 위해서였습니다. 물론 우리가 다루는 대목 자체에도 이 뜻이 드러납니다. 성경은 “미움받는 아내의 아들이 맏이임을 알면서 사랑받는 아내의 아들을 맏이로 앞세울 수 없다”라고 말합니다. 거룩한 어머니에게서 거룩하게 태어난 아들이 참된 맏아들입니다. 참어머니의 태에서 벗어나 길을 잃는 쪽은 참아들들이 아니라 죄인들입니다. 그러므로 참어머니의 아들이 아닌 쪽은 참된 맏아들도 아닙니다. 그에게도 맏아들처럼 생활비를 보태 주어 궁핍하지 않게는 합니다. 부자가 되도록 예우하지는 않습니다. 그러나 다른 쪽은 풍족하게 살도록 모든 것에서 두 몫을 받았습니다. 창세기에도 족장들이 아우 요셉에게서 저마다 옷을 두 벌씩 선물로 받은 일이 나옵니다. 아버지께 돌아가 아버지가 죽은 줄 아셨던 요셉을 찾았다고 알리러 갈 때였습니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:759b6dceb5e7c17de0debfeb5de4b002b9c114782b9ed63cad817e407b3dc6f7"
+        ],
+        "text": "그러므로 율법의 한 대목에서 다른 대목으로 돌아온 데는 까닭이 있습니다. 사랑받는 아내 곧 느슨하고 쾌락을 즐기는 아내의 아들이 맏아들이 아님을 가르치기 위해서였습니다. 물론 우리가 다루는 대목 자체에도 이 뜻이 드러납니다. 성경은 “미움받는 아내의 아들이 맏이임을 알면서 사랑받는 아내의 아들을 맏이로 앞세울 수 없다”라고 말합니다. 거룩한 어머니에게서 거룩하게 태어난 아들이 참된 맏아들입니다. 참어머니의 태에서 벗어나 길을 잃는 쪽은 참아들들이 아니라 죄인들입니다. 그러므로 참어머니의 아들이 아닌 쪽은 참된 맏아들도 아닙니다. 그에게도 맏아들처럼 생활비를 보태 주어 궁핍하지 않게는 합니다. 부자가 되도록 예우하지는 않습니다. 그러나 다른 쪽은 풍족하게 살도록 모든 것에서 두 몫을 받았습니다. 창세기에도 족장들이 아우 요셉에게서 저마다 옷을 두 벌씩 선물로 받은 일이 나옵니다. 아버지께 돌아가 아버지가 죽은 줄 아셨던 요셉을 찾았다고 알리러 갈 때였습니다.",
+        "translation_revision_id": "sha256:a167a293a0a0076e03041c9dd53d8b1f529da73bb072c599f0af5ca38545d575",
+        "work_passage_id": "AmbEp33.6"
+      },
+      "work_location": "6",
+      "work_passage_id": "AmbEp33.6"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:9f3693357e4edbf29786b6b2485024ed9be11279cf005260a32d6fab83c78c9c",
+        "part_links": [
+          [
+            "sha256:8955a0bd44fb3cfc7101b5d34fb8d33b1b7696808d457e6fde4bbd4f69d84049"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:7a234c581cd0e70ff08b7347a2cec38e92ec74dc491adf512d31e5e9de42cef5"
+        ],
+        "translation_revision_ids": [
+          "sha256:e18fad75e3a9e777585964026eaeb0a3eb6eccb232d91d810fed302205a02aeb"
+        ],
+        "work_passage_id": "AmbEp33.7"
+      },
+      "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 33번 · 이레나이우스에게 보낸 편지』 자체 단락 7, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.60, https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-7",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-7",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:3f3c19214de016527311c0648e2e43682b1feb046d97c2215d55438a3a38c2b4",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:9f3693357e4edbf29786b6b2485024ed9be11279cf005260a32d6fab83c78c9c",
+            "source_revision_id": "sha256:7a234c581cd0e70ff08b7347a2cec38e92ec74dc491adf512d31e5e9de42cef5",
+            "translation_revision_id": "sha256:e18fad75e3a9e777585964026eaeb0a3eb6eccb232d91d810fed302205a02aeb"
+          },
+          "work_passage_id": "AmbEp33.7"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:f7f0480f30883dfe6bf59888239295814b7ec0845b2c9d1ae7686a7f415f056f",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:9f3693357e4edbf29786b6b2485024ed9be11279cf005260a32d6fab83c78c9c",
+            "source_revision_id": "sha256:7a234c581cd0e70ff08b7347a2cec38e92ec74dc491adf512d31e5e9de42cef5",
+            "translation_revision_id": "sha256:e18fad75e3a9e777585964026eaeb0a3eb6eccb232d91d810fed302205a02aeb"
+          },
+          "work_passage_id": "AmbEp33.7"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:3f3c19214de016527311c0648e2e43682b1feb046d97c2215d55438a3a38c2b4",
+          "sha256:f7f0480f30883dfe6bf59888239295814b7ec0845b2c9d1ae7686a7f415f056f"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.60/ambrose-letter-33/index.html#p-7",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-33",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1117-1119열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1117-1119",
+          "letter_csel": 14,
+          "letter_maurist": 33,
+          "section": 7
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1117-1119",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Deut. XXI, 18)",
+            "(Apoc. I, 8)",
+            "(Gen. XXI, 10)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-33-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n563/mode/1up",
+            "page_key": "563",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1119-1120열",
+            "segment_id": "sha256:8955a0bd44fb3cfc7101b5d34fb8d33b1b7696808d457e6fde4bbd4f69d84049",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n563/mode/1up",
+            "text": "Primogenitus itaque haereditatis accepit praerogativam, dicente Scriptura: Hic est initium filiorum ejus, et huic debentur primogenitalia. A primogenito igitur Dei Filio primogeniti sancti, et ab illo initio (quia ipse est initium et finis) initium sanctus nuncupatur, initium filius, cui debetur primitiarum praerogativa, secundum illud ad Abraham dictum: Ejice ancillam, et filium ejus; non enim haeres erit filius ancillae cum filio meo Isaac.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1117-1119열",
+        "source_review_observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:7a234c581cd0e70ff08b7347a2cec38e92ec74dc491adf512d31e5e9de42cef5",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Primogenitus itaque haereditatis accepit praerogativam, dicente Scriptura: Hic est initium filiorum ejus, et huic debentur primogenitalia. A primogenito igitur Dei Filio primogeniti sancti, et ab illo initio (quia ipse est initium et finis) initium sanctus nuncupatur, initium filius, cui debetur primitiarum praerogativa, secundum illud ad Abraham dictum: Ejice ancillam, et filium ejus; non enim haeres erit filius ancillae cum filio meo Isaac.",
+        "transcription_input_path": "data/ambrose-letter-33/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "cda6dd8c8194c6d0959356c0e537f12640a796f7255063d1623d3190d501edec",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 33, 7",
+        "work_passage_id": "AmbEp33.7"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "신 21:17 및 창 21:10 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:8955a0bd44fb3cfc7101b5d34fb8d33b1b7696808d457e6fde4bbd4f69d84049"
+            ],
+            "text": "이처럼 맏아들은 유산을 받을 특권을 얻었습니다. 성경은 “그가 아들들의 시작이므로 맏아들의 권리가 그에게 돌아가야 한다”라고 말합니다. 하나님의 맏아들에게서 성도들이 맏아들이라는 이름을 얻습니다. 그분은 시작이며 끝이시므로 그 시작에서 성도도 시작이라 불리고 맏이의 특권을 받을 아들도 시작이라 불립니다. 아브라함에게 한 말과 같습니다. “여종과 그 아들을 내보내십시오. 여종의 아들이 내 아들 이삭과 함께 상속자가 될 수는 없습니다.”"
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:7a234c581cd0e70ff08b7347a2cec38e92ec74dc491adf512d31e5e9de42cef5"
+        ],
+        "text": "이처럼 맏아들은 유산을 받을 특권을 얻었습니다. 성경은 “그가 아들들의 시작이므로 맏아들의 권리가 그에게 돌아가야 한다”라고 말합니다. 하나님의 맏아들에게서 성도들이 맏아들이라는 이름을 얻습니다. 그분은 시작이며 끝이시므로 그 시작에서 성도도 시작이라 불리고 맏이의 특권을 받을 아들도 시작이라 불립니다. 아브라함에게 한 말과 같습니다. “여종과 그 아들을 내보내십시오. 여종의 아들이 내 아들 이삭과 함께 상속자가 될 수는 없습니다.”",
+        "translation_revision_id": "sha256:e18fad75e3a9e777585964026eaeb0a3eb6eccb232d91d810fed302205a02aeb",
+        "work_passage_id": "AmbEp33.7"
+      },
+      "work_location": "7",
+      "work_passage_id": "AmbEp33.7"
+    },
+    {
+      "alignment": {
+        "alignment_revision_id": "sha256:9342491d6ea76bba4043001f24885aa98f13960e77476034814a5156fa2d7248",
+        "part_links": [
+          [
+            "sha256:6bf62c4cc5916ed037e40dc8b5f5bc3ebff77f2b804f6a43d5387625fee7797b"
+          ]
+        ],
+        "scope": "whole_passage_with_segment_links",
+        "source_revision_ids": [
+          "sha256:c30fb576e71c96353451a5a4f50f7f91e2ea549c239271f50207717e5cf826e9"
+        ],
+        "translation_revision_ids": [
+          "sha256:79ee927df54c96572114bf9a90eb2ea18e11512262de5b68ad34ba1fd61e73f8"
+        ],
+        "work_passage_id": "AmbEp33.8"
+      },
+      "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+      "annotations": [],
+      "citation": "밀라노의 암브로시우스, 『서신 33번 · 이레나이우스에게 보낸 편지』 자체 단락 8, 라틴어 편집 본문, Migne, PL 16 (1880), 한국어 AI 번역 베타, 사람 검수 미실시, alpha-0.60, https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-8",
+      "public_url": "https://patristics.missionalbible.org/releases/alpha-0.60/ambrose-letter-33/index.html#p-8",
+      "review_records": [
+        {
+          "observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:ce71f55a7f2c69b2bb9198c29a82c0ba5052250d0f89a0de0c84762b2264c7a7",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "source_extraction",
+          "targets": {
+            "alignment_revision_id": "sha256:9342491d6ea76bba4043001f24885aa98f13960e77476034814a5156fa2d7248",
+            "source_revision_id": "sha256:c30fb576e71c96353451a5a4f50f7f91e2ea549c239271f50207717e5cf826e9",
+            "translation_revision_id": "sha256:79ee927df54c96572114bf9a90eb2ea18e11512262de5b68ad34ba1fd61e73f8"
+          },
+          "work_passage_id": "AmbEp33.8"
+        },
+        {
+          "observation": "원어에서 직접 옮긴 1개 의미 구간의 순서와 본문 결합을 확인했다. AI 초벌 번역이며 별도 사람 검수는 받지 않았다.",
+          "outcome": "completed_with_open_questions",
+          "performed_on": "2026-12-17",
+          "review_id": "sha256:ce858b24274b4dce75cddbd59694b45cab3da33f241faca9a4cd0f5504a5e0eb",
+          "reviewer": {
+            "independent": false,
+            "kind": "ai",
+            "name": "Codex GPT-6"
+          },
+          "scope": "translation_semantics",
+          "targets": {
+            "alignment_revision_id": "sha256:9342491d6ea76bba4043001f24885aa98f13960e77476034814a5156fa2d7248",
+            "source_revision_id": "sha256:c30fb576e71c96353451a5a4f50f7f91e2ea549c239271f50207717e5cf826e9",
+            "translation_revision_id": "sha256:79ee927df54c96572114bf9a90eb2ea18e11512262de5b68ad34ba1fd61e73f8"
+          },
+          "work_passage_id": "AmbEp33.8"
+        }
+      ],
+      "review_state": {
+        "human_review_status": "not_reviewed",
+        "stale_review_ids": [],
+        "translation_review_status": "ai_self_checked_with_open_questions",
+        "valid_review_ids": [
+          "sha256:ce71f55a7f2c69b2bb9198c29a82c0ba5052250d0f89a0de0c84762b2264c7a7",
+          "sha256:ce858b24274b4dce75cddbd59694b45cab3da33f241faca9a4cd0f5504a5e0eb"
+        ]
+      },
+      "snapshot_path": "releases/alpha-0.60/ambrose-letter-33/index.html#p-8",
+      "source": {
+        "applied_corrections": [],
+        "citation_note": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문.",
+        "citation_scheme": "local_sections",
+        "edition_id": "ambrose-pl16-1880-ep-33",
+        "edition_label": "J.-P. Migne 편집, Patrologia Latina 16, Paris, Garnier Fratres, 1880, 1117-1119열",
+        "edition_reference": {
+          "collection": "정규 서신",
+          "columns": "1117-1119",
+          "letter_csel": 14,
+          "letter_maurist": 33,
+          "section": 8
+        },
+        "edition_short_label": "Migne, PL 16 (1880)",
+        "editorial_features": [
+          "normalized_orthography",
+          "references_separated"
+        ],
+        "human_review_status": "not_reviewed",
+        "original_work_language": "lat",
+        "print_collation": {
+          "columns": "1117-1119",
+          "edition": "PL 16 Paris 1880",
+          "electronic_reference_labels": [
+            "(Ibid., 12)"
+          ],
+          "scan_sha256": "410cd5f4ef8d9f464d5f2466d7bc4c0a7467823708d3280fb082070b64973cea"
+        },
+        "rights_id": "ambrose-letter-33-pl16-wikisource",
+        "segments": [
+          {
+            "image_url": "https://archive.org/details/patrologiaecur16mign/page/n563/mode/1up",
+            "page_key": "563",
+            "reference_kind": "printed_columns",
+            "reference_label": "PL 16, 1119-1120열",
+            "segment_id": "sha256:6bf62c4cc5916ed037e40dc8b5f5bc3ebff77f2b804f6a43d5387625fee7797b",
+            "source_kind": "edited_original_language_text",
+            "source_language": "lat",
+            "source_page_url": "https://archive.org/details/patrologiaecur16mign/page/n563/mode/1up",
+            "text": "Quod magis ad haereditatem virtutum, quam pecuniae spectare divino oraculo docetur, dicente Domino: Omnia quaecumque tibi dixerit Sarra, audi vocem ejus; quoniam in Isaac vocabitur tibi semen. Quae erat alia in Isaac, nisi sanctitatis haereditas, quae nobilitaret patrem? Et filium quidem ancillae super nationes praefecit, quasi simpla conferens patrimonii: filio autem Sarrae dupla dedit, cui non solum temporalia, sed etiam superna et perpetua collata sunt. Vale, et nos dilige; quia nos te diligimus.",
+            "transmission": "latin_original_in_print_edition"
+          }
+        ],
+        "source_kind": "edited_original_language_text",
+        "source_language": "lat",
+        "source_language_label": "라틴어 편집 본문",
+        "source_reference_label": "PL 16, 1117-1119열",
+        "source_review_observation": "PL 16 (1880) 1117-1119열의 절 순서, 쪽 경계와 전사 오류를 대조했다.",
+        "source_revision_id": "sha256:c30fb576e71c96353451a5a4f50f7f91e2ea549c239271f50207717e5cf826e9",
+        "source_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "text": "Quod magis ad haereditatem virtutum, quam pecuniae spectare divino oraculo docetur, dicente Domino: Omnia quaecumque tibi dixerit Sarra, audi vocem ejus; quoniam in Isaac vocabitur tibi semen. Quae erat alia in Isaac, nisi sanctitatis haereditas, quae nobilitaret patrem? Et filium quidem ancillae super nationes praefecit, quasi simpla conferens patrimonii: filio autem Sarrae dupla dedit, cui non solum temporalia, sed etiam superna et perpetua collata sunt. Vale, et nos dilige; quia nos te diligimus.",
+        "transcription_input_path": "data/ambrose-letter-33/source-transcription.json",
+        "transcription_method": "라틴어 위키문헌 고정판과 PL 16 인쇄면의 절 경계 및 본문을 대조했다.",
+        "transcription_record_serialization": "UTF-8 JSON, sorted keys, indent=2, terminal newline",
+        "transcription_record_sha256": "5816bdcfa10fd4118cc79eb7763d7b4650ffb4f63be238c6208af77aecf8b591",
+        "typographic_policy": "합자와 공백을 정규화하고 성경 장절과 편집주 표지를 본문에서 분리했다.",
+        "upstream_file_sha256": "d9783ff951468643953b5bb1fe6268fad35fdd34babe323118e5a66c92649b9f",
+        "upstream_file_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+        "upstream_work_location": "Epistula 33, 8",
+        "work_passage_id": "AmbEp33.8"
+      },
+      "translation": {
+        "generation": {
+          "agent": "Codex",
+          "api_model_id": null,
+          "cost": null,
+          "external_translation_api_calls": 0,
+          "generated_on": "2026-12-17",
+          "method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다.",
+          "system_model_label": "GPT-6",
+          "tokens": null
+        },
+        "language": "ko",
+        "notes": [
+          "창 21:12-13 참조."
+        ],
+        "parts": [
+          {
+            "source_segment_ids": [
+              "sha256:6bf62c4cc5916ed037e40dc8b5f5bc3ebff77f2b804f6a43d5387625fee7797b"
+            ],
+            "text": "이 말씀이 재산보다 덕의 상속에 관한 것임을 하나님께서 친히 일러 주십니다. 주님은 “사라가 네게 무슨 말을 하든지 그의 말을 들어라. 이삭을 통해 네 후손이 이름을 얻을 것이다”라고 하십니다. 이삭에게 주어져 아버지를 고귀하게 할 유산이 거룩함 말고 달리 무엇이었겠습니까? 그분은 여종의 아들을 여러 민족 위에 세우셔서 마치 유산 한 몫을 주듯 하셨습니다. 그러나 사라의 아들에게는 두 몫을 주셨습니다. 그에게는 이 세상에서 잠시 누릴 것과 하늘에 속한 영원한 것을 모두 주셨기 때문입니다. 평안하십시오. 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다."
+          }
+        ],
+        "policy": "three-work-ai-beta-1",
+        "previous_revision_id": null,
+        "rights_id": "corpus-ko-cc-by-sa-4.0",
+        "source_revision_ids": [
+          "sha256:c30fb576e71c96353451a5a4f50f7f91e2ea549c239271f50207717e5cf826e9"
+        ],
+        "text": "이 말씀이 재산보다 덕의 상속에 관한 것임을 하나님께서 친히 일러 주십니다. 주님은 “사라가 네게 무슨 말을 하든지 그의 말을 들어라. 이삭을 통해 네 후손이 이름을 얻을 것이다”라고 하십니다. 이삭에게 주어져 아버지를 고귀하게 할 유산이 거룩함 말고 달리 무엇이었겠습니까? 그분은 여종의 아들을 여러 민족 위에 세우셔서 마치 유산 한 몫을 주듯 하셨습니다. 그러나 사라의 아들에게는 두 몫을 주셨습니다. 그에게는 이 세상에서 잠시 누릴 것과 하늘에 속한 영원한 것을 모두 주셨기 때문입니다. 평안하십시오. 우리를 사랑해 주십시오. 우리도 그대를 사랑합니다.",
+        "translation_revision_id": "sha256:79ee927df54c96572114bf9a90eb2ea18e11512262de5b68ad34ba1fd61e73f8",
+        "work_passage_id": "AmbEp33.8"
+      },
+      "work_location": "8",
+      "work_passage_id": "AmbEp33.8"
+    }
+  ],
+  "public_url": "https://patristics.missionalbible.org/works/ambrose-letter-33/index.html",
+  "publication_status": "ai_translation_beta",
+  "release_id": "alpha-0.60",
+  "rights": {
+    "ambrose-letter-33-notes-cc-by-sa-4.0": {
+      "attribution": "Codex 한국어 번역 및 주석",
+      "license": "CC-BY-SA-4.0",
+      "scope": "번역과 주석에 보유하는 권리",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ambrose-letter-33-pl16-wikisource": {
+      "attribution": "Ambrosius Mediolanensis, Epistula 33. J.-P. Migne, Patrologia Latina 16, Paris, Garnier Fratres, 1880, col. 1117-1119. Corpus Corporum 및 라틴어 위키문헌 기여자, oldid=167413.",
+      "evidence_url": "https://la.wikisource.org/w/index.php?oldid=167413",
+      "license": "CC-BY-SA-4.0",
+      "scope": "미뉴판과 대조하여 전사 오류를 고치고 편집자 참조와 다른 판본의 쪽수를 본문에서 분리했다.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "corpus-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "first1k-cc-by-sa-4.0": {
+      "attribution": "OpenGreekAndLatin/First1KGreek; Perseus Project; Trustees of Tufts University; Kirsopp Lake 편집",
+      "license": "CC-BY-SA-4.0",
+      "scope": "First1KGreek에서 가공한 그리스어 자료",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-ko-cc-by-sa-4.0": {
+      "attribution": "이 저장소의 한국어 AI 번역 시제품; Codex AI 생성",
+      "license": "CC-BY-SA-4.0",
+      "scope": "AI 한국어 번역에 프로젝트가 보유할 수 있는 권리의 범위. 저작권 성립을 단정하지 않음",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "pilot-notes-cc-by-sa-4.0": {
+      "attribution": "Lake판을 근거로 한 Codex AI의 요약·메모",
+      "license": "CC-BY-SA-4.0",
+      "scope": "편집자 이문·참조를 요약한 주석과 자체 번역 메모에 보유할 수 있는 권리의 범위",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "schema_version": "patristics-library-0.1",
+  "scope": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+  "work": {
+    "aliases": [
+      "PL 33",
+      "PL 33번",
+      "PL 서신 33",
+      "PL 서신 33번",
+      "PL 16 서신 33",
+      "PL 16 서신 33번",
+      "마우리스트 33",
+      "마우리스트 33번",
+      "마우리스트 서신 33",
+      "마우리스트 서신 33번",
+      "구판 33",
+      "구판 33번",
+      "구판 서신 33",
+      "구판 서신 33번",
+      "미뉴판 33",
+      "미뉴판 33번",
+      "서신 33",
+      "서신 33번",
+      "서간 33",
+      "서간 33번",
+      "Epistula 33",
+      "Epistula 33번",
+      "Letter 33",
+      "Letter 33번",
+      "CSEL 14",
+      "CSEL 14번",
+      "CSEL 서신 14",
+      "CSEL 서신 14번",
+      "CSEL 82/1 14",
+      "CSEL 82/1 14번",
+      "CSEL 82/1 서신 14",
+      "CSEL 82/1 서신 14번",
+      "이레나이우스에게 보낸 편지 33",
+      "Letter to Irenaeus 33"
+    ],
+    "ambiguous_aliases": [],
+    "annotation_rights_id": "ambrose-letter-33-notes-cc-by-sa-4.0",
+    "author": "밀라노의 암브로시우스",
+    "author_aliases": [
+      "밀라노의 암브로시우스",
+      "암브로시우스",
+      "암브로시오",
+      "암브로시우스 밀라노",
+      "Ambrosius",
+      "Ambrose",
+      "Ambrose of Milan",
+      "Ambrosius Mediolanensis"
+    ],
+    "chapters": 1,
+    "citation_scheme": "local_sections",
+    "edition_short_label": "Migne, PL 16 (1880)",
+    "id": "ambrose-letter-33",
+    "passages": 8,
+    "scope": "미뉴판 33번, CSEL 정규 서신 14번. 1-8절 전문. 한국어는 라틴어에서 옮긴 AI 초역이며 전문가 감수를 받지 않았습니다.",
+    "source_profile": "manual_print",
+    "title": "서신 33번 · 이레나이우스에게 보낸 편지",
+    "title_is_unambiguous": true,
+    "translation_method": "PL 16의 라틴어 본문을 한국어로 직접 옮기고 의미 구간별로 대조했다."
+  }
+}

@@ -114616,5 +114616,96 @@
     ],
     "location": "24",
     "work_id": "ambrose-letter-29"
+  },
+  {
+    "corrections": [
+      {
+        "after": "surgunt, vel occidunt",
+        "before": "suae gunt, vel accidunt",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n564/mode/1up",
+        "kind": "print_collation",
+        "work_location": "7"
+      }
+    ],
+    "location": "7",
+    "work_id": "ambrose-letter-34"
+  },
+  {
+    "corrections": [
+      {
+        "after": "omnia in omnibus",
+        "before": "in omnia in omnibus",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n564/mode/1up",
+        "kind": "print_collation",
+        "work_location": "9"
+      }
+    ],
+    "location": "9",
+    "work_id": "ambrose-letter-34"
+  },
+  {
+    "corrections": [
+      {
+        "after": "omnia in omnibus",
+        "before": "omnibus in omnia",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n566/mode/1up",
+        "kind": "print_collation",
+        "work_location": "8"
+      }
+    ],
+    "location": "8",
+    "work_id": "ambrose-letter-35"
+  },
+  {
+    "corrections": [
+      {
+        "after": "habentes.",
+        "before": "habentes..",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n566/mode/1up",
+        "kind": "print_collation",
+        "work_location": "9"
+      }
+    ],
+    "location": "9",
+    "work_id": "ambrose-letter-35"
+  },
+  {
+    "corrections": [
+      {
+        "after": "ejus.",
+        "before": "ejus..",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n566/mode/1up",
+        "kind": "print_collation",
+        "work_location": "11"
+      }
+    ],
+    "location": "11",
+    "work_id": "ambrose-letter-35"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Salvat enim spes",
+        "before": "Solvat enim spes",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n566/mode/1up",
+        "kind": "print_collation",
+        "work_location": "13"
+      }
+    ],
+    "location": "13",
+    "work_id": "ambrose-letter-35"
+  },
+  {
+    "corrections": [
+      {
+        "after": "illa scrutatur",
+        "before": "illa scrutur",
+        "evidence_url": "https://archive.org/details/patrologiaecur16mign/page/n568/mode/1up",
+        "kind": "print_collation",
+        "work_location": "6"
+      }
+    ],
+    "location": "6",
+    "work_id": "ambrose-letter-36"
   }
 ]
