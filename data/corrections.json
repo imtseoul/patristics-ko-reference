@@ -115685,5 +115685,168 @@
     ],
     "location": "75",
     "work_id": "aquileia-acts"
+  },
+  {
+    "corrections": [
+      {
+        "after": "pietas sanet,",
+        "before": "pietas sanct,",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_002_004",
+        "kind": "textual_correction",
+        "work_location": "2.4"
+      }
+    ],
+    "location": "2.4",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "sanctum. Nec eamdem",
+        "before": "sanctum Nec eamdem",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_004_007",
+        "kind": "textual_correction",
+        "work_location": "4.7"
+      }
+    ],
+    "location": "4.7",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Deus Trinitas intelligitur",
+        "before": "Deus Trinitatis intelligitur",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_006_011",
+        "kind": "textual_correction",
+        "work_location": "6.11"
+      }
+    ],
+    "location": "6.11",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "divitiarum",
+        "before": "diviliarum",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_006_012",
+        "kind": "textual_correction",
+        "work_location": "6.12"
+      },
+      {
+        "after": "Omnia per ipsum",
+        "before": "Omnia par ipsum",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_006_012",
+        "kind": "textual_correction",
+        "work_location": "6.12"
+      }
+    ],
+    "location": "6.12",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "non tantum Deus (nam",
+        "before": "non tantum (Deus nam",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_006_013",
+        "kind": "textual_correction",
+        "work_location": "6.13"
+      }
+    ],
+    "location": "6.13",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "coaeterna",
+        "before": "co3aeterna",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_008_015",
+        "kind": "textual_correction",
+        "work_location": "8.15"
+      }
+    ],
+    "location": "8.15",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "studiosos",
+        "before": "studioses",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_008_016",
+        "kind": "textual_correction",
+        "work_location": "8.16"
+      }
+    ],
+    "location": "8.16",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "alia substantia Deus, alia homo, homo potius",
+        "before": "alia substantia homo potius",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_010_020",
+        "kind": "textual_correction",
+        "work_location": "10.20"
+      }
+    ],
+    "location": "10.20",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Semetipsum",
+        "before": "Semetipsam",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_011_022",
+        "kind": "textual_correction",
+        "work_location": "11.22"
+      }
+    ],
+    "location": "11.22",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "unius ejusdemque substantiae",
+        "before": "unius cujusdemque substantiae",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_012_025",
+        "kind": "textual_correction",
+        "work_location": "12.25"
+      }
+    ],
+    "location": "12.25",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "accipiendum",
+        "before": "acipiendum",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_012_027",
+        "kind": "textual_correction",
+        "work_location": "12.27"
+      }
+    ],
+    "location": "12.27",
+    "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "gesserunt",
+        "before": "gesseruut",
+        "evidence_url": "https://www.augustinus.it/latino/trinita/trinita_01_libro.htm#T_001_013_030",
+        "kind": "textual_correction",
+        "work_location": "13.30"
+      }
+    ],
+    "location": "13.30",
+    "work_id": "augustine-de-trinitate-1"
   }
 ]
