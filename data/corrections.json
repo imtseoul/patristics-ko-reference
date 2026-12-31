@@ -115848,5 +115848,103 @@
     ],
     "location": "13.30",
     "work_id": "augustine-de-trinitate-1"
+  },
+  {
+    "corrections": [
+      {
+        "after": "restat",
+        "before": "resta",
+        "evidence_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Patrologia_Latina_Vol._42.pdf#page=428",
+        "kind": "textual_correction",
+        "work_location": "3.5"
+      }
+    ],
+    "location": "3.5",
+    "work_id": "augustine-de-trinitate-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "linguis loqui,",
+        "before": "linquis logui,",
+        "evidence_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Patrologia_Latina_Vol._42.pdf#page=430",
+        "kind": "textual_correction",
+        "work_location": "6.11"
+      },
+      {
+        "after": "corporeis",
+        "before": "corporcis",
+        "evidence_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Patrologia_Latina_Vol._42.pdf#page=430",
+        "kind": "textual_correction",
+        "work_location": "6.11"
+      }
+    ],
+    "location": "6.11",
+    "work_id": "augustine-de-trinitate-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "per quam",
+        "before": "pequam",
+        "evidence_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Patrologia_Latina_Vol._42.pdf#page=431",
+        "kind": "textual_correction",
+        "work_location": "8.14"
+      }
+    ],
+    "location": "8.14",
+    "work_id": "augustine-de-trinitate-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "Abraham",
+        "before": "Abrabam",
+        "evidence_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Patrologia_Latina_Vol._42.pdf#page=434",
+        "kind": "textual_correction",
+        "work_location": "11.21"
+      }
+    ],
+    "location": "11.21",
+    "work_id": "augustine-de-trinitate-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "appellaretur",
+        "before": "apellaretur",
+        "evidence_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Patrologia_Latina_Vol._42.pdf#page=434",
+        "kind": "textual_correction",
+        "work_location": "13.23"
+      }
+    ],
+    "location": "13.23",
+    "work_id": "augustine-de-trinitate-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "fornacis; et mente confusus est omnis populus vehementer; fiebant",
+        "before": "fornacis; fiebant",
+        "evidence_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Patrologia_Latina_Vol._42.pdf#page=435",
+        "kind": "textual_correction",
+        "work_location": "15.25"
+      }
+    ],
+    "location": "15.25",
+    "work_id": "augustine-de-trinitate-2"
+  },
+  {
+    "corrections": [
+      {
+        "after": "visibili",
+        "before": "visibili.",
+        "evidence_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Patrologia_Latina_Vol._42.pdf#page=438",
+        "kind": "textual_correction",
+        "work_location": "18.33"
+      }
+    ],
+    "location": "18.33",
+    "work_id": "augustine-de-trinitate-2"
   }
 ]
